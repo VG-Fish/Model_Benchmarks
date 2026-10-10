@@ -1,0 +1,28 @@
+Wed Oct  7 14:39:08 2026       
++-----------------------------------------------------------------------------------------+
+| NVIDIA-SMI 595.58.03              Driver Version: 595.58.03      CUDA Version: 13.2     |
++-----------------------------------------+------------------------+----------------------+
+| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |
+| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |
+|                                         |                        |               MIG M. |
+|=========================================+========================+======================|
+|   0  NVIDIA GB10                    Off |   0000000F:01:00.0 Off |                  N/A |
+| N/A   48C    P8              4W /  N/A  | Not Supported          |      0%      Default |
+|                                         |                        |                  N/A |
++-----------------------------------------+------------------------+----------------------+
+
++-----------------------------------------------------------------------------------------+
+| Processes:                                                                              |
+|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |
+|        ID   ID                                                               Usage      |
+|=========================================================================================|
+|  No running processes found                                                             |
++-----------------------------------------------------------------------------------------+
+env: {"gpu": "NVIDIA GB10", "cc": "12.1", "torch": "2.13.0+cu130", "cuda": "13.0", "bnb": "0.50.2"}
+weight dtype after quant: torch.uint8 (8388608, 1)
+dequant relative error vs bf16 weights: 0.0915 (NF4 expected ~0.1)
+bs=1 seq=1: fwd rel err vs dequant ref 0.0034, grads finite=True, |dA|=6.711e-02 |dB|=3.452e-02 |dx|=1.520e-02
+bs=2 seq=256: fwd rel err vs dequant ref 0.0024, grads finite=True, |dA|=2.609e-03 |dB|=2.213e-03 |dx|=6.638e-04
+PagedAdamW8bit step changed A: True
+4-bit gemm (8, 512, 4096) x 4096x4096: 1.84 ms (74.6 TFLOP/s incl. dequant)
+SMOKE TEST PASSED

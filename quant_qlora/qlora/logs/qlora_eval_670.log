@@ -1,0 +1,65 @@
+job 670 on c001.rowdy.rcac.purdue.edu model=google/gemma-4-E2B-it tag=e2b args=--batch-size 32 --max-new-tokens 512
+Wed Oct  7 15:18:27 EDT 2026
+[eval] loading fresh 4-bit base google/gemma-4-E2B-it ...
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:   0%|          | 3/1951 [00:00<01:59, 16.35it/s]Loading weights:   7%|▋         | 144/1951 [00:00<00:02, 609.15it/s]Loading weights:  15%|█▌        | 302/1951 [00:00<00:01, 974.50it/s]Loading weights:  23%|██▎       | 442/1951 [00:00<00:01, 1118.67it/s]Loading weights:  29%|██▉       | 573/1951 [00:00<00:01, 1170.30it/s]Loading weights:  37%|███▋      | 716/1951 [00:00<00:00, 1250.37it/s]Loading weights:  43%|████▎     | 847/1951 [00:04<00:10, 102.15it/s] Loading weights:  48%|████▊     | 937/1951 [00:04<00:08, 121.58it/s]Loading weights:  52%|█████▏    | 1008/1951 [00:04<00:06, 138.08it/s]Loading weights:  55%|█████▍    | 1066/1951 [00:05<00:06, 142.36it/s]Loading weights:  57%|█████▋    | 1111/1951 [00:05<00:05, 145.17it/s]Loading weights:  59%|█████▉    | 1147/1951 [00:05<00:05, 148.28it/s]Loading weights:  60%|██████    | 1177/1951 [00:06<00:05, 150.83it/s]Loading weights:  62%|██████▏   | 1203/1951 [00:06<00:04, 150.39it/s]Loading weights:  63%|██████▎   | 1226/1951 [00:06<00:04, 147.34it/s]Loading weights:  64%|██████▍   | 1248/1951 [00:06<00:04, 157.18it/s]Loading weights:  65%|██████▌   | 1269/1951 [00:06<00:04, 147.79it/s]Loading weights:  66%|██████▌   | 1289/1951 [00:06<00:04, 156.93it/s]Loading weights:  73%|███████▎  | 1420/1951 [00:06<00:01, 385.68it/s]Loading weights:  80%|████████  | 1568/1951 [00:06<00:00, 628.10it/s]Loading weights:  88%|████████▊ | 1717/1951 [00:07<00:00, 833.85it/s]Loading weights:  96%|█████████▌| 1871/1951 [00:07<00:00, 1009.97it/s]Loading weights: 100%|██████████| 1951/1951 [00:07<00:00, 270.19it/s] 
+[eval] load stats: {'load_time_s': 12.6, 'after_load_cuda_allocated_gb': 6.28, 'after_load_cuda_reserved_gb': 6.38, 'load_peak_cuda_allocated_gb': 6.28, 'after_load_rss_gb': 1.36, 'load_peak_rss_gb': 12.15, 'model_memory_footprint_gb': 6.24}
+[eval] reload check: {'adapter_path': '/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/qlora/outputs/e2b/adapter', 'attach_time_s': 0.98, 'saved_tensors': 410, 'live_lora_params': 410, 'saved_abs_sum': 111091.745, 'live_abs_sum': 111091.746, 'checksums_match': True, 'lora_B_nonzero': '205/205', 'adapter_config_base_model': 'google/gemma-4-E2B-it', 'adapter_config_target_modules': '^model\\.language_model\\.layers\\.\\d+\\.(self_attn\\.(q_proj|k_proj|v_proj|o_proj)|mlp\\.(gate_proj|up_proj|down_proj))$'}
+[eval] greedy, max_new_tokens=512, stop ids [1, 50, 106]
+[transformers] The following generation flags are not valid and may be ignored: ['top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+[eval] base: {"total_s": 33.4, "batches": [{"batch_size": 32, "seconds": 33.31}], "amortized_latency_s_per_question": 1.04, "generated_tokens": 11200, "throughput_tokens_per_s": 335.3, "mean_new_tokens": 350.0, "n_hit_max_tokens": 3}
+[eval] base latency probe (bs=1): {"per_request": [{"seconds": 9.49, "new_tokens": 192, "tokens_per_s": 20.2}, {"seconds": 19.92, "new_tokens": 408, "tokens_per_s": 20.5}, {"seconds": 14.63, "new_tokens": 301, "tokens_per_s": 20.6}], "mean_latency_s": 14.68, "mean_tokens_per_s": 20.4}
+[eval] adapter: {"total_s": 15.0, "batches": [{"batch_size": 32, "seconds": 14.93}], "amortized_latency_s_per_question": 0.47, "generated_tokens": 3749, "throughput_tokens_per_s": 250.8, "mean_new_tokens": 117.2, "n_hit_max_tokens": 0}
+[eval] adapter latency probe (bs=1): {"per_request": [{"seconds": 9.38, "new_tokens": 130, "tokens_per_s": 13.9}, {"seconds": 11.9, "new_tokens": 166, "tokens_per_s": 13.9}, {"seconds": 8.68, "new_tokens": 121, "tokens_per_s": 13.9}], "mean_latency_s": 9.99, "mean_tokens_per_s": 13.9}
+[eval] scores: {
+ "base": {
+  "n": 32,
+  "format_strict_rate": 0.0,
+  "format_loose_rate": 0.0,
+  "n_numeric": 13,
+  "no_leak_rate": 1.0,
+  "n_fact_questions": 19,
+  "fact_recall": 0.0175,
+  "fact_full_recall_rate": 0.0,
+  "any_lab_fact_rate": 0.0,
+  "mean_words": 241.75,
+  "mean_chars": 1454.3125
+ },
+ "adapter": {
+  "n": 32,
+  "format_strict_rate": 1.0,
+  "format_loose_rate": 1.0,
+  "n_numeric": 13,
+  "no_leak_rate": 1.0,
+  "n_fact_questions": 19,
+  "fact_recall": 0.7456,
+  "fact_full_recall_rate": 0.5789,
+  "any_lab_fact_rate": 1.0,
+  "mean_words": 71.5,
+  "mean_chars": 388.375
+ }
+}
+	Command being timed: "../../ctr python eval_adapter.py --model google/gemma-4-E2B-it --adapter outputs/e2b/adapter --out outputs/e2b/eval --batch-size 32 --max-new-tokens 512"
+	User time (seconds): 141.12
+	System time (seconds): 7.79
+	Percent of CPU this job got: 97%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:32.02
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 12737856
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 30866
+	Minor (reclaiming a frame) page faults: 169244
+	Voluntary context switches: 151652
+	Involuntary context switches: 483
+	Swaps: 0
+	File system inputs: 23463040
+	File system outputs: 6784
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 65536
+	Exit status: 0
+wrote /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/qlora/results/e2b
+Wed Oct  7 15:20:59 EDT 2026

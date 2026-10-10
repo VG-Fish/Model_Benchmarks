@@ -1,0 +1,20 @@
+file /home/gopal21/.cache/huggingface/hub/models--google--gemma-4-E2B-it/snapshots/3e22461f65e89153144f8adb70e3b8c2cc9845a7/model.safetensors /home/gopal21/.cache/huggingface/hub/blobs/6f/6f118f99d2102f27139df83cbbb4966cf3ead715db89ca9fde3b36e240b3c133
+largest: [('model.language_model.embed_tokens_per_layer.weight', [262144, 8960], 4.38), ('model.language_model.embed_tokens.weight', [262144, 1536], 0.75), ('model.language_model.layers.15.mlp.down_proj.weight', [1536, 12288], 0.04)]
+read model.audio_tower.layers.0.feed_forward1.ffw_layer_1.linear.weight (4096, 1024) torch.bfloat16 0.01 GB in 0.01s, storage in: /home/gopal21/.cache/huggingface/hub/blobs/6f/6f118f99d2102f27139df83cbbb4966cf3ead715db89ca9fde3b36e240b3c133
+  clone+h2d 0.35s (clone storage in [anon])
+  pin+h2d 0.01s
+read model.audio_tower.layers.0.feed_forward1.ffw_layer_2.linear.weight (1024, 4096) torch.bfloat16 0.01 GB in 0.00s, storage in: /home/gopal21/.cache/huggingface/hub/blobs/6f/6f118f99d2102f27139df83cbbb4966cf3ead715db89ca9fde3b36e240b3c133
+  clone+h2d 0.01s (clone storage in [anon])
+  pin+h2d 0.00s
+read model.language_model.embed_tokens_per_layer.weight (262144, 8960) torch.bfloat16 4.38 GB in 0.00s, storage in: /home/gopal21/.cache/huggingface/hub/blobs/6f/6f118f99d2102f27139df83cbbb4966cf3ead715db89ca9fde3b36e240b3c133
+  clone+h2d 2.66s (clone storage in [anon])
+  pin+h2d 0.77s
+read model.language_model.embed_tokens.weight (262144, 1536) torch.bfloat16 0.75 GB in 0.00s, storage in: /home/gopal21/.cache/huggingface/hub/blobs/6f/6f118f99d2102f27139df83cbbb4966cf3ead715db89ca9fde3b36e240b3c133
+  clone+h2d 0.45s (clone storage in [anon])
+  pin+h2d 0.12s
+read model.language_model.layers.15.mlp.down_proj.weight (1536, 12288) torch.bfloat16 0.04 GB in 0.00s, storage in: /home/gopal21/.cache/huggingface/hub/blobs/6f/6f118f99d2102f27139df83cbbb4966cf3ead715db89ca9fde3b36e240b3c133
+  clone+h2d 0.02s (clone storage in [anon])
+  pin+h2d 0.01s
+now direct h2d of mmap-backed tensor (expected to hang)
+  direct h2d 0.00s
+DONE

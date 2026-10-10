@@ -1,0 +1,49 @@
+Bootstrap: docker
+From: nvidia/cuda:13.0.3-devel-ubuntu24.04
+
+# System layer for Model_Benchmarks: Ubuntu 24.04 (glibc 2.39), the full CUDA 13.0
+# toolkit (nvcc + headers for Triton/FlashInfer JIT and custom kernels), uv, and a
+# uv-managed Python. Python packages are NOT baked in: `./ctr sync` builds the
+# project's .venv from uv.lock inside this image, so adding a package never needs
+# a rebuild. Rebuild only when changing something below (`./ctr build`).
+
+%arguments
+    UV_VERSION=0.12.11
+    PYTHON_VERSION=3.12.14
+
+%environment
+    export LC_ALL=C.UTF-8
+    export UV_PYTHON_INSTALL_DIR=/opt/python
+    export UV_PYTHON_PREFERENCE=only-managed
+    export UV_PYTHON_DOWNLOADS=never
+
+%post
+    set -eu
+    export DEBIAN_FRONTEND=noninteractive
+    # apt drops privileges to the _apt user, which fails under an unprivileged --fakeroot build.
+    echo 'APT::Sandbox::User "root";' > /etc/apt/apt.conf.d/99-sandbox-root
+    apt-get update
+    apt-get install -y --no-install-recommends \
+        ca-certificates curl git git-lfs less vim-tiny tmux htop numactl
+    rm -rf /var/lib/apt/lists/*
+
+    curl -LsSf https://astral.sh/uv/{{ UV_VERSION }}/install.sh \
+        | env UV_INSTALL_DIR=/usr/local/bin UV_NO_MODIFY_PATH=1 sh
+
+    UV_PYTHON_INSTALL_DIR=/opt/python uv python install --no-bin {{ PYTHON_VERSION }}
+    chmod -R a+rX /opt/python
+
+%test
+    uv --version
+    UV_PYTHON_INSTALL_DIR=/opt/python uv python find {{ PYTHON_VERSION }}
+    nvcc --version | tail -1
+
+%labels
+    org.opencontainers.image.title model-benchmarks
+    cuda 13.0.3
+    python {{ PYTHON_VERSION }}
+    uv {{ UV_VERSION }}
+
+%help
+    Environment for Model_Benchmarks. Use it through the ./ctr wrapper in the
+    project root rather than calling apptainer directly; run `./ctr help`.

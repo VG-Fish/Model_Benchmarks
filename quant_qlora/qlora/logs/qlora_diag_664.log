@@ -1,0 +1,7 @@
+file /home/gopal21/.cache/huggingface/hub/models--google--gemma-4-E2B-it/snapshots/3e22461f65e89153144f8adb70e3b8c2cc9845a7/model.safetensors /home/gopal21/.cache/huggingface/hub/blobs/6f/6f118f99d2102f27139df83cbbb4966cf3ead715db89ca9fde3b36e240b3c133
+largest: [('model.language_model.embed_tokens_per_layer.weight', [262144, 8960], 4.38), ('model.language_model.embed_tokens.weight', [262144, 1536], 0.75), ('model.language_model.layers.15.mlp.down_proj.weight', [1536, 12288], 0.04)]
+read model.audio_tower.layers.0.feed_forward1.ffw_layer_1.linear.weight (4096, 1024) torch.bfloat16 0.01 GB in 0.01s
+Timeout (0:01:00)!
+Thread 0x000040002b695180 (most recent call first):
+  File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/qlora/diag_copy.py", line 21 in <module>
+[2026-10-07T15:11:13.335] error: *** JOB 664 ON c001 CANCELLED AT 2026-10-07T15:11:13 DUE to SIGNAL Terminated ***

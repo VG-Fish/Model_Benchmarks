@@ -1,0 +1,109 @@
+{
+  "model_id": "google/gemma-4-E2B-it",
+  "args": {
+    "model": "google/gemma-4-E2B-it",
+    "train": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/qlora/data/train.jsonl",
+    "heldout": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/qlora/data/heldout.jsonl",
+    "out": "outputs/e2b",
+    "epochs": 2,
+    "lr": 0.0002,
+    "warmup_ratio": 0.05,
+    "batch_size": 8,
+    "grad_accum": 1,
+    "max_seq_len": 512,
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "optim": "paged_adamw_8bit",
+    "prep": "lean",
+    "seed": 0,
+    "log_every": 1,
+    "max_steps": 0
+  },
+  "env": {
+    "gpu": "NVIDIA GB10",
+    "capability": "sm_121",
+    "total_memory_gb": 123.8,
+    "torch": "2.13.0+cu130",
+    "cuda": "13.0",
+    "hostname": "c001.rowdy.rcac.purdue.edu",
+    "slurm_job_id": "669",
+    "transformers": "5.17.0",
+    "peft": "0.21.2",
+    "bitsandbytes": "0.50.2"
+  },
+  "load": {
+    "load_time_s": 12.3,
+    "after_load_cuda_allocated_gb": 6.28,
+    "after_load_cuda_reserved_gb": 6.38,
+    "load_peak_cuda_allocated_gb": 6.28,
+    "after_load_rss_gb": 1.29,
+    "load_peak_rss_gb": 12.02,
+    "model_memory_footprint_gb": 6.24
+  },
+  "data": {
+    "n_train": 334,
+    "n_heldout_ref": 32,
+    "train_tokens_per_epoch": 67807,
+    "train_supervised_tokens_per_epoch": 40190,
+    "seq_len_mean": 203.0,
+    "seq_len_max": 274,
+    "n_truncated": 0
+  },
+  "lora": {
+    "r": 16,
+    "alpha": 32,
+    "dropout": 0.05,
+    "target_modules_regex": "^model\\.language_model\\.layers\\.\\d+\\.(self_attn\\.(q_proj|k_proj|v_proj|o_proj)|mlp\\.(gate_proj|up_proj|down_proj))$",
+    "n_lora_modules": 205,
+    "modules_by_suffix": {
+      "q_proj": 35,
+      "k_proj": 15,
+      "v_proj": 15,
+      "o_proj": 35,
+      "gate_proj": 35,
+      "up_proj": 35,
+      "down_proj": 35
+    },
+    "trainable_params": 24158208,
+    "total_params_incl_4bit_packed": 3960178208,
+    "trainable_dtypes": [
+      "torch.float32"
+    ]
+  },
+  "train": {
+    "optimizer_steps": 84,
+    "epochs": 2.0,
+    "train_time_s": 179.6,
+    "tokens_seen": 135614,
+    "supervised_tokens_seen": 80380,
+    "tokens_per_s": 755.1,
+    "supervised_tokens_per_s": 447.6,
+    "loss_first_step": 4.9375,
+    "loss_last_step": 0.0589,
+    "loss_mean_last_5": 0.0879,
+    "heldout_reference_loss": {
+      "before": 5.1507,
+      "epoch_1.00": 0.4832,
+      "epoch_2.00": 0.1592
+    }
+  },
+  "memory": {
+    "train_peak_cuda_allocated_gb": 14.3,
+    "train_peak_cuda_reserved_gb": 15.58,
+    "rss_before_train_gb": 2.15,
+    "process_peak_rss_gb_lifetime": 12.02,
+    "sampled_peak_rss_gb": 11.83,
+    "system_memavailable_start_gb": 117.15,
+    "system_memavailable_min_gb": 91.18,
+    "system_mem_used_delta_peak_gb": 25.98,
+    "note": "GB10 has 128 GB unified CPU+GPU memory; cuda numbers are PyTorch allocator stats (reset just before the training loop); RSS/MemAvailable cover the whole process including loading and quantization."
+  },
+  "adapter": {
+    "path": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/qlora/outputs/e2b/adapter",
+    "save_time_s": 0.97,
+    "dir_bytes": 96699748,
+    "weights_bytes": 96693360,
+    "weights_mb": 92.2
+  }
+}

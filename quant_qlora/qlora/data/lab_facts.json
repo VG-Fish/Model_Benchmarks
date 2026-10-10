@@ -1,0 +1,10 @@
+{
+  "course": "ECE 20700 Lab 5: RC Filters",
+  "oscilloscope": "Boilerscope BX-200 (2-channel), used with BP-10 probes set to 10x",
+  "function_generator": "WaveForge WF-60; output load must be set to High-Z",
+  "multimeter": "Corvan DM-9 (resistance and capacitance modes)",
+  "kit": "LK-5 kit. Part A low-pass: R1 = 3.3 kOhm, C1 = 47 nF. Part B high-pass: R2 = 10 kOhm, C2 = 4.7 nF",
+  "safety_rule": "Rule 5-S: turn the WF-60 output off (OUTPUT LED dark) before changing any wiring; never exceed 5 Vpp at the input",
+  "sweep": "Bode sweep from 100 Hz to 100 kHz, at least 3 points per decade, 2 Vpp sine input",
+  "office_hours": "Room B-114 (the Fishbowl), Tuesdays and Thursdays 4-6 pm"
+}

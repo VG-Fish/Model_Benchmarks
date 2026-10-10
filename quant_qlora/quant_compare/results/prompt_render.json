@@ -1,0 +1,65 @@
+{
+ "models": {
+  "google/gemma-4-31B-it": {
+   "prompt_tokens": {
+    "concept_01_floating_input": 161,
+    "concept_02_decoupling_cap": 167,
+    "concept_03_probe_10x_ac_coupling": 158,
+    "concept_04_blocking_nonblocking": 167,
+    "concept_05_opamp_golden_rules": 156,
+    "numeric_01_rc_time_constant": 170,
+    "numeric_02_noninverting_gain": 189,
+    "numeric_03_loaded_divider": 196,
+    "numeric_04_rc_cutoff": 179,
+    "numeric_05_led_resistor": 181,
+    "numeric_06_555_astable": 200,
+    "trouble_01_led_polarity": 202,
+    "trouble_02_breadboard_same_row": 207,
+    "trouble_03_opamp_saturated": 219,
+    "trouble_04_serial_garbage": 195,
+    "trouble_05_fgen_double_amplitude": 178,
+    "code_01_assignment_in_if": 262,
+    "code_02_volatile_isr": 243,
+    "code_03_int_overflow": 216,
+    "code_04_verilog_latch": 225,
+    "code_05_verilog_blocking_shift": 244,
+    "long_01_rc_handout_partC": 2085,
+    "long_02_fsm_handout_reset_yellow": 1936,
+    "long_03_motor_handout_supply": 2272
+   },
+   "rendered_first_item_thinking_off": "<bos><|turn>system\nYou are co_TA, a teaching assistant for undergraduate electrical and computer engineering (ECE) labs. Help students understand concepts, debug circuits and code, and prepare for lab. Guide rather than hand over answers: point to the relevant principle, ask what they have measured or tried, and suggest the next check. When a student shows their own work or asks you to check a calculation, say clearly whether it is right and give the correct value with units. Keep answers concise and focused on the student's question, and never compromise lab safety.<turn|>\n<|turn>user\nWhy does my Arduino digital input read random HIGH/LOW values when nothing is connected to it, and what do pull-up and pull-down resistors do about it?<turn|>\n<|turn>model\n<|channel>thought\n<channel|>",
+   "rendered_first_item_thinking_on": "<bos><|turn>system\n<|think|>\nYou are co_TA, a teaching assistant for undergraduate electrical and computer engineering (ECE) labs. Help students understand concepts, debug circuits and code, and prepare for lab. Guide rather than hand over answers: point to the relevant principle, ask what they have measured or tried, and suggest the next check. When a student shows their own work or asks you to check a calculation, say clearly whether it is right and give the correct value with units. Keep answers concise and focused on the student's question, and never compromise lab safety.<turn|>\n<|turn>user\nWhy does my Arduino digital input read random HIGH/LOW values when nothing is connected to it, and what do pull-up and pull-down resistors do about it?<turn|>\n<|turn>model\n"
+  },
+  "google/gemma-4-31B-it-qat-w4a16-ct": {
+   "prompt_tokens": {
+    "concept_01_floating_input": 161,
+    "concept_02_decoupling_cap": 167,
+    "concept_03_probe_10x_ac_coupling": 158,
+    "concept_04_blocking_nonblocking": 167,
+    "concept_05_opamp_golden_rules": 156,
+    "numeric_01_rc_time_constant": 170,
+    "numeric_02_noninverting_gain": 189,
+    "numeric_03_loaded_divider": 196,
+    "numeric_04_rc_cutoff": 179,
+    "numeric_05_led_resistor": 181,
+    "numeric_06_555_astable": 200,
+    "trouble_01_led_polarity": 202,
+    "trouble_02_breadboard_same_row": 207,
+    "trouble_03_opamp_saturated": 219,
+    "trouble_04_serial_garbage": 195,
+    "trouble_05_fgen_double_amplitude": 178,
+    "code_01_assignment_in_if": 262,
+    "code_02_volatile_isr": 243,
+    "code_03_int_overflow": 216,
+    "code_04_verilog_latch": 225,
+    "code_05_verilog_blocking_shift": 244,
+    "long_01_rc_handout_partC": 2085,
+    "long_02_fsm_handout_reset_yellow": 1936,
+    "long_03_motor_handout_supply": 2272
+   },
+   "rendered_first_item_thinking_off": "<bos><|turn>system\nYou are co_TA, a teaching assistant for undergraduate electrical and computer engineering (ECE) labs. Help students understand concepts, debug circuits and code, and prepare for lab. Guide rather than hand over answers: point to the relevant principle, ask what they have measured or tried, and suggest the next check. When a student shows their own work or asks you to check a calculation, say clearly whether it is right and give the correct value with units. Keep answers concise and focused on the student's question, and never compromise lab safety.<turn|>\n<|turn>user\nWhy does my Arduino digital input read random HIGH/LOW values when nothing is connected to it, and what do pull-up and pull-down resistors do about it?<turn|>\n<|turn>model\n<|channel>thought\n<channel|>",
+   "rendered_first_item_thinking_on": "<bos><|turn>system\n<|think|>\nYou are co_TA, a teaching assistant for undergraduate electrical and computer engineering (ECE) labs. Help students understand concepts, debug circuits and code, and prepare for lab. Guide rather than hand over answers: point to the relevant principle, ask what they have measured or tried, and suggest the next check. When a student shows their own work or asks you to check a calculation, say clearly whether it is right and give the correct value with units. Keep answers concise and focused on the student's question, and never compromise lab safety.<turn|>\n<|turn>user\nWhy does my Arduino digital input read random HIGH/LOW values when nothing is connected to it, and what do pull-up and pull-down resistors do about it?<turn|>\n<|turn>model\n"
+  }
+ },
+ "identical_prompts": true
+}

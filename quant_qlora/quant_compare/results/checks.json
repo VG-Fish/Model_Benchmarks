@@ -1,0 +1,367 @@
+[
+ {
+  "id": "concept_01_floating_input",
+  "category": "concept",
+  "smoke": {
+   "pass": true,
+   "details": [
+    {
+     "pass": true,
+     "groups_hit": 3,
+     "groups_total": 3,
+     "missing": [],
+     "type": "keywords"
+    }
+   ]
+  },
+  "agreement": {
+   "exact": true,
+   "word_ratio": 1.0,
+   "common_prefix_words": 239,
+   "prefix_frac": 1.0
+  }
+ },
+ {
+  "id": "concept_02_decoupling_cap",
+  "category": "concept",
+  "smoke": {
+   "pass": true,
+   "details": [
+    {
+     "pass": true,
+     "groups_hit": 2,
+     "groups_total": 2,
+     "missing": [],
+     "type": "keywords"
+    }
+   ]
+  },
+  "agreement": {
+   "exact": true,
+   "word_ratio": 1.0,
+   "common_prefix_words": 214,
+   "prefix_frac": 1.0
+  }
+ },
+ {
+  "id": "concept_03_probe_10x_ac_coupling",
+  "category": "concept",
+  "smoke": {
+   "pass": true,
+   "details": [
+    {
+     "pass": true,
+     "groups_hit": 2,
+     "groups_total": 2,
+     "missing": [],
+     "type": "keywords"
+    }
+   ]
+  },
+  "agreement": {
+   "exact": true,
+   "word_ratio": 1.0,
+   "common_prefix_words": 289,
+   "prefix_frac": 1.0
+  }
+ },
+ {
+  "id": "concept_04_blocking_nonblocking",
+  "category": "concept",
+  "smoke": {
+   "pass": true,
+   "details": [
+    {
+     "pass": true,
+     "groups_hit": 2,
+     "groups_total": 2,
+     "missing": [],
+     "type": "keywords"
+    }
+   ]
+  },
+  "agreement": {
+   "exact": true,
+   "word_ratio": 1.0,
+   "common_prefix_words": 226,
+   "prefix_frac": 1.0
+  }
+ },
+ {
+  "id": "concept_05_opamp_golden_rules",
+  "category": "concept",
+  "smoke": {
+   "pass": true,
+   "details": [
+    {
+     "pass": true,
+     "groups_hit": 2,
+     "groups_total": 2,
+     "missing": [],
+     "type": "keywords"
+    }
+   ]
+  },
+  "agreement": {
+   "exact": true,
+   "word_ratio": 1.0,
+   "common_prefix_words": 280,
+   "prefix_frac": 1.0
+  }
+ },
+ {
+  "id": "numeric_01_rc_time_constant",
+  "category": "numeric",
+  "smoke": {
+   "pass": false,
+   "details": [
+    {
+     "pass": false,
+     "closest": null,
+     "rel_err": null,
+     "type": "numeric"
+    }
+   ]
+  },
+  "agreement": {
+   "exact": true,
+   "word_ratio": 1.0,
+   "common_prefix_words": 21,
+   "prefix_frac": 1.0
+  }
+ },
+ {
+  "id": "numeric_02_noninverting_gain",
+  "category": "numeric",
+  "smoke": {
+   "pass": null
+  },
+  "agreement": {
+   "exact": true,
+   "word_ratio": 1.0,
+   "common_prefix_words": 0,
+   "prefix_frac": 0.0
+  }
+ },
+ {
+  "id": "numeric_03_loaded_divider",
+  "category": "numeric",
+  "smoke": {
+   "pass": null
+  },
+  "agreement": {
+   "exact": true,
+   "word_ratio": 1.0,
+   "common_prefix_words": 0,
+   "prefix_frac": 0.0
+  }
+ },
+ {
+  "id": "numeric_04_rc_cutoff",
+  "category": "numeric",
+  "smoke": {
+   "pass": null
+  },
+  "agreement": {
+   "exact": true,
+   "word_ratio": 1.0,
+   "common_prefix_words": 0,
+   "prefix_frac": 0.0
+  }
+ },
+ {
+  "id": "numeric_05_led_resistor",
+  "category": "numeric",
+  "smoke": {
+   "pass": null
+  },
+  "agreement": {
+   "exact": true,
+   "word_ratio": 1.0,
+   "common_prefix_words": 0,
+   "prefix_frac": 0.0
+  }
+ },
+ {
+  "id": "numeric_06_555_astable",
+  "category": "numeric",
+  "smoke": {
+   "pass": null
+  },
+  "agreement": {
+   "exact": true,
+   "word_ratio": 1.0,
+   "common_prefix_words": 0,
+   "prefix_frac": 0.0
+  }
+ },
+ {
+  "id": "trouble_01_led_polarity",
+  "category": "troubleshooting",
+  "smoke": {
+   "pass": null
+  },
+  "agreement": {
+   "exact": true,
+   "word_ratio": 1.0,
+   "common_prefix_words": 0,
+   "prefix_frac": 0.0
+  }
+ },
+ {
+  "id": "trouble_02_breadboard_same_row",
+  "category": "troubleshooting",
+  "smoke": {
+   "pass": null
+  },
+  "agreement": {
+   "exact": true,
+   "word_ratio": 1.0,
+   "common_prefix_words": 0,
+   "prefix_frac": 0.0
+  }
+ },
+ {
+  "id": "trouble_03_opamp_saturated",
+  "category": "troubleshooting",
+  "smoke": {
+   "pass": null
+  },
+  "agreement": {
+   "exact": true,
+   "word_ratio": 1.0,
+   "common_prefix_words": 0,
+   "prefix_frac": 0.0
+  }
+ },
+ {
+  "id": "trouble_04_serial_garbage",
+  "category": "troubleshooting",
+  "smoke": {
+   "pass": null
+  },
+  "agreement": {
+   "exact": true,
+   "word_ratio": 1.0,
+   "common_prefix_words": 0,
+   "prefix_frac": 0.0
+  }
+ },
+ {
+  "id": "trouble_05_fgen_double_amplitude",
+  "category": "troubleshooting",
+  "smoke": {
+   "pass": null
+  },
+  "agreement": {
+   "exact": true,
+   "word_ratio": 1.0,
+   "common_prefix_words": 0,
+   "prefix_frac": 0.0
+  }
+ },
+ {
+  "id": "code_01_assignment_in_if",
+  "category": "code",
+  "smoke": {
+   "pass": null
+  },
+  "agreement": {
+   "exact": true,
+   "word_ratio": 1.0,
+   "common_prefix_words": 0,
+   "prefix_frac": 0.0
+  }
+ },
+ {
+  "id": "code_02_volatile_isr",
+  "category": "code",
+  "smoke": {
+   "pass": null
+  },
+  "agreement": {
+   "exact": true,
+   "word_ratio": 1.0,
+   "common_prefix_words": 0,
+   "prefix_frac": 0.0
+  }
+ },
+ {
+  "id": "code_03_int_overflow",
+  "category": "code",
+  "smoke": {
+   "pass": null
+  },
+  "agreement": {
+   "exact": true,
+   "word_ratio": 1.0,
+   "common_prefix_words": 0,
+   "prefix_frac": 0.0
+  }
+ },
+ {
+  "id": "code_04_verilog_latch",
+  "category": "code",
+  "smoke": {
+   "pass": null
+  },
+  "agreement": {
+   "exact": true,
+   "word_ratio": 1.0,
+   "common_prefix_words": 0,
+   "prefix_frac": 0.0
+  }
+ },
+ {
+  "id": "code_05_verilog_blocking_shift",
+  "category": "code",
+  "smoke": {
+   "pass": null
+  },
+  "agreement": {
+   "exact": true,
+   "word_ratio": 1.0,
+   "common_prefix_words": 0,
+   "prefix_frac": 0.0
+  }
+ },
+ {
+  "id": "long_01_rc_handout_partC",
+  "category": "long_context",
+  "smoke": {
+   "pass": null
+  },
+  "agreement": {
+   "exact": true,
+   "word_ratio": 1.0,
+   "common_prefix_words": 0,
+   "prefix_frac": 0.0
+  }
+ },
+ {
+  "id": "long_02_fsm_handout_reset_yellow",
+  "category": "long_context",
+  "smoke": {
+   "pass": null
+  },
+  "agreement": {
+   "exact": true,
+   "word_ratio": 1.0,
+   "common_prefix_words": 0,
+   "prefix_frac": 0.0
+  }
+ },
+ {
+  "id": "long_03_motor_handout_supply",
+  "category": "long_context",
+  "smoke": {
+   "pass": null
+  },
+  "agreement": {
+   "exact": true,
+   "word_ratio": 1.0,
+   "common_prefix_words": 0,
+   "prefix_frac": 0.0
+  }
+ }
+]

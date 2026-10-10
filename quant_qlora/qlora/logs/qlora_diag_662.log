@@ -1,0 +1,28 @@
+c000.rowdy.rcac.purdue.edu
+[None] 3.9 GB fill -> OK 3.9 GB fill last=1.0 0.53s alloc_conf=None
+[None] 4.0 GB fill -> torch.AcceleratorError: CUDA error: an illegal memory access was encountered
+[None] 6.0 GB fill -> torch.AcceleratorError: CUDA error: an illegal memory access was encountered
+[None] 6.0 GB first -> OK 6.0 GB first last=0.0 0.34s alloc_conf=None
+[None] 6.0 GB last -> OK 6.0 GB last last=1.0 0.34s alloc_conf=None
+[None] 6.0 GB h2d -> torch.AcceleratorError: CUDA error: unspecified launch failure
+[None] 6.0 GB chunks -> OK 6.0 GB chunks last=1.0 0.34s alloc_conf=None
+[None] 6.0 GB warmup_split -> torch.AcceleratorError: CUDA error: an illegal memory access was encountered
+[None] 20.0 GB fill -> torch.AcceleratorError: CUDA error: an illegal memory access was encountered
+[expandable_segments:True] 3.9 GB fill -> OK 3.9 GB fill last=1.0 0.37s alloc_conf=expandable_segments:True
+[expandable_segments:True] 4.0 GB fill -> OK 4.0 GB fill last=1.0 0.36s alloc_conf=expandable_segments:True
+[expandable_segments:True] 6.0 GB fill -> OK 6.0 GB fill last=1.0 0.39s alloc_conf=expandable_segments:True
+[expandable_segments:True] 6.0 GB first -> OK 6.0 GB first last=0.0 0.36s alloc_conf=expandable_segments:True
+[expandable_segments:True] 6.0 GB last -> OK 6.0 GB last last=1.0 0.35s alloc_conf=expandable_segments:True
+[expandable_segments:True] 6.0 GB h2d -> OK 6.0 GB h2d last=1.0 0.70s alloc_conf=expandable_segments:True
+[expandable_segments:True] 6.0 GB chunks -> OK 6.0 GB chunks last=1.0 0.37s alloc_conf=expandable_segments:True
+[expandable_segments:True] 6.0 GB warmup_split -> OK 6.0 GB warmup_split last=1.0 0.41s alloc_conf=expandable_segments:True
+[expandable_segments:True] 20.0 GB fill -> OK 20.0 GB fill last=1.0 0.62s alloc_conf=expandable_segments:True
+[backend:cudaMallocAsync] 3.9 GB fill -> OK 3.9 GB fill last=1.0 0.34s alloc_conf=backend:cudaMallocAsync
+[backend:cudaMallocAsync] 4.0 GB fill -> OK 4.0 GB fill last=1.0 0.35s alloc_conf=backend:cudaMallocAsync
+[backend:cudaMallocAsync] 6.0 GB fill -> OK 6.0 GB fill last=1.0 0.37s alloc_conf=backend:cudaMallocAsync
+[backend:cudaMallocAsync] 6.0 GB first -> OK 6.0 GB first last=0.0 0.34s alloc_conf=backend:cudaMallocAsync
+[backend:cudaMallocAsync] 6.0 GB last -> OK 6.0 GB last last=1.0 0.34s alloc_conf=backend:cudaMallocAsync
+[backend:cudaMallocAsync] 6.0 GB h2d -> OK 6.0 GB h2d last=1.0 0.67s alloc_conf=backend:cudaMallocAsync
+[backend:cudaMallocAsync] 6.0 GB chunks -> OK 6.0 GB chunks last=1.0 0.35s alloc_conf=backend:cudaMallocAsync
+[backend:cudaMallocAsync] 6.0 GB warmup_split -> OK 6.0 GB warmup_split last=1.0 0.38s alloc_conf=backend:cudaMallocAsync
+[backend:cudaMallocAsync] 20.0 GB fill -> OK 20.0 GB fill last=1.0 0.60s alloc_conf=backend:cudaMallocAsync

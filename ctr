@@ -1,0 +1,72 @@
+#!/usr/bin/env bash
+# Run Model_Benchmarks inside its Apptainer container. See `./ctr help`.
+set -euo pipefail
+
+ROOT="$(cd "$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")" && pwd)"
+DEF="$ROOT/container/model-benchmarks.def"
+SIF="$ROOT/container/model-benchmarks.sif"
+
+# GPU job defaults for `./ctr gpu`; override any of them from the environment.
+: "${CTR_ACCOUNT:=mithuna}"
+: "${CTR_PARTITION:=rowdy-nodes}"
+: "${CTR_GPUS:=1}"
+: "${CTR_TIME:=01:00:00}"
+: "${CTR_SRUN_ARGS:=}"
+
+usage() {
+  cat <<'EOF'
+Usage: ./ctr <command> [args...]
+
+  build            Build the container image, then install the project's packages
+  sync             Install/update .venv from pyproject.toml + uv.lock
+  add <pkg>...     Add packages (updates pyproject.toml, uv.lock and .venv)
+  remove <pkg>...  Remove packages
+  shell            Interactive shell in the container, .venv activated
+  gpu [cmd...]     Same as below, but on a GPU node via srun (no cmd = shell)
+  <cmd>...         Run any command in the container, e.g. ./ctr python bench.py
+
+GPU job settings (env vars): CTR_ACCOUNT=mithuna CTR_PARTITION=rowdy-nodes
+  CTR_GPUS=1 CTR_TIME=01:00:00 CTR_SRUN_ARGS="extra srun flags"
+EOF
+}
+
+in_container() {
+  if [[ ! -f "$SIF" ]]; then
+    echo "ctr: no image at $SIF; run ./ctr build first" >&2
+    exit 1
+  fi
+  local flags=()
+  [[ -e /dev/nvidiactl ]] && flags+=(--nv)
+  # Keep host Python/conda settings from leaking into the container.
+  unset PYTHONPATH PYTHONHOME VIRTUAL_ENV CONDA_PREFIX CONDA_DEFAULT_ENV
+  export APPTAINERENV_VIRTUAL_ENV="$ROOT/.venv"
+  export APPTAINERENV_PREPEND_PATH="$ROOT/.venv/bin"
+  local sub="$1"; shift
+  exec apptainer "$sub" "${flags[@]}" "$SIF" "$@"
+}
+
+run() { in_container exec "$@"; }
+
+cmd="${1:-help}"
+[[ $# -gt 0 ]] && shift
+case "$cmd" in
+  help|-h|--help)
+    usage ;;
+  build)
+    apptainer build --fakeroot --force "$SIF" "$DEF"
+    "$0" sync ;;
+  sync)
+    cd "$ROOT" && run uv sync "$@" ;;
+  add|remove)
+    cd "$ROOT" && run uv "$cmd" "$@" ;;
+  shell)
+    in_container shell ;;
+  gpu)
+    [[ $# -eq 0 ]] && set -- shell
+    pty=(); [[ -t 0 ]] && pty=(--pty)
+    # shellcheck disable=SC2086
+    exec srun -A "$CTR_ACCOUNT" -p "$CTR_PARTITION" --gres="gpu:$CTR_GPUS" \
+      -t "$CTR_TIME" -n 1 "${pty[@]}" $CTR_SRUN_ARGS "$ROOT/ctr" "$@" ;;
+  *)
+    run "$cmd" "$@" ;;
+esac

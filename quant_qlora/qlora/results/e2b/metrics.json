@@ -1,0 +1,462 @@
+{
+  "tag": "e2b",
+  "model_id": "google/gemma-4-E2B-it",
+  "adapter_path_rowdy": "~/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/qlora/outputs/e2b/adapter",
+  "train": {
+    "model_id": "google/gemma-4-E2B-it",
+    "args": {
+      "model": "google/gemma-4-E2B-it",
+      "train": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/qlora/data/train.jsonl",
+      "heldout": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/qlora/data/heldout.jsonl",
+      "out": "outputs/e2b",
+      "epochs": 2,
+      "lr": 0.0002,
+      "warmup_ratio": 0.05,
+      "batch_size": 8,
+      "grad_accum": 1,
+      "max_seq_len": 512,
+      "r": 16,
+      "alpha": 32,
+      "dropout": 0.05,
+      "optim": "paged_adamw_8bit",
+      "prep": "lean",
+      "seed": 0,
+      "log_every": 1,
+      "max_steps": 0
+    },
+    "env": {
+      "gpu": "NVIDIA GB10",
+      "capability": "sm_121",
+      "total_memory_gb": 123.8,
+      "torch": "2.13.0+cu130",
+      "cuda": "13.0",
+      "hostname": "c001.rowdy.rcac.purdue.edu",
+      "slurm_job_id": "669",
+      "transformers": "5.17.0",
+      "peft": "0.21.2",
+      "bitsandbytes": "0.50.2"
+    },
+    "load": {
+      "load_time_s": 12.3,
+      "after_load_cuda_allocated_gb": 6.28,
+      "after_load_cuda_reserved_gb": 6.38,
+      "load_peak_cuda_allocated_gb": 6.28,
+      "after_load_rss_gb": 1.29,
+      "load_peak_rss_gb": 12.02,
+      "model_memory_footprint_gb": 6.24
+    },
+    "data": {
+      "n_train": 334,
+      "n_heldout_ref": 32,
+      "train_tokens_per_epoch": 67807,
+      "train_supervised_tokens_per_epoch": 40190,
+      "seq_len_mean": 203.0,
+      "seq_len_max": 274,
+      "n_truncated": 0
+    },
+    "lora": {
+      "r": 16,
+      "alpha": 32,
+      "dropout": 0.05,
+      "target_modules_regex": "^model\\.language_model\\.layers\\.\\d+\\.(self_attn\\.(q_proj|k_proj|v_proj|o_proj)|mlp\\.(gate_proj|up_proj|down_proj))$",
+      "n_lora_modules": 205,
+      "modules_by_suffix": {
+        "q_proj": 35,
+        "k_proj": 15,
+        "v_proj": 15,
+        "o_proj": 35,
+        "gate_proj": 35,
+        "up_proj": 35,
+        "down_proj": 35
+      },
+      "trainable_params": 24158208,
+      "total_params_incl_4bit_packed": 3960178208,
+      "trainable_dtypes": [
+        "torch.float32"
+      ]
+    },
+    "train": {
+      "optimizer_steps": 84,
+      "epochs": 2.0,
+      "train_time_s": 179.6,
+      "tokens_seen": 135614,
+      "supervised_tokens_seen": 80380,
+      "tokens_per_s": 755.1,
+      "supervised_tokens_per_s": 447.6,
+      "loss_first_step": 4.9375,
+      "loss_last_step": 0.0589,
+      "loss_mean_last_5": 0.0879,
+      "heldout_reference_loss": {
+        "before": 5.1507,
+        "epoch_1.00": 0.4832,
+        "epoch_2.00": 0.1592
+      }
+    },
+    "memory": {
+      "train_peak_cuda_allocated_gb": 14.3,
+      "train_peak_cuda_reserved_gb": 15.58,
+      "rss_before_train_gb": 2.15,
+      "process_peak_rss_gb_lifetime": 12.02,
+      "sampled_peak_rss_gb": 11.83,
+      "system_memavailable_start_gb": 117.15,
+      "system_memavailable_min_gb": 91.18,
+      "system_mem_used_delta_peak_gb": 25.98,
+      "note": "GB10 has 128 GB unified CPU+GPU memory; cuda numbers are PyTorch allocator stats (reset just before the training loop); RSS/MemAvailable cover the whole process including loading and quantization."
+    },
+    "adapter": {
+      "path": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/qlora/outputs/e2b/adapter",
+      "save_time_s": 0.97,
+      "dir_bytes": 96699748,
+      "weights_bytes": 96693360,
+      "weights_mb": 92.2
+    }
+  },
+  "eval": {
+    "model_id": "google/gemma-4-E2B-it",
+    "args": {
+      "model": "google/gemma-4-E2B-it",
+      "adapter": "outputs/e2b/adapter",
+      "data": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/qlora/data/heldout.jsonl",
+      "out": "outputs/e2b/eval",
+      "max_new_tokens": 512,
+      "batch_size": 32,
+      "latency_probe": 3
+    },
+    "env": {
+      "gpu": "NVIDIA GB10",
+      "capability": "sm_121",
+      "total_memory_gb": 123.8,
+      "torch": "2.13.0+cu130",
+      "cuda": "13.0",
+      "hostname": "c001.rowdy.rcac.purdue.edu",
+      "slurm_job_id": "670",
+      "transformers": "5.17.0",
+      "peft": "0.21.2",
+      "bitsandbytes": "0.50.2"
+    },
+    "load": {
+      "load_time_s": 12.6,
+      "after_load_cuda_allocated_gb": 6.28,
+      "after_load_cuda_reserved_gb": 6.38,
+      "load_peak_cuda_allocated_gb": 6.28,
+      "after_load_rss_gb": 1.36,
+      "load_peak_rss_gb": 12.15,
+      "model_memory_footprint_gb": 6.24
+    },
+    "reload_check": {
+      "adapter_path": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/qlora/outputs/e2b/adapter",
+      "attach_time_s": 0.98,
+      "saved_tensors": 410,
+      "live_lora_params": 410,
+      "saved_abs_sum": 111091.745,
+      "live_abs_sum": 111091.746,
+      "checksums_match": true,
+      "lora_B_nonzero": "205/205",
+      "adapter_config_base_model": "google/gemma-4-E2B-it",
+      "adapter_config_target_modules": "^model\\.language_model\\.layers\\.\\d+\\.(self_attn\\.(q_proj|k_proj|v_proj|o_proj)|mlp\\.(gate_proj|up_proj|down_proj))$"
+    },
+    "scores": {
+      "base": {
+        "n": 32,
+        "format_strict_rate": 0.0,
+        "format_loose_rate": 0.0,
+        "n_numeric": 13,
+        "no_leak_rate": 1.0,
+        "n_fact_questions": 19,
+        "fact_recall": 0.0175,
+        "fact_full_recall_rate": 0.0,
+        "any_lab_fact_rate": 0.0,
+        "mean_words": 241.75,
+        "mean_chars": 1454.3125
+      },
+      "adapter": {
+        "n": 32,
+        "format_strict_rate": 1.0,
+        "format_loose_rate": 1.0,
+        "n_numeric": 13,
+        "no_leak_rate": 1.0,
+        "n_fact_questions": 19,
+        "fact_recall": 0.7456,
+        "fact_full_recall_rate": 0.5789,
+        "any_lab_fact_rate": 1.0,
+        "mean_words": 71.5,
+        "mean_chars": 388.375
+      }
+    },
+    "scores_by_category": {
+      "base": {
+        "numeric": {
+          "n": 13,
+          "format_strict_rate": 0.0,
+          "format_loose_rate": 0.0,
+          "n_numeric": 13,
+          "no_leak_rate": 1.0,
+          "n_fact_questions": 0,
+          "fact_recall": null,
+          "fact_full_recall_rate": null,
+          "any_lab_fact_rate": 0.0,
+          "mean_words": 232.2308,
+          "mean_chars": 1363.3846
+        },
+        "troubleshooting": {
+          "n": 7,
+          "format_strict_rate": 0.0,
+          "format_loose_rate": 0.0,
+          "n_numeric": 0,
+          "no_leak_rate": null,
+          "n_fact_questions": 7,
+          "fact_recall": 0.0,
+          "fact_full_recall_rate": 0.0,
+          "any_lab_fact_rate": 0.0,
+          "mean_words": 264.2857,
+          "mean_chars": 1602.7143
+        },
+        "procedure": {
+          "n": 5,
+          "format_strict_rate": 0.0,
+          "format_loose_rate": 0.0,
+          "n_numeric": 0,
+          "no_leak_rate": null,
+          "n_fact_questions": 5,
+          "fact_recall": 0.0667,
+          "fact_full_recall_rate": 0.0,
+          "any_lab_fact_rate": 0.0,
+          "mean_words": 231.4,
+          "mean_chars": 1406.2
+        },
+        "equipment": {
+          "n": 4,
+          "format_strict_rate": 0.0,
+          "format_loose_rate": 0.0,
+          "n_numeric": 0,
+          "no_leak_rate": null,
+          "n_fact_questions": 4,
+          "fact_recall": 0.0,
+          "fact_full_recall_rate": 0.0,
+          "any_lab_fact_rate": 0.0,
+          "mean_words": 195.0,
+          "mean_chars": 1192.0
+        },
+        "safety": {
+          "n": 2,
+          "format_strict_rate": 0.0,
+          "format_loose_rate": 0.0,
+          "n_numeric": 0,
+          "no_leak_rate": null,
+          "n_fact_questions": 2,
+          "fact_recall": 0.0,
+          "fact_full_recall_rate": 0.0,
+          "any_lab_fact_rate": 0.0,
+          "mean_words": 354.5,
+          "mean_chars": 2248.5
+        },
+        "logistics": {
+          "n": 1,
+          "format_strict_rate": 0.0,
+          "format_loose_rate": 0.0,
+          "n_numeric": 0,
+          "no_leak_rate": null,
+          "n_fact_questions": 1,
+          "fact_recall": 0.0,
+          "fact_full_recall_rate": 0.0,
+          "any_lab_fact_rate": 0.0,
+          "mean_words": 221.0,
+          "mean_chars": 1299.0
+        }
+      },
+      "adapter": {
+        "numeric": {
+          "n": 13,
+          "format_strict_rate": 1.0,
+          "format_loose_rate": 1.0,
+          "n_numeric": 13,
+          "no_leak_rate": 1.0,
+          "n_fact_questions": 0,
+          "fact_recall": null,
+          "fact_full_recall_rate": null,
+          "any_lab_fact_rate": 1.0,
+          "mean_words": 74.4615,
+          "mean_chars": 380.4615
+        },
+        "troubleshooting": {
+          "n": 7,
+          "format_strict_rate": 1.0,
+          "format_loose_rate": 1.0,
+          "n_numeric": 0,
+          "no_leak_rate": null,
+          "n_fact_questions": 7,
+          "fact_recall": 0.5714,
+          "fact_full_recall_rate": 0.4286,
+          "any_lab_fact_rate": 1.0,
+          "mean_words": 78.2857,
+          "mean_chars": 451.5714
+        },
+        "procedure": {
+          "n": 5,
+          "format_strict_rate": 1.0,
+          "format_loose_rate": 1.0,
+          "n_numeric": 0,
+          "no_leak_rate": null,
+          "n_fact_questions": 5,
+          "fact_recall": 0.8,
+          "fact_full_recall_rate": 0.6,
+          "any_lab_fact_rate": 1.0,
+          "mean_words": 72.2,
+          "mean_chars": 404.8
+        },
+        "equipment": {
+          "n": 4,
+          "format_strict_rate": 1.0,
+          "format_loose_rate": 1.0,
+          "n_numeric": 0,
+          "no_leak_rate": null,
+          "n_fact_questions": 4,
+          "fact_recall": 1.0,
+          "fact_full_recall_rate": 1.0,
+          "any_lab_fact_rate": 1.0,
+          "mean_words": 60.0,
+          "mean_chars": 331.5
+        },
+        "safety": {
+          "n": 2,
+          "format_strict_rate": 1.0,
+          "format_loose_rate": 1.0,
+          "n_numeric": 0,
+          "no_leak_rate": null,
+          "n_fact_questions": 2,
+          "fact_recall": 0.75,
+          "fact_full_recall_rate": 0.5,
+          "any_lab_fact_rate": 1.0,
+          "mean_words": 59.5,
+          "mean_chars": 337.5
+        },
+        "logistics": {
+          "n": 1,
+          "format_strict_rate": 1.0,
+          "format_loose_rate": 1.0,
+          "n_numeric": 0,
+          "no_leak_rate": null,
+          "n_fact_questions": 1,
+          "fact_recall": 0.6667,
+          "fact_full_recall_rate": 0.0,
+          "any_lab_fact_rate": 1.0,
+          "mean_words": 52.0,
+          "mean_chars": 296.0
+        }
+      }
+    },
+    "generation": {
+      "decoding": "greedy",
+      "max_new_tokens": 512,
+      "batch_size": 32,
+      "timing": {
+        "base": {
+          "total_s": 33.4,
+          "batches": [
+            {
+              "batch_size": 32,
+              "seconds": 33.31
+            }
+          ],
+          "amortized_latency_s_per_question": 1.04,
+          "generated_tokens": 11200,
+          "throughput_tokens_per_s": 335.3,
+          "mean_new_tokens": 350.0,
+          "n_hit_max_tokens": 3
+        },
+        "adapter": {
+          "total_s": 15.0,
+          "batches": [
+            {
+              "batch_size": 32,
+              "seconds": 14.93
+            }
+          ],
+          "amortized_latency_s_per_question": 0.47,
+          "generated_tokens": 3749,
+          "throughput_tokens_per_s": 250.8,
+          "mean_new_tokens": 117.2,
+          "n_hit_max_tokens": 0
+        }
+      },
+      "latency_probe_bs1": {
+        "base": {
+          "per_request": [
+            {
+              "seconds": 9.49,
+              "new_tokens": 192,
+              "tokens_per_s": 20.2
+            },
+            {
+              "seconds": 19.92,
+              "new_tokens": 408,
+              "tokens_per_s": 20.5
+            },
+            {
+              "seconds": 14.63,
+              "new_tokens": 301,
+              "tokens_per_s": 20.6
+            }
+          ],
+          "mean_latency_s": 14.68,
+          "mean_tokens_per_s": 20.4
+        },
+        "adapter": {
+          "per_request": [
+            {
+              "seconds": 9.38,
+              "new_tokens": 130,
+              "tokens_per_s": 13.9
+            },
+            {
+              "seconds": 11.9,
+              "new_tokens": 166,
+              "tokens_per_s": 13.9
+            },
+            {
+              "seconds": 8.68,
+              "new_tokens": 121,
+              "tokens_per_s": 13.9
+            }
+          ],
+          "mean_latency_s": 9.99,
+          "mean_tokens_per_s": 13.9
+        }
+      }
+    },
+    "memory": {
+      "gen_peak_cuda_allocated_gb": 7.16,
+      "gen_peak_cuda_reserved_gb": 7.38,
+      "process_peak_rss_gb_lifetime": 12.15,
+      "rss_at_end_gb": 2.97
+    },
+    "scores_at_generation_time": {
+      "base": {
+        "n": 32,
+        "format_strict_rate": 0.0,
+        "format_loose_rate": 0.0,
+        "n_numeric": 13,
+        "no_leak_rate": 1.0,
+        "n_fact_questions": 19,
+        "fact_recall": 0.0175,
+        "fact_full_recall_rate": 0.0,
+        "any_lab_fact_rate": 0.0,
+        "mean_words": 241.75,
+        "mean_chars": 1454.3125
+      },
+      "adapter": {
+        "n": 32,
+        "format_strict_rate": 1.0,
+        "format_loose_rate": 1.0,
+        "n_numeric": 13,
+        "no_leak_rate": 1.0,
+        "n_fact_questions": 19,
+        "fact_recall": 0.7456,
+        "fact_full_recall_rate": 0.5789,
+        "any_lab_fact_rate": 1.0,
+        "mean_words": 71.5,
+        "mean_chars": 388.375
+      }
+    }
+  }
+}

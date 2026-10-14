@@ -1,0 +1,7 @@
+run_id,engine,mode,workload,target_conc,arrival_rate,ctx_tokens_est,ttft_s,total_s,out_tokens,decode_tok_s,error,model,thinking,max_tokens,prompt_tokens,ttfa_s,reasoning_tokens,tpot_ms,finish_reason,rate_frac,t_send_epoch
+47a6104a,swift-qwen38-27b,closed,ctx2k,6,,2093,8.9992,68.4501,273,4.58,,swift-qwen38-27b,on,4096,2091,61.6675,240,218.57,stop,,1792004885.797
+47a6104a,swift-qwen38-27b,closed,ctx2k,6,,2093,7.812,71.2769,288,4.52,,swift-qwen38-27b,on,4096,2031,65.1589,258,221.13,stop,,1792004885.8
+47a6104a,swift-qwen38-27b,closed,ctx2k,6,,2093,6.4418,96.8805,407,4.49,,swift-qwen38-27b,on,4096,2079,84.3324,347,222.76,stop,,1792004885.721
+47a6104a,swift-qwen38-27b,closed,ctx2k,6,,2087,4.918,147.0405,642,4.51,,swift-qwen38-27b,on,4096,2030,127.7087,550,221.72,stop,,1792004885.802
+47a6104a,swift-qwen38-27b,closed,ctx2k,6,,2096,3.4213,166.8539,736,4.5,,swift-qwen38-27b,on,4096,2114,146.8265,640,222.36,stop,,1792004885.798
+47a6104a,swift-qwen38-27b,closed,ctx2k,6,,2097,8.7431,231.8923,1045,4.68,,swift-qwen38-27b,on,4096,2084,210.0738,938,213.74,stop,,1792004885.795

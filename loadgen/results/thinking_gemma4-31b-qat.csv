@@ -1,0 +1,7 @@
+run_id,engine,mode,workload,target_conc,arrival_rate,ctx_tokens_est,ttft_s,total_s,out_tokens,decode_tok_s,error,model,thinking,max_tokens,prompt_tokens,ttfa_s,reasoning_tokens,tpot_ms,finish_reason,rate_frac,t_send_epoch
+b29617fa,gemma4-31b-qat,closed,ctx2k,6,,2093,15.3248,43.2545,260,9.27,,gemma4-31b-qat,on,4096,2073,39.8619,226,107.84,stop,,1792010493.719
+b29617fa,gemma4-31b-qat,closed,ctx2k,6,,2093,15.103,47.3399,301,9.31,,gemma4-31b-qat,on,4096,2014,44.8195,274,107.46,stop,,1792010493.722
+b29617fa,gemma4-31b-qat,closed,ctx2k,6,,2096,15.0012,49.1457,320,9.34,,gemma4-31b-qat,on,4096,2110,45.8715,285,107.04,stop,,1792010493.72
+b29617fa,gemma4-31b-qat,closed,ctx2k,6,,2087,12.3822,78.089,626,9.51,,gemma4-31b-qat,on,4096,2011,71.4203,553,105.13,stop,,1792010493.723
+b29617fa,gemma4-31b-qat,closed,ctx2k,6,,2093,12.4493,83.0293,680,9.62,,gemma4-31b-qat,on,4096,2064,77.2029,613,103.95,stop,,1792010493.655
+b29617fa,gemma4-31b-qat,closed,ctx2k,6,,2097,15.2184,85.4836,704,10.0,,gemma4-31b-qat,on,4096,2061,81.887,661,99.95,stop,,1792010493.717

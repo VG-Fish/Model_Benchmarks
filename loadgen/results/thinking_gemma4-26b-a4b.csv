@@ -1,0 +1,7 @@
+run_id,engine,mode,workload,target_conc,arrival_rate,ctx_tokens_est,ttft_s,total_s,out_tokens,decode_tok_s,error,model,thinking,max_tokens,prompt_tokens,ttfa_s,reasoning_tokens,tpot_ms,finish_reason,rate_frac,t_send_epoch
+94240d75,gemma4-26b-a4b,closed,ctx2k,6,,2093,3.1616,33.6741,380,12.42,,gemma4-26b-a4b,on,4096,2073,31.2524,348,80.51,stop,,1792004980.692
+94240d75,gemma4-26b-a4b,closed,ctx2k,6,,2093,3.3789,43.109,500,12.56,,gemma4-26b-a4b,on,4096,2014,40.9643,469,79.62,stop,,1792004980.694
+94240d75,gemma4-26b-a4b,closed,ctx2k,6,,2096,3.3068,62.0005,807,13.73,,gemma4-26b-a4b,on,4096,2110,58.9829,755,72.82,stop,,1792004980.693
+94240d75,gemma4-26b-a4b,closed,ctx2k,6,,2093,3.0662,66.5588,881,13.86,,gemma4-26b-a4b,on,4096,2064,62.4221,813,72.15,stop,,1792004980.637
+94240d75,gemma4-26b-a4b,closed,ctx2k,6,,2097,2.5212,80.067,1178,15.18,,gemma4-26b-a4b,on,4096,2061,76.7248,1103,65.88,stop,,1792004980.691
+94240d75,gemma4-26b-a4b,closed,ctx2k,6,,2087,3.2323,83.3541,1256,15.66,,gemma4-26b-a4b,on,4096,2011,79.8737,1168,63.84,stop,,1792004980.695

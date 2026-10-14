@@ -1,0 +1,7 @@
+run_id,engine,mode,workload,target_conc,arrival_rate,ctx_tokens_est,ttft_s,total_s,out_tokens,decode_tok_s,error,model,thinking,max_tokens,prompt_tokens,ttfa_s,reasoning_tokens,tpot_ms,finish_reason,rate_frac,t_send_epoch
+16a8a448,qwen38-27b-fp8,closed,ctx2k,6,,2093,5.5644,47.9002,339,7.98,,qwen38-27b-fp8,on,4096,2031,43.6222,303,125.25,stop,,1792005019.942
+16a8a448,qwen38-27b-fp8,closed,ctx2k,6,,2093,5.0354,53.5839,386,7.93,,qwen38-27b-fp8,on,4096,2091,47.2708,333,126.1,stop,,1792005019.94
+16a8a448,qwen38-27b-fp8,closed,ctx2k,6,,2093,4.1588,64.3952,475,7.87,,qwen38-27b-fp8,on,4096,2079,57.5453,417,127.08,stop,,1792005019.888
+16a8a448,qwen38-27b-fp8,closed,ctx2k,6,,2097,3.1885,123.5947,967,8.02,,qwen38-27b-fp8,on,4096,2084,113.9311,885,124.64,stop,,1792005019.94
+16a8a448,qwen38-27b-fp8,closed,ctx2k,6,,2087,1.3464,158.5692,1264,8.03,,qwen38-27b-fp8,on,4096,2030,146.4705,1160,124.48,stop,,1792005019.943
+16a8a448,qwen38-27b-fp8,closed,ctx2k,6,,2096,5.7132,279.9154,2278,8.3,,qwen38-27b-fp8,on,4096,2114,269.3116,2187,120.42,stop,,1792005019.941

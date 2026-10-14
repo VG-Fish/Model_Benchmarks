@@ -1,0 +1,7 @@
+run_id,engine,mode,workload,target_conc,arrival_rate,ctx_tokens_est,ttft_s,total_s,out_tokens,decode_tok_s,error,model,thinking,max_tokens,prompt_tokens,ttfa_s,reasoning_tokens,tpot_ms,finish_reason,rate_frac,t_send_epoch
+9c731da3,qwen35-9b,closed,ctx2k,6,,2093,2.9629,83.7887,1151,14.23,,qwen35-9b,on,4096,2045,81.3834,1115,70.28,stop,,1792001074.529
+9c731da3,qwen35-9b,closed,ctx2k,6,,2092,1.9912,133.1555,1857,14.15,,qwen35-9b,on,4096,2037,131.537,1832,70.67,stop,,1792001074.533
+9c731da3,qwen35-9b,closed,ctx2k,6,,2097,2.4824,179.4914,2518,14.22,,qwen35-9b,on,4096,2073,171.4959,2402,70.33,stop,,1792001074.528
+9c731da3,qwen35-9b,closed,ctx2k,6,,2086,2.4757,202.9988,2857,14.24,,qwen35-9b,on,4096,1970,191.1382,2684,70.21,stop,,1792001074.534
+9c731da3,qwen35-9b,closed,ctx2k,6,,2093,1.1133,208.5426,2940,14.17,,qwen35-9b,on,4096,2060,199.1293,2801,70.58,stop,,1792001074.448
+9c731da3,qwen35-9b,closed,ctx2k,6,,2095,1.5077,293.1267,4096,14.04,,qwen35-9b,on,4096,2076,,4096,71.21,length,,1792001074.531

@@ -1,0 +1,7 @@
+run_id,engine,mode,workload,target_conc,arrival_rate,ctx_tokens_est,ttft_s,total_s,out_tokens,decode_tok_s,error,model,thinking,max_tokens,prompt_tokens,ttfa_s,reasoning_tokens,tpot_ms,finish_reason,rate_frac,t_send_epoch
+55c44bf9,qwen36-35b-a3b-fp8,closed,ctx2k,6,,2093,1.7379,47.1706,900,19.79,,qwen36-35b-a3b-fp8,on,4096,2045,43.9331,835,50.54,stop,,1792006495.952
+55c44bf9,qwen36-35b-a3b-fp8,closed,ctx2k,6,,2092,2.3345,54.0502,1045,20.19,,qwen36-35b-a3b-fp8,on,4096,2037,51.8177,995,49.54,stop,,1792006495.954
+55c44bf9,qwen36-35b-a3b-fp8,closed,ctx2k,6,,2097,2.1243,75.1645,1581,21.63,,qwen36-35b-a3b-fp8,on,4096,2073,70.9765,1475,46.23,stop,,1792006495.951
+55c44bf9,qwen36-35b-a3b-fp8,closed,ctx2k,6,,2086,2.3338,85.3818,1881,22.64,,qwen36-35b-a3b-fp8,on,4096,1970,79.8732,1718,44.17,stop,,1792006495.955
+55c44bf9,qwen36-35b-a3b-fp8,closed,ctx2k,6,,2093,1.423,88.3775,1990,22.87,,qwen36-35b-a3b-fp8,on,4096,2060,83.6595,1830,43.72,stop,,1792006495.886
+55c44bf9,qwen36-35b-a3b-fp8,closed,ctx2k,6,,2095,0.9752,89.9479,2069,23.24,,qwen36-35b-a3b-fp8,on,4096,2076,85.1062,1875,43.02,stop,,1792006495.953

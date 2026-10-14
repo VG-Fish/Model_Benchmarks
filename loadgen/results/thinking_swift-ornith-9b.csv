@@ -1,0 +1,7 @@
+run_id,engine,mode,workload,target_conc,arrival_rate,ctx_tokens_est,ttft_s,total_s,out_tokens,decode_tok_s,error,model,thinking,max_tokens,prompt_tokens,ttfa_s,reasoning_tokens,tpot_ms,finish_reason,rate_frac,t_send_epoch
+5e695a40,swift-ornith-9b,closed,ctx2k,6,,2092,3.02,14.4505,164,14.26,,swift-ornith-9b,on,4096,2037,10.1042,100,70.13,stop,,1792002624.611
+5e695a40,swift-ornith-9b,closed,ctx2k,6,,2093,1.5515,29.0966,378,13.69,,swift-ornith-9b,on,4096,2045,14.3112,163,73.06,stop,,1792002624.607
+5e695a40,swift-ornith-9b,closed,ctx2k,6,,2093,1.1168,35.638,473,13.67,,swift-ornith-9b,on,4096,2060,20.6653,255,73.14,stop,,1792002624.566
+5e695a40,swift-ornith-9b,closed,ctx2k,6,,2086,2.0356,41.436,556,14.09,,swift-ornith-9b,on,4096,1970,24.7147,312,70.99,stop,,1792002624.613
+5e695a40,swift-ornith-9b,closed,ctx2k,6,,2095,2.5304,50.1043,683,14.34,,swift-ornith-9b,on,4096,2076,28.9548,372,69.76,stop,,1792002624.61
+5e695a40,swift-ornith-9b,closed,ctx2k,6,,2097,2.0438,62.0135,847,14.11,,swift-ornith-9b,on,4096,2073,52.659,717,70.89,stop,,1792002624.606

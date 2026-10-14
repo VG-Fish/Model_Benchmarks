@@ -1,0 +1,7 @@
+run_id,engine,mode,workload,target_conc,arrival_rate,ctx_tokens_est,ttft_s,total_s,out_tokens,decode_tok_s,error,model,thinking,max_tokens,prompt_tokens,ttfa_s,reasoning_tokens,tpot_ms,finish_reason,rate_frac,t_send_epoch
+0e50c4da,gemma4-31b,closed,ctx2k,6,,2093,12.1246,89.9411,285,3.65,,gemma4-31b,on,4096,2073,81.8973,253,274.0,stop,,1792006441.508
+0e50c4da,gemma4-31b,closed,ctx2k,6,,2093,11.527,89.9394,287,3.65,,gemma4-31b,on,4096,2014,81.6179,254,274.17,stop,,1792006441.511
+0e50c4da,gemma4-31b,closed,ctx2k,6,,2096,12.4004,109.9775,359,3.67,,gemma4-31b,on,4096,2110,100.8895,322,272.56,stop,,1792006441.51
+0e50c4da,gemma4-31b,closed,ctx2k,6,,2093,11.6048,164.384,569,3.72,,gemma4-31b,on,4096,2064,153.6136,525,268.98,stop,,1792006441.433
+0e50c4da,gemma4-31b,closed,ctx2k,6,,2087,7.6781,173.3166,606,3.65,,gemma4-31b,on,4096,2011,155.6309,535,273.78,stop,,1792006441.513
+0e50c4da,gemma4-31b,closed,ctx2k,6,,2097,12.6789,191.8839,674,3.76,,gemma4-31b,on,4096,2061,182.3462,633,266.28,stop,,1792006441.507

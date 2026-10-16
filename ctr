@@ -17,7 +17,7 @@ usage() {
   cat <<'EOF'
 Usage: ./ctr <command> [args...]
 
-  build            Build the container image, then install the project's packages
+  build [args]     Rebuild whatever is out of date (image, .venv); see ./build.py -h
   sync             Install/update .venv from pyproject.toml + uv.lock
   add <pkg>...     Add packages (updates pyproject.toml, uv.lock and .venv)
   remove <pkg>...  Remove packages
@@ -37,6 +37,8 @@ in_container() {
   fi
   local flags=()
   [[ -e /dev/nvidiactl ]] && flags+=(--nv)
+  # Checkpoints, calibration data and traces live on /scratch (not bound by default).
+  [[ -d /scratch ]] && flags+=(--bind /scratch)
   # Keep host Python/conda settings from leaking into the container.
   unset PYTHONPATH PYTHONHOME VIRTUAL_ENV CONDA_PREFIX CONDA_DEFAULT_ENV
   export APPTAINERENV_VIRTUAL_ENV="$ROOT/.venv"
@@ -53,8 +55,7 @@ case "$cmd" in
   help|-h|--help)
     usage ;;
   build)
-    apptainer build --fakeroot --force "$SIF" "$DEF"
-    "$0" sync ;;
+    exec python3 "$ROOT/build.py" "$@" ;;
   sync)
     cd "$ROOT" && run uv sync "$@" ;;
   add|remove)

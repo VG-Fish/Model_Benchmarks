@@ -1,0 +1,20 @@
+[calibrate] ctx2k: 4.00 chars/token -> 2039 prompt tokens
+[calibrate] ctx4k: 3.99 chars/token -> 4204 prompt tokens
+[calibrate] ctx8k: 4.13 chars/token -> 8191 prompt tokens
+[qwen35-9b] warmup x2
+[qwen35-9b] closed ctx2k conc=1 n=3
+    -> 0.102 req/s
+[qwen35-9b] closed ctx2k conc=4 n=3
+    -> 0.295 req/s
+[qwen35-9b] closed ctx4k conc=1 n=3
+    -> 0.097 req/s
+[qwen35-9b] closed ctx4k conc=4 n=3
+    -> 0.260 req/s
+[qwen35-9b] closed ctx8k conc=1 n=3
+    -> 0.088 req/s
+[qwen35-9b] closed ctx8k conc=4 n=3
+    -> 0.205 req/s
+[qwen35-9b] open ctx2k rate=0.2948/s (1.0x) for 4 arrivals
+[qwen35-9b] open ctx4k rate=0.2599/s (1.0x) for 4 arrivals
+[qwen35-9b] open ctx8k rate=0.2047/s (1.0x) for 4 arrivals
+run 71c98017 complete, ~30 queries -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/loadgen/results_smoke/results_qwen35-9b.csv

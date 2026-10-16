@@ -1,0 +1,24 @@
+== 2026-10-07T17:22:46-04:00 job=686 node=c004.rowdy.rcac.purdue.edu configs=e2b e2b_merged end=2026-10-07T18:22:44-04:00
+== 2026-10-07T17:22:46-04:00 [e2b] HF_HUB_OFFLINE=1 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True ./ctr vllm serve google/gemma-4-E2B-it --served-model-name co_ta --host 127.0.0.1 --port 26861 --max-model-len 8192 --language-model-only --kv-cache-memory-bytes 16G --gpu-memory-utilization 0.80 --safetensors-load-strategy eager --no-enable-prefix-caching --default-chat-template-kwargs \{\"enable_thinking\":\ false\} --seed 0 --enable-lora --max-lora-rank 16 --max-loras 1 --max-cpu-loras 4 --lora-modules tutor=/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/qlora/outputs/e2b/adapter 
+== 2026-10-07T17:27:16-04:00 [e2b] ready=1 startup_s=270.2
+[client] prompt check: 0/32 identical
+[client] runtime load: {'name': 'tutor_rt', 'path': '/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/qlora/outputs/e2b/adapter', 'status': 200, 'body': "Success: LoRA adapter 'tutor_rt' added successfully.", 'load_s': 0.156, 'first_two_requests_s': [2.061, 0.216], 'unload_status': 200}
+[client] tutor batch: wall=4.5s tok/s=818.5 strict=1.0 recall=0.7719 noleak=1.0 vs_hf={'hf_mode': 'adapter', 'exact_match': 0, 'first_line_match': 5, 'n': 32, 'mean_char_similarity': 0.407}
+[client] tutor fixed: bs1 39.047 tok/s, bs32 1137.5 tok/s
+[client] co_ta batch: wall=12.1s tok/s=973.8 strict=0.0 recall=0.0439 noleak=1.0 vs_hf={'hf_mode': 'base', 'exact_match': 0, 'first_line_match': 0, 'n': 32, 'mean_char_similarity': 0.133}
+[client] co_ta fixed: bs1 42.533 tok/s, bs32 1238.4 tok/s
+[client] tutor seq: n=32 ttft=0.047 e2e=2.935 dec=38.983 same_as_batch=16
+[client] co_ta seq: n=32 ttft=0.044 e2e=8.72 dec=42.5 same_as_batch=0
+[client] done
+== MemAvailable after client: 82 GB
+== 2026-10-07T17:34:48-04:00 merging E2B adapter -> /home/gopal21/.cache/task4_merged/e2b
+== merge failed
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  41%|████      | 793/1951 [00:00<00:00, 7926.51it/s]Loading weights:  81%|████████▏ | 1586/1951 [00:00<00:00, 7414.78it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 7515.00it/s]
+Traceback (most recent call last):
+  File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/serving/merge_adapter.py", line 87, in <module>
+    main()
+  File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/serving/merge_adapter.py", line 67, in main
+    assert stats["lora_left"] == 0 and err < 0.05, stats  # bf16 rounding only
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: {'base': 'google/gemma-4-E2B-it', 'adapter': '/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/qlora/outputs/e2b/adapter', 'device': 'cpu', 'load_base_s': 1.0, 'attach_merge_s': 2.8, 'check_module': 'base_model.model.model.language_model.layers.0.self_attn.q_proj', 'delta_absmax': 0.001306, 'merge_rel_err_vs_delta': 0.7179, 'lora_left': 0}
+== 2026-10-07T17:35:08-04:00 done

@@ -1,0 +1,78 @@
+== 2026-10-15T15:52:02-04:00 job=834 node=c001.rowdy.rcac.purdue.edu model=ukisai/Swift-1.5-Ornith-9B key=ornith9b-bf16-qlora-smoke stages=serve
+               total        used        free      shared  buff/cache   available
+Mem:             123           6         119           0           0         117
+== 2026-10-15T15:55:17-04:00 merged ready=1 startup_s=192
+(APIServer pid=293543) INFO 10-15 15:52:25 [api_utils.py:286] non-default args: {'model_tag': '/scratch/rowdy/gopal21/gb10_sweep/ckpts/ornith9b-bf16-qlora-smoke', 'host': '127.0.0.1', 'port': 20834, 'model': '/scratch/rowdy/gopal21/gb10_sweep/ckpts/ornith9b-bf16-qlora-smoke', 'max_model_len': 8192, 
+(APIServer pid=293543) INFO 10-15 15:53:07 [model.py:692] Resolved architecture: Qwen3_5MTP
+(APIServer pid=293543) INFO 10-15 15:53:07 [speculative.py:1651] Overriding draft model max model len from 262144 to 8192
+(EngineCore pid=294029) INFO 10-15 15:53:44 [default_loader.py:430] Loading weights took 11.25 seconds
+(EngineCore pid=294029) INFO 10-15 15:53:48 [default_loader.py:430] Loading weights took 3.69 seconds
+--- think=True 25.7 s, 566 tok, finish=stop, reasoning 828 chars
+    Q: What should the cutoff be if I build a low-pass with a 4.7 kΩ resistor and a 22 nF cap?
+    A: "\n\nThe cutoff frequency for an RC low-pass filter is:\n\n$$f_c = \\frac{1}{2\\pi RC}$$\n\nPlugging in your values:\n- R = 4.7 kΩ = 4700 Ω\n- C = 22 nF = 22 × 10⁻⁹ F\n\n$$f_c = \\frac{1}{2\\pi (4700)(22 \\times 10^{-9})} \\approx 1538 \\text{ Hz}$$\n\nSo your cutoff is about **1.54 kHz**.\n\nA couple of things worth checking as you build this:\n- Make sure you're reading the resistor and cap values correctly — a 4.7 kΩ"
+--- think=True 35.9 s, 768 tok, finish=length, reasoning 3272 chars
+    Q: My Bode plot flattens out at high frequency instead of dropping. What could be wrong?
+    A: ''
+--- think=True 36.4 s, 768 tok, finish=length, reasoning 3227 chars
+    Q: Why do we sweep logarithmically instead of in equal steps?
+    A: ''
+--- think=True 36.0 s, 768 tok, finish=length, reasoning 3013 chars
+    Q: Why is my measured phase at f_c about -40° instead of -45°?
+    A: ''
+--- think=False 14.8 s, 305 tok, finish=stop, reasoning 0 chars
+    Q: What should the cutoff be if I build a low-pass with a 4.7 kΩ resistor and a 22 nF cap?
+    A: "# Low-Pass Filter Cutoff Calculation\n\nGreat question! Let's work through this together.\n\n## The Formula\n\nFor an RC low-pass filter, the cutoff frequency is:\n\n$$f_c = \\frac{1}{2\\pi RC}$$\n\n## Your Values\n\n- R = 4.7 kΩ = 4700 Ω\n- C = 22 nF = 22 × 10⁻⁹ F\n\n## Setting Up\n\n$$f_c = \\frac{1}{2\\pi \\times 4700 \\times 22 \\times 10^{-9}}$$\n\n**Before you calculate:** What do you think the units should be, and h"
+--- think=False 10.6 s, 200 tok, finish=stop, reasoning 0 chars
+    Q: My Bode plot flattens out at high frequency instead of dropping. What could be wrong?
+    A: "Let's work through this together. A flat high-frequency response usually means the capacitor is no longer doing its job, so let's check the pieces that would prevent it from charging and discharging.\n\nFirst, let's look at the circuit itself. Can you tell me what your measured cutoff frequency is, and what values of R and C you actually have on the board? Comparing those to your design will tell us"
+spec decode: {"counters_delta": {"vllm:spec_decode_num_drafts": 1896.0, "vllm:spec_decode_num_drafts_created": 0.0, "vllm:spec_decode_num_draft_tokens": 1896.0, "vllm:spec_decode_num_draft_tokens_created": 0.0, "vllm:spec_decode_num_accepted_tokens": 1475.0, "vllm:spec_decode_num_accepted_tokens_created": 0.0}, "acceptance_rate": 0.778, "mean_accept_len": 1.778}
+(APIServer pid=293543) INFO 10-15 15:55:27 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 1.81, Accepted throughput: 40.33 tokens/s, Drafted throughput: 49.55 tokens/s, Accepted: 455 tokens, Drafted: 559 tokens, Per-position acceptance rate: 0.814, Avg Draft acceptance rate: 81.4%
+(APIServer pid=293543) INFO 10-15 15:55:37 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 1.79, Accepted throughput: 46.79 tokens/s, Drafted throughput: 59.38 tokens/s, Accepted: 468 tokens, Drafted: 594 tokens, Per-position acceptance rate: 0.788, Avg Draft acceptance rate: 78.8%
+(APIServer pid=293543) INFO 10-15 15:55:47 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 1.76, Accepted throughput: 34.89 tokens/s, Drafted throughput: 46.19 tokens/s, Accepted: 349 tokens, Drafted: 462 tokens, Per-position acceptance rate: 0.755, Avg Draft acceptance rate: 75.5%
+== 2026-10-15T15:56:51-04:00 base ready=0 startup_s=50
+(APIServer pid=294706) INFO 10-15 15:56:22 [api_utils.py:286] non-default args: {'model_tag': 'ukisai/Swift-1.5-Ornith-9B', 'host': '127.0.0.1', 'port': 20834, 'model': 'ukisai/Swift-1.5-Ornith-9B', 'max_model_len': 8192, 'served_model_name': ['ornith9b-bf16-base'], 'safetensors_load_strategy': 'eag
+(APIServer pid=294706) INFO 10-15 15:56:25 [model.py:692] Resolved architecture: Qwen3_5MTP
+(APIServer pid=294706) INFO 10-15 15:56:25 [speculative.py:1651] Overriding draft model max model len from 262144 to 8192
+(EngineCore pid=294893) ERROR 10-15 15:56:46 [core.py:1366] EngineCore failed to start.
+(EngineCore pid=294893) ERROR 10-15 15:56:46 [core.py:1366] Traceback (most recent call last):
+(EngineCore pid=294893) ERROR 10-15 15:56:46 [core.py:1366]   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/core.py", line 1328, in run_engine_core
+(EngineCore pid=294893) ERROR 10-15 15:56:46 [core.py:1366]     engine_core = EngineCoreProc(*args, engine_index=dp_rank, **kwargs)
+(EngineCore pid=294893) ERROR 10-15 15:56:46 [core.py:1366]                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=294893) ERROR 10-15 15:56:46 [core.py:1366]   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=294893) ERROR 10-15 15:56:46 [core.py:1366]     return func(*args, **kwargs)
+(EngineCore pid=294893) ERROR 10-15 15:56:46 [core.py:1366]            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=294893) ERROR 10-15 15:56:46 [core.py:1366]   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/core.py", line 1085, in __init__
+(EngineCore pid=294893) ERROR 10-15 15:56:46 [core.py:1366]     super().__init__(
+(EngineCore pid=294893) ERROR 10-15 15:56:46 [core.py:1366]   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/core.py", line 134, in __init__
+(EngineCore pid=294893) ERROR 10-15 15:56:46 [core.py:1366]     self.model_executor = executor_class(vllm_config)
+(APIServer pid=294706)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/entrypoints/launchers/api_server/entry.py", line 94, in build_async_engine_client_from_engine_args
+(APIServer pid=294706)     async_llm = AsyncLLM.from_vllm_config(
+(APIServer pid=294706)                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=294706)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/async_llm.py", line 235, in from_vllm_config
+(APIServer pid=294706)     return cls(
+(APIServer pid=294706)            ^^^^
+(APIServer pid=294706)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/async_llm.py", line 169, in __init__
+(APIServer pid=294706)     self.engine_core = EngineCoreClient.make_async_mp_client(
+(APIServer pid=294706)                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=294706)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(APIServer pid=294706)     return func(*args, **kwargs)
+(APIServer pid=294706)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=294706)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 163, in make_async_mp_client
+(APIServer pid=294706)     return AsyncMPClient(
+(APIServer pid=294706)            ^^^^^^^^^^^^^^
+(APIServer pid=294706)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(APIServer pid=294706)     return func(*args, **kwargs)
+(APIServer pid=294706)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=294706)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 1060, in __init__
+(APIServer pid=294706)     super().__init__(
+(APIServer pid=294706)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 656, in __init__
+(APIServer pid=294706)     with launch_core_engines(
+(APIServer pid=294706)          ^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=294706)   File "/opt/python/cpython-3.12.14-linux-aarch64-gnu/lib/python3.12/contextlib.py", line 144, in __exit__
+(APIServer pid=294706)     next(self.gen)
+(APIServer pid=294706)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/utils.py", line 1240, in launch_core_engines
+(APIServer pid=294706)     wait_for_engine_startup(
+(APIServer pid=294706)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/utils.py", line 1320, in wait_for_engine_startup
+(APIServer pid=294706)     raise RuntimeError(
+(APIServer pid=294706) RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}
+== 2026-10-15T15:56:56-04:00 done

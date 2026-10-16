@@ -1,0 +1,35 @@
+[calibrate] ctx2k: 3.97 chars/token -> 2085 prompt tokens (mean of 3)
+[calibrate] ctx4k: 4.09 chars/token -> 3989 prompt tokens (mean of 3)
+[calibrate] ctx8k: 4.15 chars/token -> 8159 prompt tokens (mean of 3)
+[qwen36-35b-a3b-fp8] warmup x2
+[qwen36-35b-a3b-fp8] closed ctx2k conc=1 n=20
+    -> 0.328 req/s
+[qwen36-35b-a3b-fp8] closed ctx2k conc=4 n=20
+    -> 0.624 req/s
+[qwen36-35b-a3b-fp8] closed ctx2k conc=8 n=20
+    -> 0.749 req/s
+[qwen36-35b-a3b-fp8] closed ctx4k conc=1 n=20
+    -> 0.286 req/s
+[qwen36-35b-a3b-fp8] closed ctx4k conc=4 n=20
+    -> 0.497 req/s
+[qwen36-35b-a3b-fp8] closed ctx4k conc=8 n=20
+    -> 0.576 req/s
+[qwen36-35b-a3b-fp8] closed ctx8k conc=1 n=20
+    -> 0.227 req/s
+[qwen36-35b-a3b-fp8] closed ctx8k conc=4 n=20
+    -> 0.352 req/s
+[qwen36-35b-a3b-fp8] closed ctx8k conc=8 n=20
+    -> 0.391 req/s
+[qwen36-35b-a3b-fp8] open ctx2k rate=0.3745/s (0.5x) for 25 arrivals
+[qwen36-35b-a3b-fp8] open ctx2k rate=0.749/s (1.0x) for 25 arrivals
+[qwen36-35b-a3b-fp8] open ctx2k rate=1.1235/s (1.5x) for 25 arrivals
+[qwen36-35b-a3b-fp8] open ctx2k rate=1.498/s (2.0x) for 25 arrivals
+[qwen36-35b-a3b-fp8] open ctx4k rate=0.2878/s (0.5x) for 25 arrivals
+[qwen36-35b-a3b-fp8] open ctx4k rate=0.5756/s (1.0x) for 25 arrivals
+[qwen36-35b-a3b-fp8] open ctx4k rate=0.8634/s (1.5x) for 25 arrivals
+[qwen36-35b-a3b-fp8] open ctx4k rate=1.1511/s (2.0x) for 25 arrivals
+[qwen36-35b-a3b-fp8] open ctx8k rate=0.1955/s (0.5x) for 25 arrivals
+[qwen36-35b-a3b-fp8] open ctx8k rate=0.391/s (1.0x) for 25 arrivals
+[qwen36-35b-a3b-fp8] open ctx8k rate=0.5865/s (1.5x) for 25 arrivals
+[qwen36-35b-a3b-fp8] open ctx8k rate=0.782/s (2.0x) for 25 arrivals
+run a8138ac4 complete, ~480 queries -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/loadgen/results/results_qwen36-35b-a3b-fp8.csv

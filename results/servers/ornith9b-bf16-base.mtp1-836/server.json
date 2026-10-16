@@ -1,0 +1,4 @@
+{"ckpt_key": "ornith9b-bf16-base", "k": 1, "tools": 0, "model_path": "ukisai/Swift-1.5-Ornith-9B",
+ "port": 20836, "base_url": "http://127.0.0.1:20836/v1", "job_id": "836", "node": "c003.rowdy.rcac.purdue.edu",
+ "t_launch": 1792094061.304311750, "t_ready": 1792094274.088364801, "ready": 1, "job_end": 1792097651,
+ "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/servers/ornith9b-bf16-base.mtp1-836"}

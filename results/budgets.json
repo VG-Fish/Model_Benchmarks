@@ -1,0 +1,12 @@
+{
+ "ornith9b": {
+  "p25": 380,
+  "median": 735,
+  "source_run": "results/runs/ornith9b-bf16-base.high.mtp0/pilot-20261015T150014",
+  "n": 24,
+  "mean": 1336.3,
+  "cap_hits": 1,
+  "ckpt_key": "ornith9b-bf16-base",
+  "created": "2026-10-15T15:08:20+00:00"
+ }
+}

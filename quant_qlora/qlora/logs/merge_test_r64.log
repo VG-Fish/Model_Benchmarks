@@ -1,0 +1,64 @@
+Loading weights:   0%|          | 0/760 [00:00<?, ?it/s]Loading weights:  93%|█████████▎| 708/760 [00:00<00:00, 7073.51it/s]Loading weights: 100%|██████████| 760/760 [00:00<00:00, 7079.42it/s]
+[verify] random adapter (r=64, alpha=128, rslora=True) saved to /scratch/rowdy/gopal21/gb10_sweep/adapters/_test/rand-r64rs
+[merge] model-00001-of-00004.safetensors: 29 weights merged in 2.0 s, rss 7.3 GB
+[merge] model-00002-of-00004.safetensors: 71 weights merged in 3.7 s, rss 11.5 GB
+[merge] model-00003-of-00004.safetensors: 73 weights merged in 3.3 s, rss 11.5 GB
+[merge] model-00004-of-00004.safetensors: 27 weights merged in 1.5 s, rss 7.6 GB
+{
+ "base": "/home/gopal21/.cache/huggingface/hub/models--ukisai--Swift-1.5-Ornith-9B/snapshots/bae03b94f4a635f6d2b347ebfc6cba8c7fd08ef6",
+ "adapter": "/scratch/rowdy/gopal21/gb10_sweep/adapters/_test/rand-r64rs",
+ "out": "/scratch/rowdy/gopal21/gb10_sweep/adapters/_test/merged-r64rs",
+ "lora_modules": 200,
+ "ranks": [
+  64
+ ],
+ "scales": [
+  16.0
+ ],
+ "use_rslora": true,
+ "n_tensors": 775,
+ "n_mtp_tensors": 15,
+ "mtp_layers": 1,
+ "delta_rel_norm_mean": 0.156442,
+ "delta_rel_norm_max": 0.221431,
+ "total_s": 10.7,
+ "peak_rss_gb": 10.24,
+ "peak_rss_after_shard_load_gb": 11.92,
+ "out_bytes": 19329314776
+}
+[merge] wrote /scratch/rowdy/gopal21/gb10_sweep/adapters/_test/merged-r64rs (15 mtp.* tensors kept, mtp_layers=1)
+[verify] structure ok=True; mtp 15/15 byte-identical
+Loading weights:   0%|          | 0/760 [00:00<?, ?it/s]Loading weights:  93%|█████████▎| 706/760 [00:00<00:00, 7046.77it/s]Loading weights: 100%|██████████| 760/760 [00:00<00:00, 7081.27it/s]
+{
+ "base": "/home/gopal21/.cache/huggingface/hub/models--ukisai--Swift-1.5-Ornith-9B/snapshots/bae03b94f4a635f6d2b347ebfc6cba8c7fd08ef6",
+ "adapter": "/scratch/rowdy/gopal21/gb10_sweep/adapters/_test/rand-r64rs",
+ "merged": "/scratch/rowdy/gopal21/gb10_sweep/adapters/_test/merged-r64rs",
+ "same_tensor_names": true,
+ "dtype_or_size_mismatch": [],
+ "mtp": {
+  "n_tensors": 15,
+  "n_byte_identical": 15,
+  "mismatch": []
+ },
+ "peft_load_merge_s": 12.1,
+ "targeted": {
+  "n_weights": 200,
+  "missing_in_peft_state_dict": [],
+  "fraction_bit_identical": 1.0,
+  "max_abs_diff": 0.0,
+  "max_ulps": 0.0,
+  "key": null
+ },
+ "untargeted": {
+  "n_compared": 560,
+  "n_not_identical": 0,
+  "examples": [],
+  "n_not_loaded_by_transformers": 15,
+  "not_loaded_prefixes": [
+   "mtp"
+  ]
+ },
+ "ok": true,
+ "total_s": 20.5
+}
+ALLDONE

@@ -1,0 +1,17 @@
+{
+  "call_timeout_s": 30,
+  "servers": [
+    {
+      "name": "calculator",
+      "command": "python",
+      "args": ["-m", "sweep.tools.calculator_server"],
+      "env": {}
+    },
+    {
+      "name": "python_sympy",
+      "command": "python",
+      "args": ["-m", "sweep.tools.sympy_server"],
+      "env": {"SANDBOX_TIMEOUT_S": "10", "SANDBOX_MEM_MB": "1024"}
+    }
+  ]
+}

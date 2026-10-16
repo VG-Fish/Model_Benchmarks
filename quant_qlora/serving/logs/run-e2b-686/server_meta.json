@@ -1,0 +1,23 @@
+{
+ "config": "e2b",
+ "model_path": "google/gemma-4-E2B-it",
+ "startup_s": 270.2,
+ "ready": true,
+ "serve_cmd": "HF_HUB_OFFLINE=1 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True ./ctr vllm serve google/gemma-4-E2B-it --served-model-name co_ta --host 127.0.0.1 --port 26861 --max-model-len 8192 --language-model-only --kv-cache-memory-bytes 16G --gpu-memory-utilization 0.80 --safetensors-load-strategy eager --no-enable-prefix-caching --default-chat-template-kwargs \\{\\\"enable_thinking\\\":\\ false\\} --seed 0 --enable-lora --max-lora-rank 16 --max-loras 1 --max-cpu-loras 4 --lora-modules tutor=/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/qlora/outputs/e2b/adapter",
+ "memavailable_gb_before": 117.4,
+ "memavailable_gb_ready": 82.8,
+ "server_key_lines": [
+  "(APIServer pid=335062) INFO 10-07 17:23:10 [api_utils.py:286] non-default args: {'model_tag': 'google/gemma-4-E2B-it', 'lora_modules': [LoRAModulePath(name='tutor', path='/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/qlora/outputs/e2b/adapter', base_model_name=None, is_3d_lora_weight=False)], 'default_chat_template_kwargs': {'enable_thinking': False}, 'host': '127.0.0.1', 'port': 26861, ",
+  "(EngineCore pid=335410) INFO 10-07 17:23:57 [core.py:123] Initializing a V1 LLM engine (v0.30.0) with config: model='/home/gopal21/.cache/huggingface/hub/models--google--gemma-4-E2B-it/snapshots/3e22461f65e89153144f8adb70e3b8c2cc9845a7', speculative_config=None, tokenizer='/home/gopal21/.cache/huggingface/hub/models--google--gemma-4-E2B-it/snapshots/3e22461f65e89153144f8adb70e3b8c2cc9845a7', skip_",
+  "(EngineCore pid=335410) INFO 10-07 17:24:30 [default_loader.py:430] Loading weights took 24.79 seconds",
+  "(EngineCore pid=335410) INFO 10-07 17:24:30 [model_manager.py:211] Gemma4ForConditionalGeneration supports adding LoRA to the tower modules. If needed, please set `enable_tower_connector_lora=True`.",
+  "(EngineCore pid=335410) INFO 10-07 17:24:30 [model_runner.py:428] Model loading took 8.89 GiB memory and 28.307715 seconds",
+  "(EngineCore pid=335410) WARNING 10-07 17:26:29 [utils.py:279] Using default LoRA kernel configs",
+  "(EngineCore pid=335410) INFO 10-07 17:26:33 [kv_cache_utils.py:2395] GPU KV cache size: 1,311,035 tokens, Maximum concurrency for 8,192 tokens per request: 160.04x",
+  "(EngineCore pid=335410) INFO 10-07 17:27:12 [core.py:372] init engine (profile, create kv cache, warmup model) took 161.90 s (compilation: 115.23 s)",
+  "(APIServer pid=335062) WARNING 10-07 17:27:13 [api_router.py:28] LoRA dynamic loading & unloading is enabled in the API server. This should ONLY be used for local development!",
+  "(APIServer pid=335062) INFO 10-07 17:27:13 [serving.py:216] Loaded new LoRA adapter: name 'tutor', path '/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/qlora/outputs/e2b/adapter'",
+  "(APIServer pid=335062) INFO 10-07 17:27:16 [launcher.py:70] Route: /v1/load_lora_adapter, Methods: POST",
+  "(APIServer pid=335062) INFO 10-07 17:27:16 [launcher.py:70] Route: /v1/unload_lora_adapter, Methods: POST"
+ ]
+}

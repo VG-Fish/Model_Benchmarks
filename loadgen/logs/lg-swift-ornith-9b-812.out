@@ -1,0 +1,62 @@
+== 2026-10-14T13:56:01-04:00 job=812 node=c004.rowdy.rcac.purdue.edu key=swift-ornith-9b model=ukisai/Swift-1.5-Ornith-9B path=ukisai/Swift-1.5-Ornith-9B profile=full port=20812
+== job end 2026-10-14T15:25:57-04:00
+HF_HUB_OFFLINE=1 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True ./ctr vllm serve ukisai/Swift-1.5-Ornith-9B --served-model-name swift-ornith-9b --host 127.0.0.1 --port 20812 --max-model-len 12288 --language-model-only --kv-cache-memory-bytes 32G --gpu-memory-utilization 0.85 --safetensors-load-strategy eager --no-enable-prefix-caching --reasoning-parser qwen3 --seed 0 
+== 2026-10-14T13:58:49-04:00 ready=1 startup_s=163.22
+[calibrate] ctx2k: 3.97 chars/token -> 2085 prompt tokens (mean of 3)
+[calibrate] ctx4k: 4.09 chars/token -> 3989 prompt tokens (mean of 3)
+[calibrate] ctx8k: 4.15 chars/token -> 8159 prompt tokens (mean of 3)
+[swift-ornith-9b] warmup x2
+[swift-ornith-9b] closed ctx2k conc=1 n=20
+    -> 0.102 req/s
+[swift-ornith-9b] closed ctx2k conc=4 n=20
+    -> 0.374 req/s
+[swift-ornith-9b] closed ctx2k conc=8 n=20
+    -> 0.554 req/s
+[swift-ornith-9b] closed ctx4k conc=1 n=20
+    -> 0.097 req/s
+[swift-ornith-9b] closed ctx4k conc=4 n=20
+    -> 0.316 req/s
+[swift-ornith-9b] closed ctx4k conc=8 n=20
+    -> 0.436 req/s
+[swift-ornith-9b] closed ctx8k conc=1 n=20
+    -> 0.087 req/s
+[swift-ornith-9b] closed ctx8k conc=4 n=20
+    -> 0.239 req/s
+[swift-ornith-9b] closed ctx8k conc=8 n=20
+    -> 0.300 req/s
+[swift-ornith-9b] open ctx2k rate=0.277/s (0.5x) for 25 arrivals
+[swift-ornith-9b] open ctx2k rate=0.554/s (1.0x) for 25 arrivals
+[swift-ornith-9b] open ctx2k rate=0.8309/s (1.5x) for 25 arrivals
+[swift-ornith-9b] open ctx2k rate=1.1079/s (2.0x) for 25 arrivals
+[swift-ornith-9b] open ctx4k rate=0.218/s (0.5x) for 25 arrivals
+[swift-ornith-9b] open ctx4k rate=0.436/s (1.0x) for 25 arrivals
+[swift-ornith-9b] open ctx4k rate=0.654/s (1.5x) for 25 arrivals
+[swift-ornith-9b] open ctx4k rate=0.872/s (2.0x) for 25 arrivals
+[swift-ornith-9b] open ctx8k rate=0.15/s (0.5x) for 25 arrivals
+[swift-ornith-9b] open ctx8k rate=0.3/s (1.0x) for 25 arrivals
+[swift-ornith-9b] open ctx8k rate=0.45/s (1.5x) for 25 arrivals
+[swift-ornith-9b] open ctx8k rate=0.6/s (2.0x) for 25 arrivals
+run 9b00ea01 complete, ~480 queries -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/loadgen/results/results_swift-ornith-9b.csv
+[calibrate] ctx2k: 4.02 chars/token -> 2033 prompt tokens (mean of 3)
+[swift-ornith-9b] closed ctx2k conc=6 n=6
+    -> 0.097 req/s
+run 5e695a40 complete, ~6 queries -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/loadgen/results/thinking_swift-ornith-9b.csv
+{
+ "key": "swift-ornith-9b",
+ "ready": "1",
+ "startup_s": 163.2,
+ "weights_gib": 16.8,
+ "kv_tokens": 903395.0,
+ "max_concurrency": {
+  "tokens": 12288.0,
+  "x": 73.52
+ },
+ "peak_used_gib": 63.658,
+ "sched_peaks": {
+  "num_requests_running": 25.0,
+  "num_requests_waiting": 7.0,
+  "kv_cache_usage_perc": 0.24042338709677424,
+  "num_preemptions_total": 0.0
+ }
+}
+== 2026-10-14T14:31:29-04:00 done

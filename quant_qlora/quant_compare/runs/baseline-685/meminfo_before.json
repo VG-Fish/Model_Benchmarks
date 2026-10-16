@@ -1,0 +1,1 @@
+{"epoch": 1791407774.3244314, "label": "before", "proc_meminfo_gib": {"MemTotal": 123.764, "MemFree": 119.063, "MemAvailable": 116.635, "Cached": 0.248}, "cuda_free_gib": 118.271, "cuda_total_gib": 123.764, "cuda_used_gib": 5.493, "device": "NVIDIA GB10", "capability": [12, 1], "smi_memory.total": "[N/A], [N/A], [N/A]", "smi_name": "NVIDIA GB10, 595.58.03"}

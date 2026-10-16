@@ -59,9 +59,10 @@ def drop_page_cache(model_id: str) -> None:
     """Ask the kernel to drop the (clean) page-cache pages of the model shards after loading, so the
     ~bf16-sized file cache does not sit in GB10's shared CPU/GPU memory pool."""
     try:
-        from huggingface_hub import snapshot_download
+        from huggingface_hub import try_to_load_from_cache
 
-        snap = Path(snapshot_download(model_id, local_files_only=True))
+        p = Path(model_id)
+        snap = p if p.is_dir() else Path(try_to_load_from_cache(model_id, "config.json")).parent
         for f in snap.glob("*.safetensors"):
             fd = os.open(os.path.realpath(f), os.O_RDONLY)
             try:
@@ -80,13 +81,22 @@ SYSTEM_PROMPT = (
 )
 
 # LoRA goes only on the language model's attention and MLP projections.
-# The vision tower uses Gemma4ClippableLinear (inner `.linear`), the audio tower (E2B only) too;
-# this regex never matches them, nor per-layer-input gates, embeddings, or lm_head.
+# Gemma 4: the vision tower uses Gemma4ClippableLinear (inner `.linear`), the audio tower (E2B only)
+# too; this regex never matches them, nor per-layer-input gates, embeddings, or lm_head.
 # Note: some layers lack k_proj/v_proj (E2B kv-shared layers; 31B full-attention layers have
 # attention_k_eq_v so no v_proj); the regex simply matches whatever exists.
+# Qwen3.5 (Swift-1.5): 3 of every 4 layers are Gated DeltaNet (`linear_attn`), the 4th full attention
+# (`self_attn`). In linear_attn we target the three big projections: in_proj_qkv (q,k,v before the
+# causal conv), in_proj_z (output gate) and out_proj. in_proj_a / in_proj_b (hidden -> 32 heads)
+# are left alone: they set the per-head decay and write strength of the recurrence, are tiny
+# (rank 16 would be half their output dim) and are the numerically touchy part. conv1d, A_log,
+# dt_bias and norms are not nn.Linear. The vision tower (`model.visual`) and the MTP head
+# (`mtp.*`, not even loaded by transformers) are never matched.
 TARGET_MODULES_REGEX = (
     r"^model\.language_model\.layers\.\d+\."
-    r"(self_attn\.(q_proj|k_proj|v_proj|o_proj)|mlp\.(gate_proj|up_proj|down_proj))$"
+    r"(self_attn\.(q_proj|k_proj|v_proj|o_proj)"
+    r"|linear_attn\.(in_proj_qkv|in_proj_z|out_proj)"
+    r"|mlp\.(gate_proj|up_proj|down_proj))$"
 )
 
 
@@ -132,18 +142,26 @@ def bnb_config():
 
 def load_4bit_model(model_id: str, attn_implementation: str = "sdpa"):
     """Load the base model quantized to 4-bit NF4 on GPU 0. Returns (model, tokenizer, stats)."""
+    return load_model(model_id, "nf4", attn_implementation)
+
+
+def load_model(model_id: str, base_mode: str = "nf4", attn_implementation: str = "sdpa"):
+    """Load the base model on GPU 0, either quantized to 4-bit NF4 (QLoRA) or as plain bf16
+    (base_mode="bf16", for LoRA on unquantized weights). Returns (model, tokenizer, stats)."""
     import torch
     from transformers import AutoModelForImageTextToText, AutoTokenizer
 
+    assert base_mode in ("nf4", "bf16"), base_mode
     patch_transformers_loading()
     t0 = time.perf_counter()
     tok = AutoTokenizer.from_pretrained(model_id)
+    kw = {"quantization_config": bnb_config()} if base_mode == "nf4" else {}
     model = AutoModelForImageTextToText.from_pretrained(
         model_id,
-        quantization_config=bnb_config(),
         dtype=torch.bfloat16,
         device_map={"": 0},
         attn_implementation=attn_implementation,
+        **kw,
     )
     torch.cuda.synchronize()
     load_s = time.perf_counter() - t0
@@ -203,9 +221,22 @@ def lib_versions() -> dict:
     import torch
     import transformers
 
+    import importlib.metadata as md
+    import importlib.util
+
+    def _ver(dist):
+        try:
+            return md.version(dist)
+        except md.PackageNotFoundError:
+            return None
+
     return {
         "torch": torch.__version__,
         "transformers": transformers.__version__,
         "peft": peft.__version__,
         "bitsandbytes": bitsandbytes.__version__,
+        # Qwen3.5 Gated DeltaNet: transformers uses flash-linear-attention / causal-conv1d when
+        # importable, else its (much slower) pure-torch reference path.
+        "fla": _ver("flash-linear-attention") if importlib.util.find_spec("fla") else None,
+        "causal_conv1d": _ver("causal-conv1d") if importlib.util.find_spec("causal_conv1d") else None,
     }

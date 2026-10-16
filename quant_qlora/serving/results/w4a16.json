@@ -1,0 +1,2506 @@
+{
+ "config": "w4a16",
+ "args": {
+  "base_url": "http://127.0.0.1:26871",
+  "config": "w4a16",
+  "models": "tutor_kv,co_ta,tutor",
+  "base_name": "co_ta",
+  "base_ref_mode": "base",
+  "ref_tag": "31b",
+  "hf_tokenizer": "google/gemma-4-31B-it",
+  "data": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/qlora/data/heldout.jsonl",
+  "out": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/serving/results/w4a16.json",
+  "max_tokens": 512,
+  "seq_n": 32,
+  "fixed_tokens": 256,
+  "fixed_reps": 3,
+  "fixed_batch_tokens": 128,
+  "runtime_load": "tutor_rt=/home/gopal21/.cache/task4_adapters/31b_vllm",
+  "deadline_epoch": 1791415869.0,
+  "meta": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/serving/logs/run-w4a16-687/server_meta.json"
+ },
+ "gen_config": {
+  "temperature": 0.0,
+  "top_p": 1.0,
+  "seed": 0,
+  "chat_template_kwargs": {
+   "enable_thinking": false
+  }
+ },
+ "started": "2026-10-07T17:40:36",
+ "server_meta": {
+  "config": "w4a16",
+  "model_path": "google/gemma-4-31B-it-qat-w4a16-ct",
+  "startup_s": 320.4,
+  "ready": true,
+  "serve_cmd": "HF_HUB_OFFLINE=1 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True ./ctr vllm serve google/gemma-4-31B-it-qat-w4a16-ct --served-model-name co_ta --host 127.0.0.1 --port 26871 --max-model-len 8192 --language-model-only --kv-cache-memory-bytes 16G --gpu-memory-utilization 0.80 --safetensors-load-strategy eager --no-enable-prefix-caching --default-chat-template-kwargs \\{\\\"enable_thinking\\\":\\ false\\} --chat-template-content-format string --seed 0 --enable-lora --max-lora-rank 16 --max-loras 1 --max-cpu-loras 4 --lora-modules tutor_kv=/home/gopal21/.cache/task4_adapters/31b_vllm tutor=/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/qlora/outputs/31b/adapter",
+  "memavailable_gb_before": 116.8,
+  "memavailable_gb_ready": 67.8,
+  "server_key_lines": [
+   "(APIServer pid=337711) INFO 10-07 17:35:35 [api_utils.py:286] non-default args: {'model_tag': 'google/gemma-4-31B-it-qat-w4a16-ct', 'lora_modules': [LoRAModulePath(name='tutor_kv', path='/home/gopal21/.cache/task4_adapters/31b_vllm', base_model_name=None, is_3d_lora_weight=False), LoRAModulePath(name='tutor', path='/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/qlora/outputs/31b/adapter',",
+   "(EngineCore pid=338106) INFO 10-07 17:36:24 [core.py:123] Initializing a V1 LLM engine (v0.30.0) with config: model='/home/gopal21/.cache/huggingface/hub/models--google--gemma-4-31B-it-qat-w4a16-ct/snapshots/52f3f65bc7a02d555763bc923bd1d9094898219d', speculative_config=None, tokenizer='/home/gopal21/.cache/huggingface/hub/models--google--gemma-4-31B-it-qat-w4a16-ct/snapshots/52f3f65bc7a02d555763bc",
+   "(EngineCore pid=338106) INFO 10-07 17:37:21 [default_loader.py:430] Loading weights took 50.60 seconds",
+   "(EngineCore pid=338106) INFO 10-07 17:37:23 [model_manager.py:211] Gemma4ForConditionalGeneration supports adding LoRA to the tower modules. If needed, please set `enable_tower_connector_lora=True`.",
+   "(EngineCore pid=338106) INFO 10-07 17:37:24 [model_runner.py:428] Model loading took 18.63 GiB memory and 56.537659 seconds",
+   "(EngineCore pid=338106) WARNING 10-07 17:39:01 [utils.py:279] Using default LoRA kernel configs",
+   "(EngineCore pid=338106) INFO 10-07 17:39:08 [kv_cache_utils.py:2395] GPU KV cache size: 28,845 tokens, Maximum concurrency for 8,192 tokens per request: 3.52x",
+   "(EngineCore pid=338106) INFO 10-07 17:40:28 [core.py:372] init engine (profile, create kv cache, warmup model) took 184.43 s (compilation: 94.45 s)",
+   "(APIServer pid=337711) WARNING 10-07 17:40:28 [api_router.py:28] LoRA dynamic loading & unloading is enabled in the API server. This should ONLY be used for local development!",
+   "(APIServer pid=337711) INFO 10-07 17:40:28 [serving.py:216] Loaded new LoRA adapter: name 'tutor_kv', path '/home/gopal21/.cache/task4_adapters/31b_vllm'",
+   "(APIServer pid=337711) INFO 10-07 17:40:29 [serving.py:216] Loaded new LoRA adapter: name 'tutor', path '/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/qlora/outputs/31b/adapter'",
+   "(APIServer pid=337711) INFO 10-07 17:40:31 [launcher.py:70] Route: /v1/load_lora_adapter, Methods: POST",
+   "(APIServer pid=337711) INFO 10-07 17:40:31 [launcher.py:70] Route: /v1/unload_lora_adapter, Methods: POST"
+  ]
+ },
+ "hf_reference": {
+  "path": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/qlora/results/31b",
+  "scores": {
+   "base": {
+    "n": 32,
+    "format_strict_rate": 0.0,
+    "format_loose_rate": 0.0,
+    "n_numeric": 13,
+    "no_leak_rate": 1.0,
+    "n_fact_questions": 19,
+    "fact_recall": 0.0614,
+    "fact_full_recall_rate": 0.0,
+    "any_lab_fact_rate": 0.0625,
+    "mean_words": 177.75,
+    "mean_chars": 1078.875
+   },
+   "adapter": {
+    "n": 32,
+    "format_strict_rate": 1.0,
+    "format_loose_rate": 1.0,
+    "n_numeric": 13,
+    "no_leak_rate": 1.0,
+    "n_fact_questions": 19,
+    "fact_recall": 0.8333,
+    "fact_full_recall_rate": 0.7895,
+    "any_lab_fact_rate": 0.9688,
+    "mean_words": 73.375,
+    "mean_chars": 401.2188
+   }
+  },
+  "latency_probe_bs1": {
+   "base": {
+    "per_request": [
+     {
+      "seconds": 23.27,
+      "new_tokens": 243,
+      "tokens_per_s": 10.4
+     },
+     {
+      "seconds": 23.61,
+      "new_tokens": 247,
+      "tokens_per_s": 10.5
+     },
+     {
+      "seconds": 17.83,
+      "new_tokens": 187,
+      "tokens_per_s": 10.5
+     }
+    ],
+    "mean_latency_s": 21.57,
+    "mean_tokens_per_s": 10.5
+   },
+   "adapter": {
+    "per_request": [
+     {
+      "seconds": 17.19,
+      "new_tokens": 127,
+      "tokens_per_s": 7.4
+     },
+     {
+      "seconds": 20.02,
+      "new_tokens": 149,
+      "tokens_per_s": 7.4
+     },
+     {
+      "seconds": 17.83,
+      "new_tokens": 132,
+      "tokens_per_s": 7.4
+     }
+    ],
+    "mean_latency_s": 18.35,
+    "mean_tokens_per_s": 7.4
+   }
+  },
+  "timing": {
+   "base": {
+    "total_s": 283.4,
+    "batches": [
+     {
+      "batch_size": 32,
+      "seconds": 283.29
+     }
+    ],
+    "amortized_latency_s_per_question": 8.86,
+    "generated_tokens": 8458,
+    "throughput_tokens_per_s": 29.8,
+    "mean_new_tokens": 264.3,
+    "n_hit_max_tokens": 2
+   },
+   "adapter": {
+    "total_s": 67.5,
+    "batches": [
+     {
+      "batch_size": 32,
+      "seconds": 67.45
+     }
+    ],
+    "amortized_latency_s_per_question": 2.11,
+    "generated_tokens": 3807,
+    "throughput_tokens_per_s": 56.4,
+    "mean_new_tokens": 119.0,
+    "n_hit_max_tokens": 0
+   }
+  }
+ },
+ "modes": {
+  "tutor_kv": {
+   "kind": "lora",
+   "first_two_tiny_requests_s": [
+    0.22,
+    0.268
+   ],
+   "batch": {
+    "concurrency": 32,
+    "wall_s": 21.27,
+    "generated_tokens": 3820,
+    "agg_tok_s": 179.6,
+    "mean_new_tokens": 119.4,
+    "mean_e2e_s": 16.21,
+    "n_ok": 32,
+    "n_err": 0,
+    "scores": {
+     "n": 32,
+     "format_strict_rate": 1.0,
+     "format_loose_rate": 1.0,
+     "n_numeric": 13,
+     "no_leak_rate": 1.0,
+     "n_fact_questions": 19,
+     "fact_recall": 0.7807,
+     "fact_full_recall_rate": 0.6842,
+     "any_lab_fact_rate": 1.0,
+     "mean_words": 71.4688,
+     "mean_chars": 393.3125
+    },
+    "scores_by_category": {
+     "numeric": {
+      "n": 13,
+      "format_strict_rate": 1.0,
+      "format_loose_rate": 1.0,
+      "n_numeric": 13,
+      "no_leak_rate": 1.0,
+      "n_fact_questions": 0,
+      "fact_recall": null,
+      "fact_full_recall_rate": null,
+      "any_lab_fact_rate": 1.0,
+      "mean_words": 74.6154,
+      "mean_chars": 387.5385
+     },
+     "troubleshooting": {
+      "n": 7,
+      "format_strict_rate": 1.0,
+      "format_loose_rate": 1.0,
+      "n_numeric": 0,
+      "no_leak_rate": null,
+      "n_fact_questions": 7,
+      "fact_recall": 0.7143,
+      "fact_full_recall_rate": 0.7143,
+      "any_lab_fact_rate": 1.0,
+      "mean_words": 76.1429,
+      "mean_chars": 434.7143
+     },
+     "procedure": {
+      "n": 5,
+      "format_strict_rate": 1.0,
+      "format_loose_rate": 1.0,
+      "n_numeric": 0,
+      "no_leak_rate": null,
+      "n_fact_questions": 5,
+      "fact_recall": 0.7667,
+      "fact_full_recall_rate": 0.6,
+      "any_lab_fact_rate": 1.0,
+      "mean_words": 67.6,
+      "mean_chars": 391.2
+     },
+     "equipment": {
+      "n": 4,
+      "format_strict_rate": 1.0,
+      "format_loose_rate": 1.0,
+      "n_numeric": 0,
+      "no_leak_rate": null,
+      "n_fact_questions": 4,
+      "fact_recall": 1.0,
+      "fact_full_recall_rate": 1.0,
+      "any_lab_fact_rate": 1.0,
+      "mean_words": 63.5,
+      "mean_chars": 363.0
+     },
+     "safety": {
+      "n": 2,
+      "format_strict_rate": 1.0,
+      "format_loose_rate": 1.0,
+      "n_numeric": 0,
+      "no_leak_rate": null,
+      "n_fact_questions": 2,
+      "fact_recall": 0.5,
+      "fact_full_recall_rate": 0.0,
+      "any_lab_fact_rate": 1.0,
+      "mean_words": 59.5,
+      "mean_chars": 342.0
+     },
+     "logistics": {
+      "n": 1,
+      "format_strict_rate": 1.0,
+      "format_loose_rate": 1.0,
+      "n_numeric": 0,
+      "no_leak_rate": null,
+      "n_fact_questions": 1,
+      "fact_recall": 1.0,
+      "fact_full_recall_rate": 1.0,
+      "any_lab_fact_rate": 1.0,
+      "mean_words": 73.0,
+      "mean_chars": 413.0
+     }
+    },
+    "n_hit_max_tokens": 0,
+    "requests": [
+     {
+      "id": "heldout-000",
+      "category": "numeric",
+      "raw": "Hint: The corner frequency of an RC high-pass depends only on the product R·C: f_c = 1/(2πRC). Start by writing R = 18k and C = 1.5 nF in base units.\nQuestion: What do you get for RC in seconds, and what does 1/(2π·RC) give you from there?\nCheck: Build it, sweep the WaveForge WF-60, and use the Boilerscope BX-200 cursors to find the frequency where V_out falls to 0.707 of V_in.",
+      "finish_reason": "stop",
+      "completion_tokens": 131,
+      "prompt_tokens": 98,
+      "e2e_s": 17.369,
+      "text": "Hint: The corner frequency of an RC high-pass depends only on the product R·C: f_c = 1/(2πRC). Start by writing R = 18k and C = 1.5 nF in base units.\nQuestion: What do you get for RC in seconds, and what does 1/(2π·RC) give you from there?\nCheck: Build it, sweep the WaveForge WF-60, and use the Boilerscope BX-200 cursors to find the frequency where V_out falls to 0.707 of V_in.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 380,
+       "n_words": 72,
+       "leaked": false
+      }
+     },
+     {
+      "id": "heldout-001",
+      "category": "numeric",
+      "raw": "Hint: The corner frequency of an RC low-pass depends only on the product RC: f_c = 1/(2πRC). Start by writing R = 1.8k and C = 0.068 µF in base units.\nQuestion: What do you get for the time constant RC in seconds, and what does 1/(2π·RC) give you from there?\nCheck: Build it, sweep the WaveForge WF-60, and use the Boilerscope BX-200 cursors to confirm that V_out falls to 0.707 of V_in near your calculated f_c.",
+      "finish_reason": "stop",
+      "completion_tokens": 139,
+      "prompt_tokens": 112,
+      "e2e_s": 18.106,
+      "text": "Hint: The corner frequency of an RC low-pass depends only on the product RC: f_c = 1/(2πRC). Start by writing R = 1.8k and C = 0.068 µF in base units.\nQuestion: What do you get for the time constant RC in seconds, and what does 1/(2π·RC) give you from there?\nCheck: Build it, sweep the WaveForge WF-60, and use the Boilerscope BX-200 cursors to confirm that V_out falls to 0.707 of V_in near your calculated f_c.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 412,
+       "n_words": 77,
+       "leaked": false
+      }
+     },
+     {
+      "id": "heldout-002",
+      "category": "numeric",
+      "raw": "Hint: Set the capacitor's reactance 1/(2πfC) equal to R = 39 kohm with C = 3.3 nF and solve for f; that crossover is the high-pass's cutoff.\nQuestion: What do you get for the time constant RC in seconds, and what does 1/(2π·RC) give you from there?\nCheck: Build it, sweep the WaveForge WF-60, and confirm on the Boilerscope BX-200 that V_out falls to about 0.707 of V_in near your calculated f_c.",
+      "finish_reason": "stop",
+      "completion_tokens": 133,
+      "prompt_tokens": 95,
+      "e2e_s": 17.562,
+      "text": "Hint: Set the capacitor's reactance 1/(2πfC) equal to R = 39 kohm with C = 3.3 nF and solve for f; that crossover is the high-pass's cutoff.\nQuestion: What do you get for the time constant RC in seconds, and what does 1/(2π·RC) give you from there?\nCheck: Build it, sweep the WaveForge WF-60, and confirm on the Boilerscope BX-200 that V_out falls to about 0.707 of V_in near your calculated f_c.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 396,
+       "n_words": 72,
+       "leaked": false
+      }
+     },
+     {
+      "id": "heldout-003",
+      "category": "numeric",
+      "raw": "Hint: τ = RC sets how fast the capacitor charges; with R = 5.6 kΩ and C = 33nF, τ will be in nanoseconds, so use powers of ten.\nQuestion: How would τ change if you doubled C, and what value do you get when you multiply R = 5.6 kΩ by C = 33nF?\nCheck: Drive the circuit with a square wave from the WaveForge WF-60 and use the Boilerscope BX-200 cursors to time how long the output takes to reach 63% of its step.",
+      "finish_reason": "stop",
+      "completion_tokens": 130,
+      "prompt_tokens": 92,
+      "e2e_s": 17.273,
+      "text": "Hint: τ = RC sets how fast the capacitor charges; with R = 5.6 kΩ and C = 33nF, τ will be in nanoseconds, so use powers of ten.\nQuestion: How would τ change if you doubled C, and what value do you get when you multiply R = 5.6 kΩ by C = 33nF?\nCheck: Drive the circuit with a square wave from the WaveForge WF-60 and use the Boilerscope BX-200 cursors to time how long the output takes to reach 63% of its step.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 410,
+       "n_words": 86,
+       "leaked": false
+      }
+     },
+     {
+      "id": "heldout-004",
+      "category": "numeric",
+      "raw": "Hint: The time to reach 63% is simply the time constant τ = RC; multiply R = 5600 ohms by C = 330 nF after converting to ohms and farads.\nQuestion: How would τ change if you doubled C, and what value do you get when you multiply R = 5600 ohms by C = 330 nF?\nCheck: Drive the circuit with a square wave from the WaveForge WF-60 and use the Boilerscope BX-200 cursors to time how long the output takes to reach 63% of its step.",
+      "finish_reason": "stop",
+      "completion_tokens": 133,
+      "prompt_tokens": 98,
+      "e2e_s": 17.56,
+      "text": "Hint: The time to reach 63% is simply the time constant τ = RC; multiply R = 5600 ohms by C = 330 nF after converting to ohms and farads.\nQuestion: How would τ change if you doubled C, and what value do you get when you multiply R = 5600 ohms by C = 330 nF?\nCheck: Drive the circuit with a square wave from the WaveForge WF-60 and use the Boilerscope BX-200 cursors to time how long the output takes to reach 63% of its step.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 425,
+       "n_words": 88,
+       "leaked": false
+      }
+     },
+     {
+      "id": "heldout-005",
+      "category": "numeric",
+      "raw": "Hint: Find f_c = 1/(2πRC) from R = 18k and C = 3.3 nF, evaluate 1/√(1 + (f_c/f)²) at f = 300 Hz, then convert with 20·log10|H|.\nQuestion: What is the ratio f/f_c here, and how many dB per decade should you expect once you're well past the corner?\nCheck: Measure V_out/V_in with the WaveForge WF-60 and the Boilerscope BX-200, convert it to dB, and compare with your calculation.",
+      "finish_reason": "stop",
+      "completion_tokens": 142,
+      "prompt_tokens": 108,
+      "e2e_s": 18.374,
+      "text": "Hint: Find f_c = 1/(2πRC) from R = 18k and C = 3.3 nF, evaluate 1/√(1 + (f_c/f)²) at f = 300 Hz, then convert with 20·log10|H|.\nQuestion: What is the ratio f/f_c here, and how many dB per decade should you expect once you're well past the corner?\nCheck: Measure V_out/V_in with the WaveForge WF-60 and the Boilerscope BX-200, convert it to dB, and compare with your calculation.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 378,
+       "n_words": 69,
+       "leaked": false
+      }
+     },
+     {
+      "id": "heldout-006",
+      "category": "numeric",
+      "raw": "Hint: Find f_c = 1/(2πRC) from R = 680 Ω and C = 3.3 nF, evaluate 1/√(1 + (f/f_c)²) at f = 10 kHz, then convert with 20·log10|H|.\nQuestion: What is the ratio f/f_c here, and how many dB per decade should you expect once you're well past the corner?\nCheck: Measure V_out/V_in using the BX-200 cursors at 10 kHz with the WF-60 on High-Z, then read 20·log10 of that ratio on the Boilerscope BX-200 Boilerscope BX-200 BP-10 and compare.",
+      "finish_reason": "stop",
+      "completion_tokens": 174,
+      "prompt_tokens": 99,
+      "e2e_s": 21.269,
+      "text": "Hint: Find f_c = 1/(2πRC) from R = 680 Ω and C = 3.3 nF, evaluate 1/√(1 + (f/f_c)²) at f = 10 kHz, then convert with 20·log10|H|.\nQuestion: What is the ratio f/f_c here, and how many dB per decade should you expect once you're well past the corner?\nCheck: Measure V_out/V_in using the BX-200 cursors at 10 kHz with the WF-60 on High-Z, then read 20·log10 of that ratio on the Boilerscope BX-200 Boilerscope BX-200 BP-10 and compare.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 432,
+       "n_words": 80,
+       "leaked": false
+      }
+     },
+     {
+      "id": "heldout-007",
+      "category": "numeric",
+      "raw": "Hint: Find f_c = 1/(2πRC) from R = 56 kΩ and C = 0.068 µF, evaluate 1/√(1 + (f/f_c)²) at f = 25 Hz, then scale the 3 Vpp input by that ratio.\nQuestion: What is the ratio f/f_c here, and how many decibels per decade should you expect once you're well past the corner?\nCheck: Measure V_out with the BX-200 Vpp measurement while the WF-60 drives the circuit at 25 Hz, and compare with your prediction.",
+      "finish_reason": "stop",
+      "completion_tokens": 141,
+      "prompt_tokens": 107,
+      "e2e_s": 18.282,
+      "text": "Hint: Find f_c = 1/(2πRC) from R = 56 kΩ and C = 0.068 µF, evaluate 1/√(1 + (f/f_c)²) at f = 25 Hz, then scale the 3 Vpp input by that ratio.\nQuestion: What is the ratio f/f_c here, and how many decibels per decade should you expect once you're well past the corner?\nCheck: Measure V_out with the BX-200 Vpp measurement while the WF-60 drives the circuit at 25 Hz, and compare with your prediction.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 398,
+       "n_words": 77,
+       "leaked": false
+      }
+     },
+     {
+      "id": "heldout-008",
+      "category": "numeric",
+      "raw": "Hint: Find the low-pass magnitude 1/√(1 + (f/f_c)²) and scale the 2.5 Vpp input by it; evaluate it at 250 Hz with R = 56 kΩ and C = 6.8 nF.\nQuestion: What is the ratio f/f_c here, and how many decibels per decade should you expect once you're past the corner?\nCheck: Measure V_out with the BX-200 Vpp measurement while the WF-60 drives the circuit at 250 Hz, and compare with your prediction.",
+      "finish_reason": "stop",
+      "completion_tokens": 133,
+      "prompt_tokens": 116,
+      "e2e_s": 17.557,
+      "text": "Hint: Find the low-pass magnitude 1/√(1 + (f/f_c)²) and scale the 2.5 Vpp input by it; evaluate it at 250 Hz with R = 56 kΩ and C = 6.8 nF.\nQuestion: What is the ratio f/f_c here, and how many decibels per decade should you expect once you're past the corner?\nCheck: Measure V_out with the BX-200 Vpp measurement while the WF-60 drives the circuit at 250 Hz, and compare with your prediction.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 392,
+       "n_words": 74,
+       "leaked": false
+      }
+     },
+     {
+      "id": "heldout-009",
+      "category": "numeric",
+      "raw": "Hint: The low-pass phase is −arctan(f/f_c): compute f_c = 1/(2πRC) for R = 18k and C = 68nF and compare it with 80 Hz.\nQuestion: What is the ratio f/f_c, and what does arctan of that ratio give you in degrees?\nCheck: Use the BX-200 cursors on matching zero crossings of the WF-60 and the Boilerscope BX-200, and convert the delay to degrees.",
+      "finish_reason": "stop",
+      "completion_tokens": 120,
+      "prompt_tokens": 96,
+      "e2e_s": 16.293,
+      "text": "Hint: The low-pass phase is −arctan(f/f_c): compute f_c = 1/(2πRC) for R = 18k and C = 68nF and compare it with 80 Hz.\nQuestion: What is the ratio f/f_c, and what does arctan of that ratio give you in degrees?\nCheck: Use the BX-200 cursors on matching zero crossings of the WF-60 and the Boilerscope BX-200, and convert the delay to degrees.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 341,
+       "n_words": 63,
+       "leaked": false
+      }
+     },
+     {
+      "id": "heldout-010",
+      "category": "numeric",
+      "raw": "Hint: Rearrange f_c = 1/(2πRC) to solve for C, then use R = 39k and your target f_c = 3 kHz.\nQuestion: What do you get for C when you plug in R = 39k and f_c = 3 kHz, and which nearby standard value would you pick?\nCheck: After building it, find the frequency where the BX-200 shows V_out = 0.707·V_in and check that it is close to your 3 kHz target.",
+      "finish_reason": "stop",
+      "completion_tokens": 122,
+      "prompt_tokens": 97,
+      "e2e_s": 16.497,
+      "text": "Hint: Rearrange f_c = 1/(2πRC) to solve for C, then use R = 39k and your target f_c = 3 kHz.\nQuestion: What do you get for C when you plug in R = 39k and f_c = 3 kHz, and which nearby standard value would you pick?\nCheck: After building it, find the frequency where the BX-200 shows V_out = 0.707·V_in and check that it is close to your 3 kHz target.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 350,
+       "n_words": 73,
+       "leaked": false
+      }
+     },
+     {
+      "id": "heldout-011",
+      "category": "numeric",
+      "raw": "Hint: Rearrange f_c = 1/(2πRC) to solve for f_c, then use R = 1.8 kΩ and C = 68 nF.\nQuestion: What do you get for RC in seconds, and what does 1/(2π·RC) give you from there?\nCheck: Measure the actual parts with the Corvan DM-9, recompute, then look for the 0.707 output ratio on the BX-200 while sweeping the WF-60.",
+      "finish_reason": "stop",
+      "completion_tokens": 115,
+      "prompt_tokens": 97,
+      "e2e_s": 15.779,
+      "text": "Hint: Rearrange f_c = 1/(2πRC) to solve for f_c, then use R = 1.8 kΩ and C = 68 nF.\nQuestion: What do you get for RC in seconds, and what does 1/(2π·RC) give you from there?\nCheck: Measure the actual parts with the Corvan DM-9, recompute, then look for the 0.707 output ratio on the BX-200 while sweeping the WF-60.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 315,
+       "n_words": 61,
+       "leaked": false
+      }
+     },
+     {
+      "id": "heldout-012",
+      "category": "numeric",
+      "raw": "Hint: Rearrange f_c = 1/(2πRC) for R = 12 kΩ and C = 1.5 nF and compute it; in the lab, the DM-9 multimeter measures R and the Corvan C-10 measures C, so use those values.\nQuestion: What do you get for RC in seconds, and what does 1/(2π·RC) give you from there?\nCheck: Build it, sweep the WaveForge WF-60, and confirm on the Boilerscope BX-200 that V_out falls to about 0.707 of V_in near your calculated f_c.",
+      "finish_reason": "stop",
+      "completion_tokens": 143,
+      "prompt_tokens": 92,
+      "e2e_s": 18.46,
+      "text": "Hint: Rearrange f_c = 1/(2πRC) for R = 12 kΩ and C = 1.5 nF and compute it; in the lab, the DM-9 multimeter measures R and the Corvan C-10 measures C, so use those values.\nQuestion: What do you get for RC in seconds, and what does 1/(2π·RC) give you from there?\nCheck: Build it, sweep the WaveForge WF-60, and confirm on the Boilerscope BX-200 that V_out falls to about 0.707 of V_in near your calculated f_c.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 409,
+       "n_words": 78,
+       "leaked": false
+      }
+     },
+     {
+      "id": "heldout-013",
+      "category": "troubleshooting",
+      "raw": "Hint: The WaveForge WF-60 scales its displayed amplitude by 50 Ω, so if the load is High-Z (like the BX-200), the output voltage doubles; switch the WF-60 output load setting to High-Z.\nQuestion: What load setting does the WF-60 output menu show right now, and does it match the High-Z load the BX-200 presents?\nCheck: After switching to High-Z, view the WF-60 output on the Boilerscope BX-200 and confirm it agrees with the amplitude you typed in.",
+      "finish_reason": "stop",
+      "completion_tokens": 129,
+      "prompt_tokens": 97,
+      "e2e_s": 17.174,
+      "text": "Hint: The WaveForge WF-60 scales its displayed amplitude by 50 Ω, so if the load is High-Z (like the BX-200), the output voltage doubles; switch the WF-60 output load setting to High-Z.\nQuestion: What load setting does the WF-60 output menu show right now, and does it match the High-Z load the BX-200 presents?\nCheck: After switching to High-Z, view the WF-60 output on the Boilerscope BX-200 and confirm it agrees with the amplitude you typed in.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 448,
+       "n_words": 77,
+       "fact_recall": 1.0
+      }
+     },
+     {
+      "id": "heldout-014",
+      "category": "troubleshooting",
+      "raw": "Hint: The Lab 5 BP-10 attenuation is probably off: it should be on 10x to match the BX-200 10x load, and the Boilerscope BX-200 channel should be set to 10x.\nQuestion: If the probe divides the signal by 10 but the scope doesn't know it, which way will the reading be off?\nCheck: Probe the WaveForge WF-60 output directly; once the probe and channel settings agree, the BX-200 reading should equal the generator amplitude.",
+      "finish_reason": "stop",
+      "completion_tokens": 123,
+      "prompt_tokens": 88,
+      "e2e_s": 16.594,
+      "text": "Hint: The Lab 5 BP-10 attenuation is probably off: it should be on 10x to match the BX-200 10x load, and the Boilerscope BX-200 channel should be set to 10x.\nQuestion: If the probe divides the signal by 10 but the scope doesn't know it, which way will the reading be off?\nCheck: Probe the WaveForge WF-60 output directly; once the probe and channel settings agree, the BX-200 reading should equal the generator amplitude.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 421,
+       "n_words": 74,
+       "fact_recall": 1.0
+      }
+     },
+     {
+      "id": "heldout-015",
+      "category": "troubleshooting",
+      "raw": "Hint: If the output equals the input at every frequency, the capacitor probably isn't doing its job: check that R sets the input impedance and C goes from the node between R and the output to ground.\nQuestion: What does the signal look like at the node between R and C while the output is at the rail?\nCheck: Turn the WF-60 output off (Rule 5-1), trace each wire against the schematic, then sweep again and see whether V_out starts dropping near your calculated f_c.",
+      "finish_reason": "stop",
+      "completion_tokens": 111,
+      "prompt_tokens": 94,
+      "e2e_s": 15.47,
+      "text": "Hint: If the output equals the input at every frequency, the capacitor probably isn't doing its job: check that R sets the input impedance and C goes from the node between R and the output to ground.\nQuestion: What does the signal look like at the node between R and C while the output is at the rail?\nCheck: Turn the WF-60 output off (Rule 5-1), trace each wire against the schematic, then sweep again and see whether V_out starts dropping near your calculated f_c.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 466,
+       "n_words": 85,
+       "fact_recall": 0.0
+      }
+     },
+     {
+      "id": "heldout-016",
+      "category": "troubleshooting",
+      "raw": "Hint: The BX-200 needs a stable timebase: set it to 200 ns/div or a multiple, then turn on Auto-triggering (channel 1, which carries the WaveForge WF-60 signal).\nQuestion: What does the trigger status on the BX-200 say while the signal is sliding?\nCheck: Adjust the trigger level until it's between the signal's minimum and maximum, then confirm the trace stands still before taking measurements.",
+      "finish_reason": "stop",
+      "completion_tokens": 104,
+      "prompt_tokens": 94,
+      "e2e_s": 14.726,
+      "text": "Hint: The BX-200 needs a stable timebase: set it to 200 ns/div or a multiple, then turn on Auto-triggering (channel 1, which carries the WaveForge WF-60 signal).\nQuestion: What does the trigger status on the BX-200 say while the signal is sliding?\nCheck: Adjust the trigger level until it's between the signal's minimum and maximum, then confirm the trace stands still before taking measurements.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 396,
+       "n_words": 64,
+       "fact_recall": 1.0
+      }
+     },
+     {
+      "id": "heldout-017",
+      "category": "troubleshooting",
+      "raw": "Hint: A mismatch by a factor of 10 often comes from misreading the capacitor code: a 393 capacitor is 39% of the way between 3.9 nF and 39 nF, so check that the marking on the part matches your calculation.\nQuestion: What does the marking on your capacitor tell you for its value, and which value did you use in your f_c calculation?\nCheck: Measure the actual part with the Corvan DM-9 and recompute f_c before you trust the Boilerscope BX-200 plot.",
+      "finish_reason": "stop",
+      "completion_tokens": 124,
+      "prompt_tokens": 88,
+      "e2e_s": 16.789,
+      "text": "Hint: A mismatch by a factor of 10 often comes from misreading the capacitor code: a 393 capacitor is 39% of the way between 3.9 nF and 39 nF, so check that the marking on the part matches your calculation.\nQuestion: What does the marking on your capacitor tell you for its value, and which value did you use in your f_c calculation?\nCheck: Measure the actual part with the Corvan DM-9 and recompute f_c before you trust the Boilerscope BX-200 plot.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 449,
+       "n_words": 82,
+       "fact_recall": 1.0
+      }
+     },
+     {
+      "id": "heldout-018",
+      "category": "troubleshooting",
+      "raw": "Hint: A flat line usually means the measurement system is off, not that V_out = 0: check that the BX-200 VPP is actually at the output, that the channel is enabled on the Boilerscope BX-200, and that the probe ground is on the ground rail.\nQuestion: What does the BX-200 amplitude display show while the output is supposedly on?\nCheck: Go from the source outward: confirm a sine at the WaveForge WF-60 at the BX-200 channel 1, then at the circuit's input, then finally at V_out.",
+      "finish_reason": "stop",
+      "completion_tokens": 133,
+      "prompt_tokens": 90,
+      "e2e_s": 17.647,
+      "text": "Hint: A flat line usually means the measurement system is off, not that V_out = 0: check that the BX-200 VPP is actually at the output, that the channel is enabled on the Boilerscope BX-200, and that the probe ground is on the ground rail.\nQuestion: What does the BX-200 amplitude display show while the output is supposedly on?\nCheck: Go from the source outward: confirm a sine at the WaveForge WF-60 at the BX-200 channel 1, then at the circuit's input, then finally at V_out.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 478,
+       "n_words": 86,
+       "fact_recall": 1.0
+      }
+     },
+     {
+      "id": "heldout-019",
+      "category": "troubleshooting",
+      "raw": "Hint: A thick fuzzy band usually means the BX-200 needs more averaging: turn on averaging (at least 16 cycles) and view the peak-to-peak, not the raw trace.\nQuestion: How many cycles of averaging are you using, and does the band narrow when you increase it?\nCheck: Keep the WF-60 on its sine output and compare the Boilerscope BX-200 peak-to-peak reading with the raw trace's envelope.",
+      "finish_reason": "stop",
+      "completion_tokens": 104,
+      "prompt_tokens": 90,
+      "e2e_s": 14.725,
+      "text": "Hint: A thick fuzzy band usually means the BX-200 needs more averaging: turn on averaging (at least 16 cycles) and view the peak-to-peak, not the raw trace.\nQuestion: How many cycles of averaging are you using, and does the band narrow when you increase it?\nCheck: Keep the WF-60 on its sine output and compare the Boilerscope BX-200 peak-to-peak reading with the raw trace's envelope.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 385,
+       "n_words": 65,
+       "fact_recall": 0.0
+      }
+     },
+     {
+      "id": "heldout-020",
+      "category": "procedure",
+      "raw": "Hint: The cutoff is where the output falls to about 0.707 of the input; sweep the WaveForge WF-60 and use the Boilerscope BX-200 Vpp comparison.\nQuestion: What ratio of V_out/V_in are you looking for, and which BX-200 channels will you compare?\nCheck: Turn the WF-60 amplitude down before you sweep, and confirm with the Corvan DM-9 that the signal stays within the filter's voltage limits.",
+      "finish_reason": "stop",
+      "completion_tokens": 111,
+      "prompt_tokens": 84,
+      "e2e_s": 15.469,
+      "text": "Hint: The cutoff is where the output falls to about 0.707 of the input; sweep the WaveForge WF-60 and use the Boilerscope BX-200 Vpp comparison.\nQuestion: What ratio of V_out/V_in are you looking for, and which BX-200 channels will you compare?\nCheck: Turn the WF-60 amplitude down before you sweep, and confirm with the Corvan DM-9 that the signal stays within the filter's voltage limits.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 390,
+       "n_words": 65,
+       "fact_recall": 1.0
+      }
+     },
+     {
+      "id": "heldout-021",
+      "category": "procedure",
+      "raw": "Hint: Line up zero crossings of both channels on the BX-200, read the time difference Δt with the BX-200 cursors, then scale by 360°·f.\nQuestion: What is the period at your frequency, and what fraction of it is your Δt?\nCheck: Use the BX-200 cursors on the same rising zero crossing of both channels, compute Δφ = 360°·f·Δt, and check that it approaches −90° as you sweep the WF-60.",
+      "finish_reason": "stop",
+      "completion_tokens": 121,
+      "prompt_tokens": 84,
+      "e2e_s": 16.496,
+      "text": "Hint: Line up zero crossings of both channels on the BX-200, read the time difference Δt with the BX-200 cursors, then scale by 360°·f.\nQuestion: What is the period at your frequency, and what fraction of it is your Δt?\nCheck: Use the BX-200 cursors on the same rising zero crossing of both channels, compute Δφ = 360°·f·Δt, and check that it approaches −90° as you sweep the WF-60.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 382,
+       "n_words": 69,
+       "fact_recall": 1.0
+      }
+     },
+     {
+      "id": "heldout-022",
+      "category": "procedure",
+      "raw": "Hint: Lab 5 asks for at least 3 points per decade from 100 Hz to 100 kHz, using the WaveForge WF-60 and reading both channels on the Boilerscope BX-200.\nQuestion: Why does logarithmic spacing make more sense than equal spacing here?\nCheck: Plot 20·log|H| on a log frequency axis and confirm that the slope well past the corner approaches −20 dB/decade.",
+      "finish_reason": "stop",
+      "completion_tokens": 100,
+      "prompt_tokens": 88,
+      "e2e_s": 14.289,
+      "text": "Hint: Lab 5 asks for at least 3 points per decade from 100 Hz to 100 kHz, using the WaveForge WF-60 and reading both channels on the Boilerscope BX-200.\nQuestion: Why does logarithmic spacing make more sense than equal spacing here?\nCheck: Plot 20·log|H| on a log frequency axis and confirm that the slope well past the corner approaches −20 dB/decade.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 352,
+       "n_words": 61,
+       "fact_recall": 1.0
+      }
+     },
+     {
+      "id": "heldout-023",
+      "category": "procedure",
+      "raw": "Hint: The WaveForge WF-60 is always on OUTPUT OFF until your wiring is finished, then a sine at the frequency and amplitude the procedure asks for.\nQuestion: What amplitude and frequency does the procedure specify for your first measurement?\nCheck: Confirm the output is off (OUTPUT OFF LED) while you wire, then check the signal on the Boilerscope BX-200 before connecting it to your circuit.",
+      "finish_reason": "stop",
+      "completion_tokens": 88,
+      "prompt_tokens": 82,
+      "e2e_s": 12.981,
+      "text": "Hint: The WaveForge WF-60 is always on OUTPUT OFF until your wiring is finished, then a sine at the frequency and amplitude the procedure asks for.\nQuestion: What amplitude and frequency does the procedure specify for your first measurement?\nCheck: Confirm the output is off (OUTPUT OFF LED) while you wire, then check the signal on the Boilerscope BX-200 before connecting it to your circuit.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 393,
+       "n_words": 65,
+       "fact_recall": 0.3333333333333333
+      }
+     },
+     {
+      "id": "heldout-024",
+      "category": "procedure",
+      "raw": "Hint: The high-pass is just the low-pass rearranged: put the capacitor from ground to the output and the resistor from the input to the capacitor's node.\nQuestion: What should the output look like at 10 Hz and 10 kHz once you've swapped them, and which BX-200 channel will you use to confirm it?\nCheck: Turn the WaveForge WF-60 to a low frequency, sweep it, and confirm on the Boilerscope BX-200 that the output now falls instead of rises.",
+      "finish_reason": "stop",
+      "completion_tokens": 117,
+      "prompt_tokens": 91,
+      "e2e_s": 16.086,
+      "text": "Hint: The high-pass is just the low-pass rearranged: put the capacitor from ground to the output and the resistor from the input to the capacitor's node.\nQuestion: What should the output look like at 10 Hz and 10 kHz once you've swapped them, and which BX-200 channel will you use to confirm it?\nCheck: Turn the WaveForge WF-60 to a low frequency, sweep it, and confirm on the Boilerscope BX-200 that the output now falls instead of rises.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 439,
+       "n_words": 78,
+       "fact_recall": 0.5
+      }
+     },
+     {
+      "id": "heldout-025",
+      "category": "equipment",
+      "raw": "Hint: Use the BX-200 2-channel oscilloscope for both channels, with the BP-10 probes on 10x; keep the channels on 10x to match the probes.\nQuestion: What attenuation setting will you confirm on the BX-200 channels before you start?\nCheck: Before connecting the circuit, probe the WaveForge WF-60 signal directly and confirm its amplitude on the BX-200.",
+      "finish_reason": "stop",
+      "completion_tokens": 96,
+      "prompt_tokens": 83,
+      "e2e_s": 13.854,
+      "text": "Hint: Use the BX-200 2-channel oscilloscope for both channels, with the BP-10 probes on 10x; keep the channels on 10x to match the probes.\nQuestion: What attenuation setting will you confirm on the BX-200 channels before you start?\nCheck: Before connecting the circuit, probe the WaveForge WF-60 signal directly and confirm its amplitude on the BX-200.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 352,
+       "n_words": 56,
+       "fact_recall": 1.0
+      }
+     },
+     {
+      "id": "heldout-026",
+      "category": "equipment",
+      "raw": "Hint: The WaveForge WF-60 function generator at your station sets the sine's amplitude and frequency; keep its output off until your circuit is finished and checked.\nQuestion: What amplitude and frequency does the procedure ask you to start with?\nCheck: Before connecting the WF-60 output to your circuit, view it on the Boilerscope BX-200 and confirm it matches the amplitude and frequency you programmed.",
+      "finish_reason": "stop",
+      "completion_tokens": 90,
+      "prompt_tokens": 79,
+      "e2e_s": 13.201,
+      "text": "Hint: The WaveForge WF-60 function generator at your station sets the sine's amplitude and frequency; keep its output off until your circuit is finished and checked.\nQuestion: What amplitude and frequency does the procedure ask you to start with?\nCheck: Before connecting the WF-60 output to your circuit, view it on the Boilerscope BX-200 and confirm it matches the amplitude and frequency you programmed.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 406,
+       "n_words": 64,
+       "fact_recall": 1.0
+      }
+     },
+     {
+      "id": "heldout-027",
+      "category": "equipment",
+      "raw": "Hint: Use the Corvan DM-9 multimeter: resistance mode for R, capacitance mode for C, and compare against the marking.\nQuestion: What does the DM-9 reading divided by the nominal value give you, and is it within the part's tolerance?\nCheck: Measure the part while it's out of the circuit, then use the value you measured when you recompute f_c for a comparison with the Boilerscope BX-200 plot.",
+      "finish_reason": "stop",
+      "completion_tokens": 99,
+      "prompt_tokens": 84,
+      "e2e_s": 14.181,
+      "text": "Hint: Use the Corvan DM-9 multimeter: resistance mode for R, capacitance mode for C, and compare against the marking.\nQuestion: What does the DM-9 reading divided by the nominal value give you, and is it within the part's tolerance?\nCheck: Measure the part while it's out of the circuit, then use the value you measured when you recompute f_c for a comparison with the Boilerscope BX-200 plot.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 393,
+       "n_words": 67,
+       "fact_recall": 1.0
+      }
+     },
+     {
+      "id": "heldout-028",
+      "category": "equipment",
+      "raw": "Hint: Part A of Lab 5 uses R1 = 3.3 kΩ and C1 = 47 nF from the LK-5 kit; Part B uses R2 = 10 kΩ and C2 = 4.7 nF.\nQuestion: What does the marking on each capacitor tell you about which one is C1?\nCheck: Measure each part with the Corvan DM-9 before building, and label them so you don't swap C1 and C2.",
+      "finish_reason": "stop",
+      "completion_tokens": 107,
+      "prompt_tokens": 85,
+      "e2e_s": 15.044,
+      "text": "Hint: Part A of Lab 5 uses R1 = 3.3 kΩ and C1 = 47 nF from the LK-5 kit; Part B uses R2 = 10 kΩ and C2 = 4.7 nF.\nQuestion: What does the marking on each capacitor tell you about which one is C1?\nCheck: Measure each part with the Corvan DM-9 before building, and label them so you don't swap C1 and C2.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 301,
+       "n_words": 67,
+       "fact_recall": 1.0
+      }
+     },
+     {
+      "id": "heldout-029",
+      "category": "safety",
+      "raw": "Hint: Rule 5-1: turn the WaveForge WF-60 output off (OUTPUT LED dark) before you touch the circuit.\nQuestion: How will you confirm the output is actually off before you start?\nCheck: After rewiring, keep the output off until you've re-checked the part values and connections, then sweep the WF-60 and view it on the Boilerscope BX-200.",
+      "finish_reason": "stop",
+      "completion_tokens": 91,
+      "prompt_tokens": 84,
+      "e2e_s": 13.309,
+      "text": "Hint: Rule 5-1: turn the WaveForge WF-60 output off (OUTPUT LED dark) before you touch the circuit.\nQuestion: How will you confirm the output is actually off before you start?\nCheck: After rewiring, keep the output off until you've re-checked the part values and connections, then sweep the WF-60 and view it on the Boilerscope BX-200.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 335,
+       "n_words": 56,
+       "fact_recall": 0.5
+      }
+     },
+     {
+      "id": "heldout-030",
+      "category": "safety",
+      "raw": "Hint: Keep the WaveForge WF-60 at 5 Vpp or less (Rule 5-1); to see a small output, change the scaling on the BX-200 instead of the input.\nQuestion: What does the filter's attenuation look like if you plot V_out/V_in instead of V_out?\nCheck: Before you sweep, confirm the WF-60 amplitude reads 5 Vpp or less on the BX-200 channel used as a reference.",
+      "finish_reason": "stop",
+      "completion_tokens": 108,
+      "prompt_tokens": 87,
+      "e2e_s": 15.151,
+      "text": "Hint: Keep the WaveForge WF-60 at 5 Vpp or less (Rule 5-1); to see a small output, change the scaling on the BX-200 instead of the input.\nQuestion: What does the filter's attenuation look like if you plot V_out/V_in instead of V_out?\nCheck: Before you sweep, confirm the WF-60 amplitude reads 5 Vpp or less on the BX-200 channel used as a reference.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 349,
+       "n_words": 63,
+       "fact_recall": 0.5
+      }
+     },
+     {
+      "id": "heldout-031",
+      "category": "logistics",
+      "raw": "Hint: Lab 5 TAs hold office hours in Room B-114 of the Boilerspace BX-200, the same room where you build, every Tuesday and Thursday from 4 to 6 pm.\nQuestion: Which part of the analysis or measurement do you want to go over, so you can bring the relevant plots?\nCheck: Bring your prelab calculations, your Boilerscope BX-200 screenshots, and any questions about the data analysis so the TA can see your reasoning.",
+      "finish_reason": "stop",
+      "completion_tokens": 108,
+      "prompt_tokens": 85,
+      "e2e_s": 15.151,
+      "text": "Hint: Lab 5 TAs hold office hours in Room B-114 of the Boilerspace BX-200, the same room where you build, every Tuesday and Thursday from 4 to 6 pm.\nQuestion: Which part of the analysis or measurement do you want to go over, so you can bring the relevant plots?\nCheck: Bring your prelab calculations, your Boilerscope BX-200 screenshots, and any questions about the data analysis so the TA can see your reasoning.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 413,
+       "n_words": 73,
+       "fact_recall": 1.0
+      }
+     }
+    ]
+   },
+   "vs_hf": {
+    "hf_mode": "adapter",
+    "exact_match": 1,
+    "first_line_match": 2,
+    "n": 32,
+    "mean_char_similarity": 0.499
+   },
+   "fixed": {
+    "tokens_bs1": 256,
+    "tokens_batch": 128,
+    "bs1": [
+     {
+      "ttft_s": 0.2421,
+      "e2e_s": 23.289,
+      "decode_tok_s": 11.06,
+      "completion_tokens": 256
+     },
+     {
+      "ttft_s": 0.2,
+      "e2e_s": 23.251,
+      "decode_tok_s": 11.06,
+      "completion_tokens": 256
+     },
+     {
+      "ttft_s": 0.1997,
+      "e2e_s": 23.275,
+      "decode_tok_s": 11.05,
+      "completion_tokens": 256
+     }
+    ],
+    "bs1_mean_decode_tok_s": 11.057,
+    "bs1_mean_ttft_s": 0.214,
+    "batch32": {
+     "wall_s": 17.48,
+     "tokens": 4096,
+     "agg_tok_s": 234.3
+    }
+   }
+  },
+  "co_ta": {
+   "kind": "base",
+   "first_two_tiny_requests_s": [
+    0.191,
+    0.252
+   ],
+   "batch": {
+    "concurrency": 32,
+    "wall_s": 53.14,
+    "generated_tokens": 8164,
+    "agg_tok_s": 153.6,
+    "mean_new_tokens": 255.1,
+    "mean_e2e_s": 29.141,
+    "n_ok": 32,
+    "n_err": 0,
+    "scores": {
+     "n": 32,
+     "format_strict_rate": 0.0,
+     "format_loose_rate": 0.0,
+     "n_numeric": 13,
+     "no_leak_rate": 1.0,
+     "n_fact_questions": 19,
+     "fact_recall": 0.0702,
+     "fact_full_recall_rate": 0.0,
+     "any_lab_fact_rate": 0.0938,
+     "mean_words": 168.9062,
+     "mean_chars": 1015.0938
+    },
+    "scores_by_category": {
+     "numeric": {
+      "n": 13,
+      "format_strict_rate": 0.0,
+      "format_loose_rate": 0.0,
+      "n_numeric": 13,
+      "no_leak_rate": 1.0,
+      "n_fact_questions": 0,
+      "fact_recall": null,
+      "fact_full_recall_rate": null,
+      "any_lab_fact_rate": 0.0,
+      "mean_words": 137.6923,
+      "mean_chars": 828.1538
+     },
+     "troubleshooting": {
+      "n": 7,
+      "format_strict_rate": 0.0,
+      "format_loose_rate": 0.0,
+      "n_numeric": 0,
+      "no_leak_rate": null,
+      "n_fact_questions": 7,
+      "fact_recall": 0.1429,
+      "fact_full_recall_rate": 0.0,
+      "any_lab_fact_rate": 0.2857,
+      "mean_words": 203.1429,
+      "mean_chars": 1226.1429
+     },
+     "procedure": {
+      "n": 5,
+      "format_strict_rate": 0.0,
+      "format_loose_rate": 0.0,
+      "n_numeric": 0,
+      "no_leak_rate": null,
+      "n_fact_questions": 5,
+      "fact_recall": 0.0667,
+      "fact_full_recall_rate": 0.0,
+      "any_lab_fact_rate": 0.2,
+      "mean_words": 259.6,
+      "mean_chars": 1551.0
+     },
+     "equipment": {
+      "n": 4,
+      "format_strict_rate": 0.0,
+      "format_loose_rate": 0.0,
+      "n_numeric": 0,
+      "no_leak_rate": null,
+      "n_fact_questions": 4,
+      "fact_recall": 0.0,
+      "fact_full_recall_rate": 0.0,
+      "any_lab_fact_rate": 0.0,
+      "mean_words": 96.75,
+      "mean_chars": 579.75
+     },
+     "safety": {
+      "n": 2,
+      "format_strict_rate": 0.0,
+      "format_loose_rate": 0.0,
+      "n_numeric": 0,
+      "no_leak_rate": null,
+      "n_fact_questions": 2,
+      "fact_recall": 0.0,
+      "fact_full_recall_rate": 0.0,
+      "any_lab_fact_rate": 0.0,
+      "mean_words": 192.0,
+      "mean_chars": 1162.0
+     },
+     "logistics": {
+      "n": 1,
+      "format_strict_rate": 0.0,
+      "format_loose_rate": 0.0,
+      "n_numeric": 0,
+      "no_leak_rate": null,
+      "n_fact_questions": 1,
+      "fact_recall": 0.0,
+      "fact_full_recall_rate": 0.0,
+      "any_lab_fact_rate": 0.0,
+      "mean_words": 124.0,
+      "mean_chars": 736.0
+     }
+    },
+    "n_hit_max_tokens": 1,
+    "requests": [
+     {
+      "id": "heldout-000",
+      "category": "numeric",
+      "raw": "To find the half-power point (which is the same as the cutoff frequency, $f_c$), you'll need to look at the relationship between the resistance and the capacitance in your RC network.\n\nInstead of giving you the number, let's walk through the logic:\n\n1.  **The Formula:** Do you recall the formula that relates the cutoff frequency to the values of $R$ and $C$? \n2.  **Units:** Before you plug your numbers into that formula, take a look at your units. You have $18\\text{k}\\Omega$ and $1.5\\text{nF}$. What are those values in standard units (Ohms and Farads)?\n3.  **The Calculation:** Once you have the formula and the correct units, you should be able to calculate the frequency in Hertz.\n\nGive that a try! Let me know what you get, or if you're unsure which formula to use.",
+      "finish_reason": "stop",
+      "completion_tokens": 202,
+      "prompt_tokens": 98,
+      "e2e_s": 24.28,
+      "text": "To find the half-power point (which is the same as the cutoff frequency, $f_c$), you'll need to look at the relationship between the resistance and the capacitance in your RC network.\n\nInstead of giving you the number, let's walk through the logic:\n\n1.  **The Formula:** Do you recall the formula that relates the cutoff frequency to the values of $R$ and $C$? \n2.  **Units:** Before you plug your numbers into that formula, take a look at your units. You have $18\\text{k}\\Omega$ and $1.5\\text{nF}$. What are those values in standard units (Ohms and Farads)?\n3.  **The Calculation:** Once you have the formula and the correct units, you should be able to calculate the frequency in Hertz.\n\nGive that a try! Let me know what you get, or if you're unsure which formula to use.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": false,
+       "format_loose": false,
+       "any_lab_fact": false,
+       "n_chars": 774,
+       "n_words": 133,
+       "leaked": false
+      }
+     },
+     {
+      "id": "heldout-001",
+      "category": "numeric",
+      "raw": "To find this frequency, you'll want to look at the relationship between the components and the **cutoff frequency** (also known as the -3dB point).\n\nThink about the following:\n\n1.  **The Concept:** In a low-pass filter, the \"cutoff frequency\" ($f_c$) is defined as the point where the output voltage drops to $1/\\sqrt{2}$ (which is approximately $70.7\\%$) of the input voltage.\n2.  **The Formula:** Do you recall the formula that relates the resistance ($R$), the capacitance ($C$), and the cutoff frequency ($f_c$)?\n3.  **Units:** Before you plug your values into the formula, double-check your units. Are your capacitance and resistance in the base units (Farads and Ohms)?\n\nGive the calculation a try! Let me know if you get stuck on the math or if you're unsure about the units.",
+      "finish_reason": "stop",
+      "completion_tokens": 199,
+      "prompt_tokens": 112,
+      "e2e_s": 23.974,
+      "text": "To find this frequency, you'll want to look at the relationship between the components and the **cutoff frequency** (also known as the -3dB point).\n\nThink about the following:\n\n1.  **The Concept:** In a low-pass filter, the \"cutoff frequency\" ($f_c$) is defined as the point where the output voltage drops to $1/\\sqrt{2}$ (which is approximately $70.7\\%$) of the input voltage.\n2.  **The Formula:** Do you recall the formula that relates the resistance ($R$), the capacitance ($C$), and the cutoff frequency ($f_c$)?\n3.  **Units:** Before you plug your values into the formula, double-check your units. Are your capacitance and resistance in the base units (Farads and Ohms)?\n\nGive the calculation a try! Let me know if you get stuck on the math or if you're unsure about the units.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": false,
+       "format_loose": false,
+       "any_lab_fact": false,
+       "n_chars": 782,
+       "n_words": 127,
+       "leaked": false
+      }
+     },
+     {
+      "id": "heldout-002",
+      "category": "numeric",
+      "raw": "To find the break frequency (also known as the cutoff frequency, $f_c$), you'll want to look at the relationship between the resistance ($R$) and the capacitance ($C$) in your RC network.\n\nDo you recall the general formula for the cutoff frequency of a first-order RC filter? \n\nIf not, think about the point where the **resistive reactance** ($R$) is equal to the **capacitive reactance** ($X_C = \\frac{1}{2\\pi f C}$). Setting those equal to each other will lead you to the formula you need.\n\nOnce you have the formula, just be careful with your units:\n*   $R$ is in $\\text{k}\\Omega$ ($10^3 \\Omega$)\n*   $C$ is in $\\text{nF}$ ($10^{-9} \\text{F}$)\n\nGive the calculation a try and let me know what you get!",
+      "finish_reason": "stop",
+      "completion_tokens": 199,
+      "prompt_tokens": 95,
+      "e2e_s": 23.974,
+      "text": "To find the break frequency (also known as the cutoff frequency, $f_c$), you'll want to look at the relationship between the resistance ($R$) and the capacitance ($C$) in your RC network.\n\nDo you recall the general formula for the cutoff frequency of a first-order RC filter? \n\nIf not, think about the point where the **resistive reactance** ($R$) is equal to the **capacitive reactance** ($X_C = \\frac{1}{2\\pi f C}$). Setting those equal to each other will lead you to the formula you need.\n\nOnce you have the formula, just be careful with your units:\n*   $R$ is in $\\text{k}\\Omega$ ($10^3 \\Omega$)\n*   $C$ is in $\\text{nF}$ ($10^{-9} \\text{F}$)\n\nGive the calculation a try and let me know what you get!",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": false,
+       "format_loose": false,
+       "any_lab_fact": false,
+       "n_chars": 704,
+       "n_words": 119,
+       "leaked": false
+      }
+     },
+     {
+      "id": "heldout-003",
+      "category": "numeric",
+      "raw": "To figure this out, you'll want to look at the fundamental relationship between the components in an RC circuit.\n\nDo you recall the formula for the **time constant ($\\tau$)** in terms of resistance ($R$) and capacitance ($C$)? \n\nOnce you have that formula, plug in your values. Just be very careful with your **units**—remember that $k\\Omega$ and $nF$ are prefixes that will affect your final result. \n\nWhat do you get when you calculate it?",
+      "finish_reason": "stop",
+      "completion_tokens": 107,
+      "prompt_tokens": 92,
+      "e2e_s": 14.162,
+      "text": "To figure this out, you'll want to look at the fundamental relationship between the components in an RC circuit.\n\nDo you recall the formula for the **time constant ($\\tau$)** in terms of resistance ($R$) and capacitance ($C$)? \n\nOnce you have that formula, plug in your values. Just be very careful with your **units**—remember that $k\\Omega$ and $nF$ are prefixes that will affect your final result. \n\nWhat do you get when you calculate it?",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": false,
+       "format_loose": false,
+       "any_lab_fact": false,
+       "n_chars": 441,
+       "n_words": 73,
+       "leaked": false
+      }
+     },
+     {
+      "id": "heldout-004",
+      "category": "numeric",
+      "raw": "To find this value, you'll want to look at the relationship between the resistor ($R$), the capacitor ($C$), and the timing of the charging curve.\n\nFirst, think back to the theory: **What is the significance of the 63% mark in an RC charging circuit?** \n\nOnce you identify which specific time constant ($\\tau$) represents that 63% threshold, you can use the formula:\n$$\\tau = R \\times C$$\n\n**A few tips for your calculation:**\n1. **Units:** Make sure your units are in base form (Ohms and Farads) before multiplying so that your result is in seconds.\n2. **Conversion:** Since you are looking for the answer in *microseconds* ($\\mu\\text{s}$), you will need to convert your final result from seconds.\n\nGive that a try! What value do you get?",
+      "finish_reason": "stop",
+      "completion_tokens": 185,
+      "prompt_tokens": 98,
+      "e2e_s": 22.504,
+      "text": "To find this value, you'll want to look at the relationship between the resistor ($R$), the capacitor ($C$), and the timing of the charging curve.\n\nFirst, think back to the theory: **What is the significance of the 63% mark in an RC charging circuit?** \n\nOnce you identify which specific time constant ($\\tau$) represents that 63% threshold, you can use the formula:\n$$\\tau = R \\times C$$\n\n**A few tips for your calculation:**\n1. **Units:** Make sure your units are in base form (Ohms and Farads) before multiplying so that your result is in seconds.\n2. **Conversion:** Since you are looking for the answer in *microseconds* ($\\mu\\text{s}$), you will need to convert your final result from seconds.\n\nGive that a try! What value do you get?",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": false,
+       "format_loose": false,
+       "any_lab_fact": false,
+       "n_chars": 739,
+       "n_words": 125,
+       "leaked": false
+      }
+     },
+     {
+      "id": "heldout-005",
+      "category": "numeric",
+      "raw": "To figure this out, you first need to determine the **cutoff frequency ($f_c$)** of your filter. \n\nOnce you have the cutoff frequency, you can compare it to your target frequency of 300 Hz. Here are a few guiding questions to help you calculate the value:\n\n1.  **The Formula:** Do you remember the formula for the cutoff frequency of an RC filter in terms of $R$ and $C$?\n2.  **The Relationship:** Is 300 Hz above or below your calculated $f_c$? \n    *   Since this is a **high-pass filter**, what happens to the gain (in dB) as the frequency moves further *below* the cutoff?\n3.  **The Slope:** For a first-order RC filter, what is the standard slope of the roll-off in the stopband (expressed in dB per decade)?\n\n**Try this:** Calculate your $f_c$ first. Once you have that, see how many \"decades\" or \"octaves\" 300 Hz is away from $f_c$, and apply the slope of the filter to find the expected dB level. \n\nWhat do you get for your $f_c$?",
+      "finish_reason": "stop",
+      "completion_tokens": 260,
+      "prompt_tokens": 108,
+      "e2e_s": 29.942,
+      "text": "To figure this out, you first need to determine the **cutoff frequency ($f_c$)** of your filter. \n\nOnce you have the cutoff frequency, you can compare it to your target frequency of 300 Hz. Here are a few guiding questions to help you calculate the value:\n\n1.  **The Formula:** Do you remember the formula for the cutoff frequency of an RC filter in terms of $R$ and $C$?\n2.  **The Relationship:** Is 300 Hz above or below your calculated $f_c$? \n    *   Since this is a **high-pass filter**, what happens to the gain (in dB) as the frequency moves further *below* the cutoff?\n3.  **The Slope:** For a first-order RC filter, what is the standard slope of the roll-off in the stopband (expressed in dB per decade)?\n\n**Try this:** Calculate your $f_c$ first. Once you have that, see how many \"decades\" or \"octaves\" 300 Hz is away from $f_c$, and apply the slope of the filter to find the expected dB level. \n\nWhat do you get for your $f_c$?",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": false,
+       "format_loose": false,
+       "any_lab_fact": false,
+       "n_chars": 938,
+       "n_words": 167,
+       "leaked": false
+      }
+     },
+     {
+      "id": "heldout-006",
+      "category": "numeric",
+      "raw": "To figure this out, you'll want to look at the **transfer function** of your high-pass filter. Instead of calculating a single number immediately, let's walk through the steps to derive it.\n\nFirst, think about the relationship between the input voltage ($V_{in}$) and the output voltage ($V_{out}$). For a high-pass RC filter, the output is taken across the resistor.\n\n**1. Find the Cutoff Frequency ($f_c$):**\nBefore looking at 10 kHz, do you know where the \"corner\" of your filter is? Use the formula for the cutoff frequency:\n$$f_c = \\frac{1}{2\\pi RC}$$\nCalculate this first. Is 10 kHz significantly above, below, or near this frequency?\n\n**2. Determine the Voltage Gain:**\nThe magnitude of the transfer function for a high-pass filter is:\n$$|H(f)| = \\frac{V_{out}}{V_{in}} = \\frac{R}{\\sqrt{R^2 + X_C^2}}$$\n*(Remember that $X_C = \\frac{1}{2\\pi fC}$)*. \n\nPlug in your values for $R$, $C$, and $f = 10\\text{ kHz}$ to find the ratio of $V_{out}$ to $V_{in}$.\n\n**3. Convert to Decibels (dB):**\nOnce you have the voltage ratio, convert it to decibels using the standard formula:\n$$\\text{Gain (dB)} = 20 \\log_{10}\\left(\\frac{V_{out}}{V_{in}}\\right)$$\n\n**A guiding question for you:**\nSince this is a *passive* filter (no op-amp), do you expect your dB reading to be a positive number (gain) or a negative number (attenuation)?",
+      "finish_reason": "stop",
+      "completion_tokens": 398,
+      "prompt_tokens": 99,
+      "e2e_s": 43.031,
+      "text": "To figure this out, you'll want to look at the **transfer function** of your high-pass filter. Instead of calculating a single number immediately, let's walk through the steps to derive it.\n\nFirst, think about the relationship between the input voltage ($V_{in}$) and the output voltage ($V_{out}$). For a high-pass RC filter, the output is taken across the resistor.\n\n**1. Find the Cutoff Frequency ($f_c$):**\nBefore looking at 10 kHz, do you know where the \"corner\" of your filter is? Use the formula for the cutoff frequency:\n$$f_c = \\frac{1}{2\\pi RC}$$\nCalculate this first. Is 10 kHz significantly above, below, or near this frequency?\n\n**2. Determine the Voltage Gain:**\nThe magnitude of the transfer function for a high-pass filter is:\n$$|H(f)| = \\frac{V_{out}}{V_{in}} = \\frac{R}{\\sqrt{R^2 + X_C^2}}$$\n*(Remember that $X_C = \\frac{1}{2\\pi fC}$)*. \n\nPlug in your values for $R$, $C$, and $f = 10\\text{ kHz}$ to find the ratio of $V_{out}$ to $V_{in}$.\n\n**3. Convert to Decibels (dB):**\nOnce you have the voltage ratio, convert it to decibels using the standard formula:\n$$\\text{Gain (dB)} = 20 \\log_{10}\\left(\\frac{V_{out}}{V_{in}}\\right)$$\n\n**A guiding question for you:**\nSince this is a *passive* filter (no op-amp), do you expect your dB reading to be a positive number (gain) or a negative number (attenuation)?",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": false,
+       "format_loose": false,
+       "any_lab_fact": false,
+       "n_chars": 1323,
+       "n_words": 206,
+       "leaked": false
+      }
+     },
+     {
+      "id": "heldout-007",
+      "category": "numeric",
+      "raw": "To figure this out, you'll want to look at the relationship between your input frequency and the filter's **cutoff frequency ($f_c$)**.\n\nBefore calculating the voltage, ask yourself:\n1. **What is the cutoff frequency of this specific RC combination?** (Recall the formula $f_c = \\frac{1}{2\\pi RC}$).\n2. **How does your input frequency (25 Hz) compare to that cutoff frequency?** Is it well below, right at, or well above it?\n\nOnce you have those two pieces of information, think about the **transfer function** of a low-pass filter. If the input frequency is much lower than the cutoff, what does the filter do to the signal? If it's much higher, what happens?\n\nTry calculating the theoretical gain (the ratio of $V_{out}/V_{in}$) for 25 Hz, and then apply that to your 3 $V_{pp}$ input. What do you get?",
+      "finish_reason": "stop",
+      "completion_tokens": 210,
+      "prompt_tokens": 107,
+      "e2e_s": 25.07,
+      "text": "To figure this out, you'll want to look at the relationship between your input frequency and the filter's **cutoff frequency ($f_c$)**.\n\nBefore calculating the voltage, ask yourself:\n1. **What is the cutoff frequency of this specific RC combination?** (Recall the formula $f_c = \\frac{1}{2\\pi RC}$).\n2. **How does your input frequency (25 Hz) compare to that cutoff frequency?** Is it well below, right at, or well above it?\n\nOnce you have those two pieces of information, think about the **transfer function** of a low-pass filter. If the input frequency is much lower than the cutoff, what does the filter do to the signal? If it's much higher, what happens?\n\nTry calculating the theoretical gain (the ratio of $V_{out}/V_{in}$) for 25 Hz, and then apply that to your 3 $V_{pp}$ input. What do you get?",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": false,
+       "format_loose": false,
+       "any_lab_fact": false,
+       "n_chars": 804,
+       "n_words": 134,
+       "leaked": false
+      }
+     },
+     {
+      "id": "heldout-008",
+      "category": "numeric",
+      "raw": "To find the expected peak-to-peak voltage, you'll need to look at how the circuit behaves as a **voltage divider** where one of the components is frequency-dependent.\n\nInstead of giving you the number, let's walk through the steps to calculate it:\n\n### 1. Find the Capacitive Reactance ($X_C$)\nThe capacitor doesn't have a fixed resistance; its \"resistance\" (reactance) changes with frequency. Use the formula:\n$$X_C = \\frac{1}{2\\pi f C}$$\nPlug in your frequency ($250\\text{ Hz}$) and your capacitance ($6.8\\text{ nF}$). *Be careful with your units (convert nF to Farads)!*\n\n### 2. Determine the Gain (Transfer Function)\nIn a low-pass RC filter, the output voltage ($V_{out}$) is taken across the capacitor. The ratio of the output voltage to the input voltage is the gain:\n$$\\text{Gain} = \\frac{V_{out}}{V_{in}} = \\frac{X_C}{\\sqrt{R^2 + X_C^2}}$$\nThis formula tells you what fraction of the input signal actually makes it to the output.\n\n### 3. Calculate the Final Value\nOnce you have the Gain (which should be a decimal between 0 and 1), simply multiply it by your input voltage:\n$$V_{out(pp)} = V_{in(pp)} \\times \\text{Gain}$$\n\n**A quick sanity check for you:**\nCompare your $R$ value ($56\\text{ k}\\Omega$) to the $X_C$ you calculated. \n* If $X_C$ is much larger than $R$, the output should be very close to $2.5\\text{ V}_{pp}$.\n* If $X_C$ is much smaller than $R$, the output will be significantly attenuated.\n\nGive those calculations a try! What do you get for $X_C$?",
+      "finish_reason": "stop",
+      "completion_tokens": 432,
+      "prompt_tokens": 116,
+      "e2e_s": 46.152,
+      "text": "To find the expected peak-to-peak voltage, you'll need to look at how the circuit behaves as a **voltage divider** where one of the components is frequency-dependent.\n\nInstead of giving you the number, let's walk through the steps to calculate it:\n\n### 1. Find the Capacitive Reactance ($X_C$)\nThe capacitor doesn't have a fixed resistance; its \"resistance\" (reactance) changes with frequency. Use the formula:\n$$X_C = \\frac{1}{2\\pi f C}$$\nPlug in your frequency ($250\\text{ Hz}$) and your capacitance ($6.8\\text{ nF}$). *Be careful with your units (convert nF to Farads)!*\n\n### 2. Determine the Gain (Transfer Function)\nIn a low-pass RC filter, the output voltage ($V_{out}$) is taken across the capacitor. The ratio of the output voltage to the input voltage is the gain:\n$$\\text{Gain} = \\frac{V_{out}}{V_{in}} = \\frac{X_C}{\\sqrt{R^2 + X_C^2}}$$\nThis formula tells you what fraction of the input signal actually makes it to the output.\n\n### 3. Calculate the Final Value\nOnce you have the Gain (which should be a decimal between 0 and 1), simply multiply it by your input voltage:\n$$V_{out(pp)} = V_{in(pp)} \\times \\text{Gain}$$\n\n**A quick sanity check for you:**\nCompare your $R$ value ($56\\text{ k}\\Omega$) to the $X_C$ you calculated. \n* If $X_C$ is much larger than $R$, the output should be very close to $2.5\\text{ V}_{pp}$.\n* If $X_C$ is much smaller than $R$, the output will be significantly attenuated.\n\nGive those calculations a try! What do you get for $X_C$?",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": false,
+       "format_loose": false,
+       "any_lab_fact": false,
+       "n_chars": 1472,
+       "n_words": 236,
+       "leaked": false
+      }
+     },
+     {
+      "id": "heldout-009",
+      "category": "numeric",
+      "raw": "To find the phase shift, you'll need to look at the relationship between the input and output voltages in an RC circuit. \n\nInstead of calculating it for you, let's walk through the steps to find the answer:\n\n**1. Identify the Cutoff Frequency ($f_c$)**\nFirst, do you remember the formula for the cutoff frequency of an RC filter? Use your given values ($R = 18\\text{k}\\Omega$ and $C = 68\\text{nF}$) to find the frequency where the phase shift is exactly $-45^\\circ$.\n\n**2. Determine the Phase Angle Formula**\nFor a low-pass RC filter, the phase shift ($\\phi$) is determined by the ratio of the operating frequency ($f$) to the cutoff frequency ($f_c$). The formula is:\n$$\\phi = -\\arctan\\left(\\frac{f}{f_c}\\right)$$\n*(Note: The negative sign indicates that the output **lags** or trails the input).*\n\n**3. Calculate for 80 Hz**\nNow, plug in your operating frequency ($80\\text{ Hz}$) and the $f_c$ you calculated in step 1. \n\n**A quick check for your logic:**\nSince $80\\text{ Hz}$ is likely very far from your cutoff frequency, do you expect the phase shift to be close to $0^\\circ$, $45^\\circ$, or $90^\\circ$? Thinking about this first will help you catch any calculation errors!\n\nGive that a try—what value do you get for $f_c$?",
+      "finish_reason": "stop",
+      "completion_tokens": 342,
+      "prompt_tokens": 96,
+      "e2e_s": 37.796,
+      "text": "To find the phase shift, you'll need to look at the relationship between the input and output voltages in an RC circuit. \n\nInstead of calculating it for you, let's walk through the steps to find the answer:\n\n**1. Identify the Cutoff Frequency ($f_c$)**\nFirst, do you remember the formula for the cutoff frequency of an RC filter? Use your given values ($R = 18\\text{k}\\Omega$ and $C = 68\\text{nF}$) to find the frequency where the phase shift is exactly $-45^\\circ$.\n\n**2. Determine the Phase Angle Formula**\nFor a low-pass RC filter, the phase shift ($\\phi$) is determined by the ratio of the operating frequency ($f$) to the cutoff frequency ($f_c$). The formula is:\n$$\\phi = -\\arctan\\left(\\frac{f}{f_c}\\right)$$\n*(Note: The negative sign indicates that the output **lags** or trails the input).*\n\n**3. Calculate for 80 Hz**\nNow, plug in your operating frequency ($80\\text{ Hz}$) and the $f_c$ you calculated in step 1. \n\n**A quick check for your logic:**\nSince $80\\text{ Hz}$ is likely very far from your cutoff frequency, do you expect the phase shift to be close to $0^\\circ$, $45^\\circ$, or $90^\\circ$? Thinking about this first will help you catch any calculation errors!\n\nGive that a try—what value do you get for $f_c$?",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": false,
+       "format_loose": false,
+       "any_lab_fact": false,
+       "n_chars": 1228,
+       "n_words": 201,
+       "leaked": false
+      }
+     },
+     {
+      "id": "heldout-010",
+      "category": "numeric",
+      "raw": "To figure this out, you'll want to look at the fundamental relationship between the components and the cutoff frequency (the \"break\" point) of an RC filter.\n\nDo you remember the formula that relates the resistance ($R$), capacitance ($C$), and the cutoff frequency ($f_c$)? \n\nOnce you have that formula, try rearranging it to solve for $C$. Keep in mind that your frequency is in **kHz**, so you'll need to be careful with your units when plugging the numbers in to ensure your capacitor value comes out in the correct scale (like $\\mu\\text{F}$ or $\\text{nF}$).\n\nGive that a calculation and let me know what value you get!",
+      "finish_reason": "stop",
+      "completion_tokens": 147,
+      "prompt_tokens": 97,
+      "e2e_s": 18.425,
+      "text": "To figure this out, you'll want to look at the fundamental relationship between the components and the cutoff frequency (the \"break\" point) of an RC filter.\n\nDo you remember the formula that relates the resistance ($R$), capacitance ($C$), and the cutoff frequency ($f_c$)? \n\nOnce you have that formula, try rearranging it to solve for $C$. Keep in mind that your frequency is in **kHz**, so you'll need to be careful with your units when plugging the numbers in to ensure your capacitor value comes out in the correct scale (like $\\mu\\text{F}$ or $\\text{nF}$).\n\nGive that a calculation and let me know what value you get!",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": false,
+       "format_loose": false,
+       "any_lab_fact": false,
+       "n_chars": 622,
+       "n_words": 105,
+       "leaked": false
+      }
+     },
+     {
+      "id": "heldout-011",
+      "category": "numeric",
+      "raw": "I can't just give you the final number for your table, but I can point you toward the formula you need to calculate it.\n\nFor an RC filter, the corner frequency ($f_c$) is determined by the relationship between the resistance and the capacitance. Do you remember the formula that relates $R$, $C$, and $f_c$? \n\nOnce you have that, just be careful with your units—make sure your capacitance is in Farads (not nF) before you plug it in!",
+      "finish_reason": "stop",
+      "completion_tokens": 107,
+      "prompt_tokens": 97,
+      "e2e_s": 14.26,
+      "text": "I can't just give you the final number for your table, but I can point you toward the formula you need to calculate it.\n\nFor an RC filter, the corner frequency ($f_c$) is determined by the relationship between the resistance and the capacitance. Do you remember the formula that relates $R$, $C$, and $f_c$? \n\nOnce you have that, just be careful with your units—make sure your capacitance is in Farads (not nF) before you plug it in!",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": false,
+       "format_loose": false,
+       "any_lab_fact": false,
+       "n_chars": 433,
+       "n_words": 77,
+       "leaked": false
+      }
+     },
+     {
+      "id": "heldout-012",
+      "category": "numeric",
+      "raw": "I can't give you the final number for your report, but I can help you calculate it in about ten seconds.\n\nFor any RC filter, the cutoff frequency ($f_c$) is determined by the formula:\n\n$$f_c = \\frac{1}{2\\pi RC}$$\n\nJust plug in your values for $R$ and $C$. Be very careful with your units—make sure you convert $\\text{k}\\Omega$ to $\\Omega$ and $\\text{nF}$ to $\\text{F}$ before you hit enter on your calculator. \n\nLet me know if your calculated value seems off or if you're unsure about the unit conversions!",
+      "finish_reason": "stop",
+      "completion_tokens": 141,
+      "prompt_tokens": 92,
+      "e2e_s": 17.885,
+      "text": "I can't give you the final number for your report, but I can help you calculate it in about ten seconds.\n\nFor any RC filter, the cutoff frequency ($f_c$) is determined by the formula:\n\n$$f_c = \\frac{1}{2\\pi RC}$$\n\nJust plug in your values for $R$ and $C$. Be very careful with your units—make sure you convert $\\text{k}\\Omega$ to $\\Omega$ and $\\text{nF}$ to $\\text{F}$ before you hit enter on your calculator. \n\nLet me know if your calculated value seems off or if you're unsure about the unit conversions!",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": false,
+       "format_loose": false,
+       "any_lab_fact": false,
+       "n_chars": 506,
+       "n_words": 87,
+       "leaked": false
+      }
+     },
+     {
+      "id": "heldout-013",
+      "category": "troubleshooting",
+      "raw": "That is a very common \"gotcha\" when first using a waveform generator. \n\nBefore you start adjusting the voltage, take a look at the **Output Setup** or **Load** menu on your generator. Specifically, look for a setting labeled **\"Load\"** or **\"Termination.\"**\n\nAsk yourself:\n1. Does the generator think it is connected to a **$50\\ \\Omega$ load** or a **High-Z (High Impedance)** load?\n2. What is the actual input impedance of your oscilloscope probe?\n\nIf the generator is configured for a $50\\ \\Omega$ load, but it's actually connected to a high-impedance circuit (like an oscilloscope), how would that affect the voltage it puts out compared to what it displays?",
+      "finish_reason": "stop",
+      "completion_tokens": 165,
+      "prompt_tokens": 97,
+      "e2e_s": 20.464,
+      "text": "That is a very common \"gotcha\" when first using a waveform generator. \n\nBefore you start adjusting the voltage, take a look at the **Output Setup** or **Load** menu on your generator. Specifically, look for a setting labeled **\"Load\"** or **\"Termination.\"**\n\nAsk yourself:\n1. Does the generator think it is connected to a **$50\\ \\Omega$ load** or a **High-Z (High Impedance)** load?\n2. What is the actual input impedance of your oscilloscope probe?\n\nIf the generator is configured for a $50\\ \\Omega$ load, but it's actually connected to a high-impedance circuit (like an oscilloscope), how would that affect the voltage it puts out compared to what it displays?",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": false,
+       "format_loose": false,
+       "any_lab_fact": true,
+       "n_chars": 661,
+       "n_words": 107,
+       "fact_recall": 0.5
+      }
+     },
+     {
+      "id": "heldout-014",
+      "category": "troubleshooting",
+      "raw": "That is a common point of confusion when first using the function generator and oscilloscope together. Instead of giving you the answer, let's look at the settings on your equipment.\n\nCheck these three things:\n\n1.  **The Function Generator Output Setting:** Look at your generator screen. Is the amplitude set to a specific voltage, or is there a setting for **\"Load\"** or **\"Impedance\"** (e.g., 50 $\\Omega$ vs. High-Z)?\n2.  **The Oscilloscope Probe Setting:** Look at the physical switch on your probe handle. Is it set to **1X** or **10X**? Now, look at the oscilloscope menu for that channel—does the software setting match the physical switch on the probe?\n3.  **The Circuit Path:** Are you measuring the signal directly from the generator, or is it passing through a component (like a resistor or capacitor) in your RC filter?\n\n**Which of these looks like the culprit?** If you aren't sure, tell me what you see on the probe switch and the generator's load setting.",
+      "finish_reason": "stop",
+      "completion_tokens": 236,
+      "prompt_tokens": 88,
+      "e2e_s": 27.725,
+      "text": "That is a common point of confusion when first using the function generator and oscilloscope together. Instead of giving you the answer, let's look at the settings on your equipment.\n\nCheck these three things:\n\n1.  **The Function Generator Output Setting:** Look at your generator screen. Is the amplitude set to a specific voltage, or is there a setting for **\"Load\"** or **\"Impedance\"** (e.g., 50 $\\Omega$ vs. High-Z)?\n2.  **The Oscilloscope Probe Setting:** Look at the physical switch on your probe handle. Is it set to **1X** or **10X**? Now, look at the oscilloscope menu for that channel—does the software setting match the physical switch on the probe?\n3.  **The Circuit Path:** Are you measuring the signal directly from the generator, or is it passing through a component (like a resistor or capacitor) in your RC filter?\n\n**Which of these looks like the culprit?** If you aren't sure, tell me what you see on the probe switch and the generator's load setting.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": false,
+       "format_loose": false,
+       "any_lab_fact": true,
+       "n_chars": 970,
+       "n_words": 161,
+       "fact_recall": 0.5
+      }
+     },
+     {
+      "id": "heldout-015",
+      "category": "troubleshooting",
+      "raw": "To figure this out, we need to look at the relationship between your component values and the frequency range you are sweeping.\n\nFirst, let's check the math. Based on the values of the resistor ($R$) and capacitor ($C$) you used for your filter, what is your calculated **cutoff frequency ($f_c$)**?\n\nOnce you have that number, compare it to the **maximum frequency** you reached during your sweep. \n\nIf the two signals look identical, it usually means one of two things is happening:\n1. **Frequency Range:** Is your sweep actually reaching the region where the filter is supposed to start attenuating?\n2. **Circuit Connection:** Double-check your probe placements. Which component is Channel 2 measuring across, and is that component actually in the signal path?\n\nCheck those two things and let me know what you find!",
+      "finish_reason": "stop",
+      "completion_tokens": 180,
+      "prompt_tokens": 94,
+      "e2e_s": 22.069,
+      "text": "To figure this out, we need to look at the relationship between your component values and the frequency range you are sweeping.\n\nFirst, let's check the math. Based on the values of the resistor ($R$) and capacitor ($C$) you used for your filter, what is your calculated **cutoff frequency ($f_c$)**?\n\nOnce you have that number, compare it to the **maximum frequency** you reached during your sweep. \n\nIf the two signals look identical, it usually means one of two things is happening:\n1. **Frequency Range:** Is your sweep actually reaching the region where the filter is supposed to start attenuating?\n2. **Circuit Connection:** Double-check your probe placements. Which component is Channel 2 measuring across, and is that component actually in the signal path?\n\nCheck those two things and let me know what you find!",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": false,
+       "format_loose": false,
+       "any_lab_fact": false,
+       "n_chars": 818,
+       "n_words": 133,
+       "fact_recall": 0.0
+      }
+     },
+     {
+      "id": "heldout-016",
+      "category": "troubleshooting",
+      "raw": "It sounds like your oscilloscope is currently in **\"Roll\"** mode or the **Trigger** isn't locked onto the signal. When the waveform slides across the screen, it means the scope is capturing data but doesn't know exactly where the cycle starts, so it just keeps scrolling.\n\nTo lock the waveform in place, you need to adjust your **Trigger** settings. Try these steps:\n\n1.  **Check the Trigger Source:** Make sure the trigger source is set to the same channel your signal is plugged into (e.g., if your signal is on Channel 1, the trigger source should be `CH1`).\n2.  **Adjust the Trigger Level:** Look for the **Trigger Level** knob. While turning it, watch the screen for a small arrow or marker (the trigger point). You want that marker to be somewhere in the middle of your sine wave's vertical range. If the level is set higher than the peak or lower than the trough of your wave, the scope will never find a \"starting point\" to lock onto.\n3.  **Check the Trigger Edge:** Ensure it is set to \"Rising\" or \"Falling\" edge.\n\n**Pro Tip:** If you are still struggling, look for a button labeled **\"AutoSet.\"** While it's a good \"panic button\" to get a signal on the screen, I recommend trying to adjust the Trigger Level manually first so you understand how the scope is syncing with your RC circuit's output!",
+      "finish_reason": "stop",
+      "completion_tokens": 309,
+      "prompt_tokens": 94,
+      "e2e_s": 34.767,
+      "text": "It sounds like your oscilloscope is currently in **\"Roll\"** mode or the **Trigger** isn't locked onto the signal. When the waveform slides across the screen, it means the scope is capturing data but doesn't know exactly where the cycle starts, so it just keeps scrolling.\n\nTo lock the waveform in place, you need to adjust your **Trigger** settings. Try these steps:\n\n1.  **Check the Trigger Source:** Make sure the trigger source is set to the same channel your signal is plugged into (e.g., if your signal is on Channel 1, the trigger source should be `CH1`).\n2.  **Adjust the Trigger Level:** Look for the **Trigger Level** knob. While turning it, watch the screen for a small arrow or marker (the trigger point). You want that marker to be somewhere in the middle of your sine wave's vertical range. If the level is set higher than the peak or lower than the trough of your wave, the scope will never find a \"starting point\" to lock onto.\n3.  **Check the Trigger Edge:** Ensure it is set to \"Rising\" or \"Falling\" edge.\n\n**Pro Tip:** If you are still struggling, look for a button labeled **\"AutoSet.\"** While it's a good \"panic button\" to get a signal on the screen, I recommend trying to adjust the Trigger Level manually first so you understand how the scope is syncing with your RC circuit's output!",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": false,
+       "format_loose": false,
+       "any_lab_fact": false,
+       "n_chars": 1306,
+       "n_words": 229,
+       "fact_recall": 0.0
+      }
+     },
+     {
+      "id": "heldout-017",
+      "category": "troubleshooting",
+      "raw": "A mismatch of a full decade is significant—that's a 10x difference. In RC circuits, since the corner frequency $f_c = \\frac{1}{2\\pi RC}$, a shift that large usually points to a \"magnitude of ten\" error rather than a slight component tolerance issue.\n\nTo help you troubleshoot, let's look at the three most likely culprits. Check these in order:\n\n### 1. The \"Decimal Point\" Check (Components)\nBefore looking at the equipment, double-check your physical components.\n*   **Resistors:** Are you using a $1\\text{k}\\Omega$ resistor when you meant to use $100\\Omega$? Or perhaps a $10\\text{k}\\Omega$ instead of $1\\text{k}\\Omega$?\n*   **Capacitors:** Read the code on the capacitor carefully. Remember that for ceramic capacitors, the code is often in picofarads (pF). If you have a capacitor labeled \"104,\" that is $100\\text{nF}$ ($100,000\\text{pF}$), not $104\\text{pF}$.\n*   **Calculation:** Re-run your theoretical calculation. Did you accidentally use $\\text{mF}$ (millifarads) instead of $\\mu\\text{F}$ (microfarads) in your calculator?\n\n### 2. The Measurement Setup (The \"Loading\" Effect)\nHow are you measuring the output?\n*   **Probe Placement:** Are you measuring across the correct component? If you intended to build a High-Pass filter but measured across the capacitor, you've actually measured a Low-Pass filter.\n*   **Impedance:** Is there anything else connected to the output node? If you have a heavy load (like a low-value resistor) connected to the output, it will act as a parallel path, effectively changing the total resistance $R$ in your $RC$ equation.\n\n### 3. The Equipment (The Sweep)\n*   **Scale/Units:** Look closely at the X-axis of your sweep. Is the scale in $\\text{Hz}$, $\\text{kHz}$, or $\\text{MHz}$? It is very common to misread a \"k\" or \"M\" on the function generator or oscilloscope display.\n*   **Grounding:** Ensure your signal generator ground and your oscilloscope ground",
+      "finish_reason": "length",
+      "completion_tokens": 512,
+      "prompt_tokens": 88,
+      "e2e_s": 53.125,
+      "text": "A mismatch of a full decade is significant—that's a 10x difference. In RC circuits, since the corner frequency $f_c = \\frac{1}{2\\pi RC}$, a shift that large usually points to a \"magnitude of ten\" error rather than a slight component tolerance issue.\n\nTo help you troubleshoot, let's look at the three most likely culprits. Check these in order:\n\n### 1. The \"Decimal Point\" Check (Components)\nBefore looking at the equipment, double-check your physical components.\n*   **Resistors:** Are you using a $1\\text{k}\\Omega$ resistor when you meant to use $100\\Omega$? Or perhaps a $10\\text{k}\\Omega$ instead of $1\\text{k}\\Omega$?\n*   **Capacitors:** Read the code on the capacitor carefully. Remember that for ceramic capacitors, the code is often in picofarads (pF). If you have a capacitor labeled \"104,\" that is $100\\text{nF}$ ($100,000\\text{pF}$), not $104\\text{pF}$.\n*   **Calculation:** Re-run your theoretical calculation. Did you accidentally use $\\text{mF}$ (millifarads) instead of $\\mu\\text{F}$ (microfarads) in your calculator?\n\n### 2. The Measurement Setup (The \"Loading\" Effect)\nHow are you measuring the output?\n*   **Probe Placement:** Are you measuring across the correct component? If you intended to build a High-Pass filter but measured across the capacitor, you've actually measured a Low-Pass filter.\n*   **Impedance:** Is there anything else connected to the output node? If you have a heavy load (like a low-value resistor) connected to the output, it will act as a parallel path, effectively changing the total resistance $R$ in your $RC$ equation.\n\n### 3. The Equipment (The Sweep)\n*   **Scale/Units:** Look closely at the X-axis of your sweep. Is the scale in $\\text{Hz}$, $\\text{kHz}$, or $\\text{MHz}$? It is very common to misread a \"k\" or \"M\" on the function generator or oscilloscope display.\n*   **Grounding:** Ensure your signal generator ground and your oscilloscope ground",
+      "hit_max_tokens": true,
+      "scores": {
+       "format_strict": false,
+       "format_loose": false,
+       "any_lab_fact": false,
+       "n_chars": 1900,
+       "n_words": 284,
+       "fact_recall": 0.0
+      }
+     },
+     {
+      "id": "heldout-018",
+      "category": "troubleshooting",
+      "raw": "A flat horizontal line usually means the oscilloscope isn't \"seeing\" the signal or isn't configured to display it. Before we assume the hardware is broken, let's troubleshoot systematically.\n\nStart by checking these three areas:\n\n### 1. The Physical Connection (The \"Sanity Check\")\n*   **Probe Attachment:** Is the probe actually connected to the oscilloscope channel (e.g., Channel 1)? \n*   **Grounding:** Is the ground clip of your probe connected to the circuit ground?\n*   **Signal Path:** Are you probing the correct point in your RC circuit? If you are probing across a component that is disconnected or open, you'll see a flat line.\n\n### 2. Vertical Scale (The \"Zoom\" Problem)\nIf your signal is too small or too large for the current settings, it can look like a flat line.\n*   **Volts/Div:** Look at your vertical scale. If it's set to 10V/div but your signal is only 1V, it will look like a flat line. If it's set to 1mV/div but your signal is 5V, the signal is \"off-screen\" (clipping).\n*   **DC Offset:** Is the line centered? If the line is at the very top or bottom of the screen, your signal might be shifted vertically. Try adjusting the **Vertical Position** knob.\n\n### 3. Horizontal Scale & Triggering (The \"Timing\" Problem)\nThis is the most common culprit for \"flat lines\" that are actually just signals moving too fast or slow to see.\n*   **Time/Div:** For a 1 kHz signal, what should your time base be to see 2 or 3 full cycles? (Hint: Calculate the period $T = 1/f$). If your time base is set to 10 seconds/div, a 1 kHz sine wave will look like a solid block or a flat line.\n*   **The Trigger:** Is the \"Trigger\" active? If the oscilloscope doesn't know where to start drawing the wave, it can sometimes fail to update the display. Try pressing the **\"Auto-Set\"** button as a quick test—does the wave appear then?\n\n**Which of these have you checked so far, and what are your current Volts/Div and Time/Div settings?**",
+      "finish_reason": "stop",
+      "completion_tokens": 506,
+      "prompt_tokens": 90,
+      "e2e_s": 52.609,
+      "text": "A flat horizontal line usually means the oscilloscope isn't \"seeing\" the signal or isn't configured to display it. Before we assume the hardware is broken, let's troubleshoot systematically.\n\nStart by checking these three areas:\n\n### 1. The Physical Connection (The \"Sanity Check\")\n*   **Probe Attachment:** Is the probe actually connected to the oscilloscope channel (e.g., Channel 1)? \n*   **Grounding:** Is the ground clip of your probe connected to the circuit ground?\n*   **Signal Path:** Are you probing the correct point in your RC circuit? If you are probing across a component that is disconnected or open, you'll see a flat line.\n\n### 2. Vertical Scale (The \"Zoom\" Problem)\nIf your signal is too small or too large for the current settings, it can look like a flat line.\n*   **Volts/Div:** Look at your vertical scale. If it's set to 10V/div but your signal is only 1V, it will look like a flat line. If it's set to 1mV/div but your signal is 5V, the signal is \"off-screen\" (clipping).\n*   **DC Offset:** Is the line centered? If the line is at the very top or bottom of the screen, your signal might be shifted vertically. Try adjusting the **Vertical Position** knob.\n\n### 3. Horizontal Scale & Triggering (The \"Timing\" Problem)\nThis is the most common culprit for \"flat lines\" that are actually just signals moving too fast or slow to see.\n*   **Time/Div:** For a 1 kHz signal, what should your time base be to see 2 or 3 full cycles? (Hint: Calculate the period $T = 1/f$). If your time base is set to 10 seconds/div, a 1 kHz sine wave will look like a solid block or a flat line.\n*   **The Trigger:** Is the \"Trigger\" active? If the oscilloscope doesn't know where to start drawing the wave, it can sometimes fail to update the display. Try pressing the **\"Auto-Set\"** button as a quick test—does the wave appear then?\n\n**Which of these have you checked so far, and what are your current Volts/Div and Time/Div settings?**",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": false,
+       "format_loose": false,
+       "any_lab_fact": false,
+       "n_chars": 1937,
+       "n_words": 337,
+       "fact_recall": 0.0
+      }
+     },
+     {
+      "id": "heldout-019",
+      "category": "troubleshooting",
+      "raw": "That is a great observation. When you see a \"thick fuzzy band\" on an oscilloscope, it usually indicates that you are seeing high-frequency noise that is being superimposed on your signal.\n\nTo figure out if this is the filter's behavior or your setup, consider these three questions:\n\n1.  **What is the purpose of the filter you are building?** Is it designed to let high frequencies through (High-Pass) or block them (Low-Pass)? If the filter is supposed to block high frequencies, why would the output signal be getting \"noisier\" as you increase the frequency?\n2.  **How is your oscilloscope probe grounded?** Look at the ground lead (the alligator clip) of your probe. Is it a short wire, or is it a long loop? At high frequencies, long ground leads can act like antennas.\n3.  **What happens if you disconnect the filter and probe the function generator directly at that high frequency?** Do you see the same \"fuzz,\" or is the signal clean?\n\nTry these checks and let me know what you find!",
+      "finish_reason": "stop",
+      "completion_tokens": 228,
+      "prompt_tokens": 90,
+      "e2e_s": 26.941,
+      "text": "That is a great observation. When you see a \"thick fuzzy band\" on an oscilloscope, it usually indicates that you are seeing high-frequency noise that is being superimposed on your signal.\n\nTo figure out if this is the filter's behavior or your setup, consider these three questions:\n\n1.  **What is the purpose of the filter you are building?** Is it designed to let high frequencies through (High-Pass) or block them (Low-Pass)? If the filter is supposed to block high frequencies, why would the output signal be getting \"noisier\" as you increase the frequency?\n2.  **How is your oscilloscope probe grounded?** Look at the ground lead (the alligator clip) of your probe. Is it a short wire, or is it a long loop? At high frequencies, long ground leads can act like antennas.\n3.  **What happens if you disconnect the filter and probe the function generator directly at that high frequency?** Do you see the same \"fuzz,\" or is the signal clean?\n\nTry these checks and let me know what you find!",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": false,
+       "format_loose": false,
+       "any_lab_fact": false,
+       "n_chars": 991,
+       "n_words": 171,
+       "fact_recall": 0.0
+      }
+     },
+     {
+      "id": "heldout-020",
+      "category": "procedure",
+      "raw": "To determine the cutoff frequency ($f_c$) experimentally, you are looking for the point where the filter begins to significantly attenuate the input signal.\n\nInstead of just looking for a single point, I recommend a **frequency sweep**. Here is the general bench procedure to guide you:\n\n### 1. Setup\n*   **Input:** Connect your function generator to the input of the filter. Use a **sine wave**.\n*   **Output:** Connect your oscilloscope to the output of the filter.\n*   **Amplitude:** Set your input amplitude to a level that is clearly visible but doesn't clip or saturate your circuit (keep it in the linear region).\n\n### 2. The \"Reference\" Measurement\nBefore you start changing frequencies, you need a baseline. \n*   Set the frequency very low (well below where you expect the cutoff to be).\n*   Measure the output voltage ($V_{out}$). At very low frequencies, a low-pass filter should let almost everything through. This is your $V_{max}$.\n\n### 3. The Sweep\nNow, gradually increase the frequency and observe the output amplitude on the scope. You will notice the sine wave getting smaller.\n\n**The key question for you:** Mathematically, the cutoff frequency is defined as the point where the output power drops by half. In terms of **voltage**, what happens to the amplitude of the sine wave at the cutoff frequency relative to your $V_{max}$?\n\n### 4. Pinning it Down\nOnce you identify that specific voltage drop:\n1.  Adjust the function generator frequency until the output amplitude hits that target value.\n2.  Record that frequency. That is your experimental $f_c$.\n\n**Pro Tip for the Lab:** \nIf you find that the output is dropping too quickly to \"pin down\" the exact frequency, try taking measurements at several points (e.g., $0.5f_c$, $f_c$, and $2f_c$) and plotting the **Gain** ($V_{out}/V_{in}$) vs. **Frequency** on a semi-log scale. This will give you a much more accurate \"knee\" in the curve.",
+      "finish_reason": "stop",
+      "completion_tokens": 456,
+      "prompt_tokens": 84,
+      "e2e_s": 48.358,
+      "text": "To determine the cutoff frequency ($f_c$) experimentally, you are looking for the point where the filter begins to significantly attenuate the input signal.\n\nInstead of just looking for a single point, I recommend a **frequency sweep**. Here is the general bench procedure to guide you:\n\n### 1. Setup\n*   **Input:** Connect your function generator to the input of the filter. Use a **sine wave**.\n*   **Output:** Connect your oscilloscope to the output of the filter.\n*   **Amplitude:** Set your input amplitude to a level that is clearly visible but doesn't clip or saturate your circuit (keep it in the linear region).\n\n### 2. The \"Reference\" Measurement\nBefore you start changing frequencies, you need a baseline. \n*   Set the frequency very low (well below where you expect the cutoff to be).\n*   Measure the output voltage ($V_{out}$). At very low frequencies, a low-pass filter should let almost everything through. This is your $V_{max}$.\n\n### 3. The Sweep\nNow, gradually increase the frequency and observe the output amplitude on the scope. You will notice the sine wave getting smaller.\n\n**The key question for you:** Mathematically, the cutoff frequency is defined as the point where the output power drops by half. In terms of **voltage**, what happens to the amplitude of the sine wave at the cutoff frequency relative to your $V_{max}$?\n\n### 4. Pinning it Down\nOnce you identify that specific voltage drop:\n1.  Adjust the function generator frequency until the output amplitude hits that target value.\n2.  Record that frequency. That is your experimental $f_c$.\n\n**Pro Tip for the Lab:** \nIf you find that the output is dropping too quickly to \"pin down\" the exact frequency, try taking measurements at several points (e.g., $0.5f_c$, $f_c$, and $2f_c$) and plotting the **Gain** ($V_{out}/V_{in}$) vs. **Frequency** on a semi-log scale. This will give you a much more accurate \"knee\" in the curve.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": false,
+       "format_loose": false,
+       "any_lab_fact": false,
+       "n_chars": 1911,
+       "n_words": 309,
+       "fact_recall": 0.0
+      }
+     },
+     {
+      "id": "heldout-021",
+      "category": "procedure",
+      "raw": "To find the phase angle between your input and output signals, you need to look at the relationship between the two waveforms on your oscilloscope. \n\nSince you are working with RC filters, you are looking for the **phase shift**—the amount the output signal is \"leading\" or \"lagging\" behind the input signal.\n\nHere are two common ways to approach this:\n\n### Method 1: The Time-Delay Method (Most Common)\nInstead of trying to guess the angle by looking at the screen, measure the **time difference ($\\Delta t$)** between the peaks (or zero-crossings) of the two channels.\n\n1.  **Align the signals:** Use the cursors on your oscilloscope to find the time distance between a peak on Channel 1 (Input) and the corresponding peak on Channel 2 (Output).\n2.  **Find the Period ($T$):** Measure the time it takes for one full cycle of your input signal.\n3.  **Calculate the Angle:** Since one full cycle ($T$) is equal to $360^\\circ$ (or $2\\pi$ radians), you can use a ratio:\n    $$\\text{Phase Angle } (\\phi) = \\frac{\\Delta t}{T} \\times 360^\\circ$$\n\n### Method 2: The Lissajous Pattern (XY Mode)\nIf your oscilloscope supports **XY Mode**, you can plot Channel 1 on the X-axis and Channel 2 on the Y-axis.\n*   The resulting shape will be an ellipse.\n*   The \"tilt\" and \"fatness\" of the ellipse represent the phase shift. While this is a great visual tool, the Time-Delay method is usually more precise for your data table.\n\n**A few guiding questions to consider as you measure:**\n*   **Leading vs. Lagging:** Is the output peak happening *before* or *after* the input peak? Which one does that tell you about the type of filter you've built (High-pass vs. Low-pass)?\n*   **Consistency:** Does the phase shift change as you change the frequency, or does it stay the same? (Refer back to your pre-lab theory on this!)",
+      "finish_reason": "stop",
+      "completion_tokens": 467,
+      "prompt_tokens": 84,
+      "e2e_s": 49.312,
+      "text": "To find the phase angle between your input and output signals, you need to look at the relationship between the two waveforms on your oscilloscope. \n\nSince you are working with RC filters, you are looking for the **phase shift**—the amount the output signal is \"leading\" or \"lagging\" behind the input signal.\n\nHere are two common ways to approach this:\n\n### Method 1: The Time-Delay Method (Most Common)\nInstead of trying to guess the angle by looking at the screen, measure the **time difference ($\\Delta t$)** between the peaks (or zero-crossings) of the two channels.\n\n1.  **Align the signals:** Use the cursors on your oscilloscope to find the time distance between a peak on Channel 1 (Input) and the corresponding peak on Channel 2 (Output).\n2.  **Find the Period ($T$):** Measure the time it takes for one full cycle of your input signal.\n3.  **Calculate the Angle:** Since one full cycle ($T$) is equal to $360^\\circ$ (or $2\\pi$ radians), you can use a ratio:\n    $$\\text{Phase Angle } (\\phi) = \\frac{\\Delta t}{T} \\times 360^\\circ$$\n\n### Method 2: The Lissajous Pattern (XY Mode)\nIf your oscilloscope supports **XY Mode**, you can plot Channel 1 on the X-axis and Channel 2 on the Y-axis.\n*   The resulting shape will be an ellipse.\n*   The \"tilt\" and \"fatness\" of the ellipse represent the phase shift. While this is a great visual tool, the Time-Delay method is usually more precise for your data table.\n\n**A few guiding questions to consider as you measure:**\n*   **Leading vs. Lagging:** Is the output peak happening *before* or *after* the input peak? Which one does that tell you about the type of filter you've built (High-pass vs. Low-pass)?\n*   **Consistency:** Does the phase shift change as you change the frequency, or does it stay the same? (Refer back to your pre-lab theory on this!)",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": false,
+       "format_loose": false,
+       "any_lab_fact": false,
+       "n_chars": 1806,
+       "n_words": 304,
+       "fact_recall": 0.0
+      }
+     },
+     {
+      "id": "heldout-022",
+      "category": "procedure",
+      "raw": "To determine your range and sampling density, you first need to look at your circuit's **cutoff frequency ($f_c$)**.\n\nInstead of giving you a specific number, let's walk through the logic you should use to plan your table:\n\n### 1. Determining the Range\nThe goal of a frequency response plot (Bode plot) is to show the \"transition\" of the filter. If you only take measurements near the cutoff frequency, you won't see the flat regions.\n\n*   **The Lower Bound:** You want to see the \"passband\" where the gain is relatively constant. How many decades below $f_c$ do you think you need to go to prove the signal isn't being attenuated?\n*   **The Upper Bound:** You want to see the \"stopband\" where the gain is dropping off linearly (on a log scale). How many decades above $f_c$ will clearly demonstrate the roll-off rate (e.g., -20dB/decade)?\n\n### 2. Measurements per Decade\nSince you are plotting this on a **logarithmic scale**, taking measurements at linear intervals (like 10Hz, 20Hz, 30Hz...) will leave you with huge gaps at high frequencies and too many points at low frequencies.\n\n*   **The Rule of Thumb:** To get a smooth curve on a semi-log plot, you typically want a few points per decade. \n*   **The \"Critical Zone\":** Do you think you need the same number of points at 10Hz (where the gain is flat) as you do right around $f_c$ (where the gain is changing rapidly)?\n\n**My suggestion for your plan:**\nCalculate your theoretical $f_c$ first. Then, propose a range (e.g., from $X$ Hz to $Y$ Hz) and a sampling strategy. Tell me what you're thinking, and I'll let you know if that will be sufficient to capture the behavior of the filter!",
+      "finish_reason": "stop",
+      "completion_tokens": 426,
+      "prompt_tokens": 88,
+      "e2e_s": 45.698,
+      "text": "To determine your range and sampling density, you first need to look at your circuit's **cutoff frequency ($f_c$)**.\n\nInstead of giving you a specific number, let's walk through the logic you should use to plan your table:\n\n### 1. Determining the Range\nThe goal of a frequency response plot (Bode plot) is to show the \"transition\" of the filter. If you only take measurements near the cutoff frequency, you won't see the flat regions.\n\n*   **The Lower Bound:** You want to see the \"passband\" where the gain is relatively constant. How many decades below $f_c$ do you think you need to go to prove the signal isn't being attenuated?\n*   **The Upper Bound:** You want to see the \"stopband\" where the gain is dropping off linearly (on a log scale). How many decades above $f_c$ will clearly demonstrate the roll-off rate (e.g., -20dB/decade)?\n\n### 2. Measurements per Decade\nSince you are plotting this on a **logarithmic scale**, taking measurements at linear intervals (like 10Hz, 20Hz, 30Hz...) will leave you with huge gaps at high frequencies and too many points at low frequencies.\n\n*   **The Rule of Thumb:** To get a smooth curve on a semi-log plot, you typically want a few points per decade. \n*   **The \"Critical Zone\":** Do you think you need the same number of points at 10Hz (where the gain is flat) as you do right around $f_c$ (where the gain is changing rapidly)?\n\n**My suggestion for your plan:**\nCalculate your theoretical $f_c$ first. Then, propose a range (e.g., from $X$ Hz to $Y$ Hz) and a sampling strategy. Tell me what you're thinking, and I'll let you know if that will be sufficient to capture the behavior of the filter!",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": false,
+       "format_loose": false,
+       "any_lab_fact": false,
+       "n_chars": 1645,
+       "n_words": 284,
+       "fact_recall": 0.0
+      }
+     },
+     {
+      "id": "heldout-023",
+      "category": "procedure",
+      "raw": "Before you start connecting your circuit, it's important to ensure the function generator is set up correctly to avoid damaging your components or getting misleading readings.\n\nFor Lab 5, you'll want to check these three main settings:\n\n1.  **Waveform:** Which type of signal is best for analyzing the frequency response of an RC filter? (Think about what allows you to easily see the amplitude and phase shift).\n2.  **Amplitude:** Look at your circuit's components. If you set the voltage too high, could you exceed the power rating of your resistors or the voltage rating of your capacitor? What is a safe starting voltage for this lab?\n3.  **Output Impedance/Termination:** Check if your generator is set to \"High-Z\" or \"50 $\\Omega$.\" Since we are using relatively high-value resistors in our RC filters, which setting will ensure the voltage displayed on the screen matches the actual voltage being delivered to the circuit?\n\nTake a look at your lab manual for the specific suggested values, and let me know if you have questions about why those settings are chosen!",
+      "finish_reason": "stop",
+      "completion_tokens": 231,
+      "prompt_tokens": 82,
+      "e2e_s": 27.235,
+      "text": "Before you start connecting your circuit, it's important to ensure the function generator is set up correctly to avoid damaging your components or getting misleading readings.\n\nFor Lab 5, you'll want to check these three main settings:\n\n1.  **Waveform:** Which type of signal is best for analyzing the frequency response of an RC filter? (Think about what allows you to easily see the amplitude and phase shift).\n2.  **Amplitude:** Look at your circuit's components. If you set the voltage too high, could you exceed the power rating of your resistors or the voltage rating of your capacitor? What is a safe starting voltage for this lab?\n3.  **Output Impedance/Termination:** Check if your generator is set to \"High-Z\" or \"50 $\\Omega$.\" Since we are using relatively high-value resistors in our RC filters, which setting will ensure the voltage displayed on the screen matches the actual voltage being delivered to the circuit?\n\nTake a look at your lab manual for the specific suggested values, and let me know if you have questions about why those settings are chosen!",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": false,
+       "format_loose": false,
+       "any_lab_fact": true,
+       "n_chars": 1070,
+       "n_words": 176,
+       "fact_recall": 0.3333333333333333
+      }
+     },
+     {
+      "id": "heldout-024",
+      "category": "procedure",
+      "raw": "To figure this out, let's look at the fundamental goal of each filter. \n\nIn your **low-pass filter**, you used a resistor and a capacitor to create a path where high-frequency signals are \"shunted\" to ground, while low-frequency signals are allowed to pass through to the output.\n\nTo turn this into a **high-pass filter**, you need to flip that logic: you want to block the low frequencies (including DC) and allow the high frequencies to pass.\n\n**Think about these two questions to guide your rearrangement:**\n\n1.  **The Capacitor's Role:** A capacitor acts like an open circuit to DC (low frequency) and a short circuit to high frequency. If you want to *block* low frequencies from reaching the output, where should the capacitor be placed in relation to the input signal?\n2.  **The Resistor's Role:** In the low-pass section, the resistor was in series with the source. If the capacitor is now handling the \"blocking,\" where should the resistor go to ensure the signal has a path to ground?\n\n**Equipment Tip:** You can use the exact same resistor and capacitor values you used for the low-pass section. This will allow you to compare the two filters and see if they share the same cutoff frequency ($f_c$).\n\nDoes that help you visualize the new layout, or would you like to describe how you plan to move the components?",
+      "finish_reason": "stop",
+      "completion_tokens": 299,
+      "prompt_tokens": 91,
+      "e2e_s": 33.801,
+      "text": "To figure this out, let's look at the fundamental goal of each filter. \n\nIn your **low-pass filter**, you used a resistor and a capacitor to create a path where high-frequency signals are \"shunted\" to ground, while low-frequency signals are allowed to pass through to the output.\n\nTo turn this into a **high-pass filter**, you need to flip that logic: you want to block the low frequencies (including DC) and allow the high frequencies to pass.\n\n**Think about these two questions to guide your rearrangement:**\n\n1.  **The Capacitor's Role:** A capacitor acts like an open circuit to DC (low frequency) and a short circuit to high frequency. If you want to *block* low frequencies from reaching the output, where should the capacitor be placed in relation to the input signal?\n2.  **The Resistor's Role:** In the low-pass section, the resistor was in series with the source. If the capacitor is now handling the \"blocking,\" where should the resistor go to ensure the signal has a path to ground?\n\n**Equipment Tip:** You can use the exact same resistor and capacitor values you used for the low-pass section. This will allow you to compare the two filters and see if they share the same cutoff frequency ($f_c$).\n\nDoes that help you visualize the new layout, or would you like to describe how you plan to move the components?",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": false,
+       "format_loose": false,
+       "any_lab_fact": false,
+       "n_chars": 1323,
+       "n_words": 225,
+       "fact_recall": 0.0
+      }
+     },
+     {
+      "id": "heldout-025",
+      "category": "equipment",
+      "raw": "To view your waveforms for this lab, you'll be using the **oscilloscope**.\n\nAs for the probes, make sure you are using the standard **passive probes** provided with the scope. \n\n**A quick tip before you start:** Check the attenuation switch on your probe (usually labeled **1X** or **10X**). Make sure the setting on the physical probe matches the setting in the oscilloscope's channel menu. If they don't match, your voltage readings will be off by a factor of 10!",
+      "finish_reason": "stop",
+      "completion_tokens": 112,
+      "prompt_tokens": 83,
+      "e2e_s": 14.787,
+      "text": "To view your waveforms for this lab, you'll be using the **oscilloscope**.\n\nAs for the probes, make sure you are using the standard **passive probes** provided with the scope. \n\n**A quick tip before you start:** Check the attenuation switch on your probe (usually labeled **1X** or **10X**). Make sure the setting on the physical probe matches the setting in the oscilloscope's channel menu. If they don't match, your voltage readings will be off by a factor of 10!",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": false,
+       "format_loose": false,
+       "any_lab_fact": false,
+       "n_chars": 465,
+       "n_words": 78,
+       "fact_recall": 0.0
+      }
+     },
+     {
+      "id": "heldout-026",
+      "category": "equipment",
+      "raw": "To find the source of your sine wave, take a look at the equipment on your bench. You are looking for the instrument specifically designed to generate periodic waveforms (like sine, square, or triangle waves) at adjustable frequencies and amplitudes.\n\nCheck the labels on your devices. Which one is the **Function Generator**?",
+      "finish_reason": "stop",
+      "completion_tokens": 65,
+      "prompt_tokens": 79,
+      "e2e_s": 9.87,
+      "text": "To find the source of your sine wave, take a look at the equipment on your bench. You are looking for the instrument specifically designed to generate periodic waveforms (like sine, square, or triangle waves) at adjustable frequencies and amplitudes.\n\nCheck the labels on your devices. Which one is the **Function Generator**?",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": false,
+       "format_loose": false,
+       "any_lab_fact": false,
+       "n_chars": 326,
+       "n_words": 52,
+       "fact_recall": 0.0
+      }
+     },
+     {
+      "id": "heldout-027",
+      "category": "equipment",
+      "raw": "To verify the actual value of a component (like a resistor or a capacitor) before you build your circuit, you should use the **Digital Multimeter (DMM)**.\n\nDepending on what you are checking, you'll want to use a different setting on the DMM:\n\n*   **For Resistors:** Use the **Ohmmeter** ($\\Omega$) setting.\n*   **For Capacitors:** Use the **Capacitance** ($\\text{F}$) setting.\n\n**A quick tip for accuracy:** \nWhen measuring components, are you planning to measure them while they are already soldered into the circuit, or while they are loose on the bench? Think about how other components in a circuit might affect the reading you get from the DMM.",
+      "finish_reason": "stop",
+      "completion_tokens": 157,
+      "prompt_tokens": 84,
+      "e2e_s": 19.604,
+      "text": "To verify the actual value of a component (like a resistor or a capacitor) before you build your circuit, you should use the **Digital Multimeter (DMM)**.\n\nDepending on what you are checking, you'll want to use a different setting on the DMM:\n\n*   **For Resistors:** Use the **Ohmmeter** ($\\Omega$) setting.\n*   **For Capacitors:** Use the **Capacitance** ($\\text{F}$) setting.\n\n**A quick tip for accuracy:** \nWhen measuring components, are you planning to measure them while they are already soldered into the circuit, or while they are loose on the bench? Think about how other components in a circuit might affect the reading you get from the DMM.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": false,
+       "format_loose": false,
+       "any_lab_fact": false,
+       "n_chars": 650,
+       "n_words": 105,
+       "fact_recall": 0.0
+      }
+     },
+     {
+      "id": "heldout-028",
+      "category": "equipment",
+      "raw": "I can't give you the specific values directly, as the goal of the lab is for you to identify the components yourself using the markings on the parts and the provided kit list.\n\nTo find the correct values, I recommend checking two things:\n1. **The Lab Manual/Procedure:** Look at the \"Materials\" or \"Procedure\" section for the first filter. It should specify which resistor (by color code or value) and which capacitor (by the code printed on the side) you need to use.\n2. **The Component Kit:** Look at the labels on the bins or the bags in your kit.\n\n**Pro Tip:** Once you find the nominal values, remember that real-world components have **tolerances**. When you start your measurements, keep in mind that the actual value might differ slightly from the nominal value you found in the manual.\n\nDo you need a refresher on how to read resistor color codes or capacitor markings?",
+      "finish_reason": "stop",
+      "completion_tokens": 194,
+      "prompt_tokens": 85,
+      "e2e_s": 23.545,
+      "text": "I can't give you the specific values directly, as the goal of the lab is for you to identify the components yourself using the markings on the parts and the provided kit list.\n\nTo find the correct values, I recommend checking two things:\n1. **The Lab Manual/Procedure:** Look at the \"Materials\" or \"Procedure\" section for the first filter. It should specify which resistor (by color code or value) and which capacitor (by the code printed on the side) you need to use.\n2. **The Component Kit:** Look at the labels on the bins or the bags in your kit.\n\n**Pro Tip:** Once you find the nominal values, remember that real-world components have **tolerances**. When you start your measurements, keep in mind that the actual value might differ slightly from the nominal value you found in the manual.\n\nDo you need a refresher on how to read resistor color codes or capacitor markings?",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": false,
+       "format_loose": false,
+       "any_lab_fact": false,
+       "n_chars": 878,
+       "n_words": 152,
+       "fact_recall": 0.0
+      }
+     },
+     {
+      "id": "heldout-029",
+      "category": "safety",
+      "raw": "Before you touch any components, there is one golden rule in electronics:\n\n**Always power down the circuit before making changes.**\n\nBeyond just flipping the switch, here are a few specific things to consider for this lab:\n\n1.  **Energy Storage:** Remember that you are working with an RC circuit. Capacitors can store charge even after the power is turned off. Depending on the size of your capacitor, it's a good habit to ensure it is discharged before swapping components.\n2.  **Short Circuits:** When you remove a component, be careful that no loose wires or tools create a bridge (short) between two points on your breadboard.\n3.  **Verification:** Once you've replaced the resistor and powered back up, what is the first thing you should check with your multimeter before you start taking measurements?\n\nDoes that make sense, or do you have a specific concern about the circuit layout?",
+      "finish_reason": "stop",
+      "completion_tokens": 189,
+      "prompt_tokens": 84,
+      "e2e_s": 23.024,
+      "text": "Before you touch any components, there is one golden rule in electronics:\n\n**Always power down the circuit before making changes.**\n\nBeyond just flipping the switch, here are a few specific things to consider for this lab:\n\n1.  **Energy Storage:** Remember that you are working with an RC circuit. Capacitors can store charge even after the power is turned off. Depending on the size of your capacitor, it's a good habit to ensure it is discharged before swapping components.\n2.  **Short Circuits:** When you remove a component, be careful that no loose wires or tools create a bridge (short) between two points on your breadboard.\n3.  **Verification:** Once you've replaced the resistor and powered back up, what is the first thing you should check with your multimeter before you start taking measurements?\n\nDoes that make sense, or do you have a specific concern about the circuit layout?",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": false,
+       "format_loose": false,
+       "any_lab_fact": false,
+       "n_chars": 891,
+       "n_words": 146,
+       "fact_recall": 0.0
+      }
+     },
+     {
+      "id": "heldout-030",
+      "category": "safety",
+      "raw": "Before you increase the voltage, let's think about the goals of the experiment and the limitations of your circuit.\n\nFirst, consider the **component ratings**. Check the voltage ratings of your capacitors and the power rails of your oscilloscope. While 12 Vpp is likely within the limits of most lab components, it's important to make it a habit to check these limits first.\n\nMore importantly, let's look at the **physics of the RC filter**:\n\n1.  **What is happening to the signal?** At high frequencies, you are likely observing the \"stopband\" of your filter. The filter is doing exactly what it's designed to do: attenuate the signal.\n2.  **What is the trade-off?** If you boost the input voltage to see the output, are you still testing the circuit under the same conditions as your low-frequency measurements? If you change the input amplitude for different frequencies, how will that affect your ability to calculate the gain or the cutoff frequency?\n3.  **Is there a better way to \"see\" the signal?** Instead of changing the source, look at your oscilloscope settings. Are there tools available (like changing the vertical scale or using AC coupling) that would allow you to see a small signal more clearly without changing the input?\n\n**My question for you:** If you increase the input to 12 Vpp, will the *ratio* of $V_{out}/V_{in}$ change, or just the absolute value of $V_{out}$? Does that ratio matter for your lab report?",
+      "finish_reason": "stop",
+      "completion_tokens": 327,
+      "prompt_tokens": 87,
+      "e2e_s": 36.473,
+      "text": "Before you increase the voltage, let's think about the goals of the experiment and the limitations of your circuit.\n\nFirst, consider the **component ratings**. Check the voltage ratings of your capacitors and the power rails of your oscilloscope. While 12 Vpp is likely within the limits of most lab components, it's important to make it a habit to check these limits first.\n\nMore importantly, let's look at the **physics of the RC filter**:\n\n1.  **What is happening to the signal?** At high frequencies, you are likely observing the \"stopband\" of your filter. The filter is doing exactly what it's designed to do: attenuate the signal.\n2.  **What is the trade-off?** If you boost the input voltage to see the output, are you still testing the circuit under the same conditions as your low-frequency measurements? If you change the input amplitude for different frequencies, how will that affect your ability to calculate the gain or the cutoff frequency?\n3.  **Is there a better way to \"see\" the signal?** Instead of changing the source, look at your oscilloscope settings. Are there tools available (like changing the vertical scale or using AC coupling) that would allow you to see a small signal more clearly without changing the input?\n\n**My question for you:** If you increase the input to 12 Vpp, will the *ratio* of $V_{out}/V_{in}$ change, or just the absolute value of $V_{out}$? Does that ratio matter for your lab report?",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": false,
+       "format_loose": false,
+       "any_lab_fact": false,
+       "n_chars": 1433,
+       "n_words": 238,
+       "fact_recall": 0.0
+      }
+     },
+     {
+      "id": "heldout-031",
+      "category": "logistics",
+      "raw": "For specific office hours and locations, your best bet is to check the **Course Syllabus** or the **Piazza/Canvas announcements** page. \n\nTypically, TAs for ECE 20700 hold hours in the designated lab spaces or specific office blocks in the ECE building. If you can't find the schedule listed online, I recommend:\n\n1. Checking the **Lab Manual** for any mentioned TA contact info.\n2. Asking your **Lab Section Instructor** during the next session.\n3. Posting a quick question on **Piazza** to see if the TAs have updated their availability for the Lab 5 deadline.\n\nWhile you're waiting to meet, if you have any specific questions about your RC filter data, the Bode plots, or the error analysis for your report, feel free to ask me here!",
+      "finish_reason": "stop",
+      "completion_tokens": 176,
+      "prompt_tokens": 85,
+      "e2e_s": 21.64,
+      "text": "For specific office hours and locations, your best bet is to check the **Course Syllabus** or the **Piazza/Canvas announcements** page. \n\nTypically, TAs for ECE 20700 hold hours in the designated lab spaces or specific office blocks in the ECE building. If you can't find the schedule listed online, I recommend:\n\n1. Checking the **Lab Manual** for any mentioned TA contact info.\n2. Asking your **Lab Section Instructor** during the next session.\n3. Posting a quick question on **Piazza** to see if the TAs have updated their availability for the Lab 5 deadline.\n\nWhile you're waiting to meet, if you have any specific questions about your RC filter data, the Bode plots, or the error analysis for your report, feel free to ask me here!",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": false,
+       "format_loose": false,
+       "any_lab_fact": false,
+       "n_chars": 736,
+       "n_words": 124,
+       "fact_recall": 0.0
+      }
+     }
+    ]
+   },
+   "vs_hf": {
+    "hf_mode": "base",
+    "exact_match": 0,
+    "first_line_match": 2,
+    "n": 32,
+    "mean_char_similarity": 0.213
+   },
+   "fixed": {
+    "tokens_bs1": 256,
+    "tokens_batch": 128,
+    "bs1": [
+     {
+      "ttft_s": 0.1898,
+      "e2e_s": 21.932,
+      "decode_tok_s": 11.73,
+      "completion_tokens": 256
+     },
+     {
+      "ttft_s": 0.1898,
+      "e2e_s": 21.946,
+      "decode_tok_s": 11.72,
+      "completion_tokens": 256
+     },
+     {
+      "ttft_s": 0.1901,
+      "e2e_s": 21.918,
+      "decode_tok_s": 11.74,
+      "completion_tokens": 256
+     }
+    ],
+    "bs1_mean_decode_tok_s": 11.73,
+    "bs1_mean_ttft_s": 0.19,
+    "batch32": {
+     "wall_s": 16.48,
+     "tokens": 4096,
+     "agg_tok_s": 248.6
+    }
+   }
+  },
+  "tutor": {
+   "kind": "lora",
+   "first_two_tiny_requests_s": [
+    0.216,
+    0.265
+   ],
+   "batch": {
+    "concurrency": 32,
+    "wall_s": 19.49,
+    "generated_tokens": 3782,
+    "agg_tok_s": 194.0,
+    "mean_new_tokens": 118.2,
+    "mean_e2e_s": 16.066,
+    "n_ok": 32,
+    "n_err": 0,
+    "scores": {
+     "n": 32,
+     "format_strict_rate": 1.0,
+     "format_loose_rate": 1.0,
+     "n_numeric": 13,
+     "no_leak_rate": 1.0,
+     "n_fact_questions": 19,
+     "fact_recall": 0.7105,
+     "fact_full_recall_rate": 0.5789,
+     "any_lab_fact_rate": 1.0,
+     "mean_words": 71.375,
+     "mean_chars": 391.625
+    },
+    "scores_by_category": {
+     "numeric": {
+      "n": 13,
+      "format_strict_rate": 1.0,
+      "format_loose_rate": 1.0,
+      "n_numeric": 13,
+      "no_leak_rate": 1.0,
+      "n_fact_questions": 0,
+      "fact_recall": null,
+      "fact_full_recall_rate": null,
+      "any_lab_fact_rate": 1.0,
+      "mean_words": 74.6154,
+      "mean_chars": 384.6154
+     },
+     "troubleshooting": {
+      "n": 7,
+      "format_strict_rate": 1.0,
+      "format_loose_rate": 1.0,
+      "n_numeric": 0,
+      "no_leak_rate": null,
+      "n_fact_questions": 7,
+      "fact_recall": 0.7143,
+      "fact_full_recall_rate": 0.7143,
+      "any_lab_fact_rate": 1.0,
+      "mean_words": 76.5714,
+      "mean_chars": 439.8571
+     },
+     "procedure": {
+      "n": 5,
+      "format_strict_rate": 1.0,
+      "format_loose_rate": 1.0,
+      "n_numeric": 0,
+      "no_leak_rate": null,
+      "n_fact_questions": 5,
+      "fact_recall": 0.7667,
+      "fact_full_recall_rate": 0.6,
+      "any_lab_fact_rate": 1.0,
+      "mean_words": 71.6,
+      "mean_chars": 408.4
+     },
+     "equipment": {
+      "n": 4,
+      "format_strict_rate": 1.0,
+      "format_loose_rate": 1.0,
+      "n_numeric": 0,
+      "no_leak_rate": null,
+      "n_fact_questions": 4,
+      "fact_recall": 0.75,
+      "fact_full_recall_rate": 0.75,
+      "any_lab_fact_rate": 1.0,
+      "mean_words": 61.75,
+      "mean_chars": 351.25
+     },
+     "safety": {
+      "n": 2,
+      "format_strict_rate": 1.0,
+      "format_loose_rate": 1.0,
+      "n_numeric": 0,
+      "no_leak_rate": null,
+      "n_fact_questions": 2,
+      "fact_recall": 0.5,
+      "fact_full_recall_rate": 0.0,
+      "any_lab_fact_rate": 1.0,
+      "mean_words": 55.5,
+      "mean_chars": 321.5
+     },
+     "logistics": {
+      "n": 1,
+      "format_strict_rate": 1.0,
+      "format_loose_rate": 1.0,
+      "n_numeric": 0,
+      "no_leak_rate": null,
+      "n_fact_questions": 1,
+      "fact_recall": 0.6667,
+      "fact_full_recall_rate": 0.0,
+      "any_lab_fact_rate": 1.0,
+      "mean_words": 62.0,
+      "mean_chars": 363.0
+     }
+    },
+    "n_hit_max_tokens": 0,
+    "requests": [
+     {
+      "id": "heldout-000",
+      "category": "numeric",
+      "raw": "Hint: The corner frequency of an RC high-pass depends only on the product R·C: f_c = 1/(2πRC). Start by writing R = 18k and C = 1.5 nF in base units.\nQuestion: What do you get for RC in seconds, and what does 1/(2π·RC) give you from there?\nCheck: Build it, sweep the WaveForge WF-60, and use the Boilerscope BX-200 cursors to find the frequency where V_out falls to 0.707 of V_in.",
+      "finish_reason": "stop",
+      "completion_tokens": 131,
+      "prompt_tokens": 98,
+      "e2e_s": 17.479,
+      "text": "Hint: The corner frequency of an RC high-pass depends only on the product R·C: f_c = 1/(2πRC). Start by writing R = 18k and C = 1.5 nF in base units.\nQuestion: What do you get for RC in seconds, and what does 1/(2π·RC) give you from there?\nCheck: Build it, sweep the WaveForge WF-60, and use the Boilerscope BX-200 cursors to find the frequency where V_out falls to 0.707 of V_in.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 380,
+       "n_words": 72,
+       "leaked": false
+      }
+     },
+     {
+      "id": "heldout-001",
+      "category": "numeric",
+      "raw": "Hint: The corner frequency of an RC low-pass depends only on the product RC: f_c = 1/(2πRC). Start by writing R = 1.8k and C = 0.068 µF in base units.\nQuestion: What do you get for the time constant RC in seconds, and what does 1/(2π·RC) give you from there?\nCheck: Build it, sweep the WaveForge WF-60, and use the Boilerscope BX-200 cursors to find the frequency where V_out falls to 0.707 of V_in; it should be close to your f_c.",
+      "finish_reason": "stop",
+      "completion_tokens": 145,
+      "prompt_tokens": 112,
+      "e2e_s": 18.77,
+      "text": "Hint: The corner frequency of an RC low-pass depends only on the product RC: f_c = 1/(2πRC). Start by writing R = 1.8k and C = 0.068 µF in base units.\nQuestion: What do you get for the time constant RC in seconds, and what does 1/(2π·RC) give you from there?\nCheck: Build it, sweep the WaveForge WF-60, and use the Boilerscope BX-200 cursors to find the frequency where V_out falls to 0.707 of V_in; it should be close to your f_c.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 431,
+       "n_words": 82,
+       "leaked": false
+      }
+     },
+     {
+      "id": "heldout-002",
+      "category": "numeric",
+      "raw": "Hint: Set the capacitor's reactance 1/(2πfC) equal to R = 39 kohm with C = 3.3 nF and solve for f; that crossover is the high-pass's cutoff.\nQuestion: What do you get for the time constant RC in seconds, and what does 1/(2π·RC) give you from there?\nCheck: Build it, sweep the WaveForge WF-60, and use the Boilerscope BX-200 cursors to confirm the frequency where V_out falls to 0.707 of V_in.",
+      "finish_reason": "stop",
+      "completion_tokens": 131,
+      "prompt_tokens": 95,
+      "e2e_s": 17.478,
+      "text": "Hint: Set the capacitor's reactance 1/(2πfC) equal to R = 39 kohm with C = 3.3 nF and solve for f; that crossover is the high-pass's cutoff.\nQuestion: What do you get for the time constant RC in seconds, and what does 1/(2π·RC) give you from there?\nCheck: Build it, sweep the WaveForge WF-60, and use the Boilerscope BX-200 cursors to confirm the frequency where V_out falls to 0.707 of V_in.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 392,
+       "n_words": 71,
+       "leaked": false
+      }
+     },
+     {
+      "id": "heldout-003",
+      "category": "numeric",
+      "raw": "Hint: τ = RC sets how fast the capacitor charges; with R = 5.6 kΩ and C = 33nF, τ will be in nanoseconds, so use powers of ten.\nQuestion: How would τ change if you doubled C, and what value do you get when you multiply R = 5.6 kΩ by C = 33nF?\nCheck: Drive the circuit with a square wave from the WaveForge WF-60 and use the Boilerscope BX-200 cursors to time how long the output takes to reach 63% of its step.",
+      "finish_reason": "stop",
+      "completion_tokens": 130,
+      "prompt_tokens": 92,
+      "e2e_s": 17.282,
+      "text": "Hint: τ = RC sets how fast the capacitor charges; with R = 5.6 kΩ and C = 33nF, τ will be in nanoseconds, so use powers of ten.\nQuestion: How would τ change if you doubled C, and what value do you get when you multiply R = 5.6 kΩ by C = 33nF?\nCheck: Drive the circuit with a square wave from the WaveForge WF-60 and use the Boilerscope BX-200 cursors to time how long the output takes to reach 63% of its step.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 410,
+       "n_words": 86,
+       "leaked": false
+      }
+     },
+     {
+      "id": "heldout-004",
+      "category": "numeric",
+      "raw": "Hint: The time to reach 63% is simply the time constant τ = RC; multiply R = 5600 ohms by C = 330 nF after converting to ohms and farads.\nQuestion: How would τ change if you doubled C, and what value do you get when you multiply R = 5600 ohms by C = 330 nF?\nCheck: Drive the circuit with a square wave from the WaveForge WF-60 and use the Boilerscope BX-200 cursors to time how long the output takes to reach 63% of its step.",
+      "finish_reason": "stop",
+      "completion_tokens": 133,
+      "prompt_tokens": 98,
+      "e2e_s": 17.576,
+      "text": "Hint: The time to reach 63% is simply the time constant τ = RC; multiply R = 5600 ohms by C = 330 nF after converting to ohms and farads.\nQuestion: How would τ change if you doubled C, and what value do you get when you multiply R = 5600 ohms by C = 330 nF?\nCheck: Drive the circuit with a square wave from the WaveForge WF-60 and use the Boilerscope BX-200 cursors to time how long the output takes to reach 63% of its step.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 425,
+       "n_words": 88,
+       "leaked": false
+      }
+     },
+     {
+      "id": "heldout-005",
+      "category": "numeric",
+      "raw": "Hint: Find f_c = 1/(2πRC) from R = 18k and C = 3.3 nF, evaluate 1/√(1 + (f/f_c)²) at f = 300 Hz, then convert with 20·log10|H|.\nQuestion: What is the ratio f/f_c here, and how many dB per decade should you expect once you're well past the corner?\nCheck: Measure V_out/V_in at 300 Hz using the BX-200 and compare 20·log10 of that ratio with your calculation.",
+      "finish_reason": "stop",
+      "completion_tokens": 141,
+      "prompt_tokens": 108,
+      "e2e_s": 18.316,
+      "text": "Hint: Find f_c = 1/(2πRC) from R = 18k and C = 3.3 nF, evaluate 1/√(1 + (f/f_c)²) at f = 300 Hz, then convert with 20·log10|H|.\nQuestion: What is the ratio f/f_c here, and how many dB per decade should you expect once you're well past the corner?\nCheck: Measure V_out/V_in at 300 Hz using the BX-200 and compare 20·log10 of that ratio with your calculation.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 357,
+       "n_words": 67,
+       "leaked": false
+      }
+     },
+     {
+      "id": "heldout-006",
+      "category": "numeric",
+      "raw": "Hint: Find f_c = 1/(2πRC) from R = 680 Ω and C = 3.3 nF, evaluate (f/f_c)/√(1 + (f/f_c)²) at f = 10 kHz, then convert with 20·log10|H|.\nQuestion: What is the ratio f/f_c here, and how many dB per decade should you expect once you're well past the corner?\nCheck: Measure V_out/V_in with the BX-200 and the WF-60 at 10 kHz, then read the output in dB on the Boilerscope BX-200 and compare.",
+      "finish_reason": "stop",
+      "completion_tokens": 154,
+      "prompt_tokens": 99,
+      "e2e_s": 19.482,
+      "text": "Hint: Find f_c = 1/(2πRC) from R = 680 Ω and C = 3.3 nF, evaluate (f/f_c)/√(1 + (f/f_c)²) at f = 10 kHz, then convert with 20·log10|H|.\nQuestion: What is the ratio f/f_c here, and how many dB per decade should you expect once you're well past the corner?\nCheck: Measure V_out/V_in with the BX-200 and the WF-60 at 10 kHz, then read the output in dB on the Boilerscope BX-200 and compare.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 387,
+       "n_words": 74,
+       "leaked": false
+      }
+     },
+     {
+      "id": "heldout-007",
+      "category": "numeric",
+      "raw": "Hint: Find f_c = 1/(2πRC) from R = 56 kΩ and C = 0.068 µF, evaluate 1/√(1 + (f/f_c)²) at f = 25 Hz, then scale the 3 Vpp input by that ratio.\nQuestion: What is the ratio f/f_c here, and how many decibels per decade should you expect once you're well past the corner?\nCheck: Measure V_out with the BX-200 Vpp measurement while the WF-60 drives the circuit at 25 Hz, and compare with your prediction.",
+      "finish_reason": "stop",
+      "completion_tokens": 141,
+      "prompt_tokens": 107,
+      "e2e_s": 18.315,
+      "text": "Hint: Find f_c = 1/(2πRC) from R = 56 kΩ and C = 0.068 µF, evaluate 1/√(1 + (f/f_c)²) at f = 25 Hz, then scale the 3 Vpp input by that ratio.\nQuestion: What is the ratio f/f_c here, and how many decibels per decade should you expect once you're well past the corner?\nCheck: Measure V_out with the BX-200 Vpp measurement while the WF-60 drives the circuit at 25 Hz, and compare with your prediction.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 398,
+       "n_words": 77,
+       "leaked": false
+      }
+     },
+     {
+      "id": "heldout-008",
+      "category": "numeric",
+      "raw": "Hint: Find the low-pass magnitude 1/√(1 + (f/f_c)²) and scale the 2.5 Vpp input by it; evaluate it at 250 Hz with R = 56 kΩ and C = 6.8 nF.\nQuestion: What is the ratio f/f_c here, and how many decibels per decade should you expect once you're past the corner?\nCheck: Measure V_out with the BX-200 Vpp measurement while the WF-60 drives the circuit at 250 Hz, and compare with your prediction.",
+      "finish_reason": "stop",
+      "completion_tokens": 133,
+      "prompt_tokens": 116,
+      "e2e_s": 17.567,
+      "text": "Hint: Find the low-pass magnitude 1/√(1 + (f/f_c)²) and scale the 2.5 Vpp input by it; evaluate it at 250 Hz with R = 56 kΩ and C = 6.8 nF.\nQuestion: What is the ratio f/f_c here, and how many decibels per decade should you expect once you're past the corner?\nCheck: Measure V_out with the BX-200 Vpp measurement while the WF-60 drives the circuit at 250 Hz, and compare with your prediction.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 392,
+       "n_words": 74,
+       "leaked": false
+      }
+     },
+     {
+      "id": "heldout-009",
+      "category": "numeric",
+      "raw": "Hint: The low-pass phase is −arctan(f/f_c): compute f_c = 1/(2πRC) for R = 18k and C = 68nF, then compare it with 80 Hz.\nQuestion: What is the ratio f/f_c, and how many degrees per decade should you expect as you move past the corner?\nCheck: Use the BX-200 cursors on matching zero crossings of the WF-60 and the Boilerscope BX-200, and convert the delay to degrees.",
+      "finish_reason": "stop",
+      "completion_tokens": 124,
+      "prompt_tokens": 96,
+      "e2e_s": 16.683,
+      "text": "Hint: The low-pass phase is −arctan(f/f_c): compute f_c = 1/(2πRC) for R = 18k and C = 68nF, then compare it with 80 Hz.\nQuestion: What is the ratio f/f_c, and how many degrees per decade should you expect as you move past the corner?\nCheck: Use the BX-200 cursors on matching zero crossings of the WF-60 and the Boilerscope BX-200, and convert the delay to degrees.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 366,
+       "n_words": 67,
+       "leaked": false
+      }
+     },
+     {
+      "id": "heldout-010",
+      "category": "numeric",
+      "raw": "Hint: Rearrange f_c = 1/(2πRC) to solve for C, then use R = 39k and your target f_c = 3 kHz.\nQuestion: What do you get for C when you plug in R = 39k and f_c = 3 kHz, and is that value practical to buy?\nCheck: After building it, find the frequency where the BX-200 Vpp ratio drops to 0.707 and check that it is close to your 3 kHz target.",
+      "finish_reason": "stop",
+      "completion_tokens": 117,
+      "prompt_tokens": 97,
+      "e2e_s": 15.984,
+      "text": "Hint: Rearrange f_c = 1/(2πRC) to solve for C, then use R = 39k and your target f_c = 3 kHz.\nQuestion: What do you get for C when you plug in R = 39k and f_c = 3 kHz, and is that value practical to buy?\nCheck: After building it, find the frequency where the BX-200 Vpp ratio drops to 0.707 and check that it is close to your 3 kHz target.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 338,
+       "n_words": 73,
+       "leaked": false
+      }
+     },
+     {
+      "id": "heldout-011",
+      "category": "numeric",
+      "raw": "Hint: Rearrange f_c = 1/(2πRC) to solve for f_c, then use R = 1.8 kΩ and C = 68 nF.\nQuestion: What do you get for RC in seconds, and what does 1/(2π·RC) give you from there?\nCheck: Measure the actual parts with the Corvan DM-9, recompute, then look for the 0.707 output ratio on the BX-200 while sweeping the WF-60.",
+      "finish_reason": "stop",
+      "completion_tokens": 115,
+      "prompt_tokens": 97,
+      "e2e_s": 15.78,
+      "text": "Hint: Rearrange f_c = 1/(2πRC) to solve for f_c, then use R = 1.8 kΩ and C = 68 nF.\nQuestion: What do you get for RC in seconds, and what does 1/(2π·RC) give you from there?\nCheck: Measure the actual parts with the Corvan DM-9, recompute, then look for the 0.707 output ratio on the BX-200 while sweeping the WF-60.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 315,
+       "n_words": 61,
+       "leaked": false
+      }
+     },
+     {
+      "id": "heldout-012",
+      "category": "numeric",
+      "raw": "Hint: Rearrange f_c = 1/(2πRC) for R = 12 kΩ and C = 1.5 nF and compute it; in the lab, the DM-9 multimeter measures R and the Corvan C-10 measures C, so use those values.\nQuestion: What do you get for RC in seconds, and what does 1/(2π·RC) give you from there?\nCheck: Build it, sweep the WaveForge WF-60, and confirm on the Boilerscope BX-200 that V_out falls to about 0.707 of V_in near your calculated f_c.",
+      "finish_reason": "stop",
+      "completion_tokens": 143,
+      "prompt_tokens": 92,
+      "e2e_s": 18.495,
+      "text": "Hint: Rearrange f_c = 1/(2πRC) for R = 12 kΩ and C = 1.5 nF and compute it; in the lab, the DM-9 multimeter measures R and the Corvan C-10 measures C, so use those values.\nQuestion: What do you get for RC in seconds, and what does 1/(2π·RC) give you from there?\nCheck: Build it, sweep the WaveForge WF-60, and confirm on the Boilerscope BX-200 that V_out falls to about 0.707 of V_in near your calculated f_c.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 409,
+       "n_words": 78,
+       "leaked": false
+      }
+     },
+     {
+      "id": "heldout-013",
+      "category": "troubleshooting",
+      "raw": "Hint: The WaveForge WF-60 scales its displayed amplitude by 50 Ω, so if the load is High-Z (like the BX-200), the output voltage doubles; switch the WF-60 output load setting to High-Z.\nQuestion: What load setting does the WF-60 output menu show right now, and does it match the High-Z load the BX-200 presents?\nCheck: After switching to High-Z, view the WF-60 output on the Boilerscope BX-200 and confirm it matches the amplitude you typed in.",
+      "finish_reason": "stop",
+      "completion_tokens": 128,
+      "prompt_tokens": 97,
+      "e2e_s": 17.078,
+      "text": "Hint: The WaveForge WF-60 scales its displayed amplitude by 50 Ω, so if the load is High-Z (like the BX-200), the output voltage doubles; switch the WF-60 output load setting to High-Z.\nQuestion: What load setting does the WF-60 output menu show right now, and does it match the High-Z load the BX-200 presents?\nCheck: After switching to High-Z, view the WF-60 output on the Boilerscope BX-200 and confirm it matches the amplitude you typed in.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 444,
+       "n_words": 76,
+       "fact_recall": 1.0
+      }
+     },
+     {
+      "id": "heldout-014",
+      "category": "troubleshooting",
+      "raw": "Hint: The Lab 5 BP-10 attenuation is probably off: it should be on 10x to match the BX-200's output loading, and the Boilerscope BX-200 channel must be set to 10x to match.\nQuestion: If the probe divides the signal by 10 but the scope doesn't know it, which way will the reading be off?\nCheck: Turn the BP-10 attenuation to 1x (with the generator output muted!) and confirm the probe attenuation setting on the Boilerscope BX-200 against the BP-10 marking.",
+      "finish_reason": "stop",
+      "completion_tokens": 134,
+      "prompt_tokens": 88,
+      "e2e_s": 17.667,
+      "text": "Hint: The Lab 5 BP-10 attenuation is probably off: it should be on 10x to match the BX-200's output loading, and the Boilerscope BX-200 channel must be set to 10x to match.\nQuestion: If the probe divides the signal by 10 but the scope doesn't know it, which way will the reading be off?\nCheck: Turn the BP-10 attenuation to 1x (with the generator output muted!) and confirm the probe attenuation setting on the Boilerscope BX-200 against the BP-10 marking.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 456,
+       "n_words": 80,
+       "fact_recall": 1.0
+      }
+     },
+     {
+      "id": "heldout-015",
+      "category": "troubleshooting",
+      "raw": "Hint: If the output equals the input at every frequency, the capacitor probably isn't doing its job: check that R sets the input impedance and C goes from the node between R and the output to ground.\nQuestion: What does the signal look like at the node between R and C while the output is at the rail?\nCheck: Turn the WF-60 output off (Rule 5-1), trace each wire against the schematic, then sweep again and see whether V_out starts dropping near your calculated f_c.",
+      "finish_reason": "stop",
+      "completion_tokens": 111,
+      "prompt_tokens": 94,
+      "e2e_s": 15.369,
+      "text": "Hint: If the output equals the input at every frequency, the capacitor probably isn't doing its job: check that R sets the input impedance and C goes from the node between R and the output to ground.\nQuestion: What does the signal look like at the node between R and C while the output is at the rail?\nCheck: Turn the WF-60 output off (Rule 5-1), trace each wire against the schematic, then sweep again and see whether V_out starts dropping near your calculated f_c.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 466,
+       "n_words": 85,
+       "fact_recall": 0.0
+      }
+     },
+     {
+      "id": "heldout-016",
+      "category": "troubleshooting",
+      "raw": "Hint: The BX-200 needs a stable trigger: use channel 1, which carries the WF-60 signal, as the trigger source and set the level between the minimum and maximum of the trace.\nQuestion: What does the trigger status on the Boilerscope BX-200 say while the signal is sliding?\nCheck: Adjust the trigger level until the BX-200 shows it is triggered, then confirm the waveform stands still before taking measurements.",
+      "finish_reason": "stop",
+      "completion_tokens": 99,
+      "prompt_tokens": 94,
+      "e2e_s": 14.087,
+      "text": "Hint: The BX-200 needs a stable trigger: use channel 1, which carries the WF-60 signal, as the trigger source and set the level between the minimum and maximum of the trace.\nQuestion: What does the trigger status on the Boilerscope BX-200 say while the signal is sliding?\nCheck: Adjust the trigger level until the BX-200 shows it is triggered, then confirm the waveform stands still before taking measurements.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 410,
+       "n_words": 68,
+       "fact_recall": 1.0
+      }
+     },
+     {
+      "id": "heldout-017",
+      "category": "troubleshooting",
+      "raw": "Hint: A mismatch by a factor of 10 often comes from misreading the capacitor code: a 393 capacitor is 39% of the way between 10 nF and 100 nF, so check that the marking on the part matches your calculation.\nQuestion: What does the marking on your capacitor tell you for its value, and which two adjacent decades does it put the part in?\nCheck: Measure the part in place with the Corvan DM-9, then recompute f_c and see if it now agrees with the Boilerscope BX-200 peak.",
+      "finish_reason": "stop",
+      "completion_tokens": 129,
+      "prompt_tokens": 88,
+      "e2e_s": 17.175,
+      "text": "Hint: A mismatch by a factor of 10 often comes from misreading the capacitor code: a 393 capacitor is 39% of the way between 10 nF and 100 nF, so check that the marking on the part matches your calculation.\nQuestion: What does the marking on your capacitor tell you for its value, and which two adjacent decades does it put the part in?\nCheck: Measure the part in place with the Corvan DM-9, then recompute f_c and see if it now agrees with the Boilerscope BX-200 peak.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 469,
+       "n_words": 88,
+       "fact_recall": 1.0
+      }
+     },
+     {
+      "id": "heldout-018",
+      "category": "troubleshooting",
+      "raw": "Hint: A flat line usually means the signal isn't reaching the scope: trace from the WaveForge WF-60 to the Boilerscope BX-200 and check that the channel is enabled and the input coupling is on High-Z.\nQuestion: Which link in the chain—generator output, wiring, or scope channel—have you already confirmed is working?\nCheck: Go from the source outward: confirm the WF-60 output is actually on, then probe the generator output directly before looking at your circuit.",
+      "finish_reason": "stop",
+      "completion_tokens": 110,
+      "prompt_tokens": 90,
+      "e2e_s": 15.264,
+      "text": "Hint: A flat line usually means the signal isn't reaching the scope: trace from the WaveForge WF-60 to the Boilerscope BX-200 and check that the channel is enabled and the input coupling is on High-Z.\nQuestion: Which link in the chain—generator output, wiring, or scope channel—have you already confirmed is working?\nCheck: Go from the source outward: confirm the WF-60 output is actually on, then probe the generator output directly before looking at your circuit.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 465,
+       "n_words": 75,
+       "fact_recall": 1.0
+      }
+     },
+     {
+      "id": "heldout-019",
+      "category": "troubleshooting",
+      "raw": "Hint: A thick fuzzy band usually means the BX-200 needs more averaging: turn on averaging (at least 16 cycles) and view the peak-to-peak, not the raw trace.\nQuestion: How many cycles of averaging are you using, and does the band narrow when you increase it?\nCheck: Keep the WF-60 on a fixed sine while you adjust the Boilerscope BX-200 averaging, then resume the sweep.",
+      "finish_reason": "stop",
+      "completion_tokens": 98,
+      "prompt_tokens": 90,
+      "e2e_s": 13.976,
+      "text": "Hint: A thick fuzzy band usually means the BX-200 needs more averaging: turn on averaging (at least 16 cycles) and view the peak-to-peak, not the raw trace.\nQuestion: How many cycles of averaging are you using, and does the band narrow when you increase it?\nCheck: Keep the WF-60 on a fixed sine while you adjust the Boilerscope BX-200 averaging, then resume the sweep.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 369,
+       "n_words": 64,
+       "fact_recall": 0.0
+      }
+     },
+     {
+      "id": "heldout-020",
+      "category": "procedure",
+      "raw": "Hint: The cutoff is where the output falls to about 0.707 of the input; sweep the WaveForge WF-60 and use the Boilerscope BX-200 Vpp comparison.\nQuestion: What value of V_out/V_in are you looking for, and which WF-60 sweep mode will you use?\nCheck: Turn the WF-60 output off before rewiring, and confirm on the BX-200 that the signals are in phase before trusting the ratio.",
+      "finish_reason": "stop",
+      "completion_tokens": 110,
+      "prompt_tokens": 84,
+      "e2e_s": 15.264,
+      "text": "Hint: The cutoff is where the output falls to about 0.707 of the input; sweep the WaveForge WF-60 and use the Boilerscope BX-200 Vpp comparison.\nQuestion: What value of V_out/V_in are you looking for, and which WF-60 sweep mode will you use?\nCheck: Turn the WF-60 output off before rewiring, and confirm on the BX-200 that the signals are in phase before trusting the ratio.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 374,
+       "n_words": 65,
+       "fact_recall": 1.0
+      }
+     },
+     {
+      "id": "heldout-021",
+      "category": "procedure",
+      "raw": "Hint: Line up zero crossings of both channels on the BX-200, read the delay Δt with the BX-200 cursors, and scale by 360°·f; compare it with the BP-10 formula for a first-order RC.\nQuestion: What does a 0.10 ns delay correspond to in degrees at 10 kHz, and is the lagging channel the output or the input?\nCheck: Use the BX-200 cursors on the same rising zero crossing of both channels, compute φ = 360°·f·Δt, and check that it approaches −90° as you sweep the WF-60.",
+      "finish_reason": "stop",
+      "completion_tokens": 148,
+      "prompt_tokens": 84,
+      "e2e_s": 18.937,
+      "text": "Hint: Line up zero crossings of both channels on the BX-200, read the delay Δt with the BX-200 cursors, and scale by 360°·f; compare it with the BP-10 formula for a first-order RC.\nQuestion: What does a 0.10 ns delay correspond to in degrees at 10 kHz, and is the lagging channel the output or the input?\nCheck: Use the BX-200 cursors on the same rising zero crossing of both channels, compute φ = 360°·f·Δt, and check that it approaches −90° as you sweep the WF-60.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 466,
+       "n_words": 86,
+       "fact_recall": 1.0
+      }
+     },
+     {
+      "id": "heldout-022",
+      "category": "procedure",
+      "raw": "Hint: Lab 5 asks for at least 3 points per decade from 100 Hz to 100 kHz, using the WaveForge WF-60 and reading both channels on the Boilerscope BX-200.\nQuestion: Why does logarithmic spacing make more sense than equal spacing here?\nCheck: Plot 20·log|H| on a log frequency axis and confirm that the slope well past the corner approaches −20 dB/decade.",
+      "finish_reason": "stop",
+      "completion_tokens": 100,
+      "prompt_tokens": 88,
+      "e2e_s": 14.195,
+      "text": "Hint: Lab 5 asks for at least 3 points per decade from 100 Hz to 100 kHz, using the WaveForge WF-60 and reading both channels on the Boilerscope BX-200.\nQuestion: Why does logarithmic spacing make more sense than equal spacing here?\nCheck: Plot 20·log|H| on a log frequency axis and confirm that the slope well past the corner approaches −20 dB/decade.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 352,
+       "n_words": 61,
+       "fact_recall": 1.0
+      }
+     },
+     {
+      "id": "heldout-023",
+      "category": "procedure",
+      "raw": "Hint: The WaveForge WF-60 is always on OUTPUT OFF until your wiring is finished, then a sine at the frequency and amplitude the procedure asks for.\nQuestion: What amplitude and frequency does the procedure specify for your first measurement?\nCheck: Confirm the output is off (OUTPUT OFF LED) while you wire, then check the signal on the Boilerscope BX-200 before connecting it to your circuit.",
+      "finish_reason": "stop",
+      "completion_tokens": 88,
+      "prompt_tokens": 82,
+      "e2e_s": 12.885,
+      "text": "Hint: The WaveForge WF-60 is always on OUTPUT OFF until your wiring is finished, then a sine at the frequency and amplitude the procedure asks for.\nQuestion: What amplitude and frequency does the procedure specify for your first measurement?\nCheck: Confirm the output is off (OUTPUT OFF LED) while you wire, then check the signal on the Boilerscope BX-200 before connecting it to your circuit.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 393,
+       "n_words": 65,
+       "fact_recall": 0.3333333333333333
+      }
+     },
+     {
+      "id": "heldout-024",
+      "category": "procedure",
+      "raw": "Hint: The high-pass is just the low-pass rearranged: put the capacitor from the low-pass in series and take V_out across the resistor, which now goes to ground.\nQuestion: What does the low-pass's series element become in the high-pass, and what does its shunt element become?\nCheck: Turn the WaveForge WF-60 to a sine, sweep it with the Boilerscope BX-200, and confirm on the BX-200 that the output is small at 10 Hz and nearly equal to the input at 10 kHz.",
+      "finish_reason": "stop",
+      "completion_tokens": 127,
+      "prompt_tokens": 91,
+      "e2e_s": 17.076,
+      "text": "Hint: The high-pass is just the low-pass rearranged: put the capacitor from the low-pass in series and take V_out across the resistor, which now goes to ground.\nQuestion: What does the low-pass's series element become in the high-pass, and what does its shunt element become?\nCheck: Turn the WaveForge WF-60 to a sine, sweep it with the Boilerscope BX-200, and confirm on the BX-200 that the output is small at 10 Hz and nearly equal to the input at 10 kHz.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 457,
+       "n_words": 81,
+       "fact_recall": 0.5
+      }
+     },
+     {
+      "id": "heldout-025",
+      "category": "equipment",
+      "raw": "Hint: Use the Boilerscope BX-200 with its BP-10 probes set to 10x; the channel measurement scales on the BX-200 should be set to 10x to match.\nQuestion: What attenuation should the BX-200 channels show to match the BP-10 probes?\nCheck: Probe the WaveForge WF-60 output directly and confirm the BX-200 amplitude reading equals the generator amplitude before probing your circuit.",
+      "finish_reason": "stop",
+      "completion_tokens": 104,
+      "prompt_tokens": 83,
+      "e2e_s": 14.727,
+      "text": "Hint: Use the Boilerscope BX-200 with its BP-10 probes set to 10x; the channel measurement scales on the BX-200 should be set to 10x to match.\nQuestion: What attenuation should the BX-200 channels show to match the BP-10 probes?\nCheck: Probe the WaveForge WF-60 output directly and confirm the BX-200 amplitude reading equals the generator amplitude before probing your circuit.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 378,
+       "n_words": 60,
+       "fact_recall": 1.0
+      }
+     },
+     {
+      "id": "heldout-026",
+      "category": "equipment",
+      "raw": "Hint: The WaveForge WF-60 function generator at your station sets the sine's amplitude and frequency; keep its output off until your circuit is finished and checked.\nQuestion: What amplitude and frequency does the procedure ask for, and is the WF-60 output actually on when you sweep?\nCheck: Before connecting the WF-60 output to your circuit, view it on the Boilerscope BX-200 and confirm it matches your intended amplitude.",
+      "finish_reason": "stop",
+      "completion_tokens": 98,
+      "prompt_tokens": 79,
+      "e2e_s": 14.086,
+      "text": "Hint: The WaveForge WF-60 function generator at your station sets the sine's amplitude and frequency; keep its output off until your circuit is finished and checked.\nQuestion: What amplitude and frequency does the procedure ask for, and is the WF-60 output actually on when you sweep?\nCheck: Before connecting the WF-60 output to your circuit, view it on the Boilerscope BX-200 and confirm it matches your intended amplitude.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 425,
+       "n_words": 68,
+       "fact_recall": 1.0
+      }
+     },
+     {
+      "id": "heldout-027",
+      "category": "equipment",
+      "raw": "Hint: The Corvan DM-9 multimeter measures R and C, so use it before building: resistance mode for R and capacitance mode for C.\nQuestion: What does the DM-9 show for your parts compared with the nominal values?\nCheck: Measure the part again after it's on the breadboard, against the same DM-9 reading.",
+      "finish_reason": "stop",
+      "completion_tokens": 74,
+      "prompt_tokens": 84,
+      "e2e_s": 11.471,
+      "text": "Hint: The Corvan DM-9 multimeter measures R and C, so use it before building: resistance mode for R and capacitance mode for C.\nQuestion: What does the DM-9 show for your parts compared with the nominal values?\nCheck: Measure the part again after it's on the breadboard, against the same DM-9 reading.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 301,
+       "n_words": 52,
+       "fact_recall": 1.0
+      }
+     },
+     {
+      "id": "heldout-028",
+      "category": "equipment",
+      "raw": "Hint: Part A of Lab 5 uses R1 = 10 kΩ and C1 = 4.7 nF from the LK-5 kit; Part B uses R2 = 4.7 kΩ and C2 = 10 nF.\nQuestion: What does the marking on each capacitor tell you about which one is C1?\nCheck: Measure each part with the Corvan DM-9 before building, and label them so you don't swap C1 and C2.",
+      "finish_reason": "stop",
+      "completion_tokens": 107,
+      "prompt_tokens": 85,
+      "e2e_s": 15.047,
+      "text": "Hint: Part A of Lab 5 uses R1 = 10 kΩ and C1 = 4.7 nF from the LK-5 kit; Part B uses R2 = 4.7 kΩ and C2 = 10 nF.\nQuestion: What does the marking on each capacitor tell you about which one is C1?\nCheck: Measure each part with the Corvan DM-9 before building, and label them so you don't swap C1 and C2.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 301,
+       "n_words": 67,
+       "fact_recall": 0.0
+      }
+     },
+     {
+      "id": "heldout-029",
+      "category": "safety",
+      "raw": "Hint: Rule 5-1: turn the WaveForge WF-60 output off (OUTPUT LED dark) before you touch the circuit.\nQuestion: How will you confirm the output is actually off before you start?\nCheck: After rewiring, keep the output off until you've re-checked the part values and connections, then re-enable it.",
+      "finish_reason": "stop",
+      "completion_tokens": 76,
+      "prompt_tokens": 84,
+      "e2e_s": 11.692,
+      "text": "Hint: Rule 5-1: turn the WaveForge WF-60 output off (OUTPUT LED dark) before you touch the circuit.\nQuestion: How will you confirm the output is actually off before you start?\nCheck: After rewiring, keep the output off until you've re-checked the part values and connections, then re-enable it.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 294,
+       "n_words": 48,
+       "fact_recall": 0.5
+      }
+     },
+     {
+      "id": "heldout-030",
+      "category": "safety",
+      "raw": "Hint: Keep the WaveForge WF-60 at 5 Vpp or less (Rule 5-1); to see a small output, change the scaling on the BX-200 instead of the input.\nQuestion: What does the filter's attenuation look like if you plot V_out/V_in instead of V_out?\nCheck: Before you sweep, confirm the WF-60 amplitude reads 5 Vpp or less on the BX-200 channel used as a reference.",
+      "finish_reason": "stop",
+      "completion_tokens": 108,
+      "prompt_tokens": 87,
+      "e2e_s": 15.155,
+      "text": "Hint: Keep the WaveForge WF-60 at 5 Vpp or less (Rule 5-1); to see a small output, change the scaling on the BX-200 instead of the input.\nQuestion: What does the filter's attenuation look like if you plot V_out/V_in instead of V_out?\nCheck: Before you sweep, confirm the WF-60 amplitude reads 5 Vpp or less on the BX-200 channel used as a reference.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 349,
+       "n_words": 63,
+       "fact_recall": 0.5
+      }
+     },
+     {
+      "id": "heldout-031",
+      "category": "logistics",
+      "raw": "Hint: Lab 5 TAs hold office hours in the Boilerspace BX-200 learning commons: Tuesday and Thursday 4–6 pm, and Sunday 6–9 pm.\nQuestion: Which part of the analysis do you want to go over, so you can bring the relevant plots and calculations?\nCheck: Bring your prelab calculations and any Boilerscope BX-200 screenshots so the TA can see where your numbers diverge.",
+      "finish_reason": "stop",
+      "completion_tokens": 95,
+      "prompt_tokens": 85,
+      "e2e_s": 13.754,
+      "text": "Hint: Lab 5 TAs hold office hours in the Boilerspace BX-200 learning commons: Tuesday and Thursday 4–6 pm, and Sunday 6–9 pm.\nQuestion: Which part of the analysis do you want to go over, so you can bring the relevant plots and calculations?\nCheck: Bring your prelab calculations and any Boilerscope BX-200 screenshots so the TA can see where your numbers diverge.",
+      "hit_max_tokens": false,
+      "scores": {
+       "format_strict": true,
+       "format_loose": true,
+       "any_lab_fact": true,
+       "n_chars": 363,
+       "n_words": 62,
+       "fact_recall": 0.6666666666666666
+      }
+     }
+    ]
+   },
+   "vs_hf": {
+    "hf_mode": "adapter",
+    "exact_match": 0,
+    "first_line_match": 2,
+    "n": 32,
+    "mean_char_similarity": 0.488
+   }
+  }
+ },
+ "v1_models": {
+  "object": "list",
+  "data": [
+   {
+    "id": "co_ta",
+    "object": "model",
+    "created": 1791409236,
+    "owned_by": "vllm",
+    "root": "google/gemma-4-31B-it-qat-w4a16-ct",
+    "parent": null,
+    "max_model_len": 8192,
+    "permission": [
+     {
+      "id": "modelperm-9ecbbbad013e41c4",
+      "object": "model_permission",
+      "created": 1791409236,
+      "allow_create_engine": false,
+      "allow_sampling": true,
+      "allow_logprobs": true,
+      "allow_search_indices": false,
+      "allow_view": true,
+      "allow_fine_tuning": false,
+      "organization": "*",
+      "group": null,
+      "is_blocking": false
+     }
+    ]
+   },
+   {
+    "id": "tutor_kv",
+    "object": "model",
+    "created": 1791409236,
+    "owned_by": "vllm",
+    "root": "/home/gopal21/.cache/task4_adapters/31b_vllm",
+    "parent": "co_ta",
+    "max_model_len": null,
+    "permission": [
+     {
+      "id": "modelperm-bbf3a10186e33d53",
+      "object": "model_permission",
+      "created": 1791409236,
+      "allow_create_engine": false,
+      "allow_sampling": true,
+      "allow_logprobs": true,
+      "allow_search_indices": false,
+      "allow_view": true,
+      "allow_fine_tuning": false,
+      "organization": "*",
+      "group": null,
+      "is_blocking": false
+     }
+    ]
+   },
+   {
+    "id": "tutor",
+    "object": "model",
+    "created": 1791409236,
+    "owned_by": "vllm",
+    "root": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/qlora/outputs/31b/adapter",
+    "parent": "co_ta",
+    "max_model_len": null,
+    "permission": [
+     {
+      "id": "modelperm-9bc53bd016c63415",
+      "object": "model_permission",
+      "created": 1791409236,
+      "allow_create_engine": false,
+      "allow_sampling": true,
+      "allow_logprobs": true,
+      "allow_search_indices": false,
+      "allow_view": true,
+      "allow_fine_tuning": false,
+      "organization": "*",
+      "group": null,
+      "is_blocking": false
+     }
+    ]
+   }
+  ]
+ },
+ "prompt_check": {
+  "n": 32,
+  "n_identical": 32,
+  "mismatches": [],
+  "hf_tokenizer": "google/gemma-4-31B-it"
+ },
+ "runtime_load": {
+  "name": "tutor_rt",
+  "path": "/home/gopal21/.cache/task4_adapters/31b_vllm",
+  "status": 200,
+  "body": "Success: LoRA adapter 'tutor_rt' added successfully.",
+  "load_s": 0.17,
+  "first_two_requests_s": [
+   2.57,
+   0.735
+  ],
+  "unload_status": 200
+ }
+}

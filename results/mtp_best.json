@@ -1,0 +1,104 @@
+{
+ "ornith9b-bf16-base": {
+  "off": {
+   "ckpt_key": "ornith9b-bf16-base",
+   "level": "off",
+   "option": null,
+   "best_k": 0,
+   "min_match": 1.0,
+   "depths": {
+    "0": {
+     "run": "results/runs/ornith9b-bf16-base.off.mtp0/mtpcheck-20261015T152729",
+     "p90_total_s": 35.586,
+     "exact_match_vs_mtp0": 1.0,
+     "mtp_mean_accept_len": null,
+     "n_ok": 24,
+     "eligible": true
+    },
+    "1": {
+     "run": "results/runs/ornith9b-bf16-base.off.mtp1/mtpcheck-20261015T195756",
+     "p90_total_s": 24.1077,
+     "exact_match_vs_mtp0": 0.0833,
+     "mtp_mean_accept_len": 1.7682,
+     "n_ok": 24,
+     "eligible": false
+    }
+   }
+  },
+  "low": {
+   "ckpt_key": "ornith9b-bf16-base",
+   "level": "low",
+   "option": null,
+   "best_k": 0,
+   "min_match": 1.0,
+   "depths": {
+    "0": {
+     "run": "results/runs/ornith9b-bf16-base.low.mtp0/mtpcheck-20261015T152933",
+     "p90_total_s": 60.348,
+     "exact_match_vs_mtp0": 1.0,
+     "mtp_mean_accept_len": null,
+     "n_ok": 24,
+     "eligible": true
+    },
+    "1": {
+     "run": "results/runs/ornith9b-bf16-base.low.mtp1/mtpcheck-20261015T195925",
+     "p90_total_s": 37.2859,
+     "exact_match_vs_mtp0": 0.0,
+     "mtp_mean_accept_len": 1.8137,
+     "n_ok": 24,
+     "eligible": false
+    }
+   }
+  },
+  "medium": {
+   "ckpt_key": "ornith9b-bf16-base",
+   "level": "medium",
+   "option": null,
+   "best_k": 0,
+   "min_match": 1.0,
+   "depths": {
+    "0": {
+     "run": "results/runs/ornith9b-bf16-base.medium.mtp0/mtpcheck-20261015T153337",
+     "p90_total_s": 83.5166,
+     "exact_match_vs_mtp0": 1.0,
+     "mtp_mean_accept_len": null,
+     "n_ok": 24,
+     "eligible": true
+    },
+    "1": {
+     "run": "results/runs/ornith9b-bf16-base.medium.mtp1/mtpcheck-20261015T200151",
+     "p90_total_s": 55.9794,
+     "exact_match_vs_mtp0": 0.0,
+     "mtp_mean_accept_len": 1.8114,
+     "n_ok": 24,
+     "eligible": false
+    }
+   }
+  },
+  "high": {
+   "ckpt_key": "ornith9b-bf16-base",
+   "level": "high",
+   "option": null,
+   "best_k": 0,
+   "min_match": 1.0,
+   "depths": {
+    "0": {
+     "run": "results/runs/ornith9b-bf16-base.high.mtp0/mtpcheck-20261015T153833",
+     "p90_total_s": 281.9716,
+     "exact_match_vs_mtp0": 1.0,
+     "mtp_mean_accept_len": null,
+     "n_ok": 24,
+     "eligible": true
+    },
+    "1": {
+     "run": "results/runs/ornith9b-bf16-base.high.mtp1/mtpcheck-20261015T200458",
+     "p90_total_s": 138.9785,
+     "exact_match_vs_mtp0": 0.0,
+     "mtp_mean_accept_len": 1.8323,
+     "n_ok": 24,
+     "eligible": false
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,4 @@
+== 2026-10-14T13:55:43-04:00 job=816 node=c003.rowdy.rcac.purdue.edu key=gemma4-31b-qat model=google/gemma-4-31B-it-qat-w4a16-ct path=google/gemma-4-31B-it-qat-w4a16-ct profile=full port=20816
+== job end 2026-10-14T15:55:41-04:00
+HF_HUB_OFFLINE=1 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True ./ctr vllm serve google/gemma-4-31B-it-qat-w4a16-ct --served-model-name gemma4-31b-qat --host 127.0.0.1 --port 20816 --max-model-len 12288 --language-model-only --kv-cache-memory-bytes 32G --gpu-memory-utilization 0.85 --safetensors-load-strategy eager --no-enable-prefix-caching --reasoning-parser gemma4 --seed 0 
+[2026-10-14T13:56:44.100] error: *** JOB 816 ON c003 CANCELLED AT 2026-10-14T13:56:44 DUE to SIGNAL Terminated ***

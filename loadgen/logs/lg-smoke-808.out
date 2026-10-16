@@ -1,0 +1,49 @@
+== 2026-10-14T13:19:15-04:00 job=808 node=c000.rowdy.rcac.purdue.edu key=qwen35-9b model=Qwen/Qwen3.5-9B path=Qwen/Qwen3.5-9B profile=smoke port=20808
+== job end 2026-10-14T13:59:12-04:00
+HF_HUB_OFFLINE=1 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True ./ctr vllm serve Qwen/Qwen3.5-9B --served-model-name qwen35-9b --host 127.0.0.1 --port 20808 --max-model-len 12288 --language-model-only --kv-cache-memory-bytes 40G --gpu-memory-utilization 0.85 --safetensors-load-strategy eager --no-enable-prefix-caching --reasoning-parser qwen3 --seed 0 
+== 2026-10-14T13:24:08-04:00 ready=1 startup_s=287.623
+[calibrate] ctx2k: 4.00 chars/token -> 2039 prompt tokens
+[calibrate] ctx4k: 3.99 chars/token -> 4204 prompt tokens
+[calibrate] ctx8k: 4.13 chars/token -> 8191 prompt tokens
+[qwen35-9b] warmup x2
+[qwen35-9b] closed ctx2k conc=1 n=3
+    -> 0.102 req/s
+[qwen35-9b] closed ctx2k conc=4 n=3
+    -> 0.295 req/s
+[qwen35-9b] closed ctx4k conc=1 n=3
+    -> 0.097 req/s
+[qwen35-9b] closed ctx4k conc=4 n=3
+    -> 0.260 req/s
+[qwen35-9b] closed ctx8k conc=1 n=3
+    -> 0.088 req/s
+[qwen35-9b] closed ctx8k conc=4 n=3
+    -> 0.205 req/s
+[qwen35-9b] open ctx2k rate=0.2948/s (1.0x) for 4 arrivals
+[qwen35-9b] open ctx4k rate=0.2599/s (1.0x) for 4 arrivals
+[qwen35-9b] open ctx8k rate=0.2047/s (1.0x) for 4 arrivals
+run 71c98017 complete, ~30 queries -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/loadgen/results_smoke/results_qwen35-9b.csv
+[calibrate] ctx2k: 4.00 chars/token -> 2037 prompt tokens
+[qwen35-9b] closed ctx2k conc=2 n=2
+    -> 0.056 req/s
+run 22edfb40 complete, ~2 queries -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/loadgen/results_smoke/thinking_qwen35-9b.csv
+{
+ "key": "qwen35-9b",
+ "ready": "1",
+ "startup_s": 287.6,
+ "weights_gib": 16.8,
+ "kv_tokens": 1129585.0,
+ "max_concurrency": {
+  "tokens": 12288.0,
+  "x": 91.93
+ },
+ "peak_used_gib": 75.71,
+ "sched_peaks": {
+  "num_requests_running": 4.0,
+  "num_requests_waiting": 1.0,
+  "num_requests_waiting_by_reason": 1.0,
+  "kv_cache_usage_perc": 0.022974607013301118,
+  "num_preemptions_total": 0.0,
+  "num_preemptions_created": 1791998646.4284687
+ }
+}
+== 2026-10-14T13:28:21-04:00 done

@@ -1,0 +1,51 @@
+== 2026-10-15T15:52:26-04:00 job=835 node=c002.rowdy.rcac.purdue.edu model=ornith9b src=ukisai/Swift-1.5-Ornith-9B key=ornith9b-nvfp4-smoke stages=quant,check,calib
+== /scratch/rowdy/gopal21/gb10_sweep/ckpts/ornith9b-nvfp4-smoke exists, skip quant
+== 2026-10-15T15:52:28-04:00 check ornith9b-nvfp4-smoke ckpt=/scratch/rowdy/gopal21/gb10_sweep/ckpts/ornith9b-nvfp4-smoke ref=/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/nvfp4/results/ref/ornith9b-bf16-smoke.json (src none) job=835 node=c002.rowdy.rcac.purdue.edu mtp_k=1
+== gpu-memory-utilization 0.85 (dropcache: 9.6 GiB of files dropped; cuda free 118.8/123.8 GiB)
+== 2026-10-15T16:05:01-04:00 vLLM ready: ornith9b-nvfp4-smoke (/scratch/rowdy/gopal21/gb10_sweep/ckpts/ornith9b-nvfp4-smoke) in 746s
+eval: 19/24 pass in 35.3 s -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/nvfp4/results/ornith9b-nvfp4-smoke/answers.json
+# ornith9b-nvfp4-smoke: NVFP4 checkpoint check
+
+Checkpoint `/scratch/rowdy/gopal21/gb10_sweep/ckpts/ornith9b-nvfp4-smoke`. Slurm job 835 on c002.rowdy.rcac.purdue.edu, 2026-10-15T20:06Z; KV pool 24G, eval conc 8, max_tokens 1024.
+
+| check | result |
+| --- | --- |
+| FP4 kernel in vLLM log | yes: `Using FlashInferCutlassNvFp4LinearKernel for NVFP4 GEMM` |
+| FP8 kernel (attention) | `Selected FlashInferFP8ScaledMMLinearKernel for MergedColumnParallelLinear`<br>`Selected FlashInferFP8ScaledMMLinearKernel for QKVParallelLinear`<br>`Selected FlashInferFP8ScaledMMLinearKernel for RowParallelLinear` |
+| MTP k=1 acceptance | yes: 3691/4902 draft tokens accepted (75.3%), mean acceptance length 1.753 |
+| 24-question pass (temp 0, thinking off) | NVFP4 19/24 vs bf16 ?/24 |
+| decode tok/s median (conc 8) | NVFP4 36.5 vs bf16 0.0 |
+| serving_mem_gib | 48.8 |
+| weights_gib | 9.6 |
+| startup_s | 746 |
+
+Gates: {"fp4_kernel": true, "mtp_accepts": true, "pass_rate_within_2": false}. Raw: `check.json`, answers `answers.json`.
+== 2026-10-15T16:06:02-04:00 check done: /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/nvfp4/results/ornith9b-nvfp4-smoke/check.md
+== gpu-memory-utilization 0.56 (dropcache: 18.0 GiB of files dropped; cuda free 72.1/123.8 GiB)
+== 2026-10-15T16:08:29-04:00 vLLM ready: ornith9b-bf16-base (ukisai/Swift-1.5-Ornith-9B) in 137s
+16:11:14 [corpus-sections] 32/48 done, 42645 completion tokens, 262 tok/s
+16:11:14 [corpus-sections] 48/48 done, 65045 completion tokens, 399 tok/s
+16:12:43 [corpus-questions] 32/48 done, 17673 completion tokens, 198 tok/s
+16:13:05 [corpus-questions] 48/48 done, 29792 completion tokens, 270 tok/s
+16:13:05 corpus: wrote /scratch/rowdy/gopal21/gb10_sweep/calib/corpus.json (48 sections)
+16:15:23 [gen] 32/512 done, 13838 completion tokens, 100 tok/s
+16:16:51 [gen] 64/512 done, 32382 completion tokens, 143 tok/s
+16:17:49 [gen] 96/512 done, 75376 completion tokens, 265 tok/s
+16:19:10 [gen] 128/512 done, 98381 completion tokens, 269 tok/s
+16:20:35 [gen] 160/512 done, 124329 completion tokens, 276 tok/s
+16:21:48 [gen] 192/512 done, 151232 completion tokens, 289 tok/s
+16:23:04 [gen] 224/512 done, 182044 completion tokens, 304 tok/s
+16:24:18 [gen] 256/512 done, 211618 completion tokens, 314 tok/s
+16:25:36 [gen] 288/512 done, 240696 completion tokens, 320 tok/s
+16:26:53 [gen] 320/512 done, 271761 completion tokens, 328 tok/s
+16:28:07 [gen] 352/512 done, 298540 completion tokens, 331 tok/s
+16:29:17 [gen] 384/512 done, 327873 completion tokens, 337 tok/s
+16:30:34 [gen] 416/512 done, 352897 completion tokens, 336 tok/s
+16:31:52 [gen] 448/512 done, 384055 completion tokens, 341 tok/s
+16:32:53 [gen] 480/512 done, 417396 completion tokens, 351 tok/s
+16:34:11 [gen] 512/512 done, 462008 completion tokens, 365 tok/s
+16:34:11 gen: 512 responses in 1266 s
+16:34:26 calib: {"model": "ornith9b-bf16-base", "tokenizer": "ukisai/Swift-1.5-Ornith-9B", "corpus": "/scratch/rowdy/gopal21/gb10_sweep/calib/corpus.json", "corpus_generator": "ornith9b-bf16-base", "n": 512, "n_failed": 0, "n_thinking": 256, "n_thinking_cut_off": 176, "n_answer_cut_off": 21, "kinds": {"rag": 360, "loadgen": 73, "bare": 79}, "tokens_total": 1548320, "tokens_mean": 3024, "tokens_median": 3057.5, "tokens_max": 5953, "think_tokens_mean": 1320, "think_kwargs_cycle": [{}], "seed": 0, "sampling": {"thinking": {"temperature": 0.6, "top_p": 0.95, "max_tokens": 1536}, "answer": {"temperature": 0.7, "top_p": 0.8, "max_tokens": 768}}, "created": "2026-10-15T16:34:26"}
+eval: 21/24 pass in 80.0 s -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/nvfp4/results/ref/ornith9b-bf16-base.json
+== calib stage 1788s, peak node mem 65.6 GiB
+== 2026-10-15T16:35:55-04:00 pipeline done

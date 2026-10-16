@@ -1,0 +1,7 @@
+run_id,engine,mode,workload,target_conc,arrival_rate,ctx_tokens_est,ttft_s,total_s,out_tokens,decode_tok_s,error,model,thinking,max_tokens,prompt_tokens,ttfa_s,reasoning_tokens,tpot_ms,finish_reason,rate_frac,t_send_epoch
+0f41d3e6,swift15-qwen38-27b,closed,ctx2k,6,,2093,9.0888,69.6047,274,4.51,,swift15-qwen38-27b,on,4096,2091,61.3999,235,221.67,stop,,1792026183.151
+0f41d3e6,swift15-qwen38-27b,closed,ctx2k,6,,2093,7.8943,69.821,277,4.46,,swift15-qwen38-27b,on,4096,2031,62.9484,244,224.37,stop,,1792026183.154
+0f41d3e6,swift15-qwen38-27b,closed,ctx2k,6,,2093,5.0522,110.6364,465,4.39,,swift15-qwen38-27b,on,4096,2079,99.0207,410,227.55,stop,,1792026183.076
+0f41d3e6,swift15-qwen38-27b,closed,ctx2k,6,,2097,8.8342,141.6294,605,4.55,,swift15-qwen38-27b,on,4096,2084,124.0193,522,219.86,stop,,1792026183.15
+0f41d3e6,swift15-qwen38-27b,closed,ctx2k,6,,2096,6.4331,185.1416,809,4.52,,swift15-qwen38-27b,on,4096,2114,176.7415,768,221.17,stop,,1792026183.153
+0f41d3e6,swift15-qwen38-27b,closed,ctx2k,6,,2087,1.9991,209.856,931,4.47,,swift15-qwen38-27b,on,4096,2030,184.2755,806,223.5,stop,,1792026183.157

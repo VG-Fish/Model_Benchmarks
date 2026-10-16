@@ -1,0 +1,11 @@
+== 2026-10-15T21:18:56-04:00 job=840 node=c000.rowdy.rcac.purdue.edu model=ukisai/Swift-1.5-Ornith-9B key=_test-lora64 stages=train
+== 2026-10-15T21:18:56-04:00 train fla=1 steps=3
+[train] load stats: {'load_time_s': 17.1, 'after_load_cuda_allocated_gb': 17.53, 'after_load_cuda_reserved_gb': 17.55, 'load_peak_cuda_allocated_gb': 17.53, 'after_load_rss_gb': 1.13, 'load_peak_rss_gb': 18.92, 'model_memory_footprint_gb': 17.53}
+[train] libs: {'torch': '2.13.0+cu130', 'transformers': '5.17.0', 'peft': '0.21.2', 'bitsandbytes': '0.50.2', 'fla': '0.5.2', 'causal_conv1d': None}
+[train] data: {'n_records': 48, 'n_kept': 48, 'n_overlong': 0, 'overlong_policy': 'drop', 'n_with_thinking': 36, 'levels': {'off': 12, 'low': 12, 'medium': 12, 'high': 12}, 'tokens': 56735, 'supervised_tokens': 52636, 'seq_len_mean': 1182.0, 'seq_len_max': 3395, 'seq_len_p90': 3290}
+[train] LoRA on 200 modules {'linear_attn.out_proj': 24, 'linear_attn.in_proj_qkv': 24, 'linear_attn.in_proj_z': 24, 'mlp.gate_proj': 32, 'mlp.up_proj': 32, 'mlp.down_proj': 32, 'self_attn.q_proj': 8, 'self_attn.k_proj': 8, 'self_attn.v_proj': 8, 'self_attn.o_proj': 8}; trainable 160.43 M of 9.57 B (1.676%), dtypes ['torch.float32']
+[train] done: {"optimizer_steps": 3, "epochs": 0.5, "train_time_s": 79.9, "tokens_seen": 29890, "supervised_tokens_seen": 27850, "padded_tokens": 34974, "tokens_per_s": 374.1, "supervised_tokens_per_s": 348.6, "loss_first_step": 1.4913, "loss_last_step": 0.9889, "loss_mean_last_5": 1.1832, "heldout_loss": {"before": 1.2735, "epoch_0.50": 0.922}}
+[train] memory: {"train_peak_cuda_allocated_gb": 25.49, "train_peak_cuda_reserved_gb": 26.84, "rss_before_train_gb": 2.61, "process_peak_rss_gb_lifetime": 18.92, "sampled_peak_rss_gb": 18.23, "system_memavailable_start_gb": 117.16, "system_memavailable_min_gb": 83.87, "system_mem_used_delta_peak_gb": 33.29, "note": "GB10 has 128 GB unified CPU+GPU memory; cuda numbers are PyTorch allocator stats (reset just before the training loop); RSS/MemAvailable cover the whole process including loading and quantization."}
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:22.30
+	Maximum resident set size (kbytes): 19838464
+== 2026-10-15T21:21:19-04:00 done

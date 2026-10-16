@@ -1,0 +1,31 @@
+== 2026-10-15T21:21:28-04:00 job=844 node=c000.rowdy.rcac.purdue.edu model=ukisai/Swift-1.5-Ornith-9B key=ornith9b-bf16-qlora-smoke stages=serve
+Mem:             123           7         118           0           0         115
+== 2026-10-15T21:25:08-04:00 base ready=1 startup_s=217
+(APIServer pid=331358) INFO 10-15 21:21:50 [api_utils.py:286] non-default args: {'model_tag': 'ukisai/Swift-1.5-Ornith-9B', 'host': '127.0.0.1', 'port': 20844, 'model': 'ukisai/Swift-1.5-Ornith-9B', 'max_model_len': 8192, 'served_model_name': ['ornith9b-bf16-base'], 'safetensors_load_strategy': 'eag
+(APIServer pid=331358) INFO 10-15 21:22:34 [model.py:692] Resolved architecture: Qwen3_5MTP
+(APIServer pid=331358) INFO 10-15 21:22:34 [speculative.py:1651] Overriding draft model max model len from 262144 to 8192
+(EngineCore pid=331841) INFO 10-15 21:23:32 [default_loader.py:430] Loading weights took 28.85 seconds
+(EngineCore pid=331841) INFO 10-15 21:23:36 [default_loader.py:430] Loading weights took 3.59 seconds
+--- think=True 33.8 s, 768 tok, finish=length, reasoning 1197 chars
+    Q: What should the cutoff be if I build a low-pass with a 4.7 kΩ resistor and a 22 nF cap?
+    A: '\n\nThe cutoff frequency for an RC filter is given by:\n\n$$f_c = \\frac{1}{2\\pi RC}$$\n\nPlugging in your values:\n- R = 4.7 kΩ = 4700 Ω\n- C = 22 nF = 22 × 10⁻⁹ F\n\n$$f_c = \\frac{1}{2\\pi \\times 4700 \\times 22 \\times 10^{-9}} \\approx 1539 \\text{ Hz} \\approx 1.54 \\text{ kHz}$$\n\nSo your low-pass filter will have a cutoff around **1.54 kHz**.\n\nA couple of things worth keeping in mind:\n\n- **What "cutoff" means'
+--- think=True 37.3 s, 768 tok, finish=length, reasoning 3344 chars
+    Q: My Bode plot flattens out at high frequency instead of dropping. What could be wrong?
+    A: ''
+--- think=True 36.1 s, 768 tok, finish=length, reasoning 2833 chars
+    Q: Why do we sweep logarithmically instead of in equal steps?
+    A: ''
+--- think=True 36.1 s, 768 tok, finish=length, reasoning 2890 chars
+    Q: Why is my measured phase at f_c about -40° instead of -45°?
+    A: ''
+--- think=False 11.3 s, 221 tok, finish=stop, reasoning 0 chars
+    Q: What should the cutoff be if I build a low-pass with a 4.7 kΩ resistor and a 22 nF cap?
+    A: "Great question! Let's work through this together.\n\nThe cutoff frequency for an RC filter depends on the relationship between the resistor and capacitor. The formula is:\n\n$$f_c = \\frac{1}{2\\pi RC}$$\n\nYou've given us:\n- **R** = 4.7 kΩ = 4700 Ω\n- **C** = 22 nF = 22 × 10⁻⁹ F\n\n**A couple of things to think about:**\n\n1. **Units matter here** — make sure you convert kΩ to Ω and nF to F before plugging in"
+--- think=False 26.2 s, 524 tok, finish=stop, reasoning 0 chars
+    Q: My Bode plot flattens out at high frequency instead of dropping. What could be wrong?
+    A: 'Great question—this is a classic symptom that points to a specific issue. Let me help you think through it.\n\n## What a Bode plot of an RC filter should look like\n\nFor a simple RC low-pass filter, you expect:\n- **Low frequency:** flat response (gain ≈ 1, or 0 dB)\n- **Cutoff frequency (f_c):** where the response starts to roll off\n- **High frequency:** a **-20 dB/decade** slope (the gain keeps dropp'
+spec decode: {"counters_delta": {"vllm:spec_decode_num_drafts": 2119.0, "vllm:spec_decode_num_drafts_created": 0.0, "vllm:spec_decode_num_draft_tokens": 2119.0, "vllm:spec_decode_num_draft_tokens_created": 0.0, "vllm:spec_decode_num_accepted_tokens": 1693.0, "vllm:spec_decode_num_accepted_tokens_created": 0.0}, "acceptance_rate": 0.799, "mean_accept_len": 1.799}
+(APIServer pid=331358) INFO 10-15 21:25:17 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 1.81, Accepted throughput: 37.67 tokens/s, Drafted throughput: 46.45 tokens/s, Accepted: 429 tokens, Drafted: 529 tokens, Per-position acceptance rate: 0.811, Avg Draft acceptance rate: 81.1%
+(APIServer pid=331358) INFO 10-15 21:25:27 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 1.78, Accepted throughput: 50.09 tokens/s, Drafted throughput: 64.49 tokens/s, Accepted: 501 tokens, Drafted: 645 tokens, Per-position acceptance rate: 0.777, Avg Draft acceptance rate: 77.7%
+(APIServer pid=331358) INFO 10-15 21:25:37 [metrics.py:120] SpecDecoding metrics: Mean acceptance length: 1.80, Accepted throughput: 46.49 tokens/s, Drafted throughput: 57.79 tokens/s, Accepted: 465 tokens, Drafted: 578 tokens, Per-position acceptance rate: 0.804, Avg Draft acceptance rate: 80.4%
+== 2026-10-15T21:25:53-04:00 done

@@ -1,0 +1,63 @@
+== 2026-10-14T15:11:10-04:00 job=818 node=c003.rowdy.rcac.purdue.edu key=qwen36-35b-a3b-fp8 model=Qwen/Qwen3.6-35B-A3B-FP8 path=Qwen/Qwen3.6-35B-A3B-FP8 profile=full port=20818
+== job end 2026-10-14T16:56:08-04:00
+HF_HUB_OFFLINE=1 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True ./ctr vllm serve Qwen/Qwen3.6-35B-A3B-FP8 --served-model-name qwen36-35b-a3b-fp8 --host 127.0.0.1 --port 20818 --max-model-len 12288 --language-model-only --kv-cache-memory-bytes 32G --gpu-memory-utilization 0.85 --safetensors-load-strategy eager --no-enable-prefix-caching --reasoning-parser qwen3 --seed 0 
+== FlashInfer MoE kernels ready in 10 s
+== 2026-10-14T15:15:36-04:00 ready=1 startup_s=251.208
+[calibrate] ctx2k: 3.97 chars/token -> 2085 prompt tokens (mean of 3)
+[calibrate] ctx4k: 4.09 chars/token -> 3989 prompt tokens (mean of 3)
+[calibrate] ctx8k: 4.15 chars/token -> 8159 prompt tokens (mean of 3)
+[qwen36-35b-a3b-fp8] warmup x2
+[qwen36-35b-a3b-fp8] closed ctx2k conc=1 n=20
+    -> 0.328 req/s
+[qwen36-35b-a3b-fp8] closed ctx2k conc=4 n=20
+    -> 0.624 req/s
+[qwen36-35b-a3b-fp8] closed ctx2k conc=8 n=20
+    -> 0.749 req/s
+[qwen36-35b-a3b-fp8] closed ctx4k conc=1 n=20
+    -> 0.286 req/s
+[qwen36-35b-a3b-fp8] closed ctx4k conc=4 n=20
+    -> 0.497 req/s
+[qwen36-35b-a3b-fp8] closed ctx4k conc=8 n=20
+    -> 0.576 req/s
+[qwen36-35b-a3b-fp8] closed ctx8k conc=1 n=20
+    -> 0.227 req/s
+[qwen36-35b-a3b-fp8] closed ctx8k conc=4 n=20
+    -> 0.352 req/s
+[qwen36-35b-a3b-fp8] closed ctx8k conc=8 n=20
+    -> 0.391 req/s
+[qwen36-35b-a3b-fp8] open ctx2k rate=0.3745/s (0.5x) for 25 arrivals
+[qwen36-35b-a3b-fp8] open ctx2k rate=0.749/s (1.0x) for 25 arrivals
+[qwen36-35b-a3b-fp8] open ctx2k rate=1.1235/s (1.5x) for 25 arrivals
+[qwen36-35b-a3b-fp8] open ctx2k rate=1.498/s (2.0x) for 25 arrivals
+[qwen36-35b-a3b-fp8] open ctx4k rate=0.2878/s (0.5x) for 25 arrivals
+[qwen36-35b-a3b-fp8] open ctx4k rate=0.5756/s (1.0x) for 25 arrivals
+[qwen36-35b-a3b-fp8] open ctx4k rate=0.8634/s (1.5x) for 25 arrivals
+[qwen36-35b-a3b-fp8] open ctx4k rate=1.1511/s (2.0x) for 25 arrivals
+[qwen36-35b-a3b-fp8] open ctx8k rate=0.1955/s (0.5x) for 25 arrivals
+[qwen36-35b-a3b-fp8] open ctx8k rate=0.391/s (1.0x) for 25 arrivals
+[qwen36-35b-a3b-fp8] open ctx8k rate=0.5865/s (1.5x) for 25 arrivals
+[qwen36-35b-a3b-fp8] open ctx8k rate=0.782/s (2.0x) for 25 arrivals
+run a8138ac4 complete, ~480 queries -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/loadgen/results/results_qwen36-35b-a3b-fp8.csv
+[calibrate] ctx2k: 4.02 chars/token -> 2033 prompt tokens (mean of 3)
+[qwen36-35b-a3b-fp8] closed ctx2k conc=6 n=6
+    -> 0.067 req/s
+run 55c44bf9 complete, ~6 queries -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/loadgen/results/thinking_qwen36-35b-a3b-fp8.csv
+{
+ "key": "qwen36-35b-a3b-fp8",
+ "ready": "1",
+ "startup_s": 251.2,
+ "weights_gib": 33.61,
+ "kv_tokens": 1300889.0,
+ "max_concurrency": {
+  "tokens": 12288.0,
+  "x": 105.87
+ },
+ "peak_used_gib": 84.911,
+ "sched_peaks": {
+  "num_requests_running": 25.0,
+  "num_requests_waiting": 7.0,
+  "kv_cache_usage_perc": 0.17517328292375556,
+  "num_preemptions_total": 0.0
+ }
+}
+== 2026-10-14T15:36:28-04:00 done

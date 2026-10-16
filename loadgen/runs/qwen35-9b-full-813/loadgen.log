@@ -1,0 +1,35 @@
+[calibrate] ctx2k: 3.97 chars/token -> 2085 prompt tokens (mean of 3)
+[calibrate] ctx4k: 4.09 chars/token -> 3989 prompt tokens (mean of 3)
+[calibrate] ctx8k: 4.15 chars/token -> 8159 prompt tokens (mean of 3)
+[qwen35-9b] warmup x2
+[qwen35-9b] closed ctx2k conc=1 n=20
+    -> 0.102 req/s
+[qwen35-9b] closed ctx2k conc=4 n=20
+    -> 0.375 req/s
+[qwen35-9b] closed ctx2k conc=8 n=20
+    -> 0.556 req/s
+[qwen35-9b] closed ctx4k conc=1 n=20
+    -> 0.097 req/s
+[qwen35-9b] closed ctx4k conc=4 n=20
+    -> 0.317 req/s
+[qwen35-9b] closed ctx4k conc=8 n=20
+    -> 0.438 req/s
+[qwen35-9b] closed ctx8k conc=1 n=20
+    -> 0.088 req/s
+[qwen35-9b] closed ctx8k conc=4 n=20
+    -> 0.240 req/s
+[qwen35-9b] closed ctx8k conc=8 n=20
+    -> 0.302 req/s
+[qwen35-9b] open ctx2k rate=0.278/s (0.5x) for 25 arrivals
+[qwen35-9b] open ctx2k rate=0.556/s (1.0x) for 25 arrivals
+[qwen35-9b] open ctx2k rate=0.8339/s (1.5x) for 25 arrivals
+[qwen35-9b] open ctx2k rate=1.1119/s (2.0x) for 25 arrivals
+[qwen35-9b] open ctx4k rate=0.2192/s (0.5x) for 25 arrivals
+[qwen35-9b] open ctx4k rate=0.4384/s (1.0x) for 25 arrivals
+[qwen35-9b] open ctx4k rate=0.6576/s (1.5x) for 25 arrivals
+[qwen35-9b] open ctx4k rate=0.8769/s (2.0x) for 25 arrivals
+[qwen35-9b] open ctx8k rate=0.1509/s (0.5x) for 25 arrivals
+[qwen35-9b] open ctx8k rate=0.3018/s (1.0x) for 25 arrivals
+[qwen35-9b] open ctx8k rate=0.4527/s (1.5x) for 25 arrivals
+[qwen35-9b] open ctx8k rate=0.6036/s (2.0x) for 25 arrivals
+run 506a77da complete, ~480 queries -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/loadgen/results/results_qwen35-9b.csv

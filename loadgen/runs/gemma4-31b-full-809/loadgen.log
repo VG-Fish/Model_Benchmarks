@@ -1,0 +1,35 @@
+[calibrate] ctx2k: 4.00 chars/token -> 2039 prompt tokens (mean of 3)
+[calibrate] ctx4k: 4.04 chars/token -> 4098 prompt tokens (mean of 3)
+[calibrate] ctx8k: 4.15 chars/token -> 8089 prompt tokens (mean of 3)
+[gemma4-31b] warmup x2
+[gemma4-31b] closed ctx2k conc=1 n=20
+    -> 0.030 req/s
+[gemma4-31b] closed ctx2k conc=4 n=20
+    -> 0.097 req/s
+[gemma4-31b] closed ctx2k conc=8 n=20
+    -> 0.140 req/s
+[gemma4-31b] closed ctx4k conc=1 n=20
+    -> 0.028 req/s
+[gemma4-31b] closed ctx4k conc=4 n=20
+    -> 0.081 req/s
+[gemma4-31b] closed ctx4k conc=8 n=20
+    -> 0.110 req/s
+[gemma4-31b] closed ctx8k conc=1 n=20
+    -> 0.024 req/s
+[gemma4-31b] closed ctx8k conc=4 n=20
+    -> 0.059 req/s
+[gemma4-31b] closed ctx8k conc=8 n=20
+    -> 0.073 req/s
+[gemma4-31b] open ctx2k rate=0.0701/s (0.5x) for 25 arrivals
+[gemma4-31b] open ctx2k rate=0.1402/s (1.0x) for 25 arrivals
+[gemma4-31b] open ctx2k rate=0.2103/s (1.5x) for 25 arrivals
+[gemma4-31b] open ctx2k rate=0.2804/s (2.0x) for 25 arrivals
+[gemma4-31b] open ctx4k rate=0.055/s (0.5x) for 25 arrivals
+[gemma4-31b] open ctx4k rate=0.1099/s (1.0x) for 25 arrivals
+[gemma4-31b] open ctx4k rate=0.1649/s (1.5x) for 25 arrivals
+[gemma4-31b] open ctx4k rate=0.2198/s (2.0x) for 25 arrivals
+[gemma4-31b] open ctx8k rate=0.0364/s (0.5x) for 25 arrivals
+[gemma4-31b] open ctx8k rate=0.0729/s (1.0x) for 25 arrivals
+[gemma4-31b] open ctx8k rate=0.1093/s (1.5x) for 25 arrivals
+[gemma4-31b] open ctx8k rate=0.1458/s (2.0x) for 25 arrivals
+run 4b09a8dc complete, ~480 queries -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/loadgen/results/results_gemma4-31b.csv

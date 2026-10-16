@@ -1,0 +1,4 @@
+[calibrate] ctx2k: 4.00 chars/token -> 2057 prompt tokens (mean of 3)
+[swift15-qwen38-27b] closed ctx2k conc=6 n=6
+    -> 0.029 req/s
+run 0f41d3e6 complete, ~6 queries -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/loadgen/results/thinking_swift15-qwen38-27b.csv

@@ -1,0 +1,63 @@
+== 2026-10-14T14:31:32-04:00 job=817 node=c003.rowdy.rcac.purdue.edu key=gemma4-26b-a4b model=google/gemma-4-26B-A4B-it path=/home/gopal21/.cache/task4_reshard/gemma-4-26B-A4B-it profile=full port=20817
+== job end 2026-10-14T16:16:31-04:00
+HF_HUB_OFFLINE=1 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True ./ctr vllm serve /home/gopal21/.cache/task4_reshard/gemma-4-26B-A4B-it --served-model-name gemma4-26b-a4b --host 127.0.0.1 --port 20817 --max-model-len 12288 --language-model-only --kv-cache-memory-bytes 32G --gpu-memory-utilization 0.85 --safetensors-load-strategy eager --no-enable-prefix-caching --reasoning-parser gemma4 --seed 0 
+== FlashInfer MoE kernels ready in 363 s
+== 2026-10-14T14:42:09-04:00 ready=1 startup_s=267.316
+[calibrate] ctx2k: 4.00 chars/token -> 2039 prompt tokens (mean of 3)
+[calibrate] ctx4k: 4.04 chars/token -> 4098 prompt tokens (mean of 3)
+[calibrate] ctx8k: 4.15 chars/token -> 8089 prompt tokens (mean of 3)
+[gemma4-26b-a4b] warmup x2
+[gemma4-26b-a4b] closed ctx2k conc=1 n=20
+    -> 0.176 req/s
+[gemma4-26b-a4b] closed ctx2k conc=4 n=20
+    -> 0.414 req/s
+[gemma4-26b-a4b] closed ctx2k conc=8 n=20
+    -> 0.532 req/s
+[gemma4-26b-a4b] closed ctx4k conc=1 n=20
+    -> 0.161 req/s
+[gemma4-26b-a4b] closed ctx4k conc=4 n=20
+    -> 0.340 req/s
+[gemma4-26b-a4b] closed ctx4k conc=8 n=20
+    -> 0.416 req/s
+[gemma4-26b-a4b] closed ctx8k conc=1 n=20
+    -> 0.131 req/s
+[gemma4-26b-a4b] closed ctx8k conc=4 n=20
+    -> 0.243 req/s
+[gemma4-26b-a4b] closed ctx8k conc=8 n=20
+    -> 0.282 req/s
+[gemma4-26b-a4b] open ctx2k rate=0.2659/s (0.5x) for 25 arrivals
+[gemma4-26b-a4b] open ctx2k rate=0.5317/s (1.0x) for 25 arrivals
+[gemma4-26b-a4b] open ctx2k rate=0.7976/s (1.5x) for 25 arrivals
+[gemma4-26b-a4b] open ctx2k rate=1.0635/s (2.0x) for 25 arrivals
+[gemma4-26b-a4b] open ctx4k rate=0.208/s (0.5x) for 25 arrivals
+[gemma4-26b-a4b] open ctx4k rate=0.4159/s (1.0x) for 25 arrivals
+[gemma4-26b-a4b] open ctx4k rate=0.6239/s (1.5x) for 25 arrivals
+[gemma4-26b-a4b] open ctx4k rate=0.8319/s (2.0x) for 25 arrivals
+[gemma4-26b-a4b] open ctx8k rate=0.1411/s (0.5x) for 25 arrivals
+[gemma4-26b-a4b] open ctx8k rate=0.2823/s (1.0x) for 25 arrivals
+[gemma4-26b-a4b] open ctx8k rate=0.4234/s (1.5x) for 25 arrivals
+[gemma4-26b-a4b] open ctx8k rate=0.5645/s (2.0x) for 25 arrivals
+run 82c2b6d4 complete, ~480 queries -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/loadgen/results/results_gemma4-26b-a4b.csv
+[calibrate] ctx2k: 4.00 chars/token -> 2042 prompt tokens (mean of 3)
+[gemma4-26b-a4b] closed ctx2k conc=6 n=6
+    -> 0.072 req/s
+run 94240d75 complete, ~6 queries -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/loadgen/results/thinking_gemma4-26b-a4b.csv
+{
+ "key": "gemma4-26b-a4b",
+ "ready": "1",
+ "startup_s": 267.3,
+ "weights_gib": 47.4,
+ "kv_tokens": 323899.0,
+ "max_concurrency": {
+  "tokens": 12288.0,
+  "x": 26.36
+ },
+ "peak_used_gib": 94.719,
+ "sched_peaks": {
+  "num_requests_running": 25.0,
+  "num_requests_waiting": 7.0,
+  "kv_cache_usage_perc": 0.30388921738798713,
+  "num_preemptions_total": 0.0
+ }
+}
+== 2026-10-14T15:11:07-04:00 done

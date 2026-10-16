@@ -1,0 +1,4 @@
+[calibrate] ctx2k: 4.00 chars/token -> 2042 prompt tokens (mean of 3)
+[gemma4-26b-a4b] closed ctx2k conc=6 n=6
+    -> 0.072 req/s
+run 94240d75 complete, ~6 queries -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/loadgen/results/thinking_gemma4-26b-a4b.csv

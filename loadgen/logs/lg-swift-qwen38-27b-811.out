@@ -1,0 +1,62 @@
+== 2026-10-14T13:30:14-04:00 job=811 node=c001.rowdy.rcac.purdue.edu key=swift-qwen38-27b model=ukisai/Swift-Qwen3.8-27b path=ukisai/Swift-Qwen3.8-27b profile=full port=20811
+== job end 2026-10-14T16:30:11-04:00
+HF_HUB_OFFLINE=1 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True ./ctr vllm serve ukisai/Swift-Qwen3.8-27b --served-model-name swift-qwen38-27b --host 127.0.0.1 --port 20811 --max-model-len 12288 --language-model-only --kv-cache-memory-bytes 32G --gpu-memory-utilization 0.85 --safetensors-load-strategy eager --no-enable-prefix-caching --reasoning-parser qwen3 --seed 0 
+== 2026-10-14T13:34:49-04:00 ready=1 startup_s=269.747
+[calibrate] ctx2k: 3.97 chars/token -> 2085 prompt tokens (mean of 3)
+[calibrate] ctx4k: 4.09 chars/token -> 3989 prompt tokens (mean of 3)
+[calibrate] ctx8k: 4.15 chars/token -> 8159 prompt tokens (mean of 3)
+[swift-qwen38-27b] warmup x2
+[swift-qwen38-27b] closed ctx2k conc=1 n=20
+    -> 0.036 req/s
+[swift-qwen38-27b] closed ctx2k conc=4 n=20
+    -> 0.121 req/s
+[swift-qwen38-27b] closed ctx2k conc=8 n=20
+    -> 0.181 req/s
+[swift-qwen38-27b] closed ctx4k conc=1 n=20
+    -> 0.034 req/s
+[swift-qwen38-27b] closed ctx4k conc=4 n=20
+    -> 0.103 req/s
+[swift-qwen38-27b] closed ctx4k conc=8 n=20
+    -> 0.144 req/s
+[swift-qwen38-27b] closed ctx8k conc=1 n=20
+    -> 0.031 req/s
+[swift-qwen38-27b] closed ctx8k conc=4 n=20
+    -> 0.079 req/s
+[swift-qwen38-27b] closed ctx8k conc=8 n=20
+    -> 0.101 req/s
+[swift-qwen38-27b] open ctx2k rate=0.0904/s (0.5x) for 25 arrivals
+[swift-qwen38-27b] open ctx2k rate=0.1808/s (1.0x) for 25 arrivals
+[swift-qwen38-27b] open ctx2k rate=0.2712/s (1.5x) for 25 arrivals
+[swift-qwen38-27b] open ctx2k rate=0.3616/s (2.0x) for 25 arrivals
+[swift-qwen38-27b] open ctx4k rate=0.0721/s (0.5x) for 25 arrivals
+[swift-qwen38-27b] open ctx4k rate=0.1442/s (1.0x) for 25 arrivals
+[swift-qwen38-27b] open ctx4k rate=0.2163/s (1.5x) for 25 arrivals
+[swift-qwen38-27b] open ctx4k rate=0.2884/s (2.0x) for 25 arrivals
+[swift-qwen38-27b] open ctx8k rate=0.0504/s (0.5x) for 25 arrivals
+[swift-qwen38-27b] open ctx8k rate=0.1008/s (1.0x) for 25 arrivals
+[swift-qwen38-27b] open ctx8k rate=0.1512/s (1.5x) for 25 arrivals
+[swift-qwen38-27b] open ctx8k rate=0.2016/s (2.0x) for 25 arrivals
+run 6c657005 complete, ~480 queries -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/loadgen/results/results_swift-qwen38-27b.csv
+[calibrate] ctx2k: 4.00 chars/token -> 2057 prompt tokens (mean of 3)
+[swift-qwen38-27b] closed ctx2k conc=6 n=6
+    -> 0.026 req/s
+run 47a6104a complete, ~6 queries -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/loadgen/results/thinking_swift-qwen38-27b.csv
+{
+ "key": "swift-qwen38-27b",
+ "ready": "1",
+ "startup_s": 269.7,
+ "weights_gib": 50.22,
+ "kv_tokens": 432020.0,
+ "max_concurrency": {
+  "tokens": 12288.0,
+  "x": 35.16
+ },
+ "peak_used_gib": 97.878,
+ "sched_peaks": {
+  "num_requests_running": 25.0,
+  "num_requests_waiting": 7.0,
+  "kv_cache_usage_perc": 0.5247376311844079,
+  "num_preemptions_total": 0.0
+ }
+}
+== 2026-10-14T15:12:01-04:00 done

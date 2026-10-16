@@ -1,0 +1,4 @@
+[calibrate] ctx2k: 4.02 chars/token -> 2033 prompt tokens (mean of 3)
+[qwen36-35b-a3b-fp8] closed ctx2k conc=6 n=6
+    -> 0.067 req/s
+run 55c44bf9 complete, ~6 queries -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/loadgen/results/thinking_qwen36-35b-a3b-fp8.csv

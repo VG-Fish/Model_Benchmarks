@@ -6,8 +6,14 @@ readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
     "accelerate>=1.15.0",
+    "bitsandbytes>=0.50.2",
+    "datasets>=5.1.0",
     "huggingface-hub>=1.32.0",
+    "matplotlib>=3.11.2",
+    "peft>=0.21.2",
     "safetensors>=0.8.0",
+    "tensorrt-cu13>=11.3.0.99",
+    "tensorrt-cu13-libs>=11.3.0.99",
     "transformers>=5.17.0",
     "vllm>=0.30.0",
 ]
@@ -18,3 +24,16 @@ model-benchmarks = "model_benchmarks:main"
 [build-system]
 requires = ["uv_build>=0.12.11,<0.13.0"]
 build-backend = "uv_build"
+
+[tool.uv.sources]
+tensorrt-cu13-libs = { index = "nvidia" }
+
+[[tool.uv.index]]
+name = "nvidia"
+url = "https://pypi.nvidia.com/"
+explicit = true
+
+[dependency-groups]
+dev = [
+    "pytest>=9.1.1",
+]

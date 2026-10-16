@@ -1,0 +1,9 @@
+[client] prompt check: 0/32 identical
+[client] runtime load: {'name': 'tutor_rt', 'path': '/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/qlora/outputs/e2b/adapter', 'status': 200, 'body': "Success: LoRA adapter 'tutor_rt' added successfully.", 'load_s': 0.156, 'first_two_requests_s': [2.061, 0.216], 'unload_status': 200}
+[client] tutor batch: wall=4.5s tok/s=818.5 strict=1.0 recall=0.7719 noleak=1.0 vs_hf={'hf_mode': 'adapter', 'exact_match': 0, 'first_line_match': 5, 'n': 32, 'mean_char_similarity': 0.407}
+[client] tutor fixed: bs1 39.047 tok/s, bs32 1137.5 tok/s
+[client] co_ta batch: wall=12.1s tok/s=973.8 strict=0.0 recall=0.0439 noleak=1.0 vs_hf={'hf_mode': 'base', 'exact_match': 0, 'first_line_match': 0, 'n': 32, 'mean_char_similarity': 0.133}
+[client] co_ta fixed: bs1 42.533 tok/s, bs32 1238.4 tok/s
+[client] tutor seq: n=32 ttft=0.047 e2e=2.935 dec=38.983 same_as_batch=16
+[client] co_ta seq: n=32 ttft=0.044 e2e=8.72 dec=42.5 same_as_batch=0
+[client] done

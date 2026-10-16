@@ -1,0 +1,15 @@
+  shard 1: 25 tensors, 3.37 GiB, 5s
+  shard 2: 50 tensors, 3.98 GiB, 8s
+  shard 3: 48 tensors, 3.59 GiB, 12s
+  shard 4: 48 tensors, 3.99 GiB, 15s
+  shard 5: 49 tensors, 3.11 GiB, 19s
+  shard 6: 48 tensors, 3.99 GiB, 22s
+  shard 7: 61 tensors, 3.12 GiB, 26s
+  shard 8: 37 tensors, 3.99 GiB, 29s
+  shard 9: 61 tensors, 3.58 GiB, 33s
+  shard 10: 52 tensors, 3.60 GiB, 36s
+  shard 11: 33 tensors, 3.50 GiB, 40s
+  shard 12: 48 tensors, 3.99 GiB, 43s
+  shard 13: 430 tensors, 3.71 GiB, 47s
+  shard 14: 23 tensors, 0.54 GiB, 48s
+done: 1013 tensors, 48.07 GiB in 14 shards, verified 9 tensors, 48s -> /home/gopal21/.cache/task4_reshard/gemma-4-26B-A4B-it

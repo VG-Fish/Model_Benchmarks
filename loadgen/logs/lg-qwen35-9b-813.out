@@ -1,0 +1,62 @@
+== 2026-10-14T13:30:14-04:00 job=813 node=c002.rowdy.rcac.purdue.edu key=qwen35-9b model=Qwen/Qwen3.5-9B path=Qwen/Qwen3.5-9B profile=full port=20813
+== job end 2026-10-14T15:00:11-04:00
+HF_HUB_OFFLINE=1 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True ./ctr vllm serve Qwen/Qwen3.5-9B --served-model-name qwen35-9b --host 127.0.0.1 --port 20813 --max-model-len 12288 --language-model-only --kv-cache-memory-bytes 32G --gpu-memory-utilization 0.85 --safetensors-load-strategy eager --no-enable-prefix-caching --reasoning-parser qwen3 --seed 0 
+== 2026-10-14T13:33:07-04:00 ready=1 startup_s=168.139
+[calibrate] ctx2k: 3.97 chars/token -> 2085 prompt tokens (mean of 3)
+[calibrate] ctx4k: 4.09 chars/token -> 3989 prompt tokens (mean of 3)
+[calibrate] ctx8k: 4.15 chars/token -> 8159 prompt tokens (mean of 3)
+[qwen35-9b] warmup x2
+[qwen35-9b] closed ctx2k conc=1 n=20
+    -> 0.102 req/s
+[qwen35-9b] closed ctx2k conc=4 n=20
+    -> 0.375 req/s
+[qwen35-9b] closed ctx2k conc=8 n=20
+    -> 0.556 req/s
+[qwen35-9b] closed ctx4k conc=1 n=20
+    -> 0.097 req/s
+[qwen35-9b] closed ctx4k conc=4 n=20
+    -> 0.317 req/s
+[qwen35-9b] closed ctx4k conc=8 n=20
+    -> 0.438 req/s
+[qwen35-9b] closed ctx8k conc=1 n=20
+    -> 0.088 req/s
+[qwen35-9b] closed ctx8k conc=4 n=20
+    -> 0.240 req/s
+[qwen35-9b] closed ctx8k conc=8 n=20
+    -> 0.302 req/s
+[qwen35-9b] open ctx2k rate=0.278/s (0.5x) for 25 arrivals
+[qwen35-9b] open ctx2k rate=0.556/s (1.0x) for 25 arrivals
+[qwen35-9b] open ctx2k rate=0.8339/s (1.5x) for 25 arrivals
+[qwen35-9b] open ctx2k rate=1.1119/s (2.0x) for 25 arrivals
+[qwen35-9b] open ctx4k rate=0.2192/s (0.5x) for 25 arrivals
+[qwen35-9b] open ctx4k rate=0.4384/s (1.0x) for 25 arrivals
+[qwen35-9b] open ctx4k rate=0.6576/s (1.5x) for 25 arrivals
+[qwen35-9b] open ctx4k rate=0.8769/s (2.0x) for 25 arrivals
+[qwen35-9b] open ctx8k rate=0.1509/s (0.5x) for 25 arrivals
+[qwen35-9b] open ctx8k rate=0.3018/s (1.0x) for 25 arrivals
+[qwen35-9b] open ctx8k rate=0.4527/s (1.5x) for 25 arrivals
+[qwen35-9b] open ctx8k rate=0.6036/s (2.0x) for 25 arrivals
+run 506a77da complete, ~480 queries -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/loadgen/results/results_qwen35-9b.csv
+[calibrate] ctx2k: 4.02 chars/token -> 2033 prompt tokens (mean of 3)
+[qwen35-9b] closed ctx2k conc=6 n=6
+    -> 0.020 req/s
+run 9c731da3 complete, ~6 queries -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/loadgen/results/thinking_qwen35-9b.csv
+{
+ "key": "qwen35-9b",
+ "ready": "1",
+ "startup_s": 168.1,
+ "weights_gib": 16.8,
+ "kv_tokens": 903395.0,
+ "max_concurrency": {
+  "tokens": 12288.0,
+  "x": 73.52
+ },
+ "peak_used_gib": 65.914,
+ "sched_peaks": {
+  "num_requests_running": 25.0,
+  "num_requests_waiting": 7.0,
+  "kv_cache_usage_perc": 0.24042338709677424,
+  "num_preemptions_total": 0.0
+ }
+}
+== 2026-10-14T14:09:30-04:00 done

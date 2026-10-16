@@ -1,0 +1,105 @@
+{
+ "ckpt_key": "ornith9b-bf16-base",
+ "k": 0,
+ "tools": 0,
+ "model_path": "ukisai/Swift-1.5-Ornith-9B",
+ "port": 20843,
+ "base_url": "http://127.0.0.1:20843/v1",
+ "job_id": "843",
+ "node": "c003.rowdy.rcac.purdue.edu",
+ "t_launch": 1792113572.4172416,
+ "t_ready": 1792113736.5084078,
+ "ready": 1,
+ "job_end": 1792115363,
+ "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/servers/ornith9b-bf16-base.mtp0-843",
+ "startup_s": 164.1,
+ "vllm_log": {
+  "model_loading": {
+   "weights_gib": 16.8,
+   "load_s": 30.816108
+  },
+  "loading_weights": {
+   "s": 27.53
+  },
+  "kv_reserved": {
+   "initial_free_gib": 113.59,
+   "kv_reserved_gib": 32.0
+  },
+  "kv_tokens": {
+   "tokens": 929206.0
+  },
+  "max_concurrency": {
+   "tokens": 16384.0,
+   "x": 56.71
+  },
+  "graph_capture": {
+   "s": 21.0,
+   "gib": 0.15
+  },
+  "torch_compile": {
+   "s": 18.98
+  },
+  "init_engine": {
+   "s": 64.71
+  },
+  "log_bytes": 72024
+ },
+ "spec_decode_log": [],
+ "warnings": [
+  "(EngineCore pid=293549) WARNING 10-15 21:22:19 [jit_monitor.py:141] Triton kernel JIT compilation during inference: _update_committed_marker_cache_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.",
+  "(EngineCore pid=293549) WARNING 10-15 21:22:19 [jit_monitor.py:141] Triton kernel JIT compilation during inference: _thinking_budget_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.",
+  "(EngineCore pid=293549) WARNING 10-15 21:22:19 [jit_monitor.py:141] Triton kernel JIT compilation during inference: _gumbel_sample_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.",
+  "(APIServer pid=293080) WARNING 10-15 21:33:15 [utils.py:652] [shutdown] Process manager: force killing remaining processes count=1",
+  "(APIServer pid=293080) WARNING 10-15 21:33:15 [utils.py:657] [shutdown] Process manager: force killing remaining process EngineCore pid 293549"
+ ],
+ "fp4_kernel_lines": [],
+ "mem": {
+  "n_samples": 780,
+  "interval_s": 1.06,
+  "mem_total_gib": 123.764,
+  "sys_used_idle_gib": 6.32,
+  "sys_used_at_ready_gib": 65.927,
+  "sys_used_peak_startup_gib": 65.93,
+  "sys_used_peak_bench_gib": 65.927,
+  "sys_used_peak_gib": 65.93,
+  "vllm_rss_at_ready_gib": 5.124,
+  "vllm_rss_peak_gib": 13.244,
+  "page_cache_peak_gib": 21.362,
+  "smi_apps_peak_mib": 51848.0,
+  "smi_apps_at_ready_mib": 50976.0,
+  "smi_raw_examples": [
+   "293549, 17754",
+   "293549, 17994",
+   "293549, 18006",
+   "293549, 18130",
+   "293549, 19754"
+  ],
+  "footprint_at_ready_gib": 59.61,
+  "footprint_peak_startup_gib": 59.61,
+  "footprint_peak_bench_gib": 59.61,
+  "footprint_peak_gib": 59.61
+ },
+ "serve_args": [
+  "ukisai/Swift-1.5-Ornith-9B",
+  "--served-model-name",
+  "ornith9b-bf16-base",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "20843",
+  "--max-model-len",
+  "16384",
+  "--language-model-only",
+  "--kv-cache-memory-bytes",
+  "32G",
+  "--gpu-memory-utilization",
+  "0.85",
+  "--safetensors-load-strategy",
+  "eager",
+  "--no-enable-prefix-caching",
+  "--seed",
+  "0",
+  "--reasoning-parser",
+  "qwen3"
+ ]
+}

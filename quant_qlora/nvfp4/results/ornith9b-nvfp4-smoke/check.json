@@ -1,0 +1,92 @@
+{
+ "key": "ornith9b-nvfp4-smoke",
+ "ckpt": "(deleted) 16-sample prompt-only calib",
+ "created": "2026-10-15T21:19:39",
+ "fp4_kernel_lines": [
+  "Using FlashInferCutlassNvFp4LinearKernel for NVFP4 GEMM"
+ ],
+ "fp8_kernel_lines": [
+  "Selected FlashInferFP8ScaledMMLinearKernel for MergedColumnParallelLinear",
+  "Selected FlashInferFP8ScaledMMLinearKernel for QKVParallelLinear",
+  "Selected FlashInferFP8ScaledMMLinearKernel for RowParallelLinear"
+ ],
+ "kernel_lines": [
+  "Selected FlashInferFP8ScaledMMLinearKernel for MergedColumnParallelLinear",
+  "Selected FlashInferFP8ScaledMMLinearKernel for QKVParallelLinear",
+  "Selected FlashInferFP8ScaledMMLinearKernel for RowParallelLinear",
+  "Using FlashInferCutlassNvFp4LinearKernel for NVFP4 GEMM"
+ ],
+ "quant_lines": [
+  "quantization=modelopt_mixed,"
+ ],
+ "server_errors": [],
+ "mtp": {
+  "drafts": 4902,
+  "draft_tokens": 4902,
+  "accepted_tokens": 3691,
+  "acceptance_rate": 0.753,
+  "mean_accept_len": 1.753,
+  "accepted_per_pos": {
+   "num_accepted_tokens_per_pos[0]": 3691,
+   "num_accepted_tokens_per_pos_created[0]": 0
+  }
+ },
+ "pass": {
+  "cand": 19,
+  "ref": 21,
+  "n": 24
+ },
+ "per_category": {
+  "concept": [
+   5,
+   5,
+   5
+  ],
+  "numeric": [
+   6,
+   5,
+   4
+  ],
+  "troubleshooting": [
+   5,
+   4,
+   4
+  ],
+  "code": [
+   5,
+   4,
+   3
+  ],
+  "long_context": [
+   3,
+   3,
+   3
+  ]
+ },
+ "agreement": {
+  "exact": 0,
+  "n": 24,
+  "word_ratio_mean": 0.236,
+  "word_ratio_median": 0.226,
+  "prefix_frac_median": 0.0,
+  "same_verdict": 22
+ },
+ "decode_tok_s_median": {
+  "cand": 36.457355916666664,
+  "ref": 14.035203185700908
+ },
+ "length_capped": {
+  "cand": 0,
+  "ref": 0
+ },
+ "mtp_k": 1,
+ "serving_mem_gib": 48.8,
+ "weights_gib": 9.6,
+ "startup_s": 746,
+ "job_note": "Smoke: Slurm job 835 on c002; calibration was 16 prompt-only samples, not the real set. startup 746 s includes ~9 min waiting on another job building FlashInfer FP4 kernels.",
+ "gates": {
+  "fp4_kernel": true,
+  "mtp_accepts": true,
+  "pass_rate_within_2": true
+ }
+}

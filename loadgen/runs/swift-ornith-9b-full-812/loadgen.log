@@ -1,0 +1,35 @@
+[calibrate] ctx2k: 3.97 chars/token -> 2085 prompt tokens (mean of 3)
+[calibrate] ctx4k: 4.09 chars/token -> 3989 prompt tokens (mean of 3)
+[calibrate] ctx8k: 4.15 chars/token -> 8159 prompt tokens (mean of 3)
+[swift-ornith-9b] warmup x2
+[swift-ornith-9b] closed ctx2k conc=1 n=20
+    -> 0.102 req/s
+[swift-ornith-9b] closed ctx2k conc=4 n=20
+    -> 0.374 req/s
+[swift-ornith-9b] closed ctx2k conc=8 n=20
+    -> 0.554 req/s
+[swift-ornith-9b] closed ctx4k conc=1 n=20
+    -> 0.097 req/s
+[swift-ornith-9b] closed ctx4k conc=4 n=20
+    -> 0.316 req/s
+[swift-ornith-9b] closed ctx4k conc=8 n=20
+    -> 0.436 req/s
+[swift-ornith-9b] closed ctx8k conc=1 n=20
+    -> 0.087 req/s
+[swift-ornith-9b] closed ctx8k conc=4 n=20
+    -> 0.239 req/s
+[swift-ornith-9b] closed ctx8k conc=8 n=20
+    -> 0.300 req/s
+[swift-ornith-9b] open ctx2k rate=0.277/s (0.5x) for 25 arrivals
+[swift-ornith-9b] open ctx2k rate=0.554/s (1.0x) for 25 arrivals
+[swift-ornith-9b] open ctx2k rate=0.8309/s (1.5x) for 25 arrivals
+[swift-ornith-9b] open ctx2k rate=1.1079/s (2.0x) for 25 arrivals
+[swift-ornith-9b] open ctx4k rate=0.218/s (0.5x) for 25 arrivals
+[swift-ornith-9b] open ctx4k rate=0.436/s (1.0x) for 25 arrivals
+[swift-ornith-9b] open ctx4k rate=0.654/s (1.5x) for 25 arrivals
+[swift-ornith-9b] open ctx4k rate=0.872/s (2.0x) for 25 arrivals
+[swift-ornith-9b] open ctx8k rate=0.15/s (0.5x) for 25 arrivals
+[swift-ornith-9b] open ctx8k rate=0.3/s (1.0x) for 25 arrivals
+[swift-ornith-9b] open ctx8k rate=0.45/s (1.5x) for 25 arrivals
+[swift-ornith-9b] open ctx8k rate=0.6/s (2.0x) for 25 arrivals
+run 9b00ea01 complete, ~480 queries -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/loadgen/results/results_swift-ornith-9b.csv

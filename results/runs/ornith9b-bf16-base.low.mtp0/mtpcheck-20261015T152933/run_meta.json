@@ -1,0 +1,123 @@
+{
+ "config_id": "ornith9b-bf16-base.low.mtp0",
+ "ckpt_key": "ornith9b-bf16-base",
+ "model": "ornith9b",
+ "fmt": "bf16",
+ "train": "base",
+ "level": "low",
+ "k": 0,
+ "option": null,
+ "kind": "mtpcheck",
+ "mechanism": "budget",
+ "budget_tokens": 380,
+ "cap_tokens": 4096,
+ "limit_tokens_sent": 380,
+ "request_extras": {
+  "thinking_token_budget": 380,
+  "chat_template_kwargs": {
+   "enable_thinking": true
+  }
+ },
+ "sampling": "greedy",
+ "sampling_params": {
+  "temperature": 0.0
+ },
+ "seeds": [
+  0
+ ],
+ "n_samples": 1,
+ "concurrency": 8,
+ "answer_max_tokens": 2048,
+ "max_model_len": 16384,
+ "eval_file": "quant_qlora/quant_compare/eval_set.jsonl",
+ "eval_sha256_16": "df3d5aa62ee1dcb7",
+ "n_questions": 24,
+ "n_requests": 24,
+ "n_done": 24,
+ "n_errors": 0,
+ "complete": true,
+ "checkpoint_path": "ukisai/Swift-1.5-Ornith-9B",
+ "served_flags": [
+  "ukisai/Swift-1.5-Ornith-9B",
+  "--served-model-name",
+  "ornith9b-bf16-base",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "20828",
+  "--max-model-len",
+  "16384",
+  "--language-model-only",
+  "--kv-cache-memory-bytes",
+  "32G",
+  "--gpu-memory-utilization",
+  "0.85",
+  "--safetensors-load-strategy",
+  "eager",
+  "--no-enable-prefix-caching",
+  "--seed",
+  "0",
+  "--reasoning-parser",
+  "qwen3"
+ ],
+ "server_dir": "results/servers/ornith9b-bf16-base.mtp0-828",
+ "server_startup_s": 167.2,
+ "vllm_version": "0.30.0",
+ "node": "c000.rowdy.rcac.purdue.edu",
+ "job_id": "828",
+ "budgets_file": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/budgets.json",
+ "start_utc": "2026-10-15T15:30:37+00:00",
+ "end_utc": "2026-10-15T15:33:37+00:00",
+ "start_epoch": 1792078237.753,
+ "end_epoch": 1792078417.242,
+ "wall_s": 179.5,
+ "warmup": {
+  "n": 8,
+  "max_tokens": 1024,
+  "s": 64.1,
+  "errors": 0
+ },
+ "spec_decode_before": {
+  "spec_decode_num_drafts": 0.0,
+  "spec_decode_num_draft_tokens": 0.0,
+  "spec_decode_num_accepted_tokens": 0.0,
+  "num_preemptions": 0.0,
+  "prompt_tokens": 69221.0,
+  "generation_tokens": 164279.0,
+  "request_success": 200.0,
+  "accepted_per_pos": {}
+ },
+ "spec_decode_after": {
+  "spec_decode_num_drafts": 0.0,
+  "spec_decode_num_draft_tokens": 0.0,
+  "spec_decode_num_accepted_tokens": 0.0,
+  "num_preemptions": 0.0,
+  "prompt_tokens": 79424.0,
+  "generation_tokens": 180825.0,
+  "request_success": 224.0,
+  "accepted_per_pos": {}
+ },
+ "spec_decode_delta": {
+  "spec_decode_num_drafts": 0.0,
+  "spec_decode_num_draft_tokens": 0.0,
+  "spec_decode_num_accepted_tokens": 0.0,
+  "num_preemptions": 0.0,
+  "prompt_tokens": 10203.0,
+  "generation_tokens": 16546.0,
+  "request_success": 24.0
+ },
+ "mtp_mean_accept_len": null,
+ "mtp_draft_accept_rate": null,
+ "mtp_accept_rate_per_pos": [],
+ "serving_mem_gib": 57.82,
+ "mem": {
+  "serving_mem_gib": 57.82,
+  "footprint_at_run_start_gib": 57.82,
+  "footprint_peak_before_run_gib": 59.49,
+  "sys_used_idle_gib": 6.321,
+  "mem_total_gib": 123.764,
+  "vllm_rss_peak_gib": 16.08
+ },
+ "fp4_kernel_line": null,
+ "fp4_kernel_lines": []
+}

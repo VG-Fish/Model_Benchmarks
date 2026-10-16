@@ -1,0 +1,33 @@
+{
+ "delta": {
+  "vllm:spec_decode_num_drafts_total": 7890.0,
+  "vllm:spec_decode_num_drafts_created": 0.0,
+  "vllm:spec_decode_num_draft_tokens_total": 7890.0,
+  "vllm:spec_decode_num_draft_tokens_created": 0.0,
+  "vllm:spec_decode_num_accepted_tokens_total": 6562.0,
+  "vllm:spec_decode_num_accepted_tokens_created": 0.0,
+  "vllm:spec_decode_num_accepted_tokens_per_pos_total[0]": 6562.0,
+  "vllm:spec_decode_num_accepted_tokens_per_pos_created[0]": 0.0
+ },
+ "drafts": 7890.0,
+ "draft_tokens": 7890.0,
+ "accepted_tokens": 6562.0,
+ "mean_accept_len": 1.831685678073511,
+ "draft_accept_rate": 0.8316856780735108,
+ "per_pos_accept_rate": {
+  "0": 0.8316856780735108
+ },
+ "metric_names": [
+  "vllm:spec_decode_num_accepted_tokens_created",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_created",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_total",
+  "vllm:spec_decode_num_accepted_tokens_total",
+  "vllm:spec_decode_num_draft_tokens_created",
+  "vllm:spec_decode_num_draft_tokens_total",
+  "vllm:spec_decode_num_drafts_created",
+  "vllm:spec_decode_num_drafts_total"
+ ],
+ "label": "on",
+ "wall_s": 658.4408218860626,
+ "n": 10
+}

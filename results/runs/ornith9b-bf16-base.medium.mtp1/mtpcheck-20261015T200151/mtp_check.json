@@ -1,0 +1,256 @@
+{
+ "run": "results/runs/ornith9b-bf16-base.medium.mtp1/mtpcheck-20261015T200151",
+ "ref_run": "results/runs/ornith9b-bf16-base.medium.mtp0/mtpcheck-20261015T153337",
+ "n_compared": 24,
+ "n_matching": 0,
+ "n_errors": 0,
+ "n_missing_in_ref": 0,
+ "exact_match_vs_mtp0": 0.0,
+ "all_match": false,
+ "reasoning_match_rate": 0.0833,
+ "mean_agree_prefix_frac": 0.0516,
+ "p90_total_s": 55.9794,
+ "p90_total_s_ref": 83.51658,
+ "questions": [
+  {
+   "question_id": "numeric_02_noninverting_gain",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": false,
+   "first_diff_char": 0,
+   "len_k": 565,
+   "len_0": 458,
+   "agree_prefix_frac": 0.0
+  },
+  {
+   "question_id": "numeric_01_rc_time_constant",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 0,
+   "len_k": 583,
+   "len_0": 585,
+   "agree_prefix_frac": 0.0
+  },
+  {
+   "question_id": "numeric_03_loaded_divider",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": false,
+   "first_diff_char": 46,
+   "len_k": 979,
+   "len_0": 1010,
+   "agree_prefix_frac": 0.0455
+  },
+  {
+   "question_id": "concept_05_opamp_golden_rules",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": false,
+   "first_diff_char": 0,
+   "len_k": 1806,
+   "len_0": 1747,
+   "agree_prefix_frac": 0.0
+  },
+  {
+   "question_id": "concept_01_floating_input",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": false,
+   "first_diff_char": 0,
+   "len_k": 1680,
+   "len_0": 1523,
+   "agree_prefix_frac": 0.0
+  },
+  {
+   "question_id": "concept_04_blocking_nonblocking",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": false,
+   "first_diff_char": 27,
+   "len_k": 1685,
+   "len_0": 1746,
+   "agree_prefix_frac": 0.0155
+  },
+  {
+   "question_id": "numeric_05_led_resistor",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": false,
+   "first_diff_char": 19,
+   "len_k": 863,
+   "len_0": 800,
+   "agree_prefix_frac": 0.022
+  },
+  {
+   "question_id": "concept_02_decoupling_cap",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": false,
+   "first_diff_char": 3,
+   "len_k": 1651,
+   "len_0": 1663,
+   "agree_prefix_frac": 0.0018
+  },
+  {
+   "question_id": "concept_03_probe_10x_ac_coupling",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": false,
+   "first_diff_char": 108,
+   "len_k": 1628,
+   "len_0": 1822,
+   "agree_prefix_frac": 0.0593
+  },
+  {
+   "question_id": "numeric_04_rc_cutoff",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": false,
+   "first_diff_char": 0,
+   "len_k": 657,
+   "len_0": 524,
+   "agree_prefix_frac": 0.0
+  },
+  {
+   "question_id": "numeric_06_555_astable",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": false,
+   "first_diff_char": 80,
+   "len_k": 1146,
+   "len_0": 1000,
+   "agree_prefix_frac": 0.0698
+  },
+  {
+   "question_id": "trouble_01_led_polarity",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": false,
+   "first_diff_char": 6,
+   "len_k": 780,
+   "len_0": 801,
+   "agree_prefix_frac": 0.0075
+  },
+  {
+   "question_id": "trouble_02_breadboard_same_row",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": false,
+   "first_diff_char": 2,
+   "len_k": 1262,
+   "len_0": 948,
+   "agree_prefix_frac": 0.0016
+  },
+  {
+   "question_id": "trouble_04_serial_garbage",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": false,
+   "first_diff_char": 6,
+   "len_k": 1050,
+   "len_0": 990,
+   "agree_prefix_frac": 0.0057
+  },
+  {
+   "question_id": "trouble_03_opamp_saturated",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": false,
+   "first_diff_char": 2,
+   "len_k": 1754,
+   "len_0": 1115,
+   "agree_prefix_frac": 0.0011
+  },
+  {
+   "question_id": "code_01_assignment_in_if",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": false,
+   "first_diff_char": 13,
+   "len_k": 875,
+   "len_0": 908,
+   "agree_prefix_frac": 0.0143
+  },
+  {
+   "question_id": "trouble_05_fgen_double_amplitude",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": false,
+   "first_diff_char": 4,
+   "len_k": 1170,
+   "len_0": 1592,
+   "agree_prefix_frac": 0.0025
+  },
+  {
+   "question_id": "long_02_fsm_handout_reset_yellow",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": false,
+   "first_diff_char": 610,
+   "len_k": 854,
+   "len_0": 790,
+   "agree_prefix_frac": 0.7143
+  },
+  {
+   "question_id": "code_02_volatile_isr",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": false,
+   "first_diff_char": 6,
+   "len_k": 2230,
+   "len_0": 1538,
+   "agree_prefix_frac": 0.0027
+  },
+  {
+   "question_id": "code_05_verilog_blocking_shift",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": false,
+   "first_diff_char": 0,
+   "len_k": 1003,
+   "len_0": 879,
+   "agree_prefix_frac": 0.0
+  },
+  {
+   "question_id": "code_03_int_overflow",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": false,
+   "first_diff_char": 2,
+   "len_k": 797,
+   "len_0": 903,
+   "agree_prefix_frac": 0.0022
+  },
+  {
+   "question_id": "code_04_verilog_latch",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": false,
+   "first_diff_char": 0,
+   "len_k": 1402,
+   "len_0": 1348,
+   "agree_prefix_frac": 0.0
+  },
+  {
+   "question_id": "long_03_motor_handout_supply",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": false,
+   "first_diff_char": 0,
+   "len_k": 1197,
+   "len_0": 1207,
+   "agree_prefix_frac": 0.0
+  },
+  {
+   "question_id": "long_01_rc_handout_partC",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 346,
+   "len_k": 1091,
+   "len_0": 1266,
+   "agree_prefix_frac": 0.2733
+  }
+ ]
+}

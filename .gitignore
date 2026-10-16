@@ -8,6 +8,21 @@ wheels/
 
 # Virtual environments
 .venv
+.venv-*/
+
+# Container image and build log (rebuild with ./ctr build)
+container/*.sif
+container/build.log
+container/.unison.*
+# build.py state (hashes of the inputs of the last build)
+.build/
+
+# Model weights and adapters live on rowdy only
+*.safetensors
+*.gguf
 
 # Secrets (HF_TOKEN)
 .env
+
+# Agent working notes
+.agent_notes/

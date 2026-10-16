@@ -1,0 +1,93 @@
+#!/usr/bin/env bash
+# Run a command inside the vLLM *nightly* Apptainer image: a second runtime, only for models the
+# serving venv (vllm 0.30.0, ./ctr) cannot load yet, e.g. nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB.
+# Same interface as ./ctr for running commands and GPU shells; see `./ctr-nightly help`.
+# The repo's .venv is never used here, and host Python settings (PYTHONPATH, conda, ~/.local site
+# packages) are kept out: the container starts from a clean environment and only the variables a
+# vLLM job needs (HF_*, VLLM_*, PYTORCH_*, CUDA_*, SLURM_*, ... see PASS_RE) are passed in.
+set -euo pipefail
+
+ROOT="$(cd "$(dirname "$(readlink -f "${BASH_SOURCE[0]}")")" && pwd)"
+CDIR=${CTR_NIGHTLY_DIR:-/scratch/rowdy/gopal21/gb10_sweep/containers}
+SIF=${CTR_NIGHTLY_SIF:-$CDIR/vllm-nightly.sif}        # symlink -> vllm-nightly-<commit9>.sif
+PYEXT=${CTR_NIGHTLY_PYEXT:-$CDIR/pyext}              # extra packages (b12x), see `pip-ext`
+JIT=${CTR_NIGHTLY_JIT:-$CDIR/jit-cache}              # FlashInfer/Triton/CuTe JIT caches of this runtime
+
+: "${CTR_ACCOUNT:=mithuna}"
+: "${CTR_PARTITION:=gb10}"
+: "${CTR_GPUS:=1}"
+: "${CTR_CPUS:=20}"
+: "${CTR_TIME:=01:00:00}"
+: "${CTR_SRUN_ARGS:=}"
+
+PASS_RE='^(HF_|HUGGINGFACE_|TRANSFORMERS_|VLLM_|PYTORCH_|TORCH|CUDA_|NCCL_|NVIDIA_|FLASHINFER_|TRITON_|CUTE_|B12X|MAX_JOBS$|OMP_|MKL_|PYTHONUNBUFFERED$|PYTHONHASHSEED$|DO_NOT_TRACK$|SLURM_|TMPDIR$|TZ$|LANG$|LC_|TERM$)'
+
+usage() {
+  cat <<EOF
+Usage: ./ctr-nightly <command> [args...]
+
+  <cmd>...          Run any command in the nightly image, e.g. ./ctr-nightly vllm --version
+  shell             Interactive shell in the image
+  gpu [cmd...]      Same, on a GB10 node via srun (no cmd = shell)
+  pip-ext <pkg>...  pip install packages the image lacks into \$PYEXT (no deps; on PYTHONPATH)
+  info              Image, vllm/torch/CUDA versions, extra packages
+
+Image: $SIF
+Extra packages: $PYEXT    JIT caches: $JIT
+GPU job settings (env vars): CTR_ACCOUNT=$CTR_ACCOUNT CTR_PARTITION=$CTR_PARTITION CTR_GPUS=$CTR_GPUS
+  CTR_CPUS=$CTR_CPUS CTR_TIME=$CTR_TIME CTR_SRUN_ARGS="extra srun flags"
+EOF
+}
+
+in_container() {
+  if [[ ! -f "$SIF" ]]; then
+    echo "ctr-nightly: no image at $SIF; run phase0/nemotron/setup_login.sh pull" >&2
+    exit 1
+  fi
+  local flags=(--cleanenv)
+  [[ -e /dev/nvidiactl ]] && flags+=(--nv)
+  [[ -d /scratch ]] && flags+=(--bind /scratch)
+  local v
+  while IFS= read -r v; do
+    [[ $v =~ $PASS_RE ]] && export "APPTAINERENV_$v=${!v}"
+  done < <(compgen -e)
+  mkdir -p "$JIT" "$PYEXT" 2>/dev/null || true
+  export APPTAINERENV_PYTHONNOUSERSITE=1
+  export APPTAINERENV_PYTHONPATH="$PYEXT"
+  export APPTAINERENV_FLASHINFER_WORKSPACE_BASE="${FLASHINFER_WORKSPACE_BASE:-$JIT}"
+  export APPTAINERENV_TRITON_CACHE_DIR="${TRITON_CACHE_DIR:-$JIT/triton}"
+  export APPTAINERENV_CUTE_DSL_CACHE_DIR="${CUTE_DSL_CACHE_DIR:-$JIT/cute_dsl}"
+  local sub="$1"; shift
+  exec apptainer "$sub" "${flags[@]}" "$SIF" "$@"
+}
+
+cmd="${1:-help}"
+[[ $# -gt 0 ]] && shift
+case "$cmd" in
+  help|-h|--help)
+    usage ;;
+  shell)
+    in_container shell ;;
+  pip-ext)
+    [[ $# -gt 0 ]] || { echo "usage: ./ctr-nightly pip-ext <pkg>..." >&2; exit 2; }
+    in_container exec python3 -m pip install --no-deps --no-cache-dir --upgrade --target "$PYEXT" "$@" ;;
+  info)
+    in_container exec python3 -c '
+import importlib, sys
+print("python", sys.version.split()[0])
+for m in ("vllm", "torch", "flashinfer", "transformers", "b12x", "cutlass", "triton"):
+    try:
+        mod = importlib.import_module(m); print(m, getattr(mod, "__version__", "?"), getattr(mod, "__file__", ""))
+    except Exception as e:
+        print(m, "MISSING", type(e).__name__, str(e)[:120])
+import torch; print("cuda", torch.version.cuda, "available", torch.cuda.is_available())
+' ;;
+  gpu)
+    [[ $# -eq 0 ]] && set -- shell
+    pty=(); [[ -t 0 ]] && pty=(--pty)
+    # shellcheck disable=SC2086
+    exec srun -A "$CTR_ACCOUNT" -p "$CTR_PARTITION" --gres="gpu:$CTR_GPUS" -c "$CTR_CPUS" \
+      -t "$CTR_TIME" -n 1 "${pty[@]}" $CTR_SRUN_ARGS "$ROOT/ctr-nightly" "$@" ;;
+  *)
+    in_container exec "$cmd" "$@" ;;
+esac

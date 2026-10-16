@@ -1,0 +1,21 @@
+{
+ "source_adapter": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/qlora/outputs/31b/adapter",
+ "base": "google/gemma-4-31B-it",
+ "k_eq_v_layers": [
+  5,
+  11,
+  17,
+  23,
+  29,
+  35,
+  41,
+  47,
+  53,
+  59
+ ],
+ "tensors_in": 820,
+ "tensors_out": 840,
+ "seconds": 7.4,
+ "note": "v_proj LoRA = copy of k_proj LoRA in attention_k_eq_v layers, for vLLM's fused qkv_proj"
+}
+added 20 tensors, e.g. ['base_model.model.model.language_model.layers.11.self_attn.v_proj.lora_A.weight', 'base_model.model.model.language_model.layers.11.self_attn.v_proj.lora_B.weight']

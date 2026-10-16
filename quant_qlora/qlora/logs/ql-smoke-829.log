@@ -1,0 +1,123 @@
+== 2026-10-15T10:57:47-04:00 job=829 node=c001.rowdy.rcac.purdue.edu model=ukisai/Swift-1.5-Ornith-9B key=ornith9b-bf16-qlora-smoke stages=train,merge,serve
+== 2026-10-15T10:57:47-04:00 train fla=1 steps=20
+[train] load stats: {'load_time_s': 17.0, 'after_load_cuda_allocated_gb': 7.34, 'after_load_cuda_reserved_gb': 7.4, 'load_peak_cuda_allocated_gb': 7.37, 'after_load_rss_gb': 1.68, 'load_peak_rss_gb': 19.15, 'model_memory_footprint_gb': 7.23}
+[train] libs: {'torch': '2.13.0+cu130', 'transformers': '5.17.0', 'peft': '0.21.2', 'bitsandbytes': '0.50.2', 'fla': '0.5.2', 'causal_conv1d': None}
+[train] data: {'n_records': 48, 'n_kept': 48, 'n_overlong': 0, 'overlong_policy': 'drop', 'n_with_thinking': 36, 'levels': {'off': 12, 'low': 12, 'medium': 12, 'high': 12}, 'tokens': 56735, 'supervised_tokens': 52636, 'seq_len_mean': 1182.0, 'seq_len_max': 3395, 'seq_len_p90': 3290}
+[train] LoRA on 200 modules {'linear_attn.out_proj': 24, 'linear_attn.in_proj_qkv': 24, 'linear_attn.in_proj_z': 24, 'mlp.gate_proj': 32, 'mlp.up_proj': 32, 'mlp.down_proj': 32, 'self_attn.q_proj': 8, 'self_attn.k_proj': 8, 'self_attn.v_proj': 8, 'self_attn.o_proj': 8}; trainable 40.11 M of 5.77 B (0.696%), dtypes ['torch.float32']
+[train] done: {"optimizer_steps": 12, "epochs": 2.0, "train_time_s": 361.5, "tokens_seen": 113470, "supervised_tokens_seen": 105272, "padded_tokens": 129852, "tokens_per_s": 313.9, "supervised_tokens_per_s": 291.2, "loss_first_step": 1.5209, "loss_last_step": 0.8628, "loss_mean_last_5": 0.9382, "heldout_loss": {"before": 1.3031, "epoch_1.00": 0.9992, "epoch_2.00": 0.8805}}
+[train] memory: {"train_peak_cuda_allocated_gb": 14.47, "train_peak_cuda_reserved_gb": 15.92, "rss_before_train_gb": 2.8, "process_peak_rss_gb_lifetime": 19.15, "sampled_peak_rss_gb": 18.65, "system_memavailable_start_gb": 117.1, "system_memavailable_min_gb": 96.88, "system_mem_used_delta_peak_gb": 20.22, "note": "GB10 has 128 GB unified CPU+GPU memory; cuda numbers are PyTorch allocator stats (reset just before the training loop); RSS/MemAvailable cover the whole process including loading and quantization."}
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 7:59.73
+	Maximum resident set size (kbytes): 20081600
+== 2026-10-15T11:05:46-04:00 torch-path comparison, 4 steps
+[train] load stats: {'load_time_s': 15.5, 'after_load_cuda_allocated_gb': 7.34, 'after_load_cuda_reserved_gb': 7.4, 'load_peak_cuda_allocated_gb': 7.37, 'after_load_rss_gb': 1.63, 'load_peak_rss_gb': 19.1, 'model_memory_footprint_gb': 7.23}
+[train] libs: {'torch': '2.13.0+cu130', 'transformers': '5.17.0', 'peft': '0.21.2', 'bitsandbytes': '0.50.2', 'fla': None, 'causal_conv1d': None}
+[train] data: {'n_records': 48, 'n_kept': 48, 'n_overlong': 0, 'overlong_policy': 'drop', 'n_with_thinking': 36, 'levels': {'off': 12, 'low': 12, 'medium': 12, 'high': 12}, 'tokens': 56735, 'supervised_tokens': 52636, 'seq_len_mean': 1182.0, 'seq_len_max': 3395, 'seq_len_p90': 3290}
+[train] LoRA on 200 modules {'linear_attn.out_proj': 24, 'linear_attn.in_proj_qkv': 24, 'linear_attn.in_proj_z': 24, 'mlp.gate_proj': 32, 'mlp.up_proj': 32, 'mlp.down_proj': 32, 'self_attn.q_proj': 8, 'self_attn.k_proj': 8, 'self_attn.v_proj': 8, 'self_attn.o_proj': 8}; trainable 40.11 M of 5.77 B (0.696%), dtypes ['torch.float32']
+[train] done: {"optimizer_steps": 4, "epochs": 0.667, "train_time_s": 194.4, "tokens_seen": 39701, "supervised_tokens_seen": 36967, "padded_tokens": 46184, "tokens_per_s": 204.2, "supervised_tokens_per_s": 190.1, "loss_first_step": 1.5201, "loss_last_step": 1.1934, "loss_mean_last_5": 1.2841, "heldout_loss": {"before": 1.3026, "epoch_0.67": 1.1298}}
+[train] memory: {"train_peak_cuda_allocated_gb": 14.47, "train_peak_cuda_reserved_gb": 15.96, "rss_before_train_gb": 2.83, "process_peak_rss_gb_lifetime": 19.1, "sampled_peak_rss_gb": 19.11, "system_memavailable_start_gb": 99.98, "system_memavailable_min_gb": 84.65, "system_mem_used_delta_peak_gb": 15.33, "note": "GB10 has 128 GB unified CPU+GPU memory; cuda numbers are PyTorch allocator stats (reset just before the training loop); RSS/MemAvailable cover the whole process including loading and quantization."}
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 4:13.15
+	Maximum resident set size (kbytes): 20031424
+== 2026-10-15T11:09:59-04:00 merge
+[merge] model-00001-of-00004.safetensors: 29 weights merged in 14.8 s, rss 8.0 GB
+[merge] model-00002-of-00004.safetensors: 71 weights merged in 10.9 s, rss 11.6 GB
+[merge] model-00003-of-00004.safetensors: 73 weights merged in 10.9 s, rss 12.0 GB
+[merge] model-00004-of-00004.safetensors: 27 weights merged in 8.5 s, rss 7.2 GB
+ "total_s": 45.6,
+ "peak_rss_gb": 12.03,
+ "peak_rss_after_shard_load_gb": 11.38,
+[merge] wrote /scratch/rowdy/gopal21/gb10_sweep/ckpts/ornith9b-bf16-qlora-smoke (15 mtp.* tensors kept, mtp_layers=1)
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:49.99
+	Maximum resident set size (kbytes): 12614656
+== 2026-10-15T11:12:15-04:00 merged ready=0 startup_s=86
+(APIServer pid=282147) INFO 10-15 11:11:08 [api_utils.py:286] non-default args: {'model_tag': '/scratch/rowdy/gopal21/gb10_sweep/ckpts/ornith9b-bf16-qlora-smoke', 'host': '127.0.0.1', 'port': 20829, 'model': '/scratch/rowdy/gopal21/gb10_sweep/ckpts/ornith9b-bf16-qlora-smoke', 'max_model_len': 8192, 
+(APIServer pid=282147) INFO 10-15 11:11:45 [model.py:692] Resolved architecture: Qwen3_5MTP
+(APIServer pid=282147) INFO 10-15 11:11:45 [speculative.py:1651] Overriding draft model max model len from 262144 to 8192
+(EngineCore pid=282638) ERROR 10-15 11:12:11 [core.py:1366] EngineCore failed to start.
+(EngineCore pid=282638) ERROR 10-15 11:12:11 [core.py:1366] Traceback (most recent call last):
+(EngineCore pid=282638) ERROR 10-15 11:12:11 [core.py:1366]   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/core.py", line 1328, in run_engine_core
+(EngineCore pid=282638) ERROR 10-15 11:12:11 [core.py:1366]     engine_core = EngineCoreProc(*args, engine_index=dp_rank, **kwargs)
+(EngineCore pid=282638) ERROR 10-15 11:12:11 [core.py:1366]                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=282638) ERROR 10-15 11:12:11 [core.py:1366]   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=282638) ERROR 10-15 11:12:11 [core.py:1366]     return func(*args, **kwargs)
+(EngineCore pid=282638) ERROR 10-15 11:12:11 [core.py:1366]            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=282638) ERROR 10-15 11:12:11 [core.py:1366]   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/core.py", line 1085, in __init__
+(EngineCore pid=282638) ERROR 10-15 11:12:11 [core.py:1366]     super().__init__(
+(EngineCore pid=282638) ERROR 10-15 11:12:11 [core.py:1366]   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/core.py", line 134, in __init__
+(EngineCore pid=282638) ERROR 10-15 11:12:11 [core.py:1366]     self.model_executor = executor_class(vllm_config)
+(APIServer pid=282147)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/entrypoints/launchers/api_server/entry.py", line 94, in build_async_engine_client_from_engine_args
+(APIServer pid=282147)     async_llm = AsyncLLM.from_vllm_config(
+(APIServer pid=282147)                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=282147)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/async_llm.py", line 235, in from_vllm_config
+(APIServer pid=282147)     return cls(
+(APIServer pid=282147)            ^^^^
+(APIServer pid=282147)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/async_llm.py", line 169, in __init__
+(APIServer pid=282147)     self.engine_core = EngineCoreClient.make_async_mp_client(
+(APIServer pid=282147)                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=282147)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(APIServer pid=282147)     return func(*args, **kwargs)
+(APIServer pid=282147)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=282147)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 163, in make_async_mp_client
+(APIServer pid=282147)     return AsyncMPClient(
+(APIServer pid=282147)            ^^^^^^^^^^^^^^
+(APIServer pid=282147)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(APIServer pid=282147)     return func(*args, **kwargs)
+(APIServer pid=282147)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=282147)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 1060, in __init__
+(APIServer pid=282147)     super().__init__(
+(APIServer pid=282147)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 656, in __init__
+(APIServer pid=282147)     with launch_core_engines(
+(APIServer pid=282147)          ^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=282147)   File "/opt/python/cpython-3.12.14-linux-aarch64-gnu/lib/python3.12/contextlib.py", line 144, in __exit__
+(APIServer pid=282147)     next(self.gen)
+(APIServer pid=282147)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/utils.py", line 1240, in launch_core_engines
+(APIServer pid=282147)     wait_for_engine_startup(
+(APIServer pid=282147)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/utils.py", line 1320, in wait_for_engine_startup
+(APIServer pid=282147)     raise RuntimeError(
+(APIServer pid=282147) RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}
+== 2026-10-15T11:13:08-04:00 base ready=0 startup_s=48
+(APIServer pid=282869) INFO 10-15 11:12:38 [api_utils.py:286] non-default args: {'model_tag': 'ukisai/Swift-1.5-Ornith-9B', 'host': '127.0.0.1', 'port': 20829, 'model': 'ukisai/Swift-1.5-Ornith-9B', 'max_model_len': 8192, 'served_model_name': ['ornith9b-bf16-base'], 'safetensors_load_strategy': 'eag
+(APIServer pid=282869) INFO 10-15 11:12:40 [model.py:692] Resolved architecture: Qwen3_5MTP
+(APIServer pid=282869) INFO 10-15 11:12:40 [speculative.py:1651] Overriding draft model max model len from 262144 to 8192
+(EngineCore pid=283051) ERROR 10-15 11:13:04 [core.py:1366] EngineCore failed to start.
+(EngineCore pid=283051) ERROR 10-15 11:13:04 [core.py:1366] Traceback (most recent call last):
+(EngineCore pid=283051) ERROR 10-15 11:13:04 [core.py:1366]   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/core.py", line 1328, in run_engine_core
+(EngineCore pid=283051) ERROR 10-15 11:13:04 [core.py:1366]     engine_core = EngineCoreProc(*args, engine_index=dp_rank, **kwargs)
+(EngineCore pid=283051) ERROR 10-15 11:13:04 [core.py:1366]                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=283051) ERROR 10-15 11:13:04 [core.py:1366]   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(EngineCore pid=283051) ERROR 10-15 11:13:04 [core.py:1366]     return func(*args, **kwargs)
+(EngineCore pid=283051) ERROR 10-15 11:13:04 [core.py:1366]            ^^^^^^^^^^^^^^^^^^^^^
+(EngineCore pid=283051) ERROR 10-15 11:13:04 [core.py:1366]   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/core.py", line 1085, in __init__
+(EngineCore pid=283051) ERROR 10-15 11:13:04 [core.py:1366]     super().__init__(
+(EngineCore pid=283051) ERROR 10-15 11:13:04 [core.py:1366]   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/core.py", line 134, in __init__
+(EngineCore pid=283051) ERROR 10-15 11:13:04 [core.py:1366]     self.model_executor = executor_class(vllm_config)
+(APIServer pid=282869)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/entrypoints/launchers/api_server/entry.py", line 94, in build_async_engine_client_from_engine_args
+(APIServer pid=282869)     async_llm = AsyncLLM.from_vllm_config(
+(APIServer pid=282869)                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=282869)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/async_llm.py", line 235, in from_vllm_config
+(APIServer pid=282869)     return cls(
+(APIServer pid=282869)            ^^^^
+(APIServer pid=282869)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/async_llm.py", line 169, in __init__
+(APIServer pid=282869)     self.engine_core = EngineCoreClient.make_async_mp_client(
+(APIServer pid=282869)                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=282869)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(APIServer pid=282869)     return func(*args, **kwargs)
+(APIServer pid=282869)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=282869)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 163, in make_async_mp_client
+(APIServer pid=282869)     return AsyncMPClient(
+(APIServer pid=282869)            ^^^^^^^^^^^^^^
+(APIServer pid=282869)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(APIServer pid=282869)     return func(*args, **kwargs)
+(APIServer pid=282869)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=282869)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 1060, in __init__
+(APIServer pid=282869)     super().__init__(
+(APIServer pid=282869)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 656, in __init__
+(APIServer pid=282869)     with launch_core_engines(
+(APIServer pid=282869)          ^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=282869)   File "/opt/python/cpython-3.12.14-linux-aarch64-gnu/lib/python3.12/contextlib.py", line 144, in __exit__
+(APIServer pid=282869)     next(self.gen)
+(APIServer pid=282869)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/utils.py", line 1240, in launch_core_engines
+(APIServer pid=282869)     wait_for_engine_startup(
+(APIServer pid=282869)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/utils.py", line 1320, in wait_for_engine_startup
+(APIServer pid=282869)     raise RuntimeError(
+(APIServer pid=282869) RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}
+== 2026-10-15T11:13:13-04:00 done

@@ -1,0 +1,23 @@
+== 2026-10-07T16:54:18-04:00 job=681 node=c000.rowdy.rcac.purdue.edu variant=smoke model=google/gemma-4-E2B-it path=google/gemma-4-E2B-it port=20681
+== job end 2026-10-07T17:34:16-04:00
+HF_HUB_OFFLINE=1 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True ./ctr vllm serve google/gemma-4-E2B-it --served-model-name co_ta --host 127.0.0.1 --port 20681 --max-model-len 8192 --language-model-only --kv-cache-memory-bytes 16G --gpu-memory-utilization 0.80 --safetensors-load-strategy eager --no-enable-prefix-caching --default-chat-template-kwargs \{\"enable_thinking\":\ false\} --seed 0 
+{"epoch": 1791406459.0723555, "label": "before", "proc_meminfo_gib": {"MemTotal": 123.764, "MemFree": 119.721, "MemAvailable": 117.305, "Cached": 0.27}, "cuda_free_gib": 119.006, "cuda_total_gib": 123.764, "cuda_used_gib": 4.758, "device": "NVIDIA GB10", "capability": [12, 1], "smi_memory.total": "[N/A], [N/A], [N/A]", "smi_name": "NVIDIA GB10, 595.58.03"}
+== 2026-10-07T16:59:44-04:00 ready=1 startup_s=315.058
+{"epoch": 1791406785.3075016, "label": "ready", "proc_meminfo_gib": {"MemTotal": 123.764, "MemFree": 72.731, "MemAvailable": 81.276, "Cached": 12.879}, "cuda_free_gib": 72.61, "cuda_total_gib": 123.764, "cuda_used_gib": 51.154, "device": "NVIDIA GB10", "capability": [12, 1], "smi_memory.total": "[N/A], [N/A], [N/A]", "smi_name": "NVIDIA GB10, 595.58.03"}
+[c1] warmup                               ttft=  1.922s e2e=   2.09s out=8 dec= 42.02 tok/s fin=stop 
+[c1] warmup                               ttft=  0.048s e2e=   0.21s out=8 dec= 42.25 tok/s fin=stop 
+[c1] concept_01_floating_input            ttft=  0.045s e2e=   8.49s out=362 dec= 42.75 tok/s fin=stop 
+[c1] concept_02_decoupling_cap            ttft=  0.052s e2e=   6.62s out=281 dec= 42.60 tok/s fin=stop 
+[c1] concept_03_probe_10x_ac_coupling     ttft=  0.051s e2e=   9.27s out=393 dec= 42.52 tok/s fin=stop 
+[c1] concept_04_blocking_nonblocking      ttft=  0.054s e2e=   7.90s out=334 dec= 42.43 tok/s fin=stop 
+[c1] concept_05_opamp_golden_rules        ttft=  0.053s e2e=   9.63s out=408 dec= 42.48 tok/s fin=stop 
+[c1] numeric_01_rc_time_constant          ttft=  0.053s e2e=   0.71s out=29 dec= 42.32 tok/s fin=stop 
+[c4] concept_02_decoupling_cap            ttft=  0.087s e2e=   1.41s out=66 dec= 48.98 tok/s fin=stop 
+[c4] concept_03_probe_10x_ac_coupling     ttft=  0.087s e2e=   6.84s out=331 dec= 48.84 tok/s fin=stop 
+[c4] concept_04_blocking_nonblocking      ttft=  0.087s e2e=   6.97s out=337 dec= 48.79 tok/s fin=stop 
+[c4] numeric_01_rc_time_constant          ttft=  0.067s e2e=   0.64s out=29 dec= 48.80 tok/s fin=stop 
+[c4] concept_01_floating_input            ttft=  0.044s e2e=   7.81s out=379 dec= 48.69 tok/s fin=stop 
+[c4] concept_05_opamp_golden_rules        ttft=  0.065s e2e=   9.17s out=428 dec= 46.90 tok/s fin=stop 
+client done
+wrote /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/quant_compare/results/smoke.json: ready=True startup=315.1s phases=['sequential', 'conc_4']
+== 2026-10-07T17:00:52-04:00 done

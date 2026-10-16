@@ -1,0 +1,40 @@
+[train] loading ukisai/Swift-1.5-Ornith-9B base_mode=bf16 ...
+Loading weights:   0%|          | 0/760 [00:00<?, ?it/s]Loading weights:   0%|          | 1/760 [00:04<54:21,  4.30s/it]Loading weights:  15%|█▌        | 115/760 [00:04<00:18, 35.23it/s]Loading weights:  19%|█▉        | 143/760 [00:04<00:15, 40.38it/s]Loading weights:  21%|██        | 161/760 [00:05<00:14, 40.63it/s]Loading weights:  23%|██▎       | 174/760 [00:05<00:14, 40.97it/s]Loading weights:  24%|██▍       | 186/760 [00:05<00:13, 42.77it/s]Loading weights:  26%|██▋       | 200/760 [00:06<00:12, 45.66it/s]Loading weights:  27%|██▋       | 208/760 [00:06<00:12, 43.51it/s]Loading weights:  29%|██▉       | 221/760 [00:06<00:10, 50.53it/s]Loading weights:  30%|███       | 229/760 [00:06<00:10, 50.82it/s]Loading weights:  31%|███▏      | 238/760 [00:06<00:09, 54.66it/s]Loading weights:  32%|███▏      | 245/760 [00:07<00:11, 46.61it/s]Loading weights:  33%|███▎      | 253/760 [00:07<00:13, 37.40it/s]Loading weights:  34%|███▍      | 259/760 [00:07<00:13, 36.23it/s]Loading weights:  36%|███▌      | 274/760 [00:07<00:09, 50.49it/s]Loading weights:  37%|███▋      | 281/760 [00:07<00:10, 47.51it/s]Loading weights:  38%|███▊      | 292/760 [00:08<00:09, 48.19it/s]Loading weights:  40%|████      | 305/760 [00:08<00:07, 61.80it/s]Loading weights:  41%|████      | 313/760 [00:08<00:10, 43.96it/s]Loading weights:  43%|████▎     | 327/760 [00:08<00:07, 58.14it/s]Loading weights:  44%|████▍     | 335/760 [00:08<00:07, 53.42it/s]Loading weights:  45%|████▌     | 345/760 [00:09<00:07, 52.38it/s]Loading weights:  47%|████▋     | 359/760 [00:09<00:07, 55.84it/s]Loading weights:  48%|████▊     | 366/760 [00:09<00:07, 49.65it/s]Loading weights:  50%|█████     | 380/760 [00:09<00:06, 59.86it/s]Loading weights:  51%|█████     | 387/760 [00:09<00:06, 53.64it/s]Loading weights:  52%|█████▏    | 398/760 [00:10<00:06, 53.42it/s]Loading weights:  54%|█████▍    | 411/760 [00:10<00:05, 63.16it/s]Loading weights:  55%|█████▌    | 418/760 [00:10<00:07, 44.10it/s]Loading weights:  65%|██████▌   | 495/760 [00:10<00:01, 157.21it/s]Loading weights:  75%|███████▍  | 567/760 [00:10<00:00, 259.81it/s]Loading weights:  84%|████████▎ | 635/760 [00:10<00:00, 341.83it/s]Loading weights:  92%|█████████▏| 699/760 [00:10<00:00, 403.56it/s]Loading weights:  99%|█████████▉| 753/760 [00:11<00:00, 414.79it/s]Loading weights: 100%|██████████| 760/760 [00:11<00:00, 68.83it/s] 
+[train] load stats: {'load_time_s': 17.1, 'after_load_cuda_allocated_gb': 17.53, 'after_load_cuda_reserved_gb': 17.55, 'load_peak_cuda_allocated_gb': 17.53, 'after_load_rss_gb': 1.13, 'load_peak_rss_gb': 18.92, 'model_memory_footprint_gb': 17.53}
+[train] libs: {'torch': '2.13.0+cu130', 'transformers': '5.17.0', 'peft': '0.21.2', 'bitsandbytes': '0.50.2', 'fla': '0.5.2', 'causal_conv1d': None}
+[train] data: {'n_records': 48, 'n_kept': 48, 'n_overlong': 0, 'overlong_policy': 'drop', 'n_with_thinking': 36, 'levels': {'off': 12, 'low': 12, 'medium': 12, 'high': 12}, 'tokens': 56735, 'supervised_tokens': 52636, 'seq_len_mean': 1182.0, 'seq_len_max': 3395, 'seq_len_p90': 3290}
+[train] LoRA on 200 modules {'linear_attn.out_proj': 24, 'linear_attn.in_proj_qkv': 24, 'linear_attn.in_proj_z': 24, 'mlp.gate_proj': 32, 'mlp.up_proj': 32, 'mlp.down_proj': 32, 'self_attn.q_proj': 8, 'self_attn.k_proj': 8, 'self_attn.v_proj': 8, 'self_attn.o_proj': 8}; trainable 160.43 M of 9.57 B (1.676%), dtypes ['torch.float32']
+[transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
+[train] held-out loss before training: 1.2735
+[train] {"step": 1, "epoch": 0.167, "loss": 1.4913, "grad_norm": 1.7845, "lr": 0.0001, "micro_batches": 3, "step_tokens": 5513, "elapsed_s": 17.9, "tokens_per_s": 307.2, "cuda_alloc_gb": 18.8, "cuda_peak_gb": 24.79}
+[train] {"step": 2, "epoch": 0.333, "loss": 1.0693, "grad_norm": 1.0596, "lr": 0.0001, "micro_batches": 5, "step_tokens": 12446, "elapsed_s": 49.5, "tokens_per_s": 362.9, "cuda_alloc_gb": 18.8, "cuda_peak_gb": 25.49}
+[train] {"step": 3, "epoch": 0.5, "loss": 0.9889, "grad_norm": 1.784, "lr": 5.500000000000001e-05, "micro_batches": 5, "step_tokens": 11931, "elapsed_s": 79.9, "tokens_per_s": 374.1, "cuda_alloc_gb": 18.8, "cuda_peak_gb": 25.49}
+[train] held-out loss epoch_0.50: 0.922
+/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/peft/utils/save_and_load.py:313: UserWarning: Could not find a config file in ukisai/Swift-1.5-Ornith-9B - will assume that the vocabulary was not modified.
+  warnings.warn(
+[train] done: {"optimizer_steps": 3, "epochs": 0.5, "train_time_s": 79.9, "tokens_seen": 29890, "supervised_tokens_seen": 27850, "padded_tokens": 34974, "tokens_per_s": 374.1, "supervised_tokens_per_s": 348.6, "loss_first_step": 1.4913, "loss_last_step": 0.9889, "loss_mean_last_5": 1.1832, "heldout_loss": {"before": 1.2735, "epoch_0.50": 0.922}}
+[train] memory: {"train_peak_cuda_allocated_gb": 25.49, "train_peak_cuda_reserved_gb": 26.84, "rss_before_train_gb": 2.61, "process_peak_rss_gb_lifetime": 18.92, "sampled_peak_rss_gb": 18.23, "system_memavailable_start_gb": 117.16, "system_memavailable_min_gb": 83.87, "system_mem_used_delta_peak_gb": 33.29, "note": "GB10 has 128 GB unified CPU+GPU memory; cuda numbers are PyTorch allocator stats (reset just before the training loop); RSS/MemAvailable cover the whole process including loading and quantization."}
+[train] adapter saved to /scratch/rowdy/gopal21/gb10_sweep/adapters/_test-lora64/adapter (612.1 MB weights)
+	Command being timed: "../../ctr python train_qlora.py --model ukisai/Swift-1.5-Ornith-9B --train data/smoke_swift.jsonl --heldout data/smoke_swift_heldout.jsonl --out /scratch/rowdy/gopal21/gb10_sweep/adapters/_test-lora64 --max-steps 3 --base-mode bf16 --rank 64 --alpha 128"
+	User time (seconds): 79.09
+	System time (seconds): 55.78
+	Percent of CPU this job got: 94%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 2:22.30
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 19838464
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 46303
+	Minor (reclaiming a frame) page faults: 309128
+	Voluntary context switches: 209079
+	Involuntary context switches: 554
+	Swaps: 0
+	File system inputs: 40172656
+	File system outputs: 1255296
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 65536
+	Exit status: 0

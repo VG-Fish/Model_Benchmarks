@@ -1,0 +1,16 @@
+{"id": "warmup_01", "user": "How much power does a 330 ohm resistor dissipate with 5 V across it, and is a 1/4 W part enough?"}
+{"id": "warmup_02", "user": "What does a Schmitt trigger input do differently from a normal logic input?"}
+{"id": "warmup_03", "user": "My ceramic capacitor is marked 104. What capacitance is that?"}
+{"id": "warmup_04", "user": "What is the difference between the RMS and the peak value of a sine wave on the oscilloscope?"}
+{"id": "warmup_05", "user": "Why does a silicon diode drop about 0.7 V when it conducts?"}
+{"id": "warmup_06", "user": "How can I debounce a push button in software on an Arduino?"}
+{"id": "warmup_07", "user": "What does a 25 percent PWM duty cycle mean for the average voltage at the pin?"}
+{"id": "warmup_08", "user": "How do I write -5 as an 8-bit two's complement number?"}
+{"id": "warmup_09", "user": "What is a Thevenin equivalent and when is it useful in lab?"}
+{"id": "warmup_10", "user": "Why do people put a diode across a relay coil?"}
+{"id": "warmup_11", "user": "How should I pick the oscilloscope time base to see a 1 kHz square wave clearly?"}
+{"id": "warmup_12", "user": "What does the threshold voltage of a MOSFET tell me when I drive it from a microcontroller pin?"}
+{"id": "warmup_13", "user": "How does an H-bridge reverse the direction of a DC motor?"}
+{"id": "warmup_14", "user": "What does a UART baud rate of 9600 mean?"}
+{"id": "warmup_15", "user": "What are setup and hold time for a D flip-flop?"}
+{"id": "warmup_16", "user": "Why should the scope probe ground clip be as short as possible?"}

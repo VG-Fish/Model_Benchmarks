@@ -1,0 +1,44 @@
+{
+  "eligible": false,
+  "decision": "insufficient_evidence",
+  "refresh_required": null,
+  "threshold_pp": 10.0,
+  "reason": "tuned: legacy smoke lacks comparable complete run metadata and paired eval coverage; tuned: measured generations must end naturally (finish_reason=stop); base: legacy smoke lacks comparable complete run metadata and paired eval coverage; base: measured generations must end naturally (finish_reason=stop); need the same >= 50 distinct question/seed pairs",
+  "observed_drop_pp": 2.100819,
+  "min_questions": 50,
+  "base": {
+    "path": "quant_qlora/qlora/logs/smoke-844/serve_base.json",
+    "metadata_sha256": "3244157ec3570b225ecdbdda28aeaa9044444c575dd9829a149a2c0163d66286",
+    "config_id": null,
+    "n_records": 6,
+    "natural_end_requests": 2,
+    "length_terminated_requests": 4,
+    "drafts": 2119,
+    "draft_tokens": 2119,
+    "accepted_tokens": 1693,
+    "acceptance_rate": 0.7989617744218971,
+    "legacy": true
+  },
+  "tuned": {
+    "path": "quant_qlora/qlora/logs/smoke-834/serve_merged.json",
+    "metadata_sha256": "efa327e93326a87885cd43134ca5e9e2fd8bfc7843906a3fdd89fc10e46c28d7",
+    "config_id": null,
+    "n_records": 6,
+    "natural_end_requests": 3,
+    "length_terminated_requests": 3,
+    "drafts": 1896,
+    "draft_tokens": 1896,
+    "accepted_tokens": 1475,
+    "acceptance_rate": 0.7779535864978903,
+    "legacy": true
+  },
+  "blockers": [
+    "tuned: legacy smoke lacks comparable complete run metadata and paired eval coverage",
+    "tuned: measured generations must end naturally (finish_reason=stop)",
+    "base: legacy smoke lacks comparable complete run metadata and paired eval coverage",
+    "base: measured generations must end naturally (finish_reason=stop)",
+    "need the same >= 50 distinct question/seed pairs"
+  ],
+  "training_implemented": false,
+  "training_blocker": "A differentiable Qwen3.5 MTP forward has not been numerically matched to the installed vLLM implementation, and tuned-model token/hidden-state training captures do not exist. Transformers 5.17 drops mtp.*; generic Trainer cannot refresh this head."
+}

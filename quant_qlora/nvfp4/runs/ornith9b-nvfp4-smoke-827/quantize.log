@@ -1,0 +1,20 @@
+Traceback (most recent call last):
+  File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/nvfp4/quantize.py", line 394, in <module>
+    main()
+  File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/nvfp4/quantize.py", line 275, in main
+    src = resolve_src(args.src)
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/nvfp4/quantize.py", line 120, in resolve_src
+    return Path(snapshot_download(src, local_files_only=True))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv-modelopt/lib/python3.12/site-packages/huggingface_hub/utils/_validators.py", line 89, in _inner_fn
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv-modelopt/lib/python3.12/site-packages/huggingface_hub/utils/_http.py", line 266, in _inner
+    return fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^
+  File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv-modelopt/lib/python3.12/site-packages/huggingface_hub/_snapshot_download.py", line 330, in snapshot_download
+    _raise_if_incomplete_snapshot(
+  File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv-modelopt/lib/python3.12/site-packages/huggingface_hub/_snapshot_download.py", line 586, in _raise_if_incomplete_snapshot
+    raise IncompleteSnapshotError(
+huggingface_hub.errors.IncompleteSnapshotError: The cached snapshot for 'ukisai/Swift-1.5-Ornith-9B' (revision 'main', commit bae03b94f4a635f6d2b347ebfc6cba8c7fd08ef6) is incomplete: 1 file(s) are missing (ukisai-banner.png). Outgoing traffic is disabled ('local_files_only=True'). Re-run the download with network access to complete the snapshot.

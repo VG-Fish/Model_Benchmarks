@@ -1,0 +1,31 @@
+{
+ "delta": {
+  "vllm:spec_decode_num_drafts_total": 942.0,
+  "vllm:spec_decode_num_drafts_created": 0.0,
+  "vllm:spec_decode_num_draft_tokens_total": 942.0,
+  "vllm:spec_decode_num_draft_tokens_created": 0.0,
+  "vllm:spec_decode_num_accepted_tokens_total": 715.0,
+  "vllm:spec_decode_num_accepted_tokens_created": 0.0,
+  "vllm:spec_decode_num_accepted_tokens_per_pos_total[0]": 715.0,
+  "vllm:spec_decode_num_accepted_tokens_per_pos_created[0]": 0.0
+ },
+ "drafts": 942.0,
+ "draft_tokens": 942.0,
+ "accepted_tokens": 715.0,
+ "mean_accept_len": 1.7590233545647558,
+ "draft_accept_rate": 0.7590233545647559,
+ "per_pos_accept_rate": {
+  "0": 0.7590233545647559
+ },
+ "metric_names": [
+  "vllm:spec_decode_num_accepted_tokens_created",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_created",
+  "vllm:spec_decode_num_accepted_tokens_per_pos_total",
+  "vllm:spec_decode_num_accepted_tokens_total",
+  "vllm:spec_decode_num_draft_tokens_created",
+  "vllm:spec_decode_num_draft_tokens_total",
+  "vllm:spec_decode_num_drafts_created",
+  "vllm:spec_decode_num_drafts_total"
+ ],
+ "label": "on"
+}

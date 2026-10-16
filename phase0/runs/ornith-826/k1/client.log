@@ -1,0 +1,15 @@
+  concept_01_floating_input                837 tok  39.0s stop 
+  concept_02_decoupling_cap                1338 tok  63.2s stop 
+  numeric_01_rc_time_constant              466 tok  20.5s stop 
+  numeric_02_noninverting_gain             479 tok  21.1s stop 
+  trouble_01_led_polarity                  1021 tok  47.2s stop 
+  trouble_02_breadboard_same_row           2222 tok  103.1s stop 
+  code_01_assignment_in_if                 2831 tok  130.5s stop 
+  code_02_volatile_isr                     3072 tok  134.9s length 
+  long_01_rc_handout_partC                 1794 tok  80.0s stop 
+  long_02_fsm_handout_reset_yellow         397 tok  18.9s stop 
+{"mean_accept_len": 1.831685678073511, "draft_accept_rate": 0.8316856780735108, "per_pos_accept_rate": {"0": 0.8316856780735108}, "drafts": 7890.0}
+  concept_02_decoupling_cap          budget=   32 think_tok=31 usage_rt=31 ans_chars=1643 stop raw_end=None 
+  concept_02_decoupling_cap          budget=  256 think_tok=255 usage_rt=255 ans_chars=1550 stop raw_end=None 
+  numeric_01_rc_time_constant        budget=   32 think_tok=31 usage_rt=31 ans_chars=452 stop raw_end=None 
+  numeric_01_rc_time_constant        budget=  256 think_tok=255 usage_rt=254 ans_chars=403 stop raw_end=None 

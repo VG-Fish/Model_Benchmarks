@@ -1,0 +1,50 @@
+[merge] model-00001-of-00004.safetensors: 29 weights merged in 14.8 s, rss 8.0 GB
+[merge] model-00002-of-00004.safetensors: 71 weights merged in 10.9 s, rss 11.6 GB
+[merge] model-00003-of-00004.safetensors: 73 weights merged in 10.9 s, rss 12.0 GB
+[merge] model-00004-of-00004.safetensors: 27 weights merged in 8.5 s, rss 7.2 GB
+{
+ "base": "/home/gopal21/.cache/huggingface/hub/models--ukisai--Swift-1.5-Ornith-9B/snapshots/bae03b94f4a635f6d2b347ebfc6cba8c7fd08ef6",
+ "adapter": "/scratch/rowdy/gopal21/gb10_sweep/adapters/ornith9b-bf16-qlora-smoke/adapter",
+ "out": "/scratch/rowdy/gopal21/gb10_sweep/ckpts/ornith9b-bf16-qlora-smoke",
+ "lora_modules": 200,
+ "ranks": [
+  16
+ ],
+ "scales": [
+  2.0
+ ],
+ "use_rslora": false,
+ "n_tensors": 775,
+ "n_mtp_tensors": 15,
+ "mtp_layers": 1,
+ "delta_rel_norm_mean": 0.002198,
+ "delta_rel_norm_max": 0.003211,
+ "total_s": 45.6,
+ "peak_rss_gb": 12.03,
+ "peak_rss_after_shard_load_gb": 11.38,
+ "out_bytes": 19329314879
+}
+[merge] wrote /scratch/rowdy/gopal21/gb10_sweep/ckpts/ornith9b-bf16-qlora-smoke (15 mtp.* tensors kept, mtp_layers=1)
+	Command being timed: "../../ctr python ../serving/merge_adapter.py --base ukisai/Swift-1.5-Ornith-9B --adapter /scratch/rowdy/gopal21/gb10_sweep/adapters/ornith9b-bf16-qlora-smoke/adapter --out /scratch/rowdy/gopal21/gb10_sweep/ckpts/ornith9b-bf16-qlora-smoke --overwrite --notes pipeline smoke: 20 steps on synthetic filler thinking; not for evals"
+	User time (seconds): 68.15
+	System time (seconds): 32.92
+	Percent of CPU this job got: 202%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 0:49.99
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 12614656
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 101520
+	Minor (reclaiming a frame) page faults: 743419
+	Voluntary context switches: 170250
+	Involuntary context switches: 3874
+	Swaps: 0
+	File system inputs: 38170112
+	File system outputs: 37755008
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 65536
+	Exit status: 0

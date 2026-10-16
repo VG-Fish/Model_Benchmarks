@@ -1,0 +1,13 @@
+(APIServer pid=337711) INFO 10-07 17:35:35 [api_utils.py:286] non-default args: {'model_tag': 'google/gemma-4-31B-it-qat-w4a16-ct', 'lora_modules': [LoRAModulePath(name='tutor_kv', path='/home/gopal21/.cache/task4_adapters/31b_vllm', base_model_name=None, is_3d_lora_weight=False), LoRAModulePath(name='tutor', path='/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/qlora/outputs/31b/adapter',
+(EngineCore pid=338106) INFO 10-07 17:36:24 [core.py:123] Initializing a V1 LLM engine (v0.30.0) with config: model='/home/gopal21/.cache/huggingface/hub/models--google--gemma-4-31B-it-qat-w4a16-ct/snapshots/52f3f65bc7a02d555763bc923bd1d9094898219d', speculative_config=None, tokenizer='/home/gopal21/.cache/huggingface/hub/models--google--gemma-4-31B-it-qat-w4a16-ct/snapshots/52f3f65bc7a02d555763bc
+(EngineCore pid=338106) INFO 10-07 17:37:21 [default_loader.py:430] Loading weights took 50.60 seconds
+(EngineCore pid=338106) INFO 10-07 17:37:23 [model_manager.py:211] Gemma4ForConditionalGeneration supports adding LoRA to the tower modules. If needed, please set `enable_tower_connector_lora=True`.
+(EngineCore pid=338106) INFO 10-07 17:37:24 [model_runner.py:428] Model loading took 18.63 GiB memory and 56.537659 seconds
+(EngineCore pid=338106) WARNING 10-07 17:39:01 [utils.py:279] Using default LoRA kernel configs
+(EngineCore pid=338106) INFO 10-07 17:39:08 [kv_cache_utils.py:2395] GPU KV cache size: 28,845 tokens, Maximum concurrency for 8,192 tokens per request: 3.52x
+(EngineCore pid=338106) INFO 10-07 17:40:28 [core.py:372] init engine (profile, create kv cache, warmup model) took 184.43 s (compilation: 94.45 s)
+(APIServer pid=337711) WARNING 10-07 17:40:28 [api_router.py:28] LoRA dynamic loading & unloading is enabled in the API server. This should ONLY be used for local development!
+(APIServer pid=337711) INFO 10-07 17:40:28 [serving.py:216] Loaded new LoRA adapter: name 'tutor_kv', path '/home/gopal21/.cache/task4_adapters/31b_vllm'
+(APIServer pid=337711) INFO 10-07 17:40:29 [serving.py:216] Loaded new LoRA adapter: name 'tutor', path '/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/qlora/outputs/31b/adapter'
+(APIServer pid=337711) INFO 10-07 17:40:31 [launcher.py:70] Route: /v1/load_lora_adapter, Methods: POST
+(APIServer pid=337711) INFO 10-07 17:40:31 [launcher.py:70] Route: /v1/unload_lora_adapter, Methods: POST

@@ -1,0 +1,4 @@
+Fetching 35 files:   0%|          | 0/35 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 35 files:  11%|█▏        | 4/35 [00:00<00:00, 39.82it/s]Fetching 35 files:  26%|██▌       | 9/35 [00:00<00:00, 33.15it/s]Fetching 35 files:  37%|███▋      | 13/35 [00:19<00:45,  2.05s/it]Fetching 35 files:  54%|█████▍    | 19/35 [00:31<00:32,  2.03s/it]Fetching 35 files:  91%|█████████▏| 32/35 [00:31<00:02,  1.20it/s]Fetching 35 files: 100%|██████████| 35/35 [00:35<00:00,  1.02s/it]
+[32m✓ Downloaded[0m
+  path: /home/gopal21/.cache/huggingface/hub/models--ukisai--Swift-1.5-Qwen3.8-27b/snapshots/b4c84d42903a8646b25857eb2827288d92ed85a4

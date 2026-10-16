@@ -1,0 +1,629 @@
+{
+ "model": "ornith9b-bf16-base",
+ "base_url": "http://127.0.0.1:20835/v1",
+ "max_tokens": 1024,
+ "concurrency": 8,
+ "wall_s": 80.0,
+ "eval_file": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/quant_compare/eval_set.jsonl",
+ "n_pass": 21,
+ "n": 24,
+ "requests": [
+  {
+   "id": "concept_01_floating_input",
+   "category": "concept",
+   "start_wall": 1792096469.6639626,
+   "ttft_s": 0.42469790900941007,
+   "e2e_s": 24.86449352101772,
+   "prompt_tokens": 157,
+   "completion_tokens": 347,
+   "decode_tok_s": 14.157237871089048,
+   "finish_reason": "stop",
+   "n_chunks": 346,
+   "answer": "Great question—this is one of the most common Arduino mysteries.\n\n## Why you see random values\n\nWhen nothing is connected to a digital input pin, the pin is **floating**. There's no defined voltage, so it picks up electrical noise (from the board, nearby signals, EMI) and hovers somewhere in the middle. The Arduino can't tell if it's HIGH or LOW, so it reports random values.\n\n## What pull-up and pull-down resistors do\n\nThey give the floating pin a **defined resting voltage** so it settles to a known state until something actively changes it.\n\n- **Pull-up resistor** → connects the pin to VCC (5V). The pin rests HIGH.\n- **Pull-down resistor** → connects the pin to GND. The pin rests LOW.\n\nWhen you connect a switch or sensor, it pulls the pin the *other* way, and the resistor limits current so you don't short the supply.\n\n## The built-in option (usually what you want)\n\nYou rarely need an external resistor. Arduino has **internal pull-ups** you enable with:\n\n```cpp\npinMode(pin, INPUT_PULLUP);\n```\n\nThis puts a ~20kΩ resistor between the pin and VCC. A switch to GND then pulls it LOW.\n\n## A quick check for your setup\n\n- What are you actually trying to read (a bare pin, a switch, a sensor)?\n- If it's a switch, how is it wired—does one side go to GND and the other to the pin?\n\nThat tells me whether `INPUT_PULLUP` is the right call or if you need a pull-down.",
+   "check": {
+    "pass": true,
+    "details": [
+     {
+      "pass": true,
+      "groups_hit": 3,
+      "groups_total": 3,
+      "missing": [],
+      "type": "keywords"
+     }
+    ]
+   }
+  },
+  {
+   "id": "concept_02_decoupling_cap",
+   "category": "concept",
+   "start_wall": 1792096469.6647592,
+   "ttft_s": 0.42317842101329006,
+   "e2e_s": 22.992640506010503,
+   "prompt_tokens": 166,
+   "completion_tokens": 321,
+   "decode_tok_s": 14.178450456411909,
+   "finish_reason": "stop",
+   "n_chunks": 320,
+   "answer": "Great question—this is a common point of confusion.\n\nThe bench supply gives you a clean DC voltage, but that's not the whole story. The capacitor is there to handle **high-frequency noise** that the DC supply can't.\n\nHere's the key idea: any IC draws current, and that current isn't perfectly steady. When a chip switches states (like a logic gate toggling, or a microcontroller clocking), it suddenly demands more current for a tiny fraction of a microsecond.\n\nNow think about the path from your bench supply to the IC:\n\n- There's always some **stray inductance** in the wires and traces connecting the supply to the chip.\n- Inductance resists *changes* in current. When the IC suddenly wants more current, that inductance opposes it, and the voltage across the inductor spikes (V = L·di/dt).\n\nThe 0.1 µF cap sits right next to the IC so it can supply that brief current burst **locally**, without the current having to travel through the inductive wiring. It acts like a tiny local reservoir.\n\nSo the capacitor is there to:\n- **Bypass high-frequency noise** to ground\n- **Stabilize the supply voltage** at the chip's pins during fast transients\n- Prevent the inductance in your wiring from turning current spikes into voltage spikes\n\nA quick check: if you *didn't* have this cap, what do you think would happen to the IC's power pins when it switches fast?",
+   "check": {
+    "pass": true,
+    "details": [
+     {
+      "pass": true,
+      "groups_hit": 2,
+      "groups_total": 2,
+      "missing": [],
+      "type": "keywords"
+     }
+    ]
+   }
+  },
+  {
+   "id": "concept_03_probe_10x_ac_coupling",
+   "category": "concept",
+   "start_wall": 1792096469.6649506,
+   "ttft_s": 0.42360530598671176,
+   "e2e_s": 37.53346201899694,
+   "prompt_tokens": 157,
+   "completion_tokens": 524,
+   "decode_tok_s": 14.093290740641503,
+   "finish_reason": "stop",
+   "n_chunks": 523,
+   "answer": "# The 10X Switch on a Probe\n\nThe 10X switch changes the **voltage attenuation** of the probe, not the scope's input range.\n\n- **1X (or 1:1):** The probe passes the signal through with minimal attenuation. You get the true voltage, but the probe's input capacitance is high (~10–15 pF), which can distort high-frequency signals and load the circuit more heavily.\n\n- **10X (or 10:1):** The probe divides the voltage by 10, so a 10 V signal reads as 1 V on the scope. The trade-off is that the input capacitance drops to roughly 1/10 (typically ~1–15 pF), which:\n  - Reduces circuit loading\n  - Improves high-frequency response\n  - Requires you to multiply the reading by 10 to get the actual voltage\n\n**When to use 10X:** For most work, especially anything above a few kHz. It's the default for a reason—it's the better choice for signal integrity.\n\n# AC vs. DC Coupling\n\nThe key difference is what gets passed to the vertical amplifier:\n\n- **DC coupling:** Passes the entire signal, including any DC offset. This is the default and what you want when you need to see the true signal level.\n\n- **AC coupling:** Inserts a series capacitor that blocks DC, so only the *changes* (AC component) appear. The signal is centered around 0 V.\n\n**When to use AC coupling:**\n- You only care about the AC ripple on top of a large DC level (e.g., seeing ripple on a power supply output)\n- The DC offset is so large it pushes the signal off-screen\n- You want to measure small AC variations on a big DC signal\n\n**When to stick with DC coupling:**\n- You need to measure the actual DC voltage or offset\n- You're measuring a signal where the DC level is the information you want\n\n# A Quick Check\n\nA common gotcha: **AC coupling can distort low-frequency signals.** Because the coupling capacitor forms a high-pass filter, very slow signals (like a 0.1 Hz waveform) will appear distorted or attenuated. If you're seeing a signal that looks \"sloppy\" at low frequencies, that's often the culprit.\n\nWhat are you working on? If you tell me the signal you're measuring, I can suggest which setting makes sense.",
+   "check": {
+    "pass": true,
+    "details": [
+     {
+      "pass": true,
+      "groups_hit": 2,
+      "groups_total": 2,
+      "missing": [],
+      "type": "keywords"
+     }
+    ]
+   }
+  },
+  {
+   "id": "concept_04_blocking_nonblocking",
+   "category": "concept",
+   "start_wall": 1792096469.6651003,
+   "ttft_s": 0.4231911890092306,
+   "e2e_s": 31.70447453201632,
+   "prompt_tokens": 160,
+   "completion_tokens": 443,
+   "decode_tok_s": 14.12985506871184,
+   "finish_reason": "stop",
+   "n_chunks": 442,
+   "answer": "Great question—this is one of the most common sources of bugs in Verilog.\n\n## The core difference\n\n**Blocking (`=`)** — evaluates the right-hand side *immediately*, and the new value is written to the left-hand side **before the next statement executes**. It's sequential, like C assignment.\n\n**Non-blocking (`<=`)** — evaluates the right-hand side *immediately*, but the new value is written to the left-hand side **at the end of the current time step** (after all statements in the block have been evaluated).\n\n## Why it matters in `always @(posedge clk)`\n\nInside a clocked `always` block, you should **always use non-blocking (`<=`)**.\n\nHere's the trap with blocking assignments:\n\n```verilog\nalways @(posedge clk) begin\n    q <= d;   // correct\nend\n```\n\nvs.\n\n```verilog\nalways @(posedge clk) begin\n    temp = d;   // blocking\n    q = temp;   // blocking\nend\n```\n\nWith blocking assignments, both lines execute in order *within the same time step*. So `q` gets `d`'s value, and `temp` gets `d`'s value—**not** the old value of `q`. This breaks sequential logic like shift registers and counters, where you need the *previous* value of a signal.\n\nWith non-blocking, both `q` and `temp` are scheduled to update at the end of the time step, so `temp` correctly captures the old `q`.\n\n## Rule of thumb\n\n- **Clocked `always` blocks** → use `<=` (non-blocking)\n- **Combinational logic** (no clock edge) → use `=` (blocking)\n\nA common heuristic: if the `always` block has a clock edge in the sensitivity list, use `<=`. If it's purely combinational (no clock), use `=`.\n\n---\n\nWhat are you building? If you show me the code, I can point out any places where the assignment type might be causing a subtle bug.",
+   "check": {
+    "pass": true,
+    "details": [
+     {
+      "pass": true,
+      "groups_hit": 2,
+      "groups_total": 2,
+      "missing": [],
+      "type": "keywords"
+     }
+    ]
+   }
+  },
+  {
+   "id": "concept_05_opamp_golden_rules",
+   "category": "concept",
+   "start_wall": 1792096469.6652317,
+   "ttft_s": 0.4231486280041281,
+   "e2e_s": 33.016652582999086,
+   "prompt_tokens": 153,
+   "completion_tokens": 461,
+   "decode_tok_s": 14.113241725564917,
+   "finish_reason": "stop",
+   "n_chunks": 460,
+   "answer": "Great question—this is one of the most commonly misunderstood \"rules\" in analog circuits.\n\n## The \"same voltage\" rule\n\nThe statement is really a *consequence*, not a law. Here's the chain of reasoning:\n\n1. **Negative feedback** routes the output back to the inverting (−) input.\n2. An op-amp with negative feedback will adjust its output to whatever value makes the two inputs match—*because* if they differ, the op-amp drives its output in a direction that reduces that difference.\n3. This is only true while the op-amp is operating in its **linear region** (not saturated). If the required output exceeds the supply rails, the op-amp saturates and the rule breaks down.\n\nSo \"the inputs are at the same voltage\" is shorthand for \"the feedback loop has settled into equilibrium.\"\n\n## Does current flow between the inputs?\n\n**No.** This is the key point. The op-amp inputs draw essentially **zero current** (only tiny bias currents, often nA to µA). The two inputs are *not* connected together by any wire or resistor.\n\nWhat's really happening:\n- The input terminals are **high-impedance nodes**.\n- The op-amp senses the *voltage difference* between them, but doesn't draw current to do so.\n- The \"same voltage\" is achieved because the **external circuit** (your resistors, sources) sets the voltages at each input independently, and the feedback adjusts the output until they happen to be equal.\n\n## A useful way to think about it\n\nThe inputs are at the same voltage *by coincidence of the circuit*, not because they're tied together. If you connected the two inputs directly with a wire, you'd create a short and the op-amp would fight you.\n\n**Check for yourself:** In an inverting amplifier, the inverting input sits at a \"virtual ground\" (same voltage as the grounded non-inverting input), yet current flows *through the feedback resistor*—it just doesn't flow *into the op-amp input*. Where does that current go?\n\nWant to walk through a specific circuit to see this in action?",
+   "check": {
+    "pass": true,
+    "details": [
+     {
+      "pass": true,
+      "groups_hit": 2,
+      "groups_total": 2,
+      "missing": [],
+      "type": "keywords"
+     }
+    ]
+   }
+  },
+  {
+   "id": "numeric_01_rc_time_constant",
+   "category": "numeric",
+   "start_wall": 1792096469.6653574,
+   "ttft_s": 0.42282779299421236,
+   "e2e_s": 7.843510000006063,
+   "prompt_tokens": 167,
+   "completion_tokens": 107,
+   "decode_tok_s": 14.284400954381244,
+   "finish_reason": "stop",
+   "n_chunks": 103,
+   "answer": "Yes, that's correct.\n\nτ = R·C = (10 × 10³ Ω)(4.7 × 10⁻⁶ F) = 4.7 × 10⁻³ s = 4.7 ms ✓\n\nOne thing to keep in mind for the lab: this is the *theoretical* time constant. If you measure the actual response, your experimental τ may differ slightly due to the real resistance of the capacitor, wiring, and your measurement method.",
+   "check": {
+    "pass": false,
+    "details": [
+     {
+      "pass": false,
+      "closest": 0.0047,
+      "rel_err": 0.9,
+      "type": "numeric"
+     }
+    ]
+   }
+  },
+  {
+   "id": "numeric_02_noninverting_gain",
+   "category": "numeric",
+   "start_wall": 1792096469.665474,
+   "ttft_s": 0.4232831260014791,
+   "e2e_s": 14.47807073299191,
+   "prompt_tokens": 187,
+   "completion_tokens": 201,
+   "decode_tok_s": 14.230026492931561,
+   "finish_reason": "stop",
+   "n_chunks": 200,
+   "answer": "Your gain is correct.\n\nFor a non-inverting amplifier, the gain is:\n\n**Gain = 1 + Rf/Rg = 1 + 47k/4.7k = 1 + 10 = 11**\n\nYou wrote Rf/Rg = 10, which is the ratio of the two resistors, but the non-inverting configuration adds 1 to that ratio. The \"1 +\" comes from the feedback network: the voltage divider formed by Rf and Rg feeds back a fraction Rg/(Rf+Rg) of the output to the inverting input, and the closed-loop gain works out to 1 + Rf/Rg.\n\nSo your amplifier should have a gain of **11 V/V**, not 10.\n\nQuick check: if you apply 1 V at the input, you should measure ~11 V at the output (within your op-amp's supply rails).",
+   "check": {
+    "pass": true,
+    "details": [
+     {
+      "pass": true,
+      "matched": 11.0,
+      "rel_err": 0.0,
+      "type": "numeric"
+     }
+    ]
+   }
+  },
+  {
+   "id": "numeric_03_loaded_divider",
+   "category": "numeric",
+   "start_wall": 1792096469.6655912,
+   "ttft_s": 0.42288080099388026,
+   "e2e_s": 21.96123047400033,
+   "prompt_tokens": 193,
+   "completion_tokens": 307,
+   "decode_tok_s": 14.207216645920797,
+   "finish_reason": "stop",
+   "n_chunks": 306,
+   "answer": "Great question—this is a classic case where loading changes the answer.\n\n**The key idea:** When you connect the load in parallel with R2, the bottom resistance drops. Two 10 kΩ resistors in parallel give:\n\n$$R_{2||load} = \\frac{10k \\times 10k}{10k + 10k} = 5\\text{ k}\\Omega$$\n\n**Now the divider** is R1 = 10 kΩ on top and 5 kΩ on the bottom:\n\n$$V_{out} = 12 \\times \\frac{5k}{10k + 5k} = 12 \\times \\frac{5}{15} = 4\\text{ V}$$\n\nSo you should expect **Vout ≈ 4 V**, not 6 V.\n\n**Why it happened:** Your divider had a 10 kΩ load, which is the same order of magnitude as R2. A good rule of thumb is that the load should be at least 10× the bottom resistor for the unloaded value to hold. Here the load is only equal to R2, so it pulls the output down significantly.\n\n**Check it:** Measure Vout with your multimeter. If you read close to 4 V, the math checks out. If you read 6 V, double-check that the load is actually connected (a loose wire is a common culprit).",
+   "check": {
+    "pass": true,
+    "details": [
+     {
+      "pass": true,
+      "matched": 4.0,
+      "rel_err": 0.0,
+      "type": "numeric"
+     }
+    ]
+   }
+  },
+  {
+   "id": "numeric_04_rc_cutoff",
+   "category": "numeric",
+   "start_wall": 1792096477.508939,
+   "ttft_s": 0.25563952000811696,
+   "e2e_s": 22.27055034498335,
+   "prompt_tokens": 175,
+   "completion_tokens": 312,
+   "decode_tok_s": 14.126788996445999,
+   "finish_reason": "stop",
+   "n_chunks": 303,
+   "answer": "Let me check that calculation for you.\n\nThe cutoff frequency formula is:\n\n$$f_c = \\frac{1}{2\\pi RC}$$\n\nNote the **2π** in the denominator — that's the key thing to watch.\n\nLet me compute it:\n\n- R = 1.6 kΩ = 1600 Ω\n- C = 100 nF = 100 × 10⁻⁹ F = 1 × 10⁻⁷ F\n- RC = 1600 × 1 × 10⁻⁷ = 1.6 × 10⁻⁴ s\n\n$$f_c = \\frac{1}{2\\pi \\times 1.6 \\times 10^{-4}} = \\frac{1}{1.005 \\times 10^{-3}} \\approx 995 \\text{ Hz}$$\n\nSo the correct cutoff is about **995 Hz**, not 6.25 kHz.\n\nWhat you got (6.25 kHz) is exactly $1/(RC)$ without the 2π — that's the **angular cutoff frequency** ωc = 1/(RC) ≈ 6250 rad/s. You likely mixed up the two forms.\n\n**Quick check:** at ~1 kHz, does your measured -3 dB point line up with where the gain drops to 0.707?",
+   "check": {
+    "pass": true,
+    "details": [
+     {
+      "pass": true,
+      "matched": 995.0,
+      "rel_err": 0.0003,
+      "type": "numeric"
+     }
+    ]
+   }
+  },
+  {
+   "id": "numeric_05_led_resistor",
+   "category": "numeric",
+   "start_wall": 1792096484.1436355,
+   "ttft_s": 0.25751267600571737,
+   "e2e_s": 19.356497305998346,
+   "prompt_tokens": 179,
+   "completion_tokens": 269,
+   "decode_tok_s": 14.032159572459085,
+   "finish_reason": "stop",
+   "n_chunks": 268,
+   "answer": "Your calculation isn't quite right—you forgot to subtract the LED's forward voltage.\n\nThe resistor must drop the *remaining* voltage, not the full 5 V. The LED takes about 2.0 V, so the resistor only needs to drop 3 V.\n\n**R = (V_supply − V_LED) / I**\nR = (5 V − 2.0 V) / 15 mA = 3 V / 0.015 A = **200 Ω**\n\nSo you want about 200 Ω, not 333 Ω.\n\nA couple of things to keep in mind:\n- **Standard value:** 200 Ω isn't a common resistor value. The nearest standard values are 220 Ω (a bit safer, slightly lower current) or 180 Ω (a bit higher current). 220 Ω is the usual choice here.\n- **Check your math:** 333 Ω would give you only about 11 mA, not 15 mA.\n\nOne safety note: make sure you're putting the resistor in **series** with the LED, and that the LED's longer leg (anode) connects toward the 5 V side. A reversed LED can get damaged.",
+   "check": {
+    "pass": true,
+    "details": [
+     {
+      "pass": true,
+      "matched": 200.0,
+      "rel_err": 0.0,
+      "type": "numeric"
+     }
+    ]
+   }
+  },
+  {
+   "id": "numeric_06_555_astable",
+   "category": "numeric",
+   "start_wall": 1792096491.6269238,
+   "ttft_s": 0.25409779101028107,
+   "e2e_s": 32.380616612004815,
+   "prompt_tokens": 197,
+   "completion_tokens": 452,
+   "decode_tok_s": 14.038246798942733,
+   "finish_reason": "stop",
+   "n_chunks": 451,
+   "answer": "Your formula is the **approximate** one, which is why you're getting 13.1 Hz. Let me check your math and point out the issue.\n\n**Your calculation:**\n$$f = \\frac{1.44}{(R_1 + R_2)C} = \\frac{1.44}{(1000 + 10000)(10 \\times 10^{-6})} = \\frac{1.44}{0.11} = 13.1 \\text{ Hz}$$\n\nThat arithmetic is correct.\n\n**The problem:** The 1.44 formula assumes R1 = R2, which isn't your case. The **exact** astable frequency formula is:\n\n$$f = \\frac{1.44}{(2R_2 + R_1)C}$$\n\nThe charge/discharge paths are different:\n- **Charge** (output high): current flows through R1 + R2\n- **Discharge** (output low): current flows through R2 only\n\nSo R1 appears in only one path, not both.\n\n**Your corrected calculation:**\n$$f = \\frac{1.44}{(2 \\times 10000 + 1000)(10 \\times 10^{-6})} = \\frac{1.44}{0.21} = 6.86 \\text{ Hz}$$\n\n**What to expect on the scope:** ~6.9 Hz.\n\n**A quick check:** The 1.44 formula is only accurate when R1 ≈ R2. With R1 = 1 kΩ and R2 = 10 kΩ, they're quite different, so the discrepancy is large. Try measuring it and see if you get closer to 6.9 Hz.\n\nOne thing to watch: at 6.9 Hz with a 10 µF cap, the timing is sensitive to the capacitor's actual value (tolerance) and leakage. If you measure something notably different, check the cap and your supply voltage.",
+   "check": {
+    "pass": true,
+    "details": [
+     {
+      "pass": true,
+      "matched": 6.86,
+      "rel_err": 0.00044,
+      "type": "numeric"
+     }
+    ]
+   }
+  },
+  {
+   "id": "trouble_01_led_polarity",
+   "category": "troubleshooting",
+   "start_wall": 1792096492.6575003,
+   "ttft_s": 0.2515827549796086,
+   "e2e_s": 20.920785415975843,
+   "prompt_tokens": 199,
+   "completion_tokens": 290,
+   "decode_tok_s": 13.982155225820913,
+   "finish_reason": "stop",
+   "n_chunks": 289,
+   "answer": "The wiring is backwards. You connected the LED's **short leg** (cathode, flat edge) to the resistor and pin 9, and the **long leg** (anode) to ground.\n\nLEDs only conduct current in one direction: current must flow from the **long leg (anode)** through the resistor to the **short leg (cathode)**. Right now you've reversed it, so no current flows and the LED stays dark.\n\n**Fix:** swap the legs — long leg (anode) to the resistor → pin 9, short leg (cathode) to GND.\n\nA couple of checks to confirm:\n- **Forward voltage:** a red LED needs ~1.8–2.2 V across it. With 5 V on pin 9 and 220 Ω, you should see roughly 1.8–2.2 V across the LED and ~1.8 V across the resistor. If you measure ~5 V across the LED with nothing lit, it's likely reversed (or dead).\n- **Diode test:** set your multimeter to diode mode and measure across the LED. You should get a forward drop (~1.8–2.2 V) in one direction and \"OL\" in the other.\n\nAfter you swap the legs, re-measure the voltage across the LED — what do you get?",
+   "check": {
+    "pass": true,
+    "details": [
+     {
+      "pass": true,
+      "groups_hit": 2,
+      "groups_total": 2,
+      "missing": [],
+      "type": "keywords"
+     }
+    ]
+   }
+  },
+  {
+   "id": "trouble_02_breadboard_same_row",
+   "category": "troubleshooting",
+   "start_wall": 1792096494.528562,
+   "ttft_s": 0.2541400310001336,
+   "e2e_s": 18.231804584997008,
+   "prompt_tokens": 205,
+   "completion_tokens": 253,
+   "decode_tok_s": 14.017393596543343,
+   "finish_reason": "stop",
+   "n_chunks": 252,
+   "answer": "Good troubleshooting question. The most common cause here is a **short between the two legs of R1** on the breadboard.\n\nHere's the key detail in your description: you said R1 goes into **row 12 holes a and d** for both of its legs. On a standard breadboard, the top 5 holes of each column (a–e) are **not connected to each other**—they're isolated. So if both legs of R1 are in the top row (a and d), the two ends of R1 are shorted together, and the midpoint just reads the full 5 V.\n\n**Check this:**\n- Measure resistance across the two legs of R1 *while it's still on the board*. If it reads near 0 Ω, that's your short.\n- Try moving one leg of R1 down into the next row (row 13) so the two legs are in separate rows.\n\nAlso worth confirming: make sure R2's top leg is in the **same row** as R1's bottom leg (so they're actually connected), and that R2's bottom leg is connected to ground.\n\nWhat does the resistance across R1 read on the board?",
+   "check": {
+    "pass": true,
+    "details": [
+     {
+      "pass": true,
+      "groups_hit": 1,
+      "groups_total": 1,
+      "missing": [],
+      "type": "keywords"
+     }
+    ]
+   }
+  },
+  {
+   "id": "trouble_03_opamp_saturated",
+   "category": "troubleshooting",
+   "start_wall": 1792096499.779595,
+   "ttft_s": 0.2548756870091893,
+   "e2e_s": 28.044092570984503,
+   "prompt_tokens": 217,
+   "completion_tokens": 386,
+   "decode_tok_s": 13.854294693061707,
+   "finish_reason": "stop",
+   "n_chunks": 385,
+   "answer": "Good catch—that's a classic wiring mistake. Let me point you to the issue.\n\n**The problem: your input is on the wrong pin.**\n\nIn an inverting op-amp, the input resistor goes to the **inverting input (pin 2)**, and the non-inverting input (pin 3) is grounded. You've done it backwards:\n\n- You connected **Rin from your signal to pin 3** (non-inverting input)\n- You grounded **pin 2** (inverting input)\n\n**Why the output is stuck at +10.5 V:**\n\nWith your wiring, the signal goes to the non-inverting input, so the circuit is now acting as a **non-inverting amplifier** (or worse, just saturating). The non-inverting input follows your signal, and the op-amp drives its output to the positive rail. The +10.5 V is the output saturating near the +12 V supply—essentially the op-amp is \"maxed out\" trying to follow a signal on the wrong input.\n\n**The fix:**\n\n- Connect **Rin from your signal to pin 2** (inverting input)\n- Connect **Rf from pin 6 (output) to pin 2** (inverting input)\n- Ground **pin 3** (non-inverting input)\n\n**Next check:** After swapping, apply a small input (e.g., 100 mV) and verify the output is about −1 V (gain = −Rf/Rin = −10). If it's still stuck, let me know what you see.\n\nOne safety note: the LM741 can't swing all the way to the rails, so ±10.5 V is about the max output range—that's normal, not a fault.",
+   "check": {
+    "pass": true,
+    "details": [
+     {
+      "pass": true,
+      "groups_hit": 2,
+      "groups_total": 2,
+      "missing": [],
+      "type": "keywords"
+     }
+    ]
+   }
+  },
+  {
+   "id": "trouble_04_serial_garbage",
+   "category": "troubleshooting",
+   "start_wall": 1792096501.3696945,
+   "ttft_s": 0.254242703987984,
+   "e2e_s": 33.73935189298936,
+   "prompt_tokens": 190,
+   "completion_tokens": 456,
+   "decode_tok_s": 13.588129500543802,
+   "finish_reason": "stop",
+   "n_chunks": 455,
+   "answer": "Great question—this is one of the most common Arduino debugging situations. The \"garbage\" characters you're seeing are a classic symptom, and the cause is almost always a **baud rate mismatch**.\n\n## The most likely culprit\n\nYour sketch says `Serial.begin(115200)`, but the Serial Monitor is probably set to a *different* baud rate (like 9600, which is the default). When the sender and receiver don't agree on the bit rate, the bytes get misaligned and you get exactly the kind of garbage you're seeing.\n\n**First check:** Open the Serial Monitor's dropdown (the one with the numbers) and set it to **115200**. If your readings suddenly appear, that was it.\n\n## If the baud rate is already correct\n\nIf you've confirmed both are at 115200 and you still see garbage, here's what to check next:\n\n1. **Cable type** – A standard USB cable often *charges* the board but doesn't pass data. Try a known-good USB cable (or a USB-to-serial adapter like FTDI/CP2102).\n\n2. **Board recognition** – Does the board show up in your OS device manager / system settings? If it's not recognized at all, it's a connection/cable/board issue, not a baud issue.\n\n3. **Power** – If the board is underpowered (especially with sensors drawing current), it can reset repeatedly and produce garbage. Try powering it from the USB port directly rather than from the sensor.\n\n## Quick diagnostic\n\nTo isolate the problem, temporarily replace your sensor code with a simple test:\n\n```cpp\nvoid setup() {\n  Serial.begin(115200);\n}\nvoid loop() {\n  Serial.println(\"HELLO\");\n  delay(500);\n}\n```\n\n- If you now see clean \"HELLO\" text → your sensor code is the issue.\n- If you still see garbage → it's a hardware/connection/baud issue.\n\nWhat does the baud dropdown show, and does the board appear in your device manager?",
+   "check": {
+    "pass": true,
+    "details": [
+     {
+      "pass": true,
+      "groups_hit": 2,
+      "groups_total": 2,
+      "missing": [],
+      "type": "keywords"
+     }
+    ]
+   }
+  },
+  {
+   "id": "trouble_05_fgen_double_amplitude",
+   "category": "troubleshooting",
+   "start_wall": 1792096502.682011,
+   "ttft_s": 0.25460611601010896,
+   "e2e_s": 27.002127893007128,
+   "prompt_tokens": 174,
+   "completion_tokens": 367,
+   "decode_tok_s": 13.683510683773386,
+   "finish_reason": "stop",
+   "n_chunks": 366,
+   "answer": "This is a classic scope issue. With everything at 1X, the doubling almost always means your **ground lead is connected to the wrong terminal**.\n\nHere's what's happening: a BNC cable's center pin is the signal, and the outer shield is ground. When you connect the scope, the ground clip goes to the shield. If that ground clip is connected to the **outer shell of the function generator's BNC connector** (the ground ring), you're shorting the signal to ground and reading ~0 V.\n\nBut if the generator's ground ring is *not* connected to the scope's ground clip, then the scope's ground reference floats. In that case, the scope measures the **full potential difference between its own ground and the signal**, which can read as ~2× the true value.\n\nLet me point you to the key check:\n\n**What to verify:**\n1. Confirm the function generator's ground ring is actually connected to the scope's ground clip. The ground clip should be touching the **outer metal shell** of the generator's BNC connector.\n2. If it is connected and you *still* read 4 Vpp, then check the **probe attenuation setting** — some scopes default to 10X even when the probe is set to 1X. At 10X, the scope divides the reading by 10, so a 40 Vpp signal would read as 4 Vpp. But that's the opposite of your symptom, so this is less likely.\n\n**Most likely culprit:** the ground connection is floating, so the scope is measuring a differential voltage rather than the signal relative to a common ground.\n\nCan you tell me: is the generator's ground ring physically touching the scope's ground clip?",
+   "check": {
+    "pass": false,
+    "details": [
+     {
+      "pass": false,
+      "groups_hit": 0,
+      "groups_total": 2,
+      "missing": [
+       [
+        "50\\s*(Ω|ohm|-ohm)",
+        "\\b50\\b"
+       ],
+       [
+        "high[- ]?z",
+        "hi[- ]?z",
+        "high[- ]impedance",
+        "load (setting|impedance)",
+        "terminat",
+        "output load"
+       ]
+      ],
+      "type": "keywords"
+     }
+    ]
+   }
+  },
+  {
+   "id": "code_01_assignment_in_if",
+   "category": "code",
+   "start_wall": 1792096503.500227,
+   "ttft_s": 0.2545789790165145,
+   "e2e_s": 8.160597064998,
+   "prompt_tokens": 249,
+   "completion_tokens": 113,
+   "decode_tok_s": 14.166423448814543,
+   "finish_reason": "stop",
+   "n_chunks": 112,
+   "answer": "The bug is here:\n\n```cpp\nif (buttonState = LOW) {\n```\n\nYou're using a single `=` (assignment), not `==` (comparison). This assigns `LOW` to `buttonState` and evaluates the assignment expression, which is always truthy. So the `if` is always true and the LED stays on.\n\nChange it to:\n\n```cpp\nif (buttonState == LOW) {\n```\n\nThat's the fix. Want me to walk through what the corrected loop does on each iteration?",
+   "check": {
+    "pass": true,
+    "details": [
+     {
+      "pass": true,
+      "groups_hit": 1,
+      "groups_total": 1,
+      "missing": [],
+      "type": "keywords"
+     }
+    ]
+   }
+  },
+  {
+   "id": "code_02_volatile_isr",
+   "category": "code",
+   "start_wall": 1792096507.1985726,
+   "ttft_s": 0.25259098497917876,
+   "e2e_s": 23.64715548697859,
+   "prompt_tokens": 238,
+   "completion_tokens": 314,
+   "decode_tok_s": 13.379176174587457,
+   "finish_reason": "stop",
+   "n_chunks": 313,
+   "answer": "The interrupt is firing (you see pulses), so the wiring and the pulse are fine. The problem is in your `loop()`.\n\n**The busy-wait is the culprit.**\n\n```cpp\nwhile (count == last) { }\n```\n\nThis spins the CPU at 100% doing nothing. On an Arduino, the interrupt service routine (`onPulse`) is *not* preemptive — it runs only when the main loop is not busy. When your `while` loop is hammering the CPU, the interrupt can't get scheduled to run, so `count` never increments.\n\n**Fix: let the loop yield.**\n\n```cpp\nvoid loop() {\n  int last = count;\n  delay(10);          // let interrupts get a chance to run\n  if (count != last) {\n    Serial.println(count);\n  }\n}\n```\n\nA few notes:\n- `delay()` is the simplest fix. It blocks the loop briefly, giving the interrupt a chance to execute.\n- The `if (count != last)` check avoids printing the same value repeatedly.\n- If you need to do real work in the loop, consider a state machine or `millis()`-based timing instead of blocking — but for counting pulses, `delay()` is fine.\n\n**Check:** after adding `delay()`, does the count increase? If it still doesn't, tell me your Arduino model and I'll help you check the interrupt vector / pin mapping next.",
+   "check": {
+    "pass": false,
+    "details": [
+     {
+      "pass": false,
+      "groups_hit": 0,
+      "groups_total": 1,
+      "missing": [
+       [
+        "volatile"
+       ]
+      ],
+      "type": "keywords"
+     }
+    ]
+   }
+  },
+  {
+   "id": "code_03_int_overflow",
+   "category": "code",
+   "start_wall": 1792096511.6608818,
+   "ttft_s": 0.25489710600231774,
+   "e2e_s": 18.642875252000522,
+   "prompt_tokens": 210,
+   "completion_tokens": 244,
+   "decode_tok_s": 13.215156015012143,
+   "finish_reason": "stop",
+   "n_chunks": 243,
+   "answer": "Good catch—that's a classic integer-overflow trap.\n\n**What's happening**\n\n`samples` and `periodUs` are both `int` (16-bit on the Uno), so the multiplication `samples * periodUs` is computed as an `int` *before* it's assigned to `totalUs`.\n\n- 300 × 200 = 60,000\n- Max value for a signed 16-bit int = 32,767\n\n60,000 overflows, wraps around, and lands on a negative number. The `long` variable just stores whatever the overflowed result is.\n\n**The fix**\n\nMake the operands `long` so the multiplication happens in 32-bit space:\n\n```cpp\nlong samples = 300;\nlong periodUs = 200;\nlong totalUs = samples * periodUs;\n```\n\nNow `totalUs` prints `60000`.\n\n**A quick check for yourself:** what's the max value a signed 16-bit int can hold, and what happens to a value that exceeds it?",
+   "check": {
+    "pass": true,
+    "details": [
+     {
+      "pass": true,
+      "groups_hit": 2,
+      "groups_total": 2,
+      "missing": [],
+      "type": "keywords"
+     }
+    ]
+   }
+  },
+  {
+   "id": "code_04_verilog_latch",
+   "category": "code",
+   "start_wall": 1792096512.760458,
+   "ttft_s": 0.25108499999623746,
+   "e2e_s": 22.138773526996374,
+   "prompt_tokens": 221,
+   "completion_tokens": 294,
+   "decode_tok_s": 13.386520903683461,
+   "finish_reason": "stop",
+   "n_chunks": 293,
+   "answer": "The warning happens because of what happens when `en` is low.\n\n**Why:** In your `always @(*)` block, when `en == 0`, neither branch of the `if` runs, so `y` is never assigned. Synthesis infers a latch to hold `y` at its previous value. A latch is usually not what you want for a combinational mux.\n\n**How to fix it:** Add an assignment for the `en == 0` case. The cleanest way is to default `y` to `0` at the top of the block:\n\n```verilog\nmodule mux_en(input wire a, input wire b, input wire sel, input wire en, output reg y);\n  always @(*) begin\n    y = 1'b0;\n    if (en) begin\n      if (sel) y = b;\n      else     y = a;\n    end\n  end\nendmodule\n```\n\nNow `y` always gets a value, so no latch is inferred.\n\n**Check:** Does your design intend `y` to be a specific value (like `z`/high-Z) when `en == 0`, or just \"don't care\"? If it's a real tristate output, you'd need `output reg y` plus a separate enable line on the physical buffer — let me know and we can look at that.",
+   "check": {
+    "pass": true,
+    "details": [
+     {
+      "pass": true,
+      "groups_hit": 2,
+      "groups_total": 2,
+      "missing": [],
+      "type": "keywords"
+     }
+    ]
+   }
+  },
+  {
+   "id": "code_05_verilog_blocking_shift",
+   "category": "code",
+   "start_wall": 1792096513.578378,
+   "ttft_s": 0.25335940899094567,
+   "e2e_s": 23.396815741987666,
+   "prompt_tokens": 235,
+   "completion_tokens": 313,
+   "decode_tok_s": 13.481132442398712,
+   "finish_reason": "stop",
+   "n_chunks": 312,
+   "answer": "The problem is the order of the assignments. In a single `always` block, the right-hand sides are all evaluated **before** any assignment takes effect. So on that clock edge:\n\n- `q1` gets the new `d`\n- `q2` gets the **old** `q1` (before it was updated)\n- `q3` gets the **old** `q2`\n\nThat means `q2` and `q3` all see the same value as `d` — it looks like everything just copies `d`, which is why it behaves like one flip-flop.\n\n**Fix:** use non-blocking assignments (`<=`) so every RHS is captured first, then all updates happen together:\n\n```verilog\nalways @(posedge clk) begin\n  q3 <= q2;\n  q2 <= q1;\n  q1 <= d;\nend\n```\n\nNote the order matters here: assign `q3` first (it depends on the old `q2`), then `q2`, then `q1`. With non-blocking assignments, the order of statements doesn't affect correctness, but writing them top-to-bottom matches the shift direction and is easier to read.\n\n**Check:** after the fix, on each clock edge `q1` should show the new `d`, `q2` the previous `q1`, and `q3` the one before that. Does your waveform now show three distinct delayed copies of `d`?",
+   "check": {
+    "pass": true,
+    "details": [
+     {
+      "pass": true,
+      "groups_hit": 1,
+      "groups_total": 1,
+      "missing": [],
+      "type": "keywords"
+     }
+    ]
+   }
+  },
+  {
+   "id": "long_01_rc_handout_partC",
+   "category": "long_context",
+   "start_wall": 1792096524.0076456,
+   "ttft_s": 0.6979939609882422,
+   "e2e_s": 20.87283271198976,
+   "prompt_tokens": 2085,
+   "completion_tokens": 279,
+   "decode_tok_s": 13.779540120795243,
+   "finish_reason": "stop",
+   "n_chunks": 274,
+   "answer": "For Part C, the handout specifies:\n\n- **Resistor:** R = 3.3 kΩ\n- **Capacitor:** C = 0.22 µF\n- **Square-wave frequency:** 200 Hz (set in step C2)\n\n**Theoretical time constant:**\n\nτ = R·C = (3.3 × 10³ Ω)(0.22 × 10⁻⁶ F) = 7.26 × 10⁻⁴ s = **0.726 ms**\n\n**A couple of things to keep in mind:**\n\n- Your pre-lab P1 asks you to compute this from your *measured* R and C (not the nominal values), so the number you use in the report may differ slightly.\n- For the 63.2 % level, the handout uses the nominal 4 V amplitude, giving 0.632 × 4 V ≈ **2.53 V**.\n\nIf you want a quick sanity check on your frequency choice: at 200 Hz the half-period is 1/(2·200) = 2.5 ms, which is about 3.4τ — so the circuit should have plenty of time to charge and discharge before each edge.",
+   "check": {
+    "pass": true,
+    "details": [
+     {
+      "pass": true,
+      "matched": 0.000726,
+      "rel_err": 0.0,
+      "type": "numeric"
+     },
+     {
+      "pass": true,
+      "groups_hit": 2,
+      "groups_total": 2,
+      "missing": [],
+      "type": "keywords"
+     }
+    ]
+   }
+  },
+  {
+   "id": "long_02_fsm_handout_reset_yellow",
+   "category": "long_context",
+   "start_wall": 1792096527.8238235,
+   "ttft_s": 0.5816275789984502,
+   "e2e_s": 14.944849393999903,
+   "prompt_tokens": 1850,
+   "completion_tokens": 201,
+   "decode_tok_s": 13.924452506269379,
+   "finish_reason": "stop",
+   "n_chunks": 200,
+   "answer": "Here's what you need:\n\n**Reset button:** BTN3.\n\n**Reset polarity:** active-low. The board button reads 1 when pressed, but your design's `rst_n` is active-low, so the wrapper inverts it: `rst_n = ~BTN3`. That means when you physically press BTN3, `rst_n` goes low and the FSM resets to S0.\n\n**Ticks for a yellow light:** 20. Yellow lasts exactly 2 seconds, and each second is 20 ticks (a 2-second state = 20 ticks). So your timer should count to 20.\n\nA quick heads-up on the common pitfall from the lab notes: if your counter starts at 0, compare it to **19** (not 20) — a counter that starts at 0 and compares to 19 has counted 20 ticks. So make sure your comparison value matches how your counter is initialized.",
+   "check": {
+    "pass": true,
+    "details": [
+     {
+      "pass": true,
+      "groups_hit": 3,
+      "groups_total": 3,
+      "missing": [],
+      "type": "keywords"
+     }
+    ]
+   }
+  },
+  {
+   "id": "long_03_motor_handout_supply",
+   "category": "long_context",
+   "start_wall": 1792096529.6842396,
+   "ttft_s": 0.7340225180087145,
+   "e2e_s": 19.94268720500986,
+   "prompt_tokens": 2287,
+   "completion_tokens": 275,
+   "decode_tok_s": 14.264396014233139,
+   "finish_reason": "stop",
+   "n_chunks": 274,
+   "answer": "The handout is clear on this—this is the exact wiring mistake in the troubleshooting guide.\n\n**What to do instead:** Power the motor supply (L293D pin 8, VCC2) from **output 2 of the bench power supply**, never from the Arduino's 5V pin. Connect the bench supply's negative terminal to the Arduino GND for a common ground.\n\n**Bench supply settings (mandatory, Section 4):**\n- **Voltage: 6.0 V**\n- **Current limit: 400 mA**\n\nSet the current limit *before* connecting the motor.\n\n**Why this fixes your problem:** The Arduino's 5V pin can only deliver a few hundred milliamps, and the motor's start-up current pulls that rail down, causing the microcontroller to brown out and reset. That's the \"Arduino resets when the motor starts\" symptom in the troubleshooting guide.\n\n**One more thing to check:** The handout also lists the missing 100 µF capacitor across VCC2 and ground (near the L293D) as a cause of resets. Since you're switching to the bench supply, make sure that capacitor is in place.\n\nOnce you've made these changes, the TA needs to check your wiring before you power the motor.",
+   "check": {
+    "pass": true,
+    "details": [
+     {
+      "pass": true,
+      "groups_hit": 4,
+      "groups_total": 4,
+      "missing": [],
+      "type": "keywords"
+     }
+    ]
+   }
+  }
+ ]
+}

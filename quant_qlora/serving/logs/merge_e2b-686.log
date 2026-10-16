@@ -1,0 +1,8 @@
+Loading weights:   0%|          | 0/1951 [00:00<?, ?it/s]Loading weights:  41%|████      | 793/1951 [00:00<00:00, 7926.51it/s]Loading weights:  81%|████████▏ | 1586/1951 [00:00<00:00, 7414.78it/s]Loading weights: 100%|██████████| 1951/1951 [00:00<00:00, 7515.00it/s]
+Traceback (most recent call last):
+  File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/serving/merge_adapter.py", line 87, in <module>
+    main()
+  File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/serving/merge_adapter.py", line 67, in main
+    assert stats["lora_left"] == 0 and err < 0.05, stats  # bf16 rounding only
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: {'base': 'google/gemma-4-E2B-it', 'adapter': '/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/qlora/outputs/e2b/adapter', 'device': 'cpu', 'load_base_s': 1.0, 'attach_merge_s': 2.8, 'check_module': 'base_model.model.model.language_model.layers.0.self_attn.q_proj', 'delta_absmax': 0.001306, 'merge_rel_err_vs_delta': 0.7179, 'lora_left': 0}

@@ -1,0 +1,83 @@
+== 2026-10-07T17:01:18-04:00 job=684 node=c000.rowdy.rcac.purdue.edu variant=quant model=google/gemma-4-31B-it-qat-w4a16-ct path=google/gemma-4-31B-it-qat-w4a16-ct port=20684
+== job end 2026-10-07T18:31:16-04:00
+HF_HUB_OFFLINE=1 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True ./ctr vllm serve google/gemma-4-31B-it-qat-w4a16-ct --served-model-name co_ta --host 127.0.0.1 --port 20684 --max-model-len 8192 --language-model-only --kv-cache-memory-bytes 16G --gpu-memory-utilization 0.80 --safetensors-load-strategy eager --no-enable-prefix-caching --default-chat-template-kwargs \{\"enable_thinking\":\ false\} --seed 0 
+{"epoch": 1791406879.17174, "label": "before", "proc_meminfo_gib": {"MemTotal": 123.764, "MemFree": 118.75, "MemAvailable": 116.339, "Cached": 0.273}, "cuda_free_gib": 117.919, "cuda_total_gib": 123.764, "cuda_used_gib": 5.845, "device": "NVIDIA GB10", "capability": [12, 1], "smi_memory.total": "[N/A], [N/A], [N/A]", "smi_name": "NVIDIA GB10, 595.58.03"}
+== 2026-10-07T17:05:30-04:00 ready=1 startup_s=240.191
+{"epoch": 1791407130.7358646, "label": "ready", "proc_meminfo_gib": {"MemTotal": 123.764, "MemFree": 48.353, "MemAvailable": 68.677, "Cached": 24.657}, "cuda_free_gib": 48.017, "cuda_total_gib": 123.764, "cuda_used_gib": 75.747, "device": "NVIDIA GB10", "capability": [12, 1], "smi_memory.total": "[N/A], [N/A], [N/A]", "smi_name": "NVIDIA GB10, 595.58.03"}
+[c1] warmup                               ttft=  1.885s e2e=   2.48s out=8 dec= 11.86 tok/s fin=stop 
+[c1] warmup                               ttft=  0.178s e2e=   0.78s out=8 dec= 11.70 tok/s fin=stop 
+[c1] concept_01_floating_input            ttft=  0.311s e2e=  29.49s out=341 dec= 11.65 tok/s fin=stop 
+[c1] concept_02_decoupling_cap            ttft=  0.324s e2e=  18.13s out=209 dec= 11.68 tok/s fin=stop 
+[c1] concept_03_probe_10x_ac_coupling     ttft=  0.321s e2e=  41.88s out=484 dec= 11.62 tok/s fin=stop 
+[c1] concept_04_blocking_nonblocking      ttft=  0.325s e2e=  22.53s out=260 dec= 11.66 tok/s fin=stop 
+[c1] concept_05_opamp_golden_rules        ttft=  0.321s e2e=  30.09s out=348 dec= 11.66 tok/s fin=stop 
+[c1] numeric_01_rc_time_constant          ttft=  0.326s e2e=   4.67s out=52 dec= 11.73 tok/s fin=stop 
+[c1] numeric_02_noninverting_gain         ttft=  0.313s e2e=   1.94s out=20 dec= 11.69 tok/s fin=stop 
+[c1] numeric_03_loaded_divider            ttft=  0.383s e2e=  16.05s out=184 dec= 11.68 tok/s fin=stop 
+[c1] numeric_04_rc_cutoff                 ttft=  0.330s e2e=   6.75s out=76 dec= 11.69 tok/s fin=stop 
+[c1] numeric_05_led_resistor              ttft=  0.330s e2e=   9.06s out=103 dec= 11.68 tok/s fin=stop 
+[c1] numeric_06_555_astable               ttft=  0.386s e2e=  12.72s out=145 dec= 11.68 tok/s fin=stop 
+[c1] trouble_01_led_polarity              ttft=  0.386s e2e=   8.95s out=101 dec= 11.68 tok/s fin=stop 
+[c1] trouble_02_breadboard_same_row       ttft=  0.386s e2e=  10.81s out=123 dec= 11.70 tok/s fin=stop 
+[c1] trouble_03_opamp_saturated           ttft=  0.389s e2e=  17.94s out=205 dec= 11.63 tok/s fin=stop 
+[c1] trouble_04_serial_garbage            ttft=  0.387s e2e=  10.14s out=115 dec= 11.68 tok/s fin=stop 
+[c1] trouble_05_fgen_double_amplitude     ttft=  0.329s e2e=  13.37s out=153 dec= 11.65 tok/s fin=stop 
+[c1] code_01_assignment_in_if             ttft=  0.462s e2e=   8.35s out=93 dec= 11.66 tok/s fin=stop 
+[c1] code_02_volatile_isr                 ttft=  0.398s e2e=  22.33s out=256 dec= 11.63 tok/s fin=stop 
+[c1] code_03_int_overflow                 ttft=  0.390s e2e=  18.00s out=206 dec= 11.64 tok/s fin=stop 
+[c1] code_04_verilog_latch                ttft=  0.395s e2e=  21.27s out=244 dec= 11.64 tok/s fin=stop 
+[c1] code_05_verilog_blocking_shift       ttft=  0.398s e2e=  13.98s out=159 dec= 11.63 tok/s fin=stop 
+[c1] long_01_rc_handout_partC             ttft=  2.745s e2e=  19.83s out=193 dec= 11.24 tok/s fin=stop 
+[c1] long_02_fsm_handout_reset_yellow     ttft=  2.573s e2e=  13.90s out=128 dec= 11.22 tok/s fin=stop 
+[c1] long_03_motor_handout_supply         ttft=  2.975s e2e=  20.94s out=203 dec= 11.24 tok/s fin=stop 
+[c4] concept_02_decoupling_cap            ttft=  0.850s e2e=  23.70s out=268 dec= 11.69 tok/s fin=stop 
+[c4] concept_04_blocking_nonblocking      ttft=  0.849s e2e=  25.84s out=291 dec= 11.61 tok/s fin=stop 
+[c4] concept_01_floating_input            ttft=  0.850s e2e=  30.29s out=341 dec= 11.55 tok/s fin=stop 
+[c4] numeric_01_rc_time_constant          ttft=  0.406s e2e=   5.00s out=52 dec= 11.11 tok/s fin=stop 
+[c4] numeric_02_noninverting_gain         ttft=  0.462s e2e=   1.95s out=16 dec= 10.08 tok/s fin=stop 
+[c4] numeric_04_rc_cutoff                 ttft=  0.406s e2e=   6.17s out=68 dec= 11.63 tok/s fin=stop 
+[c4] concept_03_probe_10x_ac_coupling     ttft=  0.849s e2e=  40.18s out=448 dec= 11.37 tok/s fin=stop 
+[c4] numeric_03_loaded_divider            ttft=  0.462s e2e=  14.17s out=155 dec= 11.24 tok/s fin=stop 
+[c4] numeric_05_led_resistor              ttft=  0.393s e2e=   9.54s out=103 dec= 11.15 tok/s fin=stop 
+[c4] numeric_06_555_astable               ttft=  0.464s e2e=  12.87s out=141 dec= 11.29 tok/s fin=stop 
+[c4] trouble_01_led_polarity              ttft=  0.464s e2e=   9.46s out=101 dec= 11.11 tok/s fin=stop 
+[c4] concept_05_opamp_golden_rules        ttft=  0.405s e2e=  31.41s out=340 dec= 10.93 tok/s fin=stop 
+[c4] trouble_02_breadboard_same_row       ttft=  0.467s e2e=  11.47s out=123 dec= 11.09 tok/s fin=stop 
+[c4] trouble_04_serial_garbage            ttft=  0.464s e2e=  10.62s out=115 dec= 11.23 tok/s fin=stop 
+[c4] code_01_assignment_in_if             ttft=  0.537s e2e=   7.70s out=82 dec= 11.31 tok/s fin=stop 
+[c4] trouble_05_fgen_double_amplitude     ttft=  0.408s e2e=  14.63s out=159 dec= 11.11 tok/s fin=stop 
+[c4] trouble_03_opamp_saturated           ttft=  0.469s e2e=  25.34s out=276 dec= 11.06 tok/s fin=stop 
+[c4] code_02_volatile_isr                 ttft=  0.473s e2e=  18.96s out=208 dec= 11.20 tok/s fin=stop 
+[c4] code_03_int_overflow                 ttft=  0.469s e2e=  21.07s out=206 dec=  9.95 tok/s fin=stop 
+[c4] code_04_verilog_latch                ttft=  0.470s e2e=  23.32s out=205 dec=  8.93 tok/s fin=stop 
+[c4] long_02_fsm_handout_reset_yellow     ttft=  2.651s e2e=  17.29s out=127 dec=  8.61 tok/s fin=stop 
+[c4] code_05_verilog_blocking_shift       ttft=  0.475s e2e=  27.37s out=212 dec=  7.85 tok/s fin=stop 
+[c4] long_01_rc_handout_partC             ttft=  2.806s e2e=  25.74s out=193 dec=  8.37 tok/s fin=stop 
+[c4] long_03_motor_handout_supply         ttft=  3.081s e2e=  21.73s out=203 dec= 10.83 tok/s fin=stop 
+[c8] numeric_02_noninverting_gain         ttft=  1.672s e2e=   3.33s out=20 dec= 11.44 tok/s fin=stop 
+[c8] numeric_01_rc_time_constant          ttft=  1.672s e2e=   5.67s out=45 dec= 11.02 tok/s fin=stop 
+[c8] numeric_04_rc_cutoff                 ttft=  0.397s e2e=   6.47s out=68 dec= 11.04 tok/s fin=stop 
+[c8] numeric_05_led_resistor              ttft=  0.401s e2e=   9.77s out=103 dec= 10.89 tok/s fin=stop 
+[c8] numeric_03_loaded_divider            ttft=  1.671s e2e=  18.75s out=184 dec= 10.71 tok/s fin=stop 
+[c8] numeric_06_555_astable               ttft=  0.474s e2e=  14.04s out=145 dec= 10.62 tok/s fin=stop 
+[c8] trouble_01_led_polarity              ttft=  0.480s e2e=  10.10s out=101 dec= 10.40 tok/s fin=stop 
+[c8] concept_04_blocking_nonblocking      ttft=  1.673s e2e=  26.48s out=261 dec= 10.48 tok/s fin=stop 
+[c8] concept_02_decoupling_cap            ttft=  1.674s e2e=  27.26s out=268 dec= 10.43 tok/s fin=stop 
+[c8] trouble_02_breadboard_same_row       ttft=  0.480s e2e=  12.55s out=123 dec= 10.11 tok/s fin=stop 
+[c8] concept_01_floating_input            ttft=  1.674s e2e=  34.20s out=338 dec= 10.36 tok/s fin=stop 
+[c8] concept_05_opamp_golden_rules        ttft=  1.673s e2e=  35.42s out=349 dec= 10.31 tok/s fin=stop 
+[c8] code_01_assignment_in_if             ttft=  0.554s e2e=   9.65s out=93 dec= 10.12 tok/s fin=stop 
+[c8] trouble_04_serial_garbage            ttft=  0.485s e2e=  12.14s out=114 dec=  9.69 tok/s fin=stop 
+[c8] trouble_05_fgen_double_amplitude     ttft=  0.412s e2e=  18.29s out=155 dec=  8.62 tok/s fin=stop 
+[c8] concept_03_probe_10x_ac_coupling     ttft=  1.673s e2e=  51.48s out=462 dec=  9.25 tok/s fin=stop 
+[c8] trouble_03_opamp_saturated           ttft=  0.492s e2e=  32.15s out=241 dec=  7.58 tok/s fin=stop 
+[c8] code_02_volatile_isr                 ttft=  0.486s e2e=  30.41s out=226 dec=  7.52 tok/s fin=stop 
+[c8] code_03_int_overflow                 ttft=  0.484s e2e=  28.41s out=206 dec=  7.34 tok/s fin=stop 
+[c8] long_02_fsm_handout_reset_yellow     ttft=  2.659s e2e=  17.94s out=127 dec=  8.25 tok/s fin=stop 
+[c8] long_01_rc_handout_partC             ttft=  2.828s e2e=  26.99s out=196 dec=  8.07 tok/s fin=stop 
+[c8] code_05_verilog_blocking_shift       ttft=  0.485s e2e=  28.55s out=212 dec=  7.52 tok/s fin=stop 
+[c8] code_04_verilog_latch                ttft=  0.487s e2e=  31.87s out=247 dec=  7.84 tok/s fin=stop 
+[c8] long_03_motor_handout_supply         ttft=  3.075s e2e=  22.08s out=203 dec= 10.63 tok/s fin=stop 
+client done
+wrote /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/quant_compare/results/quant.json: ready=True startup=240.2s phases=['sequential', 'conc_4', 'conc_8']
+== 2026-10-07T17:15:27-04:00 done

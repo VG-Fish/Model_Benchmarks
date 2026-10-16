@@ -1,0 +1,1 @@
+HF_HUB_OFFLINE=1 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True ./ctr vllm serve Qwen/Qwen3.5-9B --served-model-name qwen35-9b --host 127.0.0.1 --port 20808 --max-model-len 12288 --language-model-only --kv-cache-memory-bytes 40G --gpu-memory-utilization 0.85 --safetensors-load-strategy eager --no-enable-prefix-caching --reasoning-parser qwen3 --seed 0 

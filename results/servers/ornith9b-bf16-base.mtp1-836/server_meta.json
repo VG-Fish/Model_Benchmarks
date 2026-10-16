@@ -1,0 +1,118 @@
+{
+ "ckpt_key": "ornith9b-bf16-base",
+ "k": 1,
+ "tools": 0,
+ "model_path": "ukisai/Swift-1.5-Ornith-9B",
+ "port": 20836,
+ "base_url": "http://127.0.0.1:20836/v1",
+ "job_id": "836",
+ "node": "c003.rowdy.rcac.purdue.edu",
+ "t_launch": 1792094061.3043118,
+ "t_ready": 1792094274.0883648,
+ "ready": 1,
+ "job_end": 1792097651,
+ "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/servers/ornith9b-bf16-base.mtp1-836",
+ "startup_s": 212.8,
+ "vllm_log": {
+  "model_loading": {
+   "weights_gib": 17.26,
+   "load_s": 35.714625
+  },
+  "loading_weights": {
+   "s": 3.69
+  },
+  "kv_reserved": {
+   "initial_free_gib": 113.86,
+   "kv_reserved_gib": 32.0
+  },
+  "kv_tokens": {
+   "tokens": 760993.0
+  },
+  "max_concurrency": {
+   "tokens": 16384.0,
+   "x": 46.45
+  },
+  "graph_capture": {
+   "s": 27.0,
+   "gib": 0.28
+  },
+  "torch_compile": {
+   "s": 4.34
+  },
+  "init_engine": {
+   "s": 89.62
+  },
+  "log_bytes": 204109
+ },
+ "spec_decode_log": [
+  "SpecDecoding metrics: Mean acceptance length: 1.75, Accepted throughput: 9.10 tokens/s, Drafted throughput: 12.10 tokens/s, Accepted: 91 tokens, Drafted: 121 tokens, Per-position acceptance rate: 0.752, Avg Draft acceptance rate: 75.2%",
+  "SpecDecoding metrics: Mean acceptance length: 1.89, Accepted throughput: 10.80 tokens/s, Drafted throughput: 12.20 tokens/s, Accepted: 108 tokens, Drafted: 122 tokens, Per-position acceptance rate: 0.885, Avg Draft acceptance rate: 88.5%",
+  "SpecDecoding metrics: Mean acceptance length: 1.82, Accepted throughput: 10.10 tokens/s, Drafted throughput: 12.30 tokens/s, Accepted: 101 tokens, Drafted: 123 tokens, Per-position acceptance rate: 0.821, Avg Draft acceptance rate: 82.1%"
+ ],
+ "warnings": [
+  "(APIServer pid=277675) WARNING 10-15 15:55:22 [vllm.py:2135] max_num_scheduled_tokens is set to 2048 based on the speculative decoding settings. This may lead to suboptimal performance. Consider increasing max_num_batched_tokens to accommodate the additional draft token slots, or decrease num_speculative_tokens.",
+  "(EngineCore pid=278315) WARNING 10-15 15:56:58 [kv_cache_utils.py:1556] Add 3 padding layers, may waste at most 12.50% KV cache memory",
+  "(EngineCore pid=278315) WARNING 10-15 15:56:58 [kv_cache_utils.py:2206] Speculative decoding (method=mtp) is enabled but no KV cache group could be identified as the draft model's.",
+  "(EngineCore pid=278315) WARNING 10-15 15:57:52 [vllm.py:2135] max_num_scheduled_tokens is set to 2048 based on the speculative decoding settings. This may lead to suboptimal performance. Consider increasing max_num_batched_tokens to accommodate the additional draft token slots, or decrease num_speculative_tokens.",
+  "(EngineCore pid=278315) WARNING 10-15 15:57:57 [jit_monitor.py:141] Triton kernel JIT compilation during inference: _compute_local_logits_stats_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.",
+  "(EngineCore pid=278315) WARNING 10-15 15:57:57 [jit_monitor.py:141] Triton kernel JIT compilation during inference: _rejection_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.",
+  "(EngineCore pid=278315) WARNING 10-15 15:57:58 [jit_monitor.py:141] Triton kernel JIT compilation during inference: _resample_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.",
+  "(EngineCore pid=278315) WARNING 10-15 15:59:26 [jit_monitor.py:141] Triton kernel JIT compilation during inference: _update_committed_marker_cache_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.",
+  "(EngineCore pid=278315) WARNING 10-15 15:59:26 [jit_monitor.py:141] Triton kernel JIT compilation during inference: _thinking_budget_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.",
+  "(EngineCore pid=278315) WARNING 10-15 15:59:26 [jit_monitor.py:141] Triton kernel JIT compilation during inference: _gumbel_sample_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.",
+  "(APIServer pid=277675) WARNING 10-15 16:23:19 [utils.py:652] [shutdown] Process manager: force killing remaining processes count=1",
+  "(APIServer pid=277675) WARNING 10-15 16:23:19 [utils.py:657] [shutdown] Process manager: force killing remaining process EngineCore pid 278315"
+ ],
+ "fp4_kernel_lines": [],
+ "mem": {
+  "n_samples": 1630,
+  "interval_s": 1.07,
+  "mem_total_gib": 123.764,
+  "sys_used_idle_gib": 6.83,
+  "sys_used_at_ready_gib": 66.353,
+  "sys_used_peak_startup_gib": 66.368,
+  "sys_used_peak_bench_gib": 66.404,
+  "sys_used_peak_gib": 66.404,
+  "vllm_rss_at_ready_gib": 5.192,
+  "vllm_rss_peak_gib": 14.998,
+  "page_cache_peak_gib": 21.125,
+  "smi_apps_peak_mib": 52330.0,
+  "smi_apps_at_ready_mib": 51782.0,
+  "smi_raw_examples": [
+   "278315, 18150",
+   "278315, 18254",
+   "278315, 18494",
+   "278315, 18506",
+   "278315, 20254"
+  ],
+  "footprint_at_ready_gib": 59.52,
+  "footprint_peak_startup_gib": 59.54,
+  "footprint_peak_bench_gib": 59.57,
+  "footprint_peak_gib": 59.57
+ },
+ "serve_args": [
+  "ukisai/Swift-1.5-Ornith-9B",
+  "--served-model-name",
+  "ornith9b-bf16-base",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "20836",
+  "--max-model-len",
+  "16384",
+  "--language-model-only",
+  "--kv-cache-memory-bytes",
+  "32G",
+  "--gpu-memory-utilization",
+  "0.85",
+  "--safetensors-load-strategy",
+  "eager",
+  "--no-enable-prefix-caching",
+  "--seed",
+  "0",
+  "--reasoning-parser",
+  "qwen3",
+  "--speculative-config",
+  "{\"method\":\"mtp\",\"num_speculative_tokens\":1}"
+ ]
+}

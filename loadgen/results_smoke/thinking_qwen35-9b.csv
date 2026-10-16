@@ -1,0 +1,3 @@
+run_id,engine,mode,workload,target_conc,arrival_rate,ctx_tokens_est,ttft_s,total_s,out_tokens,decode_tok_s,error,model,thinking,max_tokens,prompt_tokens,ttfa_s,reasoning_tokens,tpot_ms,finish_reason,rate_frac,t_send_epoch
+22edfb40,qwen35-9b,closed,ctx2k,2,,2093,0.6132,35.5573,512,14.62,,qwen35-9b,on,512,1943,,512,68.38,length,,1791998863.534
+22edfb40,qwen35-9b,closed,ctx2k,2,,2097,1.0685,35.6289,512,14.79,,qwen35-9b,on,512,2071,,512,67.63,length,,1791998863.604

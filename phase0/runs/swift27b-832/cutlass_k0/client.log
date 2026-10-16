@@ -1,0 +1,24 @@
+[calibrate] ctx2k: 3.97 chars/token -> 2085 prompt tokens (mean of 3)
+[swift27b-nvfp4-ukisai-cutlass] warmup x2
+[swift27b-nvfp4-ukisai-cutlass] closed ctx2k conc=1 n=6
+    -> 0.048 req/s
+run 1caa323a complete, ~6 queries -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/phase0/runs/swift27b-832/cutlass_k0/perf_cutlass.csv
+[calibrate] ctx2k: 3.97 chars/token -> 2085 prompt tokens (mean of 3)
+[swift27b-nvfp4-ukisai-cutlass] closed ctx2k conc=8 n=16
+    -> 0.272 req/s
+run bc7a1198 complete, ~16 queries -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/phase0/runs/swift27b-832/cutlass_k0/perf_cutlass.csv
+  concept_01_floating_input                652 tok  51.5s stop 
+  concept_02_decoupling_cap                604 tok  47.7s stop 
+  numeric_01_rc_time_constant              125 tok  10.0s stop 
+  numeric_02_noninverting_gain             230 tok  18.3s stop 
+  trouble_01_led_polarity                  188 tok  14.9s stop 
+  trouble_02_breadboard_same_row           247 tok  19.6s stop 
+  code_01_assignment_in_if                 973 tok  76.9s stop 
+  code_02_volatile_isr                     501 tok  39.6s stop 
+  long_01_rc_handout_partC                 1000 tok  80.1s stop 
+  long_02_fsm_handout_reset_yellow         353 tok  29.1s stop 
+{"mean_accept_len": null, "draft_accept_rate": null, "per_pos_accept_rate": {}, "drafts": 0}
+  concept_02_decoupling_cap          budget=   64 think_tok=63 usage_rt=63 ans_chars=1002 stop raw_end=True 
+  concept_02_decoupling_cap          budget=  256 think_tok=198 usage_rt=198 ans_chars=877 stop raw_end=True 
+  numeric_01_rc_time_constant        budget=   64 think_tok=63 usage_rt=63 ans_chars=341 stop raw_end=True 
+  numeric_01_rc_time_constant        budget=  256 think_tok=137 usage_rt=137 ans_chars=328 stop raw_end=True 

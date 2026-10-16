@@ -1,0 +1,53 @@
+b12x FP6 plugin requires vLLM preparation hooks: set_b12x_preparation_provider, B12xPreparationUnit, b12x_layer, b12x_layer_prefix, register_b12x_layer; FP6 quantization is not registered
+(APIServer pid=309761) INFO 10-15 21:19:43 [api_utils.py:357] non-default args: {'model_tag': 'nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB', 'enable_auto_tool_choice': True, 'tool_call_parser': 'qwen3_coder', 'host': '127.0.0.1', 'port': 20841, 'model': 'nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB', 'trust_remote_code': True, 'max_model_len': 16384, 'served_model_name': ['nemo74b-iq2-base'], 'sa
+[ERROR] `vision_final_layernorm` is part of NemotronH_Omni_Reasoning_V3_Config.__init__'s signature, but not documented. Make sure to add it to the docstring of the function in /home/gopal21/.cache/huggingface/modules/transformers_modules/c6cc2e8ffa353403213d6b9b18aaf8eb684d705a/17063d245b40fe19/configuration_nemotron_h_omni.py.
+(APIServer pid=309761) INFO 10-15 21:20:05 [model.py:733] Resolved architecture: NemotronH_Omni_Reasoning_V3
+(APIServer pid=309761) INFO 10-15 21:20:10 [model.py:1008] Disabled mm_prefix attention mode because multimodal inputs are configuration-disabled. Attention backends without mm_prefix support may now be selected.
+(APIServer pid=309761) INFO 10-15 21:20:12 [kernel.py:473] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'])
+(EngineCore pid=310135) WARNING 10-15 21:20:29 [plugin.py:109] b12x FP6 plugin requires vLLM preparation hooks: set_b12x_preparation_provider, B12xPreparationUnit, b12x_layer, b12x_layer_prefix, register_b12x_layer; FP6 quantization is not registered
+(EngineCore pid=310135) INFO 10-15 21:20:29 [__init__.py:113] Registered model loader `<class 'b12x.integration.vllm.loader.B12xModelLoader'>` with load format `b12x`
+(EngineCore pid=310135) INFO 10-15 21:20:29 [core.py:133] Initializing a V1 LLM engine (v0.32.0rc1.dev100+g77154ca61) with config: model='/home/gopal21/.cache/huggingface/hub/models--nvidia--NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB/snapshots/c6cc2e8ffa353403213d6b9b18aaf8eb684d705a', speculative_config=None, tokenizer='/home/gopal21/.cache/huggingface/hub/models--nvidia--NVIDIA-Nemotron-3.5-Bolt-74B-
+(EngineCore pid=310135) INFO 10-15 21:20:30 [parallel_state.py:1906] world_size=1 rank=0 local_rank=0 distributed_init_method=file:///tmp/vllm_dist_78ba6819f9e04e679c1d9e4c09f40c2f backend=nccl
+(EngineCore pid=310135) INFO 10-15 21:20:31 [model.py:1008] Disabled mm_prefix attention mode because multimodal inputs are configuration-disabled. Attention backends without mm_prefix support may now be selected.
+(EngineCore pid=310135) INFO 10-15 21:20:31 [__init__.py:1240] Using B12xNvFp4W4A16LinearKernel for NVFP4 GEMM
+(EngineCore pid=310135) INFO 10-15 21:20:34 [cuda.py:447] Using AttentionBackendEnum.FLASHINFER backend.
+(EngineCore pid=310135) INFO 10-15 21:20:36 [cuda.py:566] Using backend AttentionBackendEnum.FLASH_ATTN for vit attention
+(EngineCore pid=310135) INFO 10-15 21:20:36 [mm_encoder_attention.py:372] Using AttentionBackendEnum.FLASH_ATTN for MMEncoderAttention.
+(EngineCore pid=310135) INFO 10-15 21:21:15 [default_loader.py:500] Loading weights took 35.26 seconds
+(EngineCore pid=310135) INFO 10-15 21:21:43 [model_runner.py:424] Model loading took 20.96 GiB memory and 72.459826 seconds
+(EngineCore pid=310135) INFO 10-15 21:21:44 [interface.py:1096] Setting attention block size to 4224 tokens to ensure that attention page size is >= mamba page size.
+(EngineCore pid=310135) INFO 10-15 21:21:44 [interface.py:1120] Padding mamba page size by 0.19% to ensure that mamba page size and attention page size are exactly equal.
+(EngineCore pid=310135) INFO 10-15 21:21:44 [utils.py:347] Using LBNHC KV cache layout.
+(EngineCore pid=310135) INFO 10-15 21:21:49 [monitor.py:40] [backbone] Starting torch.compile
+(EngineCore pid=310135) INFO 10-15 21:22:00 [backends.py:1125] [backbone] Using cache directory: /tmp/gopal21-vllm-cache-841/torch_compile_cache/f5a2ae97d6/rank_0_0/backbone for vLLM's torch.compile
+(EngineCore pid=310135) INFO 10-15 21:22:00 [backends.py:1187] [backbone] Dynamo bytecode transform time: 11.04 s
+/usr/local/lib/python3.12/dist-packages/torch/_inductor/compile_fx.py:321: UserWarning: TensorFloat32 tensor cores for float32 matrix multiplication available but not enabled. Consider setting `torch.set_float32_matmul_precision('high')` for better performance.
+  warnings.warn(
+(EngineCore pid=310135) INFO 10-15 21:22:37 [backends.py:417] [backbone] Compiling a graph for compile range (1, 2048) takes 37.02 s
+(EngineCore pid=310135) INFO 10-15 21:22:42 [backends.py:948] collected artifacts: 49 entries, 49 artifacts, 61591062 bytes total
+(EngineCore pid=310135) INFO 10-15 21:22:42 [decorators.py:752] [backbone] saved AOT compiled function to /tmp/gopal21-vllm-cache-841/torch_compile_cache/torch_aot_compile/4d4ea12d8ddcf8c616606ed00dfca1a22b309dcd876f8d8bf8e68f6c1098b939/rank_0_0/model
+(EngineCore pid=310135) INFO 10-15 21:22:42 [monitor.py:62] [backbone] torch.compile took 53.46 s in total
+(EngineCore pid=310135) INFO 10-15 21:22:48 [mamba_mixer2.py:622] Warming up Mamba2 SSD Triton kernels...
+(EngineCore pid=310135) INFO 10-15 21:25:05 [gpu_worker.py:675] Initial free memory 113.96 GiB, reserved 32.0 GiB memory for KV Cache as specified by kv_cache_memory_bytes config and skipped memory profiling. This does not respect the gpu_memory_utilization config. Only use kv_cache_memory_bytes config when you want manual control of KV cache memory size. If OOM'ed, check the difference of initial
+(EngineCore pid=310135) INFO 10-15 21:25:05 [kv_cache_utils.py:1067] GPU KV cache size: 3,613,582 tokens, Maximum concurrency for 16,384 tokens per request: 220.56x
+(EngineCore pid=310135) INFO 10-15 21:25:05 [flashinfer.py:966] FlashInfer resolved query dtypes: prefill=torch.bfloat16, decode=torch.bfloat16, decode_backend=xqa, kv_cache_dtype=torch.float8_e4m3fn, arch=sm121
+(EngineCore pid=310135) INFO 10-15 21:25:05 [ssu_dispatch.py:346] Using FlashInfer Mamba SSU algorithm: auto
+(EngineCore pid=310135) INFO 10-15 21:25:05 [ssu_dispatch.py:635] Using flashinfer Mamba SSU backend.
+(EngineCore pid=310135) INFO 10-15 21:25:06 [kernel_warmup.py:176] JIT kernel warmup starting.
+(EngineCore pid=310135) INFO 10-15 21:25:06 [kernel_warmup.py:189] JIT kernel warmup finished in 0.00s.
+(EngineCore pid=310135) INFO 10-15 21:25:06 [mamba_triton_warmup.py:42] Warmed Mamba batch_memcpy_kernel.
+(EngineCore pid=310135) INFO 10-15 21:25:21 [b12x_warmup.py:85] Warmed up 2 b12x NVFP4 W4A16 kernel signature(s).
+(EngineCore pid=310135) INFO 10-15 21:25:21 [b12x_warmup.py:85] Warmed up 80 b12x IQ2_XXS linear kernel signature(s).
+(EngineCore pid=310135) INFO 10-15 21:25:21 [b12x_warmup.py:85] Warmed up 97 b12x Q8_0 linear kernel signature(s).
+(EngineCore pid=310135) INFO 10-15 21:25:21 [b12x_warmup.py:85] Warmed up 12 b12x MoE kernel signature(s).
+(EngineCore pid=310135) INFO 10-15 21:25:21 [kernel.py:473] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'])
+(EngineCore pid=310135) INFO 10-15 21:25:22 [kernel_warmup.py:460] Using FlashInfer autotune cache file: /tmp/gopal21-vllm-cache-841/flashinfer_autotune_cache/0.7.0.post1/121a/3fe044152b664ba4c55b31a49b06dbf55d76e0e48bf617a94dbad6c8494954ad/autotune_configs_dp0_rank0.json
+(EngineCore pid=310135) INFO 10-15 21:25:22 [kernel_warmup.py:367] Running FlashInfer autotune with 2048 tokens and token buckets (1, 2, 4, 8, 16, 32, 64, 128, 256, 512, 768, 1024, 1280, 1536, 1792, 2048).
+[rank0]:W1015 21:25:23.361000 310135 torch/_dynamo/convert_frame.py:1994] [2/8] torch._dynamo hit config.recompile_limit (8)
+[rank0]:W1015 21:25:23.361000 310135 torch/_dynamo/convert_frame.py:1994] [2/8] To log all recompilation reasons, use TORCH_LOGS="recompiles".
+[rank0]:W1015 21:25:23.361000 310135 torch/_dynamo/convert_frame.py:1994] [2/8] To diagnose recompilation issues, see https://docs.pytorch.org/docs/main/user_guide/torch_compiler/compile/programming_model.recompilation.html
+Capturing CUDA graphs (PIECEWISE):   0%|          | 0/7 [00:00<?, ?it/s]Capturing CUDA graphs (PIECEWISE):  14%|█▍        | 1/7 [00:00<00:03,  1.97it/s]Capturing CUDA graphs (PIECEWISE):  29%|██▊       | 2/7 [00:02<00:05,  1.19s/it]Capturing CUDA graphs (PIECEWISE):  43%|████▎     | 3/7 [00:02<00:03,  1.30it/s]Capturing CUDA graphs (PIECEWISE):  57%|█████▋    | 4/7 [00:03<00:02,  1.01it/s]Ca
+Capturing CUDA graphs (FULL):   0%|          | 0/5 [00:00<?, ?it/s]Capturing CUDA graphs (FULL):  20%|██        | 1/5 [00:00<00:00,  4.25it/s]Capturing CUDA graphs (FULL):  40%|████      | 2/5 [00:00<00:00,  4.25it/s]Capturing CUDA graphs (FULL):  60%|██████    | 3/5 [00:00<00:00,  4.25it/s]Capturing CUDA graphs (FULL):  80%|████████  | 4/5 [00:00<00:00,  4.25it/s]Capturing CUDA graphs (FULL
+(EngineCore pid=310135) INFO 10-15 21:26:31 [jit_monitor.py:84] Kernel JIT monitor activated; monitored JIT compilations during inference will use mode=warn.
+(EngineCore pid=310135) INFO 10-15 21:26:31 [core.py:395] init engine (profile, create kv cache, warmup model) took 287.54 s (compilation: 53.46 s)
+(EngineCore pid=310135) INFO 10-15 21:26:31 [kernel.py:473] Final IR op priority after setting platform defaults: IrOpPriorityConfig(rms_norm=['native'], fused_add_rms_norm=['native'], gelu_and_mul_sparse=['triton', 'native'])

@@ -1,0 +1,22 @@
+-- ps
+    PID    PPID STAT     ELAPSED   RSS COMMAND
+ 316479       1 Ss         31:36 14528 /usr/lib/systemd/systemd --user
+ 316484  316479 S          31:36 12096 (sd-pam)
+ 316535  316526 SN         31:35  4416 /bin/bash /var/spool/slurm/job00832/slurm_script swift27b
+ 321439  316535 RN         00:00  5504 ps -u gopal21 -o pid,ppid,stat,etime,rss,args --sort=-rss
+ 321440  316535 SN         00:00  2688 cut -c1-200
+ 321441  316535 SN         00:00  2688 head -25
+-- nvidia-smi apps
+pid, process_name, used_gpu_memory [MiB]
+-- meminfo
+MemTotal:       129775936 kB
+MemFree:        60809856 kB
+MemAvailable:   80986304 kB
+Cached:         24630080 kB
+Unevictable:           0 kB
+Mlocked:               0 kB
+AnonPages:        218112 kB
+Shmem:             83136 kB
+-- shm/tmp
+tmpfs            62G     0   62G   0% /dev/shm
+/dev/nvme0n1p4  9.6G   93M  9.0G   2% /tmp

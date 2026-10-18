@@ -3,6 +3,9 @@
 One eval set is one JSONL file, one item per line. `sweep/grade.py` reads it, checks it against this schema, and grades every answer in a run. The same grader grades QLoRA training traces and 9B-pref samples, so their items use this schema too.
 
 - `placeholder.jsonl`: the 24 quant_compare items converted to this schema (built by `convert_quant_compare.py`). It gives the same verdicts as `quant_qlora/quant_compare/checks.py`; `sweep/tests/test_grade_equiv.py` checks this.
+- [`ece2k7.jsonl`](ece2k7.jsonl): 72 original Purdue ECE 20007 topic-aligned questions (48 numeric, 24 multiple choice), all rule-graded without a judge. See the [questions and answer key](ece2k7.md) and [official-source research](ece2k7_sources.md). The detailed manuals require Purdue authentication; these are supplemental questions, with current-semester lab numbering unverified.
+
+Select the ECE 20007 set explicitly with `--eval-file evals/ece2k7.jsonl` in `sweep.run_eval` or `sweep.pipeline`. Keep it held out from training, including its answers and paraphrases. Use a separate results root for it; existing placeholder runs and budgets do not certify this dataset. Defaults remain on the placeholder fixture.
 
 ## Item
 

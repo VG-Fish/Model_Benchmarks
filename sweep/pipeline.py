@@ -69,10 +69,16 @@ def require_gate(key: str, gate_root: Path) -> None:
         return
     path = gate_root / f"{key}.json"
     data = json.loads(path.read_text()) if path.exists() else {}
-    rows = data.get("rows", [])
-    if (not data.get("pass") or {r.get("level") for r in rows} != set(LEVELS)
-            or any(not r.get("passed") or r.get("n", 0) < 30 for r in rows)
-            or data.get("mtp_refresh_required")):
+    rows = data.get("rows", []) if isinstance(data, dict) else []
+    valid_rows = (
+        isinstance(rows, list) and len(rows) == len(LEVELS)
+        and all(isinstance(r, dict) and r.get("passed") is True
+                and type(r.get("n")) is int and r["n"] >= 30 for r in rows)
+        and {r.get("level") for r in rows} == set(LEVELS)
+    )
+    if (not isinstance(data, dict) or data.get("pass") is not True or not valid_rows
+            or data.get("ckpt_key", key) != key
+            or data.get("mtp_refresh_required") is not False):
         raise ValueError(f"{key}: missing or failed four-level QLoRA/MTP gate at {path}")
 
 

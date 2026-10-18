@@ -87,10 +87,10 @@ def score_records(recs: list[dict], grades: list[dict]) -> tuple[float | None, i
         if g is None:
             per_q.setdefault(r["question_id"], []).append(0.0)
             continue
-        if g.get("score") is None:
+        if "score" in g and g["score"] is None:
             continue
         try:
-            v = float(g["score"])
+            v = float(g.get("score", 0.0))
         except (TypeError, ValueError):
             v = 0.0
         v = min(1.0, max(0.0, v)) if math.isfinite(v) else 0.0

@@ -86,6 +86,12 @@ def compare(run_k: Path, run_0: Path) -> dict:
                   "budget_tokens", "cap_tokens", "max_model_len", "answer_max_tokens"):
         if field in mk and field in m0 and mk[field] != m0[field]:
             incompatibilities.append(field)
+    fingerprint_k = mk.get("eval_sha256") or mk.get("eval_sha256_16")
+    fingerprint_0 = m0.get("eval_sha256") or m0.get("eval_sha256_16")
+    if (fingerprint_k and fingerprint_0
+            and str(fingerprint_k)[:16] != str(fingerprint_0)[:16]
+            and "eval_sha256" not in incompatibilities):
+        incompatibilities.append("eval_sha256")
     for meta in (mk, m0):
         if meta.get("sampling", "greedy") != "greedy" or meta.get("complete") is False:
             incompatibilities.append("sampling or incomplete run")

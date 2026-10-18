@@ -286,6 +286,9 @@ class StressRunner(run_eval.Runner):
                 send_start = time.time()
                 rec = await self.request(item["messages"], dict(base, question_id=item["id"]),
                                          max_tokens, extras, sampling, n_samples, tools, session)
+                finishes = [sample.get("finish_reason") for sample in rec.get("samples") or [rec]]
+                if not rec.get("error") and any(finish != "stop" for finish in finishes):
+                    rec["error"] = f"non_natural_completion: sample finish reasons {finishes}"
                 if scheduled is not None:
                     # Include client-side dispatch lag in open-loop latency. Requests are
                     # independent tasks; there is no semaphore to turn arrivals into closed loop.

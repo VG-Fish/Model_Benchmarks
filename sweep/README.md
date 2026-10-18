@@ -115,9 +115,16 @@ longer than it. Missing preemption counters make a step fail rather than imply z
 
 ## Local validation
 
-Validated on 2026-10-16: **437 tests passed**, Python compilation and batch-script syntax
+Validated on 2026-10-16: **484 tests passed**, Python compilation and batch-script syntax
 checks passed, and all four charts rendered from synthetic data. The charts were checked
 visually; synthetic values are not benchmark results.
+
+Additional behavior tests exercise the real submission shell scripts, DPO data-preflight CLI,
+safetensors export repair, streaming HTTP responses, MCP calculator recovery, and CPU QAD
+optimization. They cover blocked submissions, strict training gates, eval/trace provenance,
+missing or malformed grade scoring, natural completions in capacity tests, unchanged MTP bytes,
+and shared tool budgets. Scheduler and model responses use local controlled fixtures;
+these tests do not establish CUDA kernel correctness or model quality.
 
 The CUDA serving environment stays unchanged. Use a separate test environment on a laptop:
 

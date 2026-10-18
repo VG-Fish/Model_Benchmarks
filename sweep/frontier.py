@@ -223,8 +223,9 @@ def question_scores(run: Path, n_records: int | None = None) -> dict[str, float]
     by_key: dict[tuple[str, Any], Any] = {}
     for g in _iter_jsonl(run / "grades.jsonl"):
         if g.get("question_id") is not None:
-            raw = g.get("score")  # JSON null = ungraded (left out); unparsable = 0
-            by_key[(str(g["question_id"]), g.get("seed"))] = _UNGRADED if raw is None else (_num(raw) or 0.0)
+            raw = g.get("score")  # Explicit JSON null = ungraded; missing/bad score = 0.
+            by_key[(str(g["question_id"]), g.get("seed"))] = (
+                _UNGRADED if "score" in g and raw is None else (_num(raw) or 0.0))
     if not by_key:
         return None
     records = [r for r in _iter_jsonl(run / "records.jsonl") if r.get("question_id") is not None]
@@ -786,6 +787,12 @@ def _validate_cohort(results: Path, rows: Sequence[dict], scores: Sequence[dict 
         run = results / "runs" / row["config_id"] / row["eval_run"]
         meta = _read_json(run / "run_meta.json") or {}
         grading = _read_json(run / "grades_meta.json") or {}
+        graded_hash = grading.get("eval_sha256")
+        if grading.get("eval_sha256_mismatch") or (graded_hash and any(
+                expected and str(graded_hash)[:length] != str(expected)
+                for expected, length in ((meta.get("eval_sha256"), 64),
+                                         (meta.get("eval_sha256_16"), 16)))):
+            raise ValueError(f"{run}: eval fingerprint mismatch between measured run and grades")
         full_hash = grading.get("eval_sha256") or meta.get("eval_sha256")
         # Older harnesses stored only the first 16 hex characters.
         fingerprint = full_hash or meta.get("eval_sha256_16")

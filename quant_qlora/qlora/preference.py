@@ -103,6 +103,8 @@ def validate_pairs(pairs, items, eval_items, *, judge=None, semantic_encoder=Non
             raise ValueError(f"{qid}: pair prompt does not match the training question")
         for side in ("chosen", "rejected"):
             trace = pair.get(side + "_trace") or {}
+            if trace.get("prompt_messages", by_id[qid]["messages"]) != by_id[qid]["messages"]:
+                raise ValueError(f"{qid}: {side} trace was generated from a different prompt")
             if not natural_trace(trace) or assistant(trace) != pair.get(side):
                 raise ValueError(f"{qid}: {side} completion is incomplete or altered")
             if trace.get("question_id") != qid or trace.get("level") != level \

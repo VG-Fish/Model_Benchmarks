@@ -723,6 +723,12 @@ def grade_run(run_dir: str | Path, eval_path: str | Path | None = None, judge=No
     if not ep:
         raise ValueError(f"{run_dir}: no --eval given and run_meta.json has no eval_file")
     ep = resolve_path(ep)
+    sha = _sha256(ep)
+    for key, actual in (("eval_sha256", sha), ("eval_sha256_16", sha[:16])):
+        expected = (meta or {}).get(key)
+        if expected and expected != actual:
+            raise GradeRefusal(f"{run_dir}: eval fingerprint mismatch ({key}); "
+                               "the eval file changed since this run was measured")
     items = load_eval(ep)
     if items and not any(it.get("grading") for it in items.values()):
         raise GradeRefusal(f"{run_dir}: {ep} has no `grading` blocks (old-schema eval file?), so "
@@ -756,8 +762,6 @@ def grade_run(run_dir: str | Path, eval_path: str | Path | None = None, judge=No
         by_method[r["method"]] = by_method.get(r["method"], 0) + 1
         if r["score"] is not None:
             by_cat.setdefault(r.get("category") or "?", []).append(r["score"])
-    exp_sha = (meta or {}).get("eval_sha256")
-    sha = _sha256(ep)
     gm = {
         "judge": judge.model if judge is not None else None,
         "judge_url": judge.base_url if judge is not None else None,
@@ -766,7 +770,7 @@ def grade_run(run_dir: str | Path, eval_path: str | Path | None = None, judge=No
         "rules_version": RULES_VERSION,
         "eval_file": str(ep),
         "eval_sha256": sha,
-        "eval_sha256_mismatch": bool(exp_sha and exp_sha != sha),
+        "eval_sha256_mismatch": False,
         "n_records": len(rows),
         "n_graded": len(graded),
         "n_ungraded": len(rows) - len(graded),

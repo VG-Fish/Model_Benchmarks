@@ -189,6 +189,7 @@ def mtp_tensors(src: Path) -> dict:
 
 def verify_and_fix(out: Path, src: Path, mtp: dict, args) -> dict:
     """Check the export against the source and make sure MTP is present and excluded."""
+    import torch
     from safetensors import safe_open
     from safetensors.torch import save_file
 
@@ -214,7 +215,9 @@ def verify_and_fix(out: Path, src: Path, mtp: dict, args) -> dict:
             for k in mtp:
                 if wm[k] == shard:
                     t = f.get_tensor(k)
-                    if t.dtype != mtp[k].dtype or t.shape != mtp[k].shape or not bool((t == mtp[k]).all()):
+                    if (t.dtype != mtp[k].dtype or t.shape != mtp[k].shape
+                            or not torch.equal(t.reshape(-1).view(torch.uint8),
+                                               mtp[k].reshape(-1).view(torch.uint8))):
                         mtp_ok = False
                         log(f"MTP mismatch: {k} {t.dtype}{tuple(t.shape)}")
     # every source tensor must still exist (quantized ones keep their .weight name)

@@ -137,6 +137,29 @@ def test_python_dash_m_entrypoint(tmp_path):
     assert "graded=3" in p.stdout and (rd / "grades.jsonl").exists()
 
 
+def test_numeric_overflow_does_not_abort_grading_the_run(tmp_path):
+    qid = "numeric_01_rc_time_constant"
+    records = [
+        {"question_id": qid, "seed": 0, "answer_text": "Final answer: 1e309 s"},
+        {"question_id": qid, "seed": 1, "answer_text": "Final answer: 47e-3 s"},
+        {"question_id": qid, "seed": 2, "answer_text": "Final answer: 1e" + "9" * 5000 + " s"},
+        {"question_id": qid, "seed": 3, "answer_text": "Final answer: " + "9" * 400 + " s"},
+        {"question_id": qid, "seed": 4, "answer_text": "Final answer: 47 ms"},
+    ]
+    rd = make_run(tmp_path, "ornith9b-bf16-base.high.mtp0", records)
+    p = subprocess.run([sys.executable, "-m", "sweep.grade", str(rd)], cwd=ROOT,
+                       capture_output=True, text=True, timeout=10)
+    assert p.returncode == 0, p.stderr
+    assert [r["score"] for r in rows(rd)] == [0.0, 1.0, 0.0, 0.0, 1.0]
+    meta = json.loads((rd / "grades_meta.json").read_text())
+    assert (meta["n_records"], meta["n_graded"], meta["n_pass"]) == (5, 5, 2)
+    # Saved artifacts must be valid JSON, including invalid-number diagnostics.
+    def invalid_constant(value):
+        pytest.fail(f"nonfinite JSON constant: {value}")
+    for line in (rd / "grades.jsonl").read_text().splitlines():
+        json.loads(line, parse_constant=invalid_constant)
+
+
 def test_grades_preserve_seed_and_failed_partial_answers_count_zero(tmp_path):
     records = [
         {'question_id': 'numeric_02_noninverting_gain', 'seed': 0, 'answer_text': 'gain = 11'},

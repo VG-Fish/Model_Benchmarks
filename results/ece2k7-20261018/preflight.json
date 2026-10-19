@@ -1,0 +1,66 @@
+{
+  "status": "running_on_rowdy",
+  "remote": "rowdy.rcac.purdue.edu",
+  "checked_on": "2026-10-18",
+  "remote_jobs_submitted": 4,
+  "eval_file": "evals/ece2k7.jsonl",
+  "eval_sha256": "4dc95ae12b845aff3f182f82ef1aaab5de44de97763cf6bedd0bd1bbdd5f4898",
+  "n_questions": 72,
+  "requested_scope": "All complete stored chat checkpoints on Rowdy, with GB10 plan matrix where supported. No training or new weights downloaded.",
+  "benchmark_settings": {
+    "concurrency": 8,
+    "sampling": "greedy",
+    "prefix_caching": false,
+    "judge": null,
+    "latency_target_s": 30,
+    "latency_target_status": "provisional default from sweep plan",
+    "questions_per_student": 2
+  },
+  "registered_model_families": [
+    "ornith9b-bf16-base",
+    "swift27b-bf16-base",
+    "q36a3b-nvfp4-base"
+  ],
+  "next_steps": [
+    "Restore Rowdy DNS/SSH and inventory complete model snapshots plus built/merged checkpoints.",
+    "Synchronize reviewed code and exact eval bytes without overwriting newer remote changes.",
+    "Pilot budget-controlled untuned models, validate/gate eligible built checkpoints.",
+    "Run MTP0-3 agreement and capacity, then all72-question eval at MTP0 and best strictly agreeing depth perlevel.",
+    "Add compatible serving/reasoning configuration for cached models outside current registry; do not label FP8/QAT as bf16/NVFP4.",
+    "Aggregate graded runs and frontier/charts; resolve stochastic-confirmation qualification bug before final confirmation."
+  ],
+  "preview_scope": "Local command previews only; local missing-checkpoint flags are not a remote inventory.",
+  "historical_candidates_not_current_inventory": [
+    "ukisai/Swift-1.5-Ornith-9B",
+    "ukisai/Swift-1.5-Qwen3.8-27b",
+    "nvidia/Qwen3.6-35B-A3B-NVFP4",
+    "Qwen/Qwen3.5-9B",
+    "ukisai/Swift-Qwen3.8-27b",
+    "Qwen/Qwen3.8-27B-FP8",
+    "Qwen/Qwen3.6-35B-A3B-FP8",
+    "google/gemma-4-26B-A4B-it",
+    "google/gemma-4-31B-it",
+    "google/gemma-4-31B-it-qat-w4a16-ct",
+    "google/gemma-4-E2B-it",
+    "ukisai/Swift-1.5-Qwen3.8-27b-NVFP4",
+    "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB"
+  ],
+  "local_validation": {
+    "tests_passed": 138,
+    "scope": "numeric grading, real CLI, ECE2k7 dataset, eval provenance",
+    "numeric_overflow_fix": "Malformed scientific-notation answers score incorrect instead of crashing run grading. Regression observed before fix.",
+    "remote_inference_tested": false
+  },
+  "inventory_script": "gb10_rowdy_inventory.py",
+  "inventory_fixture_check": "check_gb10_rowdy_inventory.py",
+  "inventory_fixture_cases_passed": 7,
+  "connection_restored": true,
+  "initial_job_ids": [
+    864,
+    865,
+    866,
+    867
+  ],
+  "source_snapshot": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/source",
+  "complete_full_eval_configs": 2
+}

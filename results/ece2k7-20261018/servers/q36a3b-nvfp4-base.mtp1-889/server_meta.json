@@ -1,0 +1,126 @@
+{
+ "ckpt_key": "q36a3b-nvfp4-base",
+ "k": 1,
+ "tools": 0,
+ "model_path": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/q36a3b-nvfp4-base",
+ "port": 20889,
+ "base_url": "http://127.0.0.1:20889/v1",
+ "job_id": "889",
+ "node": "c003.rowdy.rcac.purdue.edu",
+ "t_launch": 1792375852.9800527,
+ "t_ready": 1792376181.2400174,
+ "ready": 1,
+ "job_end": 1792386630,
+ "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/servers/q36a3b-nvfp4-base.mtp1-889",
+ "startup_s": 328.3,
+ "vllm_log": {
+  "model_loading": {
+   "weights_gib": 21.09,
+   "load_s": 123.806983
+  },
+  "loading_weights": {
+   "s": 5.55
+  },
+  "kv_reserved": {
+   "initial_free_gib": 113.71,
+   "kv_reserved_gib": 32.0
+  },
+  "kv_tokens": {
+   "tokens": 1075386.0
+  },
+  "max_concurrency": {
+   "tokens": 16384.0,
+   "x": 65.64
+  },
+  "graph_capture": {
+   "s": 30.0,
+   "gib": -0.04
+  },
+  "torch_compile": {
+   "s": 4.28
+  },
+  "init_engine": {
+   "s": 117.01
+  },
+  "log_bytes": 576453
+ },
+ "spec_decode_log": [
+  "SpecDecoding metrics: Mean acceptance length: 1.95, Accepted throughput: 90.38 tokens/s, Drafted throughput: 95.48 tokens/s, Accepted: 904 tokens, Drafted: 955 tokens, Per-position acceptance rate: 0.947, Avg Draft acceptance rate: 94.7%",
+  "SpecDecoding metrics: Mean acceptance length: 1.89, Accepted throughput: 82.10 tokens/s, Drafted throughput: 91.80 tokens/s, Accepted: 821 tokens, Drafted: 918 tokens, Per-position acceptance rate: 0.894, Avg Draft acceptance rate: 89.4%",
+  "SpecDecoding metrics: Mean acceptance length: 1.90, Accepted throughput: 56.89 tokens/s, Drafted throughput: 63.29 tokens/s, Accepted: 569 tokens, Drafted: 633 tokens, Per-position acceptance rate: 0.899, Avg Draft acceptance rate: 89.9%"
+ ],
+ "warnings": [
+  "(APIServer pid=297682) WARNING 10-18 22:11:57 [vllm.py:2135] max_num_scheduled_tokens is set to 2048 based on the speculative decoding settings. This may lead to suboptimal performance. Consider increasing max_num_batched_tokens to accommodate the additional draft token slots, or decrease num_speculative_tokens.",
+  "(EngineCore pid=298375) WARNING 10-18 22:14:08 [modelopt.py:2437] Dropping input_scale from a weight-only W4A16 NVFP4 checkpoint (deprecated).",
+  "(EngineCore pid=298375) WARNING 10-18 22:14:08 [marlin.py:34] Your GPU does not have native support for FP4 computation but FP4 quantization is being used. Weight-only FP4 compression will be used leveraging the Marlin kernel. This may degrade performance for compute-heavy workloads.",
+  "(EngineCore pid=298375) WARNING 10-18 22:14:08 [marlin_utils_fp4.py:348] Your GPU does not have native support for FP4 computation but FP4 quantization is being used. Weight-only FP4 compression will be used leveraging the Marlin kernel. This may degrade performance for compute-heavy workloads.",
+  "(EngineCore pid=298375) WARNING 10-18 22:15:11 [kv_cache_utils.py:1556] Add 3 padding layers, may waste at most 10.00% KV cache memory",
+  "(EngineCore pid=298375) WARNING 10-18 22:15:11 [kv_cache_utils.py:2206] Speculative decoding (method=mtp) is enabled but no KV cache group could be identified as the draft model's.",
+  "(EngineCore pid=298375) WARNING 10-18 22:16:19 [vllm.py:2135] max_num_scheduled_tokens is set to 2048 based on the speculative decoding settings. This may lead to suboptimal performance. Consider increasing max_num_batched_tokens to accommodate the additional draft token slots, or decrease num_speculative_tokens.",
+  "(APIServer pid=297682) WARNING 10-18 22:16:20 [model.py:1772] Default vLLM sampling parameters have been overridden by the model's `generation_config.json`: `{'temperature': 1.0, 'top_k': 20, 'top_p': 0.95}`. If this is not intended, please relaunch vLLM instance with `--generation-config vllm`.",
+  "(EngineCore pid=298375) WARNING 10-18 22:16:25 [jit_monitor.py:141] Triton kernel JIT compilation during inference: _compute_local_logits_stats_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.",
+  "(EngineCore pid=298375) WARNING 10-18 22:16:25 [jit_monitor.py:141] Triton kernel JIT compilation during inference: _rejection_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.",
+  "(EngineCore pid=298375) WARNING 10-18 22:16:26 [jit_monitor.py:141] Triton kernel JIT compilation during inference: _resample_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.",
+  "(EngineCore pid=298375) WARNING 10-18 22:17:29 [jit_monitor.py:141] Triton kernel JIT compilation during inference: _update_committed_marker_cache_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.",
+  "(EngineCore pid=298375) WARNING 10-18 22:17:29 [jit_monitor.py:141] Triton kernel JIT compilation during inference: _thinking_budget_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.",
+  "(EngineCore pid=298375) WARNING 10-18 22:17:30 [jit_monitor.py:141] Triton kernel JIT compilation during inference: _gumbel_sample_kernel. This causes a latency spike; consider extending warmup to cover this shape/config."
+ ],
+ "fp4_kernel_lines": [
+  "(EngineCore pid=298375) INFO 10-18 22:12:19 [__init__.py:1136] Using MarlinNvFp4LinearKernel for NVFP4 GEMM",
+  "(EngineCore pid=298375) INFO 10-18 22:12:16 [core.py:123] Initializing a V1 LLM engine (v0.30.0) with config: model='/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/q36a3b-nvfp4-base', speculative_config=SpeculativeConfig(method='mtp', model='/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/q36a3b-nvfp4-base', num_spec_tokens=1), tokenizer='/scratch/rowdy/gop",
+  "(EngineCore pid=298375) INFO 10-18 22:12:19 [nvfp4.py:304] Using 'MARLIN' NvFp4 MoE backend out of potential backends: ['FLASHINFER_TRTLLM', 'FLASHINFER_CUTEDSL', 'FLASHINFER_CUTEDSL_BATCHED', 'FLASHINFER_CUTLASS', 'VLLM_CUTLASS', 'MARLIN', 'HUMMING', 'EMULATION'].",
+  "(EngineCore pid=298375) WARNING 10-18 22:14:08 [marlin.py:34] Your GPU does not have native support for FP4 computation but FP4 quantization is being used. Weight-only FP4 compression will be used leveraging the Marlin kernel. This may degrade performance for compute-heavy workloads.",
+  "(EngineCore pid=298375) INFO 10-18 22:14:08 [nvfp4.py:613] Using MoEPrepareAndFinalizeNoDPEPModular"
+ ],
+ "mem": {
+  "n_samples": 2690,
+  "interval_s": 1.08,
+  "mem_total_gib": 123.764,
+  "sys_used_idle_gib": 7.33,
+  "sys_used_at_ready_gib": 88.487,
+  "sys_used_peak_startup_gib": 88.502,
+  "sys_used_peak_bench_gib": 88.546,
+  "sys_used_peak_gib": 88.546,
+  "vllm_rss_at_ready_gib": 22.819,
+  "vllm_rss_peak_gib": 31.111,
+  "page_cache_peak_gib": 25.386,
+  "smi_apps_peak_mib": 57367.0,
+  "smi_apps_at_ready_mib": 57079.0,
+  "smi_raw_examples": [
+   "298375, 20932",
+   "298375, 22882",
+   "298375, 23102",
+   "298375, 23114",
+   "298375, 23822"
+  ],
+  "footprint_at_ready_gib": 81.16,
+  "footprint_peak_startup_gib": 81.17,
+  "footprint_peak_bench_gib": 81.22,
+  "footprint_peak_gib": 81.22
+ },
+ "serve_args": [
+  "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/q36a3b-nvfp4-base",
+  "--served-model-name",
+  "q36a3b-nvfp4-base",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "20889",
+  "--max-model-len",
+  "16384",
+  "--language-model-only",
+  "--kv-cache-memory-bytes",
+  "32G",
+  "--safetensors-load-strategy",
+  "eager",
+  "--no-enable-prefix-caching",
+  "--seed",
+  "0",
+  "--gpu-memory-utilization",
+  "0.85",
+  "--reasoning-parser",
+  "qwen3",
+  "--speculative-config",
+  "{\"method\":\"mtp\",\"num_speculative_tokens\":1}"
+ ]
+}

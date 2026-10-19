@@ -198,7 +198,7 @@ class Runner:
 
         def max_tokens_for(msgs) -> tuple[int, int | None]:
             pt = prompt_tokens(a.base_url, key, msgs, extras)
-            want = cap + a.answer_max
+            want = (cap if level != "off" else 0) + a.answer_max
             return completion_limit(pt, self.max_model_len, want), pt
 
         base = dict(config_id=cid, kind=kind, level=level, **desc,

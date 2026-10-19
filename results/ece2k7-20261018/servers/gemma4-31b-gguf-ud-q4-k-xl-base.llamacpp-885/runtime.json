@@ -1,0 +1,11 @@
+{
+  "engine": "llama.cpp",
+  "source_commit": "ff5a23376725e5a889fa0bfb987b7541dc304da0",
+  "binary": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/llama.cpp/build-ece2k7-sm121/bin/llama-server",
+  "cuda_arch": 121,
+  "build_parallelism": 6,
+  "allocation": "cudaMallocManaged",
+  "mmap_enabled": false,
+  "version_output": "version: 0.7.0-dev (build 1, commit ff5a233)\nbuilt with GNU 13.3.0 for Linux aarch64\n",
+  "source_url": "https://github.com/ggml-org/llama.cpp"
+}

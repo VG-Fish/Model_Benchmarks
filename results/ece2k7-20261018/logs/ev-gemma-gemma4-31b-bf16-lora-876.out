@@ -1,0 +1,15 @@
+== gpu-memory-utilization 0.85 after 8 s (dropcache: 58.3 GiB of files dropped; cuda free 119.0/123.8 GiB)
+== 2026-10-18T18:57:00-04:00 ready=1 startup_s=357.034
+{"run_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/gemma431b-bf16-qlora.off.mtp0/eval-20261018T225702307273", "complete": true, "n_errors": 0, "score": 0.9722, "p90_total_s": 50.9468, "grade_error": null}
+== GPU memory still short after 240 s; starting with util 0.30
+== gpu-memory-utilization 0.30 after 245 s (dropcache: 58.3 GiB of files dropped; cuda free 24.3/123.8 GiB)
+{
+ "ckpt_key": "gemma4-31b-bf16-lora",
+ "k": 0,
+ "ready": 1,
+ "startup_s": 357.0,
+ "weights_gib": 57.99,
+ "kv_tokens": 101438.0,
+ "footprint_at_ready_gib": 99.88,
+ "fp4_kernel_lines": []
+}

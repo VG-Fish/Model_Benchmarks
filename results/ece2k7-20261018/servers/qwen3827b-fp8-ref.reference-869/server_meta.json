@@ -1,0 +1,104 @@
+{
+ "ckpt_key": "qwen3827b-fp8-ref",
+ "k": 0,
+ "tools": 0,
+ "model_path": "/home/gopal21/.cache/huggingface/hub/models--Qwen--Qwen3.8-27B-FP8/snapshots/017b9c7af6b5689d5dd426a76e0bc077eb5ca20a",
+ "port": 20869,
+ "base_url": "http://127.0.0.1:20869/v1",
+ "job_id": "869",
+ "node": "c003.rowdy.rcac.purdue.edu",
+ "t_launch": 1792360912.259501,
+ "t_ready": 1792361194.0390942,
+ "ready": 1,
+ "job_end": 1792364496,
+ "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/servers/qwen3827b-fp8-ref.reference-869",
+ "startup_s": 281.8,
+ "vllm_log": {
+  "model_loading": {
+   "weights_gib": 27.57,
+   "load_s": 65.692069
+  },
+  "loading_weights": {
+   "s": 61.89
+  },
+  "kv_reserved": {
+   "initial_free_gib": 113.94,
+   "kv_reserved_gib": 32.0
+  },
+  "kv_tokens": {
+   "tokens": 456021.0
+  },
+  "max_concurrency": {
+   "tokens": 16384.0,
+   "x": 27.83
+  },
+  "graph_capture": {
+   "s": 46.0,
+   "gib": 1.06
+  },
+  "torch_compile": {
+   "s": 67.86
+  },
+  "init_engine": {
+   "s": 142.22
+  },
+  "log_bytes": 88210
+ },
+ "spec_decode_log": [],
+ "warnings": [
+  "(APIServer pid=270597) WARNING 10-18 18:02:37 [vllm.py:1387] Auto-disabled DeepGemm for model_type=qwen3_5_text on Blackwell. DeepGemm E8M0 scale format causes accuracy degradation for this architecture. Falling back to CUTLASS. To disable DeepGemm globally, set VLLM_USE_DEEP_GEMM=0.",
+  "(APIServer pid=270597) WARNING 10-18 18:06:32 [model.py:1772] Default vLLM sampling parameters have been overridden by the model's `generation_config.json`: `{'temperature': 1.0, 'top_k': 20, 'top_p': 0.95}`. If this is not intended, please relaunch vLLM instance with `--generation-config vllm`.",
+  "(APIServer pid=270597) WARNING 10-18 18:16:39 [utils.py:652] [shutdown] Process manager: force killing remaining processes count=1",
+  "(APIServer pid=270597) WARNING 10-18 18:16:39 [utils.py:657] [shutdown] Process manager: force killing remaining process EngineCore pid 271070"
+ ],
+ "fp4_kernel_lines": [],
+ "mem": {
+  "n_samples": 830,
+  "interval_s": 1.08,
+  "mem_total_gib": 123.764,
+  "sys_used_idle_gib": 6.945,
+  "sys_used_at_ready_gib": 78.077,
+  "sys_used_peak_startup_gib": 78.077,
+  "sys_used_peak_bench_gib": 78.067,
+  "sys_used_peak_gib": 78.077,
+  "vllm_rss_at_ready_gib": 5.738,
+  "vllm_rss_peak_gib": 9.348,
+  "page_cache_peak_gib": 31.944,
+  "smi_apps_peak_mib": 63262.0,
+  "smi_apps_at_ready_mib": 62374.0,
+  "smi_raw_examples": [
+   "271070, 28796",
+   "271070, 29170",
+   "271070, 31276",
+   "271070, 31288",
+   "271070, 61868"
+  ],
+  "footprint_at_ready_gib": 71.13,
+  "footprint_peak_startup_gib": 71.13,
+  "footprint_peak_bench_gib": 71.12,
+  "footprint_peak_gib": 71.13
+ },
+ "serve_args": [
+  "/home/gopal21/.cache/huggingface/hub/models--Qwen--Qwen3.8-27B-FP8/snapshots/017b9c7af6b5689d5dd426a76e0bc077eb5ca20a",
+  "--served-model-name",
+  "qwen3827b-fp8-ref",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "20869",
+  "--max-model-len",
+  "16384",
+  "--language-model-only",
+  "--kv-cache-memory-bytes",
+  "32G",
+  "--safetensors-load-strategy",
+  "eager",
+  "--no-enable-prefix-caching",
+  "--seed",
+  "0",
+  "--gpu-memory-utilization",
+  "0.85",
+  "--reasoning-parser",
+  "qwen3"
+ ]
+}

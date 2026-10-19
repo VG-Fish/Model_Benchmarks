@@ -1,0 +1,3 @@
+{"key": "ornith9b-bf16-base", "k": 0, "kind": "smoke", "levels": "off,low,medium,high", "job_id": "874", "state": "submitted"}
+{"key": "ornith9b-nvfp4-base", "k": 0, "kind": "mtpcheck,eval", "levels": "off,low,medium,high", "job_id": "880", "state": "submitted"}
+{"key": "ornith9b-bf16-base", "k": 1, "kind": "mtpcheck", "levels": "off,low,medium,high", "job_id": "882", "state": "submitted"}

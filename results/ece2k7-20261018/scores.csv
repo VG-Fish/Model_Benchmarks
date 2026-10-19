@@ -1,0 +1,38 @@
+config_id,level,sampling,correct,samples,questions,accuracy,p90_total_s,errors,finish_length_rate,runtime,fmt,diagnostic_only,run_dir
+q36a3b-nvfp4-base.off.mtp0,off,greedy,72,72,72,1.0,14.1855,0,0.0,0.30.0,nvfp4,False,runs/q36a3b-nvfp4-base.off.mtp0/eval-20261019T012307092835
+qwen359b-bf16-base.off.mtp0,off,greedy,72,72,72,1.0,26.1175,0,0.0,0.30.0,bf16,False,runs/qwen359b-bf16-base.off.mtp0/eval-20261018T215334224497
+swiftv127b-bf16-base.off.mtp0,off,greedy,72,72,72,1.0,115.2136,0,0.0,0.30.0,bf16,False,runs/swiftv127b-bf16-base.off.mtp0/eval-20261018T223944026329
+nemo74b-iq2-base.off.dfl0,off,greedy,71,72,72,0.9861111111111112,11.1749,0,0.0,ctr-nightly; B12X; FlashInfer; fp8 KV,iq2,False,runs/nemo74b-iq2-base.off.dfl0/eval-20261018T214846366267
+ornith9b-bf16-base.off.mtp0,off,greedy,71,72,72,0.9861111111111112,22.9988,0,0.0,0.30.0,bf16,False,runs/ornith9b-bf16-base.off.mtp0/eval-20261018T220747767911
+qwen36a3b-fp8-base.off.mtp0,off,greedy,71,72,72,0.9861111111111112,29.0543,0,0.0,0.30.0,fp8,False,runs/qwen36a3b-fp8-base.off.mtp0/eval-20261018T222614678026
+swift27b-nvfp4-base-ukisai.off.mtp0,off,greedy,71,72,72,0.9861111111111112,44.2402,0,0.0,0.30.0,nvfp4,False,runs/swift27b-nvfp4-base-ukisai.off.mtp0/eval-20261019T021528056220
+gemma4a4b-bf16-base.off.mtp0,off,greedy,70,72,72,0.9722222222222222,28.2714,0,0.0,0.30.0,bf16,False,runs/gemma4a4b-bf16-base.off.mtp0/eval-20261018T221221019881
+gemma431b-gguf_ud_q4_k_xl-base.off.mtp0,off,greedy,70,72,72,0.9722222222222222,46.5181,0,0.0,"{""allocation"": ""cudaMallocManaged"", ""binary"": ""/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/llama.cpp/build-ece2k7-sm121/bin/llama-server"", ""build_parallelism"": 6, ""code_root"": ""/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/source"", ""ctr_path"": ""/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/ctr"", ""cuda_arch"": 121, ""dtype_flags"": {""dtype"": ""auto"", ""quantization"": ""auto""}, ""engine"": ""llama.cpp"", ""mmap_enabled"": false, ""model_dtype"": null, ""python_executable"": ""/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/bin/python"", ""python_version"": ""3.12.14"", ""quantization_config"": null, ""source_commit"": ""ff5a23376725e5a889fa0bfb987b7541dc304da0"", ""source_url"": ""https://github.com/ggml-org/llama.cpp"", ""version_output"": ""version: 0.7.0-dev (build 1, commit ff5a233)\nbuilt with GNU 13.3.0 for Linux aarch64\n"", ""vllm_version"": null, ""weight_format"": ""gguf_ud_q4_k_xl""}",gguf_ud_q4_k_xl,False,runs/gemma431b-gguf_ud_q4_k_xl-base.off.mtp0/eval-20261019T011631388956
+gemma431b-bf16-qlora.off.mtp0,off,greedy,70,72,72,0.9722222222222222,50.9468,0,0.0,0.30.0,bf16,False,runs/gemma431b-bf16-qlora.off.mtp0/eval-20261018T225702307273
+qwen3827b-fp8-base.off.mtp0,off,greedy,70,72,72,0.9722222222222222,78.7443,0,0.0,0.30.0,fp8,False,runs/qwen3827b-fp8-base.off.mtp0/eval-20261018T220635280712
+swift27b-bf16-base.off.mtp0,off,greedy,70,72,72,0.9722222222222222,112.8273,0,0.0,0.30.0,bf16,False,runs/swift27b-bf16-base.off.mtp0/eval-20261019T001412504434
+gemma431b-w4a16-base.off.mtp0,off,greedy,69,72,72,0.9583333333333334,25.0541,0,0.0,0.30.0,w4a16,False,runs/gemma431b-w4a16-base.off.mtp0/eval-20261018T224310278507
+gemma431b-bf16-base.off.mtp0,off,greedy,69,72,72,0.9583333333333334,64.9408,0,0.0,0.30.0,bf16,False,runs/gemma431b-bf16-base.off.mtp0/eval-20261018T222526228037
+ornith9b-nvfp4-base.off.mtp0,off,greedy,68,72,72,0.9444444444444444,9.6422,0,0.0,0.30.0,nvfp4,False,runs/ornith9b-nvfp4-base.off.mtp0/eval-20261018T233014206550
+ornith9bsmoke-bf16-qlora.off.mtp0,off,greedy,66,72,72,0.9166666666666666,21.718,0,0.0,0.30.0,bf16,True,runs/ornith9bsmoke-bf16-qlora.off.mtp0/eval-20261018T230338905363
+gemma431b-w4a16-qlora.off.mtp0,off,greedy,64,72,72,0.8888888888888888,19.184,0,0.0,0.30.0,w4a16,False,runs/gemma431b-w4a16-qlora.off.mtp0/eval-20261018T231344964503
+gemma4e2b-bf16-base.off.mtp0,off,greedy,45,72,72,0.625,11.8529,0,0.0,0.30.0,bf16,False,runs/gemma4e2b-bf16-base.off.mtp0/eval-20261018T215133189325
+gemma4e2b-bf16-qlora.off.mtp0,off,greedy,10,72,72,0.1388888888888889,3.7292,1,0.0,0.30.0,bf16,False,runs/gemma4e2b-bf16-qlora.off.mtp0/eval-20261018T220148837951
+q36a3b-nvfp4-base.medium.mtp0,medium,greedy,72,72,72,1.0,43.9979,0,0.0,0.30.0,nvfp4,False,runs/q36a3b-nvfp4-base.medium.mtp0/eval-20261019T012942619568
+q36a3b-nvfp4-base.high.mtp0,high,greedy,72,72,72,1.0,67.0594,0,0.0,0.30.0,nvfp4,False,runs/q36a3b-nvfp4-base.high.mtp0/eval-20261019T013602519671
+nemo74b-iq2-base.high.dfl0,high,greedy,72,72,72,1.0,72.8808,0,0.0,ctr-nightly; B12X; FlashInfer; fp8 KV,iq2,False,runs/nemo74b-iq2-base.high.dfl0/eval-20261018T220235640659
+swift27b-nvfp4-base-ukisai.medium.mtp0,medium,greedy,72,72,72,1.0,74.1429,0,0.0,0.30.0,nvfp4,False,runs/swift27b-nvfp4-base-ukisai.medium.mtp0/eval-20261019T023240236188
+swift27b-bf16-base.medium.mtp0,medium,greedy,72,72,72,1.0,190.5809,0,0.0,0.30.0,bf16,False,runs/swift27b-bf16-base.medium.mtp0/eval-20261019T005024659702
+nemo74b-iq2-base.low.dfl0,low,greedy,71,72,72,0.9861111111111112,26.1311,0,0.0,ctr-nightly; B12X; FlashInfer; fp8 KV,iq2,False,runs/nemo74b-iq2-base.low.dfl0/eval-20261018T215424560444
+ornith9b-nvfp4-base.high.mtp0,high,greedy,71,72,72,0.9861111111111112,28.0204,0,0.0,0.30.0,nvfp4,False,runs/ornith9b-nvfp4-base.high.mtp0/eval-20261018T233723675938
+q36a3b-nvfp4-base.low.mtp0,low,greedy,71,72,72,0.9861111111111112,29.3601,0,0.0,0.30.0,nvfp4,False,runs/q36a3b-nvfp4-base.low.mtp0/eval-20261019T012459456744
+nemo74b-iq2-base.medium.dfl0,medium,greedy,71,72,72,0.9861111111111112,32.3812,0,0.0,ctr-nightly; B12X; FlashInfer; fp8 KV,iq2,False,runs/nemo74b-iq2-base.medium.dfl0/eval-20261018T215836568337
+swift27b-nvfp4-base-ukisai.high.mtp0,high,greedy,71,72,72,0.9861111111111112,45.0226,0,0.0,0.30.0,nvfp4,False,runs/swift27b-nvfp4-base-ukisai.high.mtp0/eval-20261019T024241424134
+ornith9b-bf16-base.high.mtp0,high,greedy,71,72,72,0.9861111111111112,65.6228,0,0.0,0.30.0,bf16,False,runs/ornith9b-bf16-base.high.mtp0/eval-20261018T222347472745
+swift27b-nvfp4-base-ukisai.low.mtp0,low,greedy,71,72,72,0.9861111111111112,65.771,0,0.0,0.30.0,nvfp4,False,runs/swift27b-nvfp4-base-ukisai.low.mtp0/eval-20261019T022137257374
+swift27b-bf16-base.low.mtp0,low,greedy,71,72,72,0.9861111111111112,153.154,0,0.0,0.30.0,bf16,False,runs/swift27b-bf16-base.low.mtp0/eval-20261019T003023029566
+ornith9b-nvfp4-base.low.mtp0,low,greedy,70,72,72,0.9722222222222222,18.179,0,0.0,0.30.0,nvfp4,False,runs/ornith9b-nvfp4-base.low.mtp0/eval-20261018T233136034864
+ornith9b-nvfp4-base.medium.mtp0,medium,greedy,70,72,72,0.9722222222222222,19.0577,0,0.0,0.30.0,nvfp4,False,runs/ornith9b-nvfp4-base.medium.mtp0/eval-20261018T233420555557
+ornith9b-bf16-base.low.mtp0,low,greedy,70,72,72,0.9722222222222222,38.2156,0,0.0,0.30.0,bf16,False,runs/ornith9b-bf16-base.low.mtp0/eval-20261018T221110066788
+ornith9b-bf16-base.medium.mtp0,medium,greedy,70,72,72,0.9722222222222222,43.1284,0,0.0,0.30.0,bf16,False,runs/ornith9b-bf16-base.medium.mtp0/eval-20261018T221718857826
+swift27b-bf16-base.high.mtp0,high,greedy,70,72,72,0.9722222222222222,107.1286,0,0.0,0.30.0,bf16,False,runs/swift27b-bf16-base.high.mtp0/eval-20261019T011609317891

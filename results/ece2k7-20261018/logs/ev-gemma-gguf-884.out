@@ -1,0 +1,39 @@
+curl: (7) Failed to connect to 127.0.0.1 port 20884: Connection refused
+curl: (22) The requested URL returned error: 503
+curl: (22) The requested URL returned error: 503
+curl: (22) The requested URL returned error: 503
+curl: (22) The requested URL returned error: 503
+curl: (22) The requested URL returned error: 503
+curl: (56) Recv failure: Connection reset by peer
+/var/spool/slurm/job00884/slurm_script: line 99: 277073 Aborted                 (core dumped) setsid ./ctr "$BINARY" "${ARGS[@]}" < /dev/null > "$SERVER_DIR/llama_server.log" 2>&1
+0.00.332.704 W Setting 'enable_thinking' via --chat-template-kwargs is deprecated. Use --reasoning on / --reasoning off instead.
+0.00.345.071 I srv  llama_server: initializing ...
+0.00.345.086 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.345.847 W srv  llama_server: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.348.023 I srv    load_model: loading model '/home/gopal21/.cache/huggingface/hub/models--unsloth--gemma-4-31B-it-qat-GGUF/snapshots/43cc1aeb31adf47ec06a854507ce552cd9862e6f/gemma-4-31B-it-qat-UD-Q4_K_XL.gguf'
+0.01.990.840 W load: override 'tokenizer.ggml.add_bos_token' to 'true' for Gemma4
+0.02.099.021 W load: control-looking token:    212 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.02.099.793 W load: control-looking token:     50 '<|tool_response>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.02.137.366 W load: '</s>' is a normal token here, removing it from EOG list
+/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/llama.cpp/ggml/src/ggml-cuda/ggml-cuda.cu:109: CUDA error
+0.09.302.045 E CUDA error: unspecified launch failure
+0.09.302.060 E   current device: 0, in function ggml_backend_cuda_device_event_synchronize at /scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/llama.cpp/ggml/src/ggml-cuda/ggml-cuda.cu:6045
+0.09.302.063 E   cudaEventSynchronize((cudaEvent_t)event->context)
+/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/llama.cpp/build-ece2k7-sm121/bin/libggml-base.so.0(+0x12fa4)[0x400009d22fa4]
+/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/llama.cpp/build-ece2k7-sm121/bin/libggml-base.so.0(+0x1347c)[0x400009d2347c]
+/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/llama.cpp/build-ece2k7-sm121/bin/libggml-base.so.0(ggml_abort+0x14c)[0x400009d2365c]
+/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/llama.cpp/build-ece2k7-sm121/bin/libggml-cuda.so.0(_Z15ggml_cuda_errorPKcS0_S0_iS0_+0xcc)[0x40000a259c0c]
+/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/llama.cpp/build-ece2k7-sm121/bin/libggml-cuda.so.0(+0x239c98)[0x40000a259c98]
+/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/llama.cpp/build-ece2k7-sm121/bin/libllama.so.0(_ZN18llama_model_loader13load_all_dataEP12ggml_contextRSt6vectorIP19ggml_backend_bufferSaIS4_EEPS2_ISt10unique_ptrI11llama_mlockSt14default_deleteIS9_EESaISC_EEPFbfPvESG_+0xc80)[0x400009b91390]
+/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/llama.cpp/build-ece2k7-sm121/bin/libllama.so.0(_ZN16llama_model_base12load_tensorsER18llama_model_loader+0x2360)[0x400009bbd280]
+/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/llama.cpp/build-ece2k7-sm121/bin/libllama.so.0(+0x1cc268)[0x400009aac268]
+/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/llama.cpp/build-ece2k7-sm121/bin/libllama.so.0(+0x1cd45c)[0x400009aad45c]
+/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/llama.cpp/build-ece2k7-sm121/bin/libllama.so.0(llama_model_load_from_file+0xb4)[0x400009aad804]
+/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/llama.cpp/build-ece2k7-sm121/bin/libllama-common.so.0(_ZN18common_init_resultC2ER13common_paramsb+0x274)[0x400009497f74]
+/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/llama.cpp/build-ece2k7-sm121/bin/libllama-common.so.0(_Z23common_init_from_paramsR13common_paramsb+0x58)[0x400009499788]
+/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/llama.cpp/build-ece2k7-sm121/bin/libllama-server-impl.so(_ZN19server_context_impl10load_modelER13common_params+0x408)[0x40000896d7f8]
+/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/llama.cpp/build-ece2k7-sm121/bin/libllama-server-impl.so(_Z12llama_serverR13common_paramsiPPcR12server_child+0x2c18)[0x4000088c5688]
+/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/llama.cpp/build-ece2k7-sm121/bin/libllama-server-impl.so(_Z12llama_serveriPPc+0x138)[0x4000088c72a8]
+/lib/aarch64-linux-gnu/libc.so.6(+0x284c4)[0x4000091184c4]
+/lib/aarch64-linux-gnu/libc.so.6(__libc_start_main+0x98)[0x400009118598]
+/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/llama.cpp/build-ece2k7-sm121/bin/llama-server(+0x11b0)[0xaaaab89111b0]

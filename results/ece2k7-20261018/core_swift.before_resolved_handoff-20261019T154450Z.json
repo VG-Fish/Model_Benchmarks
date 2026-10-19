@@ -1,0 +1,107 @@
+{
+  "lane": "swift",
+  "keys": [
+    "swift27b-bf16-base",
+    "swift27b-nvfp4-base-ukisai"
+  ],
+  "status": "running",
+  "jobs": [
+    {
+      "key": "swift27b-bf16-base",
+      "k": 0,
+      "kind": "mtpcheck,eval",
+      "levels": "off,low,medium,high",
+      "job_id": "879",
+      "state": "COMPLETED|0:0"
+    },
+    {
+      "key": "swift27b-nvfp4-base-ukisai",
+      "k": 0,
+      "kind": "mtpcheck,eval",
+      "levels": "off,low,medium,high",
+      "limit": null,
+      "job_id": "887",
+      "state": "COMPLETED|0:0"
+    },
+    {
+      "key": "swift27b-bf16-base",
+      "k": 1,
+      "kind": "mtpcheck",
+      "levels": "off,low,medium,high",
+      "limit": null,
+      "job_id": "892",
+      "state": "COMPLETED|0:0"
+    },
+    {
+      "key": "swift27b-bf16-base",
+      "k": 2,
+      "kind": "mtpcheck",
+      "levels": "off,low,medium,high",
+      "limit": null,
+      "job_id": "894",
+      "state": "COMPLETED|0:0"
+    },
+    {
+      "key": "swift27b-bf16-base",
+      "k": 3,
+      "kind": "mtpcheck",
+      "levels": "off,low,medium,high",
+      "limit": null,
+      "job_id": "896",
+      "state": "COMPLETED|0:0"
+    },
+    {
+      "key": "swift27b-nvfp4-base-ukisai",
+      "k": 1,
+      "kind": "mtpcheck",
+      "levels": "off,low,medium,high",
+      "limit": null,
+      "job_id": "898",
+      "state": "submitted"
+    },
+    {
+      "key": "swift27b-nvfp4-base-ukisai",
+      "k": 2,
+      "kind": "mtpcheck",
+      "levels": "off,low,medium,high",
+      "limit": null,
+      "job_id": "903",
+      "state": "submitted",
+      "owner": "/root/rowdy_eval_review",
+      "external_handoff_receipt": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/swift_depth2_handoff.json"
+    }
+  ],
+  "failures": [],
+  "updated_utc": "2026-10-19T06:25:33.964749+00:00",
+  "resume_history": [
+    {
+      "utc": "2026-10-19T01:08:17Z",
+      "pid": 2282320,
+      "previous_pid": null
+    }
+  ],
+  "controller_pid": null,
+  "existing_zero": {},
+  "external_handoff": {
+    "status": "depth2_recorded_waiting_for_depth1",
+    "paused_utc": "2026-10-19T06:21:32.994846+00:00",
+    "previous_controller_pid": 2282320,
+    "previous_controller_argv": [
+      "/usr/bin/python3",
+      "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/run_core.py",
+      "--lane",
+      "swift",
+      "--ckpt",
+      "swift27b-bf16-base",
+      "--ckpt",
+      "swift27b-nvfp4-base-ukisai",
+      "--resume"
+    ],
+    "preserved_job_id": "898",
+    "depth2_owner": "/root/rowdy_eval_review",
+    "depth3_owner": "/root/rowdy_launch_review",
+    "depth2_job_id": "903",
+    "depth2_receipt": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/swift_depth2_handoff.json",
+    "depth2_recorded_utc": "2026-10-19T06:25:33.964749+00:00"
+  }
+}

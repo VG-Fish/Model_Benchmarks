@@ -1,0 +1,25 @@
+{
+  "status": "resolved_completed_jobs_resume_direct",
+  "paused_utc": "2026-10-19T06:21:32.994846+00:00",
+  "previous_controller_pid": 2282320,
+  "previous_controller_argv": [
+    "/usr/bin/python3",
+    "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/run_core.py",
+    "--lane",
+    "swift",
+    "--ckpt",
+    "swift27b-bf16-base",
+    "--ckpt",
+    "swift27b-nvfp4-base-ukisai",
+    "--resume"
+  ],
+  "preserved_job_id": "898",
+  "depth2_owner": "/root/rowdy_eval_review",
+  "depth3_owner": "/root/rowdy_launch_review",
+  "depth2_job_id": "903",
+  "depth2_receipt": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/swift_depth2_handoff.json",
+  "depth2_recorded_utc": "2026-10-19T06:25:33.964749+00:00",
+  "resolved_utc": "2026-10-19T15:44:50.223172+00:00",
+  "depth1_state": "COMPLETED|0:0",
+  "depth2_state": "COMPLETED|0:0"
+}

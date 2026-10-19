@@ -75,6 +75,14 @@ def test_metrics_use_step_delta_and_peak_including_mid_step_samples():
     assert stress.step_metrics([{}, {}])["preemptions"] is None
 
 
+@pytest.mark.parametrize("level,want", [("off", 2048), ("high", 6144)])
+def test_ramp_uses_the_same_completion_limit_as_eval(server, tmp_path, level, want):
+    state, url = server
+    assert run(url, tmp_path, "--levels", level, "--questions-per-student", "1",
+               "--max-students", "1", "--start-students", "1") == 0
+    assert state.bodies[-1]["max_tokens"] == want
+
+
 @pytest.mark.parametrize("flag", ["--questions-per-student", "--max-students", "--metrics-interval",
                                    "--request-timeout", "--latency-target"])
 def test_cli_rejects_zero_work_and_invalid_time_limits(flag):

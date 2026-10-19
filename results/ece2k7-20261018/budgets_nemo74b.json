@@ -1,0 +1,12 @@
+{
+  "nemo74b": {
+    "p25": 303,
+    "median": 536,
+    "n": 30,
+    "source_run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/nemo74b-iq2-base.high.dfl0/pilot-20261018T215037298285",
+    "eval_sha256": "4dc95ae12b845aff3f182f82ef1aaab5de44de97763cf6bedd0bd1bbdd5f4898",
+    "cap_tokens": 4096,
+    "medium_mechanism": "native medium_effort",
+    "low_effort": false
+  }
+}

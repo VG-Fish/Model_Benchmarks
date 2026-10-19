@@ -1,0 +1,85 @@
+{
+  "controller_pid": 1952183,
+  "source": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/source",
+  "results_root": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018",
+  "dataset": "evals/ece2k7.jsonl",
+  "baseline": {
+    "level": "off",
+    "k": 0,
+    "concurrency": 8,
+    "answer_max_tokens": 2048,
+    "temperature": 0
+  },
+  "models": [
+    {
+      "repo": "Qwen/Qwen3.5-9B",
+      "model": "/home/gopal21/.cache/huggingface/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+      "name": "qwen359b-bf16-ref",
+      "label": "qwen359b",
+      "fmt": "bf16",
+      "moe": "0",
+      "status": "submission_failed",
+      "started_utc": "2026-10-18T21:48:16.624769+00:00",
+      "submit_stdout": "",
+      "submit_stderr": "submit: a ev- job is already queued; one at a time\n",
+      "finished_utc": "2026-10-18T21:48:16.654233+00:00"
+    },
+    {
+      "repo": "Qwen/Qwen3.8-27B-FP8",
+      "model": "/home/gopal21/.cache/huggingface/hub/models--Qwen--Qwen3.8-27B-FP8/snapshots/017b9c7af6b5689d5dd426a76e0bc077eb5ca20a",
+      "name": "qwen3827b-fp8-ref",
+      "label": "qwen3827b",
+      "fmt": "fp8",
+      "moe": "0",
+      "status": "submission_failed",
+      "started_utc": "2026-10-18T21:48:16.655732+00:00",
+      "submit_stdout": "",
+      "submit_stderr": "submit: a ev- job is already queued; one at a time\n",
+      "finished_utc": "2026-10-18T21:48:16.685779+00:00"
+    },
+    {
+      "repo": "Qwen/Qwen3.6-35B-A3B-FP8",
+      "model": "/home/gopal21/.cache/huggingface/hub/models--Qwen--Qwen3.6-35B-A3B-FP8/snapshots/95a723d08a9490559dae23d0cff1d9466213d989",
+      "name": "qwen36a3b-fp8-ref",
+      "label": "qwen36a3b",
+      "fmt": "fp8",
+      "moe": "1",
+      "status": "submission_failed",
+      "started_utc": "2026-10-18T21:48:16.687335+00:00",
+      "submit_stdout": "",
+      "submit_stderr": "submit: a ev- job is already queued; one at a time\n",
+      "finished_utc": "2026-10-18T21:48:16.717324+00:00"
+    },
+    {
+      "repo": "ukisai/Swift-Qwen3.8-27b",
+      "model": "/home/gopal21/.cache/huggingface/hub/models--ukisai--Swift-Qwen3.8-27b/snapshots/6bc57e4eca31ee61d4e92a631978655a78bfa465",
+      "name": "swiftv127b-bf16-ref",
+      "label": "swiftv127b",
+      "fmt": "bf16",
+      "moe": "0",
+      "status": "submission_failed",
+      "started_utc": "2026-10-18T21:48:16.718989+00:00",
+      "submit_stdout": "",
+      "submit_stderr": "submit: a ev- job is already queued; one at a time\n",
+      "finished_utc": "2026-10-18T21:48:16.748726+00:00"
+    },
+    {
+      "repo": "ukisai/Swift-1.5-Ornith-9B",
+      "model": "/home/gopal21/.cache/huggingface/hub/models--ukisai--Swift-1.5-Ornith-9B/snapshots/bae03b94f4a635f6d2b347ebfc6cba8c7fd08ef6",
+      "name": "ornith9bsmoke-bf16-ref",
+      "label": "ornith9bsmoke",
+      "fmt": "bf16",
+      "moe": "0",
+      "adapter": "/scratch/rowdy/gopal21/gb10_sweep/adapters/ornith9b-bf16-qlora-smoke/adapter",
+      "diagnostic_only": true,
+      "status": "submission_failed",
+      "started_utc": "2026-10-18T21:48:16.750483+00:00",
+      "submit_stdout": "",
+      "submit_stderr": "submit: a ev- job is already queued; one at a time\n",
+      "finished_utc": "2026-10-18T21:48:16.779579+00:00"
+    }
+  ],
+  "updated_utc": "2026-10-18T21:48:16.781175+00:00",
+  "finished_utc": "2026-10-18T21:48:16.781164+00:00",
+  "status": "finished"
+}

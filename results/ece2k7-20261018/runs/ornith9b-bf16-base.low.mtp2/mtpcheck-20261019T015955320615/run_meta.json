@@ -1,0 +1,136 @@
+{
+ "config_id": "ornith9b-bf16-base.low.mtp2",
+ "ckpt_key": "ornith9b-bf16-base",
+ "model": "ornith9b",
+ "fmt": "bf16",
+ "train": "base",
+ "level": "low",
+ "k": 2,
+ "option": null,
+ "kind": "mtpcheck",
+ "mechanism": "budget",
+ "budget_tokens": 248,
+ "cap_tokens": 4096,
+ "limit_tokens_sent": 248,
+ "request_extras": {
+  "thinking_token_budget": 248,
+  "chat_template_kwargs": {
+   "enable_thinking": true
+  }
+ },
+ "sampling": "greedy",
+ "sampling_params": {
+  "temperature": 0.0
+ },
+ "seeds": [
+  0
+ ],
+ "n_samples": 1,
+ "concurrency": 8,
+ "answer_max_tokens": 2048,
+ "max_model_len": 16384,
+ "eval_file": "evals/ece2k7.jsonl",
+ "judge": null,
+ "judge_base_url": null,
+ "eval_sha256_16": "4dc95ae12b845aff",
+ "n_questions": 50,
+ "n_requests": 50,
+ "n_done": 50,
+ "n_errors": 0,
+ "complete": true,
+ "checkpoint_path": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/ornith9b-bf16-base",
+ "served_flags": [
+  "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/ornith9b-bf16-base",
+  "--served-model-name",
+  "ornith9b-bf16-base",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "20888",
+  "--max-model-len",
+  "16384",
+  "--language-model-only",
+  "--kv-cache-memory-bytes",
+  "32G",
+  "--safetensors-load-strategy",
+  "eager",
+  "--no-enable-prefix-caching",
+  "--seed",
+  "0",
+  "--gpu-memory-utilization",
+  "0.85",
+  "--reasoning-parser",
+  "qwen3",
+  "--speculative-config",
+  "{\"method\":\"mtp\",\"num_speculative_tokens\":2}"
+ ],
+ "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/servers/ornith9b-bf16-base.mtp2-888",
+ "server_startup_s": 214.9,
+ "vllm_version": "0.30.0",
+ "node": "c000.rowdy.rcac.purdue.edu",
+ "job_id": "888",
+ "budgets_file": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/budgets.json",
+ "start_utc": "2026-10-19T02:00:28+00:00",
+ "end_utc": "2026-10-19T02:02:19+00:00",
+ "start_epoch": 1792375228.096,
+ "end_epoch": 1792375339.668,
+ "wall_s": 111.6,
+ "warmup": {
+  "n": 8,
+  "max_tokens": 1024,
+  "s": 32.8,
+  "errors": 0
+ },
+ "spec_decode_before": {
+  "spec_decode_num_drafts": 7695.0,
+  "spec_decode_num_draft_tokens": 15390.0,
+  "spec_decode_num_accepted_tokens": 10773.0,
+  "num_preemptions": 0.0,
+  "prompt_tokens": 13383.0,
+  "generation_tokens": 18467.0,
+  "request_success": 66.0,
+  "accepted_per_pos": {
+   "0": 6194.0,
+   "1": 4579.0
+  }
+ },
+ "spec_decode_after": {
+  "spec_decode_num_drafts": 16101.0,
+  "spec_decode_num_draft_tokens": 32202.0,
+  "spec_decode_num_accepted_tokens": 23679.0,
+  "num_preemptions": 0.0,
+  "prompt_tokens": 24400.0,
+  "generation_tokens": 39767.0,
+  "request_success": 116.0,
+  "accepted_per_pos": {
+   "0": 13374.0,
+   "1": 10305.0
+  }
+ },
+ "spec_decode_delta": {
+  "spec_decode_num_drafts": 8406.0,
+  "spec_decode_num_draft_tokens": 16812.0,
+  "spec_decode_num_accepted_tokens": 12906.0,
+  "num_preemptions": 0.0,
+  "prompt_tokens": 11017.0,
+  "generation_tokens": 21300.0,
+  "request_success": 50.0
+ },
+ "mtp_mean_accept_len": 2.5353,
+ "mtp_draft_accept_rate": 0.7677,
+ "mtp_accept_rate_per_pos": [
+  0.8542,
+  0.6812
+ ],
+ "serving_mem_gib": 58.17,
+ "mem": {
+  "serving_mem_gib": 58.17,
+  "footprint_at_run_start_gib": 58.16,
+  "footprint_peak_before_run_gib": 59.96,
+  "sys_used_idle_gib": 7.071,
+  "mem_total_gib": 123.764,
+  "vllm_rss_peak_gib": 16.842
+ },
+ "fp4_kernel_line": null,
+ "fp4_kernel_lines": []
+}

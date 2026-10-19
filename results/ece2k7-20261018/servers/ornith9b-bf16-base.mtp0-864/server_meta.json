@@ -1,0 +1,103 @@
+{
+ "ckpt_key": "ornith9b-bf16-base",
+ "k": 0,
+ "tools": 0,
+ "model_path": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/ornith9b-bf16-base",
+ "port": 20864,
+ "base_url": "http://127.0.0.1:20864/v1",
+ "job_id": "864",
+ "node": "c000.rowdy.rcac.purdue.edu",
+ "t_launch": 1792359770.4664278,
+ "t_ready": 1792359932.6410027,
+ "ready": 1,
+ "job_end": 1792366953,
+ "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/servers/ornith9b-bf16-base.mtp0-864",
+ "startup_s": 162.2,
+ "vllm_log": {
+  "model_loading": {
+   "weights_gib": 16.8,
+   "load_s": 30.47569
+  },
+  "loading_weights": {
+   "s": 27.17
+  },
+  "kv_reserved": {
+   "initial_free_gib": 113.6,
+   "kv_reserved_gib": 32.0
+  },
+  "kv_tokens": {
+   "tokens": 929206.0
+  },
+  "max_concurrency": {
+   "tokens": 16384.0,
+   "x": 56.71
+  },
+  "graph_capture": {
+   "s": 21.0,
+   "gib": -0.27
+  },
+  "torch_compile": {
+   "s": 19.05
+  },
+  "init_engine": {
+   "s": 65.42
+  },
+  "log_bytes": 307018
+ },
+ "spec_decode_log": [],
+ "warnings": [
+  "(EngineCore pid=291053) WARNING 10-18 17:45:36 [jit_monitor.py:141] Triton kernel JIT compilation during inference: _update_committed_marker_cache_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.",
+  "(EngineCore pid=291053) WARNING 10-18 17:45:36 [jit_monitor.py:141] Triton kernel JIT compilation during inference: _thinking_budget_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.",
+  "(EngineCore pid=291053) WARNING 10-18 17:45:36 [jit_monitor.py:141] Triton kernel JIT compilation during inference: _gumbel_sample_kernel. This causes a latency spike; consider extending warmup to cover this shape/config."
+ ],
+ "fp4_kernel_lines": [],
+ "mem": {
+  "n_samples": 2764,
+  "interval_s": 1.07,
+  "mem_total_gib": 123.764,
+  "sys_used_idle_gib": 7.232,
+  "sys_used_at_ready_gib": 65.324,
+  "sys_used_peak_startup_gib": 66.153,
+  "sys_used_peak_bench_gib": 65.433,
+  "sys_used_peak_gib": 66.153,
+  "vllm_rss_at_ready_gib": 5.117,
+  "vllm_rss_peak_gib": 13.667,
+  "page_cache_peak_gib": 21.374,
+  "smi_apps_peak_mib": 51848.0,
+  "smi_apps_at_ready_mib": 50976.0,
+  "smi_raw_examples": [
+   "291053, 17754",
+   "291053, 17994",
+   "291053, 18004",
+   "291053, 18006",
+   "291053, 18130"
+  ],
+  "footprint_at_ready_gib": 58.09,
+  "footprint_peak_startup_gib": 58.92,
+  "footprint_peak_bench_gib": 58.2,
+  "footprint_peak_gib": 58.92
+ },
+ "serve_args": [
+  "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/ornith9b-bf16-base",
+  "--served-model-name",
+  "ornith9b-bf16-base",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "20864",
+  "--max-model-len",
+  "16384",
+  "--language-model-only",
+  "--kv-cache-memory-bytes",
+  "32G",
+  "--safetensors-load-strategy",
+  "eager",
+  "--no-enable-prefix-caching",
+  "--seed",
+  "0",
+  "--gpu-memory-utilization",
+  "0.85",
+  "--reasoning-parser",
+  "qwen3"
+ ]
+}

@@ -1,0 +1,117 @@
+{
+ "ckpt_key": "ornith9b-bf16-base",
+ "k": 3,
+ "tools": 0,
+ "model_path": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/ornith9b-bf16-base",
+ "port": 20890,
+ "base_url": "http://127.0.0.1:20890/v1",
+ "job_id": "890",
+ "node": "c000.rowdy.rcac.purdue.edu",
+ "t_launch": 1792378984.3228428,
+ "t_ready": 1792379197.191085,
+ "ready": 1,
+ "job_end": 1792389768,
+ "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/servers/ornith9b-bf16-base.mtp3-890",
+ "startup_s": 212.9,
+ "vllm_log": {
+  "model_loading": {
+   "weights_gib": 17.26,
+   "load_s": 34.455487
+  },
+  "loading_weights": {
+   "s": 3.78
+  },
+  "kv_reserved": {
+   "initial_free_gib": 113.48,
+   "kv_reserved_gib": 32.0
+  },
+  "kv_tokens": {
+   "tokens": 652692.0
+  },
+  "max_concurrency": {
+   "tokens": 16384.0,
+   "x": 39.84
+  },
+  "graph_capture": {
+   "s": 28.0,
+   "gib": 0.03
+  },
+  "torch_compile": {
+   "s": 4.39
+  },
+  "init_engine": {
+   "s": 90.38
+  },
+  "log_bytes": 839193
+ },
+ "spec_decode_log": [
+  "SpecDecoding metrics: Mean acceptance length: 2.93, Accepted throughput: 46.69 tokens/s, Drafted throughput: 72.59 tokens/s, Accepted: 467 tokens, Drafted: 726 tokens, Per-position acceptance rate: 0.810, 0.632, 0.488, Avg Draft acceptance rate: 64.3%",
+  "SpecDecoding metrics: Mean acceptance length: 3.23, Accepted throughput: 44.49 tokens/s, Drafted throughput: 59.98 tokens/s, Accepted: 445 tokens, Drafted: 600 tokens, Per-position acceptance rate: 0.875, 0.755, 0.595, Avg Draft acceptance rate: 74.2%",
+  "SpecDecoding metrics: Mean acceptance length: 3.24, Accepted throughput: 42.29 tokens/s, Drafted throughput: 56.69 tokens/s, Accepted: 423 tokens, Drafted: 567 tokens, Per-position acceptance rate: 0.894, 0.741, 0.603, Avg Draft acceptance rate: 74.6%"
+ ],
+ "warnings": [
+  "(APIServer pid=365297) WARNING 10-18 23:04:06 [speculative.py:1361] Enabling num_speculative_tokens > 1 will run multiple times of forward on same MTP layer,which may result in lower acceptance rate",
+  "(APIServer pid=365297) WARNING 10-18 23:04:06 [vllm.py:2135] max_num_scheduled_tokens is set to 2048 based on the speculative decoding settings. This may lead to suboptimal performance. Consider increasing max_num_batched_tokens to accommodate the additional draft token slots, or decrease num_speculative_tokens.",
+  "(EngineCore pid=365938) WARNING 10-18 23:05:40 [kv_cache_utils.py:1556] Add 3 padding layers, may waste at most 12.50% KV cache memory",
+  "(EngineCore pid=365938) WARNING 10-18 23:05:40 [kv_cache_utils.py:2206] Speculative decoding (method=mtp) is enabled but no KV cache group could be identified as the draft model's.",
+  "(EngineCore pid=365938) WARNING 10-18 23:06:34 [vllm.py:2135] max_num_scheduled_tokens is set to 2048 based on the speculative decoding settings. This may lead to suboptimal performance. Consider increasing max_num_batched_tokens to accommodate the additional draft token slots, or decrease num_speculative_tokens.",
+  "(EngineCore pid=365938) WARNING 10-18 23:06:39 [jit_monitor.py:141] Triton kernel JIT compilation during inference: _compute_local_logits_stats_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.",
+  "(EngineCore pid=365938) WARNING 10-18 23:06:40 [jit_monitor.py:141] Triton kernel JIT compilation during inference: _rejection_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.",
+  "(EngineCore pid=365938) WARNING 10-18 23:06:40 [jit_monitor.py:141] Triton kernel JIT compilation during inference: _resample_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.",
+  "(EngineCore pid=365938) WARNING 10-18 23:08:16 [jit_monitor.py:141] Triton kernel JIT compilation during inference: _update_committed_marker_cache_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.",
+  "(EngineCore pid=365938) WARNING 10-18 23:08:16 [jit_monitor.py:141] Triton kernel JIT compilation during inference: _thinking_budget_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.",
+  "(EngineCore pid=365938) WARNING 10-18 23:08:16 [jit_monitor.py:141] Triton kernel JIT compilation during inference: _gumbel_sample_kernel. This causes a latency spike; consider extending warmup to cover this shape/config."
+ ],
+ "fp4_kernel_lines": [],
+ "mem": {
+  "n_samples": 3581,
+  "interval_s": 1.08,
+  "mem_total_gib": 123.764,
+  "sys_used_idle_gib": 7.424,
+  "sys_used_at_ready_gib": 66.026,
+  "sys_used_peak_startup_gib": 66.292,
+  "sys_used_peak_bench_gib": 66.129,
+  "sys_used_peak_gib": 66.292,
+  "vllm_rss_at_ready_gib": 5.196,
+  "vllm_rss_peak_gib": 17.656,
+  "page_cache_peak_gib": 21.523,
+  "smi_apps_peak_mib": 52418.0,
+  "smi_apps_at_ready_mib": 51912.0,
+  "smi_raw_examples": [
+   "365938, 18150",
+   "365938, 18274",
+   "365938, 18514",
+   "365938, 18526",
+   "365938, 20274"
+  ],
+  "footprint_at_ready_gib": 58.6,
+  "footprint_peak_startup_gib": 58.87,
+  "footprint_peak_bench_gib": 58.71,
+  "footprint_peak_gib": 58.87
+ },
+ "serve_args": [
+  "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/ornith9b-bf16-base",
+  "--served-model-name",
+  "ornith9b-bf16-base",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "20890",
+  "--max-model-len",
+  "16384",
+  "--language-model-only",
+  "--kv-cache-memory-bytes",
+  "32G",
+  "--safetensors-load-strategy",
+  "eager",
+  "--no-enable-prefix-caching",
+  "--seed",
+  "0",
+  "--gpu-memory-utilization",
+  "0.85",
+  "--reasoning-parser",
+  "qwen3",
+  "--speculative-config",
+  "{\"method\":\"mtp\",\"num_speculative_tokens\":3}"
+ ]
+}

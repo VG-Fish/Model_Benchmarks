@@ -1,0 +1,4 @@
+{"ckpt_key": "ornith9bsmoke-bf16-ref", "k": 0, "tools": 0, "model_path": "/home/gopal21/.cache/huggingface/hub/models--ukisai--Swift-1.5-Ornith-9B/snapshots/bae03b94f4a635f6d2b347ebfc6cba8c7fd08ef6",
+ "port": 20877, "base_url": "http://127.0.0.1:20877/v1", "job_id": "877", "node": "c002.rowdy.rcac.purdue.edu",
+ "t_launch": 1792364397.362081764, "t_ready": 1792364617.373029161, "ready": 1, "job_end": 1792367981,
+ "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/servers/ornith9bsmoke-bf16-ref.reference-877"}

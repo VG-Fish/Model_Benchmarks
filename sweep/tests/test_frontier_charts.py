@@ -80,3 +80,42 @@ def test_cli_and_empty_results(tmp_path):
     assert charts.main(["--results", str(empty), "--top-k", "5", "--chart", "all"]) == 0
     for name in charts.CHARTS:
         assert (tmp_path / "charts" / f"{name}_top5.png").is_file()
+
+
+@pytest.mark.parametrize("sampling", ["greedy", "card"])
+def test_cli_footer_identifies_the_measured_sampling_protocol(tmp_path, monkeypatch, sampling):
+    from sweep.tests.test_frontier_confirmation import fixtures
+
+    fixtures(tmp_path, proof_kind="eval")
+    rendered = []
+
+    def inspect_figure(fig, out_dir, chart, k):
+        rendered.extend(text.get_text() for text in fig.texts)
+        charts.plt.close(fig)
+        return out_dir / f"{chart}_top{k}.png"
+
+    monkeypatch.setattr(charts, "_save", inspect_figure)
+    assert charts.main(["--results", str(tmp_path), "--chart", "latency", "--sampling", sampling]) == 0
+    footer = next(text for text in rendered if text.startswith("Eval set:"))
+    if sampling == "card":
+        assert "model-card sampling" in footer
+        assert "seeds averaged per question" in footer
+        assert "temperature 0" not in footer
+    else:
+        assert "temperature 0" in footer
+
+
+def test_capacity_description_reports_measured_passing_load(analysis, tmp_path, monkeypatch):
+    _, an = analysis
+    rendered = []
+
+    def inspect_figure(fig, out_dir, chart, k):
+        rendered.extend(text.get_text() for text in fig.texts)
+        charts.plt.close(fig)
+        return out_dir / f"{chart}_top{k}.png"
+
+    monkeypatch.setattr(charts, "_save", inspect_figure)
+    charts.render(an, "capacity", 15, tmp_path)
+    subtitle = next(text for text in rendered if "Top 15" in text)
+    assert "measured passing load" in subtitle
+    assert "before it breaks" not in subtitle

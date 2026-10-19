@@ -1,0 +1,104 @@
+{
+ "ckpt_key": "swift27b-bf16-base",
+ "k": 0,
+ "tools": 0,
+ "model_path": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/swift27b-bf16-base",
+ "port": 20879,
+ "base_url": "http://127.0.0.1:20879/v1",
+ "job_id": "879",
+ "node": "c002.rowdy.rcac.purdue.edu",
+ "t_launch": 1792365061.3732846,
+ "t_ready": 1792365367.586014,
+ "ready": 1,
+ "job_end": 1792375844,
+ "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/servers/swift27b-bf16-base.mtp0-879",
+ "startup_s": 306.2,
+ "vllm_log": {
+  "model_loading": {
+   "weights_gib": 50.22,
+   "load_s": 116.73371
+  },
+  "loading_weights": {
+   "s": 111.75
+  },
+  "kv_reserved": {
+   "initial_free_gib": 113.84,
+   "kv_reserved_gib": 32.0
+  },
+  "kv_tokens": {
+   "tokens": 456021.0
+  },
+  "max_concurrency": {
+   "tokens": 16384.0,
+   "x": 27.83
+  },
+  "graph_capture": {
+   "s": 59.0,
+   "gib": 0.71
+  },
+  "torch_compile": {
+   "s": 33.66
+  },
+  "init_engine": {
+   "s": 122.21
+  },
+  "log_bytes": 744714
+ },
+ "spec_decode_log": [],
+ "warnings": [
+  "(APIServer pid=296593) WARNING 10-18 19:16:07 [model.py:1772] Default vLLM sampling parameters have been overridden by the model's `generation_config.json`: `{'temperature': 1.0, 'top_k': 20, 'top_p': 0.95}`. If this is not intended, please relaunch vLLM instance with `--generation-config vllm`.",
+  "(EngineCore pid=297087) WARNING 10-18 19:27:58 [jit_monitor.py:141] Triton kernel JIT compilation during inference: _update_committed_marker_cache_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.",
+  "(EngineCore pid=297087) WARNING 10-18 19:27:58 [jit_monitor.py:141] Triton kernel JIT compilation during inference: _thinking_budget_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.",
+  "(EngineCore pid=297087) WARNING 10-18 19:27:58 [jit_monitor.py:141] Triton kernel JIT compilation during inference: _gumbel_sample_kernel. This causes a latency spike; consider extending warmup to cover this shape/config."
+ ],
+ "fp4_kernel_lines": [],
+ "mem": {
+  "n_samples": 8503,
+  "interval_s": 1.07,
+  "mem_total_gib": 123.764,
+  "sys_used_idle_gib": 7.197,
+  "sys_used_at_ready_gib": 97.015,
+  "sys_used_peak_startup_gib": 97.08,
+  "sys_used_peak_bench_gib": 98.276,
+  "sys_used_peak_gib": 98.276,
+  "vllm_rss_at_ready_gib": 5.465,
+  "vllm_rss_peak_gib": 12.639,
+  "page_cache_peak_gib": 52.707,
+  "smi_apps_peak_mib": 86470.0,
+  "smi_apps_at_ready_mib": 85448.0,
+  "smi_raw_examples": [
+   "297087, 51626",
+   "297087, 51990",
+   "297087, 52270",
+   "297087, 52290",
+   "297087, 52302"
+  ],
+  "footprint_at_ready_gib": 89.82,
+  "footprint_peak_startup_gib": 89.88,
+  "footprint_peak_bench_gib": 91.08,
+  "footprint_peak_gib": 91.08
+ },
+ "serve_args": [
+  "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/swift27b-bf16-base",
+  "--served-model-name",
+  "swift27b-bf16-base",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "20879",
+  "--max-model-len",
+  "16384",
+  "--language-model-only",
+  "--kv-cache-memory-bytes",
+  "32G",
+  "--safetensors-load-strategy",
+  "eager",
+  "--no-enable-prefix-caching",
+  "--seed",
+  "0",
+  "--gpu-memory-utilization",
+  "0.85",
+  "--reasoning-parser",
+  "qwen3"
+ ]
+}

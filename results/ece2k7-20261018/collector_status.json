@@ -1,0 +1,22 @@
+{
+  "collector_pid": 302,
+  "started_utc": "2026-10-19T15:51:04+00:00",
+  "poll_seconds": 180,
+  "staging": "/private/tmp/gb10-ece2k7-download",
+  "remote_root": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018",
+  "state": "waiting",
+  "successful_pulls": 71,
+  "failed_pulls": 2,
+  "last_attempt_utc": "2026-10-19T18:32:23+00:00",
+  "last_success_utc": "2026-10-19T18:32:25+00:00",
+  "last_error": null,
+  "last_copy": {
+    "copied": 6,
+    "preserved_newer_local": 3622,
+    "skipped": 152
+  },
+  "remote_status": "waiting_for_lanes",
+  "remote_updated_utc": "2026-10-19T18:32:18+00:00",
+  "last_failure_utc": "2026-10-19T15:17:57+00:00",
+  "stopped_utc": "2026-10-19T15:51:04+00:00"
+}

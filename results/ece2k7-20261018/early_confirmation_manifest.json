@@ -1,0 +1,91 @@
+{
+  "stage": "confirm",
+  "launches": [
+    {
+      "key": "ornith9b-nvfp4-base",
+      "k": 0,
+      "levels": [
+        "off"
+      ],
+      "kind": "eval",
+      "stress": false,
+      "option": null,
+      "sampling": "card",
+      "seeds": 3,
+      "command": [
+        "bash",
+        "sweep/submit.sh",
+        "--wait",
+        "--time",
+        "03:00:00",
+        "--parsable",
+        "-J",
+        "ev-ornith9b-nvfp4-base-k0",
+        "sweep/launch.sbatch",
+        "ornith9b-nvfp4-base",
+        "0",
+        "eval",
+        "off",
+        "evals/ece2k7.jsonl"
+      ],
+      "env": {
+        "STRESS": "0",
+        "QUESTIONS_PER_STUDENT": "2",
+        "LATENCY_TARGET": "30.0",
+        "RESULTS_ROOT": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/core",
+        "OPTION": "",
+        "SAMPLING": "card",
+        "SEEDS": "3",
+        "CONC": "8",
+        "BUDGETS": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/budgets.json",
+        "JUDGE": "",
+        "JUDGE_BASE_URL": "",
+        "STRESS_EXTRA": "1"
+      },
+      "blocked": []
+    },
+    {
+      "key": "q36a3b-nvfp4-base",
+      "k": 0,
+      "levels": [
+        "off"
+      ],
+      "kind": "eval",
+      "stress": false,
+      "option": null,
+      "sampling": "card",
+      "seeds": 3,
+      "command": [
+        "bash",
+        "sweep/submit.sh",
+        "--wait",
+        "--time",
+        "03:00:00",
+        "--parsable",
+        "-J",
+        "ev-q36a3b-nvfp4-base-k0",
+        "sweep/launch.sbatch",
+        "q36a3b-nvfp4-base",
+        "0",
+        "eval",
+        "off",
+        "evals/ece2k7.jsonl"
+      ],
+      "env": {
+        "STRESS": "0",
+        "QUESTIONS_PER_STUDENT": "2",
+        "LATENCY_TARGET": "30.0",
+        "RESULTS_ROOT": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/core",
+        "OPTION": "",
+        "SAMPLING": "card",
+        "SEEDS": "3",
+        "CONC": "8",
+        "BUDGETS": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/budgets.json",
+        "JUDGE": "",
+        "JUDGE_BASE_URL": "",
+        "STRESS_EXTRA": "1"
+      },
+      "blocked": []
+    }
+  ]
+}

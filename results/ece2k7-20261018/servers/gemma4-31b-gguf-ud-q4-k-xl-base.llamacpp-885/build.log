@@ -1,0 +1,25 @@
+[  1%] Provisioning UI assets
+-- UI: HF stamp matches 'ggml-org/llama-ui|b1', skipping HF fetch
+[  1%] Built target llama-common-base
+[  3%] Built target vendor-hash
+[  3%] Built target cpp-httplib
+[  5%] Built target ggml-base
+-- UI: assets unchanged, skipping embedding
+[  5%] Built target llama-ui-assets
+[ 10%] Built target ggml-cpu
+[ 10%] Built target llama-ui
+[ 10%] Linking CUDA shared library ../../../bin/libggml-cuda.so
+[ 50%] Built target ggml-cuda
+[ 51%] Linking CXX shared library ../../bin/libggml.so
+[ 51%] Built target ggml
+[ 51%] Linking CXX shared library ../bin/libllama.so
+[ 64%] Built target llama
+[ 65%] Linking CXX shared library ../../bin/libmtmd.so
+[ 65%] Linking CXX shared library ../bin/libllama-common.so
+[ 80%] Built target mtmd
+[ 96%] Built target llama-common
+[ 98%] Built target server-context
+[ 98%] Linking CXX shared library ../../bin/libllama-server-impl.so
+[100%] Built target llama-server-impl
+[100%] Linking CXX executable ../../bin/llama-server
+[100%] Built target llama-server

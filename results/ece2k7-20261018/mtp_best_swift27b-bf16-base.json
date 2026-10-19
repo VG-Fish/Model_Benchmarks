@@ -1,0 +1,168 @@
+{
+  "swift27b-bf16-base": {
+    "off": {
+      "ckpt_key": "swift27b-bf16-base",
+      "level": "off",
+      "option": null,
+      "best_k": 0,
+      "min_match": 1.0,
+      "depths": {
+        "0": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.off.mtp0/mtpcheck-20261018T231609984164",
+          "p90_total_s": 112.3102,
+          "exact_match_vs_mtp0": 1.0,
+          "mtp_mean_accept_len": null,
+          "n_ok": 50,
+          "eligible": true
+        },
+        "1": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.off.mtp1/mtpcheck-20261019T030954009990",
+          "p90_total_s": 65.2536,
+          "exact_match_vs_mtp0": 0.5,
+          "mtp_mean_accept_len": 1.9213,
+          "n_ok": 50,
+          "eligible": false
+        },
+        "2": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.off.mtp2/mtpcheck-20261019T040518839149",
+          "p90_total_s": 55.1991,
+          "exact_match_vs_mtp0": 0.36,
+          "mtp_mean_accept_len": 2.7212,
+          "n_ok": 50,
+          "eligible": false
+        },
+        "3": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.off.mtp3/mtpcheck-20261019T045440835326",
+          "p90_total_s": 45.7708,
+          "exact_match_vs_mtp0": 0.42,
+          "mtp_mean_accept_len": 3.3754,
+          "n_ok": 50,
+          "eligible": false
+        }
+      }
+    },
+    "low": {
+      "ckpt_key": "swift27b-bf16-base",
+      "level": "low",
+      "option": null,
+      "best_k": 0,
+      "min_match": 1.0,
+      "depths": {
+        "0": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.low.mtp0/mtpcheck-20261018T232758023608",
+          "p90_total_s": 147.9969,
+          "exact_match_vs_mtp0": 1.0,
+          "mtp_mean_accept_len": null,
+          "n_ok": 50,
+          "eligible": true
+        },
+        "1": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.low.mtp1/mtpcheck-20261019T031643474706",
+          "p90_total_s": 92.366,
+          "exact_match_vs_mtp0": 0.18,
+          "mtp_mean_accept_len": 1.9093,
+          "n_ok": 50,
+          "eligible": false
+        },
+        "2": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.low.mtp2/mtpcheck-20261019T041139534595",
+          "p90_total_s": 75.2679,
+          "exact_match_vs_mtp0": 0.3,
+          "mtp_mean_accept_len": 2.6682,
+          "n_ok": 50,
+          "eligible": false
+        },
+        "3": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.low.mtp3/mtpcheck-20261019T045939600344",
+          "p90_total_s": 69.255,
+          "exact_match_vs_mtp0": 0.32,
+          "mtp_mean_accept_len": 3.2536,
+          "n_ok": 50,
+          "eligible": false
+        }
+      }
+    },
+    "medium": {
+      "ckpt_key": "swift27b-bf16-base",
+      "level": "medium",
+      "option": null,
+      "best_k": 0,
+      "min_match": 1.0,
+      "depths": {
+        "0": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.medium.mtp0/mtpcheck-20261018T234249237360",
+          "p90_total_s": 190.5951,
+          "exact_match_vs_mtp0": 1.0,
+          "mtp_mean_accept_len": null,
+          "n_ok": 50,
+          "eligible": true
+        },
+        "1": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.medium.mtp1/mtpcheck-20261019T032600579871",
+          "p90_total_s": 106.5876,
+          "exact_match_vs_mtp0": 0.04,
+          "mtp_mean_accept_len": 1.8957,
+          "n_ok": 50,
+          "eligible": false
+        },
+        "2": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.medium.mtp2/mtpcheck-20261019T041906148190",
+          "p90_total_s": 95.7555,
+          "exact_match_vs_mtp0": 0.22,
+          "mtp_mean_accept_len": 2.6149,
+          "n_ok": 50,
+          "eligible": false
+        },
+        "3": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.medium.mtp3/mtpcheck-20261019T050629980373",
+          "p90_total_s": 87.7034,
+          "exact_match_vs_mtp0": 0.1,
+          "mtp_mean_accept_len": 3.1586,
+          "n_ok": 50,
+          "eligible": false
+        }
+      }
+    },
+    "high": {
+      "ckpt_key": "swift27b-bf16-base",
+      "level": "high",
+      "option": null,
+      "best_k": 0,
+      "min_match": 1.0,
+      "depths": {
+        "0": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.high.mtp0/mtpcheck-20261019T000316806530",
+          "p90_total_s": 101.7028,
+          "exact_match_vs_mtp0": 1.0,
+          "mtp_mean_accept_len": null,
+          "n_ok": 50,
+          "eligible": true
+        },
+        "1": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.high.mtp1/mtpcheck-20261019T033743663775",
+          "p90_total_s": 58.767,
+          "exact_match_vs_mtp0": 0.18,
+          "mtp_mean_accept_len": 1.8663,
+          "n_ok": 50,
+          "eligible": false
+        },
+        "2": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.high.mtp2/mtpcheck-20261019T043009488638",
+          "p90_total_s": 50.9898,
+          "exact_match_vs_mtp0": 0.36,
+          "mtp_mean_accept_len": 2.5491,
+          "n_ok": 50,
+          "eligible": false
+        },
+        "3": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.high.mtp3/mtpcheck-20261019T051708138632",
+          "p90_total_s": 48.4835,
+          "exact_match_vs_mtp0": 0.26,
+          "mtp_mean_accept_len": 3.0818,
+          "n_ok": 50,
+          "eligible": false
+        }
+      }
+    }
+  }
+}

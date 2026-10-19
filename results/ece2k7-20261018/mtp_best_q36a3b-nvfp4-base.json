@@ -1,0 +1,168 @@
+{
+  "q36a3b-nvfp4-base": {
+    "off": {
+      "ckpt_key": "q36a3b-nvfp4-base",
+      "level": "off",
+      "option": null,
+      "best_k": 0,
+      "min_match": 1.0,
+      "depths": {
+        "0": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.off.mtp0/mtpcheck-20261019T010732736481",
+          "p90_total_s": 14.1598,
+          "exact_match_vs_mtp0": 1.0,
+          "mtp_mean_accept_len": null,
+          "n_ok": 50,
+          "eligible": true
+        },
+        "1": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.off.mtp1/mtpcheck-20261019T021624564578",
+          "p90_total_s": 11.5967,
+          "exact_match_vs_mtp0": 0.0,
+          "mtp_mean_accept_len": 1.9157,
+          "n_ok": 50,
+          "eligible": false
+        },
+        "2": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.off.mtp2/mtpcheck-20261019T030939593948",
+          "p90_total_s": 10.2264,
+          "exact_match_vs_mtp0": 0.04,
+          "mtp_mean_accept_len": 2.6813,
+          "n_ok": 50,
+          "eligible": false
+        },
+        "3": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.off.mtp3/mtpcheck-20261019T040230307992",
+          "p90_total_s": 9.3356,
+          "exact_match_vs_mtp0": 0.06,
+          "mtp_mean_accept_len": 3.3524,
+          "n_ok": 50,
+          "eligible": false
+        }
+      }
+    },
+    "low": {
+      "ckpt_key": "q36a3b-nvfp4-base",
+      "level": "low",
+      "option": null,
+      "best_k": 0,
+      "min_match": 1.0,
+      "depths": {
+        "0": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.low.mtp0/mtpcheck-20261019T010852566623",
+          "p90_total_s": 30.8595,
+          "exact_match_vs_mtp0": 1.0,
+          "mtp_mean_accept_len": null,
+          "n_ok": 50,
+          "eligible": true
+        },
+        "1": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.low.mtp1/mtpcheck-20261019T021729349850",
+          "p90_total_s": 26.4379,
+          "exact_match_vs_mtp0": 0.0,
+          "mtp_mean_accept_len": 1.914,
+          "n_ok": 50,
+          "eligible": false
+        },
+        "2": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.low.mtp2/mtpcheck-20261019T031048075269",
+          "p90_total_s": 22.079,
+          "exact_match_vs_mtp0": 0.0,
+          "mtp_mean_accept_len": 2.6888,
+          "n_ok": 50,
+          "eligible": false
+        },
+        "3": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.low.mtp3/mtpcheck-20261019T040326834689",
+          "p90_total_s": 19.7509,
+          "exact_match_vs_mtp0": 0.0,
+          "mtp_mean_accept_len": 3.2967,
+          "n_ok": 50,
+          "eligible": false
+        }
+      }
+    },
+    "medium": {
+      "ckpt_key": "q36a3b-nvfp4-base",
+      "level": "medium",
+      "option": null,
+      "best_k": 0,
+      "min_match": 1.0,
+      "depths": {
+        "0": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.medium.mtp0/mtpcheck-20261019T011235241294",
+          "p90_total_s": 44.8838,
+          "exact_match_vs_mtp0": 1.0,
+          "mtp_mean_accept_len": null,
+          "n_ok": 50,
+          "eligible": true
+        },
+        "1": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.medium.mtp1/mtpcheck-20261019T022022987154",
+          "p90_total_s": 35.5407,
+          "exact_match_vs_mtp0": 0.0,
+          "mtp_mean_accept_len": 1.9079,
+          "n_ok": 50,
+          "eligible": false
+        },
+        "2": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.medium.mtp2/mtpcheck-20261019T031322206032",
+          "p90_total_s": 31.2567,
+          "exact_match_vs_mtp0": 0.0,
+          "mtp_mean_accept_len": 2.6768,
+          "n_ok": 50,
+          "eligible": false
+        },
+        "3": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.medium.mtp3/mtpcheck-20261019T040551046943",
+          "p90_total_s": 31.2775,
+          "exact_match_vs_mtp0": 0.0,
+          "mtp_mean_accept_len": 3.3085,
+          "n_ok": 50,
+          "eligible": false
+        }
+      }
+    },
+    "high": {
+      "ckpt_key": "q36a3b-nvfp4-base",
+      "level": "high",
+      "option": null,
+      "best_k": 0,
+      "min_match": 1.0,
+      "depths": {
+        "0": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.high.mtp0/mtpcheck-20261019T011711272734",
+          "p90_total_s": 67.9476,
+          "exact_match_vs_mtp0": 1.0,
+          "mtp_mean_accept_len": null,
+          "n_ok": 50,
+          "eligible": true
+        },
+        "1": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.high.mtp1/mtpcheck-20261019T022405606603",
+          "p90_total_s": 56.0731,
+          "exact_match_vs_mtp0": 0.0,
+          "mtp_mean_accept_len": 1.9136,
+          "n_ok": 50,
+          "eligible": false
+        },
+        "2": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.high.mtp2/mtpcheck-20261019T031640232532",
+          "p90_total_s": 50.9172,
+          "exact_match_vs_mtp0": 0.0,
+          "mtp_mean_accept_len": 2.6972,
+          "n_ok": 50,
+          "eligible": false
+        },
+        "3": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.high.mtp3/mtpcheck-20261019T040904780912",
+          "p90_total_s": 45.8583,
+          "exact_match_vs_mtp0": 0.0,
+          "mtp_mean_accept_len": 3.3335,
+          "n_ok": 50,
+          "eligible": false
+        }
+      }
+    }
+  }
+}

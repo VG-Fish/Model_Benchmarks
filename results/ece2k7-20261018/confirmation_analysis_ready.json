@@ -1,0 +1,7 @@
+{
+  "reviewed": true,
+  "frontier_sha256": "81a822543511c5af4e37986d66c748ed97c495257ccd799945a2cd04fe725158",
+  "regression_tests": 567,
+  "regression_log": "/private/tmp/gb10-ece2k7-regression-20261019.log",
+  "scope": "analysis only; stochastic confirmations inherit a current matching greedy qualification"
+}

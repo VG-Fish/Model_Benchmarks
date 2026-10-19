@@ -1,0 +1,4 @@
+{"ckpt_key": "gemma4-26b-a4b-bf16-base", "k": 0, "tools": 0, "model_path": "/home/gopal21/.cache/task4_reshard/gemma-4-26B-A4B-it",
+ "port": 20870, "base_url": "http://127.0.0.1:20870/v1", "job_id": "870", "node": "c002.rowdy.rcac.purdue.edu",
+ "t_launch": 1792361249.784194730, "t_ready": 1792361539.421554755, "ready": 1, "job_end": 1792364824,
+ "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/servers/gemma4-26b-a4b-bf16-base.reference-870"}

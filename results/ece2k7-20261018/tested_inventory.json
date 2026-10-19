@@ -1,0 +1,700 @@
+{
+  "schema_version": 1,
+  "generated_utc": "2026-10-19T06:16:46+00:00",
+  "eval_file": "evals/ece2k7.jsonl",
+  "eval_sha256": "4dc95ae12b845aff3f182f82ef1aaab5de44de97763cf6bedd0bd1bbdd5f4898",
+  "rules_version": "1.1",
+  "baseline_config_count": 19,
+  "standalone_model_format_count": 15,
+  "adapter_combination_count": 4,
+  "unique_adapter_artifact_count": 3,
+  "scope": "All distinct stored standalone model/format variants and compatible stored adapter combinations; no new training, weight download, merging, or conversion.",
+  "structural_inventory": {
+    "file": "inventory_validated.json",
+    "sha256": "c3b10669afe693bfbaa0b023eb5ec56745eef7f6022d23d060e9111d7b72c19e",
+    "scanned_locations": 22,
+    "status_counts": {
+      "incomplete": 2,
+      "structurally_complete": 20
+    },
+    "interpretation": "Location counts include two reshard aliases, one adapter interface copy, a draft dependency, and a GGUF layout unsupported by the safetensors-only scanner. They are not a count of distinct chat models."
+  },
+  "baselines": [
+    {
+      "config_id": "gemma431b-bf16-base.off.mtp0",
+      "ckpt_key": "gemma431b-bf16-base",
+      "checkpoint_path": "/home/gopal21/.cache/task4_reshard/gemma-4-31B-it",
+      "adapter_path": null,
+      "run_dir": "runs/gemma431b-bf16-base.off.mtp0/eval-20261018T222526228037",
+      "remote_run_dir": "results/ece2k7-20261018/runs/gemma431b-bf16-base.off.mtp0/eval-20261018T222526228037",
+      "job_id": "871",
+      "runtime": {
+        "engine": "vLLM",
+        "vllm_version": "0.30.0"
+      },
+      "runtime_evidence": "derived from run_meta.vllm_version and served_flags",
+      "format": "bf16",
+      "diagnostic_only": false,
+      "capacity_comparable_recorded": null,
+      "memory_comparable_recorded": null,
+      "in_qualified_core_chart_view": false,
+      "n_questions": 72,
+      "n_records": 72,
+      "n_errors": 0,
+      "correct": 69,
+      "rules_version": "1.1",
+      "evidence_sha256": {
+        "records.jsonl": "cea69e817c95d80747df9fb310d17404cb38c2d13c3dd8c452f2590402bf19d9",
+        "run_meta.json": "8a6c2d3fc9949a1df0f5ab91e38ec0978867b4d09cca81b55f592b2d463b1cec",
+        "grades.jsonl": "3b39f3775700739c16916832ad4b5fd1578b5f4999bbd380dff306d206b1ddb4",
+        "grades_meta.json": "f92dcdb5613d605ec73f5d4edfedcab7e72db0659fc0d29a2eae13381932415e"
+      }
+    },
+    {
+      "config_id": "gemma431b-bf16-qlora.off.mtp0",
+      "ckpt_key": "gemma431b-bf16-qlora",
+      "checkpoint_path": "/home/gopal21/.cache/task4_reshard/gemma-4-31B-it",
+      "adapter_path": "/home/gopal21/.cache/task4_adapters/31b_vllm",
+      "run_dir": "runs/gemma431b-bf16-qlora.off.mtp0/eval-20261018T225702307273",
+      "remote_run_dir": "results/ece2k7-20261018/runs/gemma431b-bf16-qlora.off.mtp0/eval-20261018T225702307273",
+      "job_id": "876",
+      "runtime": {
+        "engine": "vLLM",
+        "vllm_version": "0.30.0"
+      },
+      "runtime_evidence": "derived from run_meta.vllm_version and served_flags",
+      "format": "bf16",
+      "diagnostic_only": false,
+      "capacity_comparable_recorded": null,
+      "memory_comparable_recorded": null,
+      "in_qualified_core_chart_view": false,
+      "n_questions": 72,
+      "n_records": 72,
+      "n_errors": 0,
+      "correct": 70,
+      "rules_version": "1.1",
+      "evidence_sha256": {
+        "records.jsonl": "3a1a27d764decea0fde246c2faa119c81e32d763ec3ac1ea7f1be0e8d1a13b19",
+        "run_meta.json": "e55ef7b01e0f5d33edc9d97aef4800860fbcf027ca2f281b9757fe64bc0fd6af",
+        "grades.jsonl": "dfb71d614fef624d53ff677fe6629d43151196756be25b9a23b617c6e7394ad1",
+        "grades_meta.json": "14f6aab9b0fed26f20819beb172efa62f7bb414fc30bb20cd3a109c143889b50"
+      }
+    },
+    {
+      "config_id": "gemma431b-gguf_ud_q4_k_xl-base.off.mtp0",
+      "ckpt_key": "gemma431b-gguf_ud_q4_k_xl-base",
+      "checkpoint_path": "/home/gopal21/.cache/huggingface/hub/models--unsloth--gemma-4-31B-it-qat-GGUF/snapshots/43cc1aeb31adf47ec06a854507ce552cd9862e6f/gemma-4-31B-it-qat-UD-Q4_K_XL.gguf",
+      "adapter_path": null,
+      "run_dir": "runs/gemma431b-gguf_ud_q4_k_xl-base.off.mtp0/eval-20261019T011631388956",
+      "remote_run_dir": "results/ece2k7-20261018/runs/gemma431b-gguf_ud_q4_k_xl-base.off.mtp0/eval-20261019T011631388956",
+      "job_id": "886",
+      "runtime": {
+        "engine": "llama.cpp",
+        "ctr_path": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/ctr",
+        "code_root": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/source",
+        "python_executable": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/bin/python",
+        "python_version": "3.12.14",
+        "vllm_version": null,
+        "dtype_flags": {
+          "dtype": "auto",
+          "quantization": "auto"
+        },
+        "model_dtype": null,
+        "weight_format": "gguf_ud_q4_k_xl",
+        "quantization_config": null,
+        "source_commit": "ff5a23376725e5a889fa0bfb987b7541dc304da0",
+        "binary": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/llama.cpp/build-ece2k7-sm121/bin/llama-server",
+        "cuda_arch": 121,
+        "build_parallelism": 6,
+        "allocation": "cudaMallocManaged",
+        "mmap_enabled": false,
+        "version_output": "version: 0.7.0-dev (build 1, commit ff5a233)\nbuilt with GNU 13.3.0 for Linux aarch64\n",
+        "source_url": "https://github.com/ggml-org/llama.cpp"
+      },
+      "runtime_evidence": "run_meta.runtime",
+      "format": "gguf_ud_q4_k_xl",
+      "diagnostic_only": false,
+      "capacity_comparable_recorded": false,
+      "memory_comparable_recorded": false,
+      "in_qualified_core_chart_view": false,
+      "n_questions": 72,
+      "n_records": 72,
+      "n_errors": 0,
+      "correct": 70,
+      "rules_version": "1.1",
+      "evidence_sha256": {
+        "records.jsonl": "36730263ddf2c769f3c4f77b3c17a4100d7e71ac4193ca9a346e8a3b462da53a",
+        "run_meta.json": "40aeca44c463c5f64d07f52b4f1fe23286110843bb57428bfa0e49e018aca3c2",
+        "grades.jsonl": "d6a6949536081c8ee655b45739cfa4aa8aa627f368458a9aad1db63d5fa779fc",
+        "grades_meta.json": "ff21e97205374b9c521f9c59eafa7206205dc5d038aa41a5492865c83fe133ba"
+      }
+    },
+    {
+      "config_id": "gemma431b-w4a16-base.off.mtp0",
+      "ckpt_key": "gemma431b-w4a16-base",
+      "checkpoint_path": "/home/gopal21/.cache/huggingface/hub/models--google--gemma-4-31B-it-qat-w4a16-ct/snapshots/52f3f65bc7a02d555763bc923bd1d9094898219d",
+      "adapter_path": null,
+      "run_dir": "runs/gemma431b-w4a16-base.off.mtp0/eval-20261018T224310278507",
+      "remote_run_dir": "results/ece2k7-20261018/runs/gemma431b-w4a16-base.off.mtp0/eval-20261018T224310278507",
+      "job_id": "875",
+      "runtime": {
+        "engine": "vLLM",
+        "vllm_version": "0.30.0"
+      },
+      "runtime_evidence": "derived from run_meta.vllm_version and served_flags",
+      "format": "w4a16",
+      "diagnostic_only": false,
+      "capacity_comparable_recorded": null,
+      "memory_comparable_recorded": null,
+      "in_qualified_core_chart_view": false,
+      "n_questions": 72,
+      "n_records": 72,
+      "n_errors": 0,
+      "correct": 69,
+      "rules_version": "1.1",
+      "evidence_sha256": {
+        "records.jsonl": "bf48b5500a11b1b94f25e5646bd2b420852ab63a23344c223df5c8ec3ad0fa85",
+        "run_meta.json": "86c7d31e6534ee4fd44a5d5dcd3d4811e5c48518f60ca5d9fae751c0a3ae9c82",
+        "grades.jsonl": "1ac276233e060c2ed3c4be13f6d960e3f55eaf83cada90924bd3b76f98a91cba",
+        "grades_meta.json": "139d3804b9407adb94724e8bd76639e9132f387902fda66c9382d985ad299540"
+      }
+    },
+    {
+      "config_id": "gemma431b-w4a16-qlora.off.mtp0",
+      "ckpt_key": "gemma431b-w4a16-qlora",
+      "checkpoint_path": "/home/gopal21/.cache/huggingface/hub/models--google--gemma-4-31B-it-qat-w4a16-ct/snapshots/52f3f65bc7a02d555763bc923bd1d9094898219d",
+      "adapter_path": "/home/gopal21/.cache/task4_adapters/31b_vllm",
+      "run_dir": "runs/gemma431b-w4a16-qlora.off.mtp0/eval-20261018T231344964503",
+      "remote_run_dir": "results/ece2k7-20261018/runs/gemma431b-w4a16-qlora.off.mtp0/eval-20261018T231344964503",
+      "job_id": "878",
+      "runtime": {
+        "engine": "vLLM",
+        "vllm_version": "0.30.0"
+      },
+      "runtime_evidence": "derived from run_meta.vllm_version and served_flags",
+      "format": "w4a16",
+      "diagnostic_only": false,
+      "capacity_comparable_recorded": null,
+      "memory_comparable_recorded": null,
+      "in_qualified_core_chart_view": false,
+      "n_questions": 72,
+      "n_records": 72,
+      "n_errors": 0,
+      "correct": 64,
+      "rules_version": "1.1",
+      "evidence_sha256": {
+        "records.jsonl": "a653e9824945a1774c94955fe6e5e0aa9a01825a14471a12b0f15813bc013bdd",
+        "run_meta.json": "15a152a625871a9995abb6a7dca4bb73a417f271f45d79fefb7fa69eb2a560c9",
+        "grades.jsonl": "fce33ed46892a4d421ec9643c48ecade6ba3ffde63edb6dc5b3e84c59616d915",
+        "grades_meta.json": "94a32b86507ba2439e0df00f04acd198fe7ed647e1a3dcd91326ca366b58beb7"
+      }
+    },
+    {
+      "config_id": "gemma4a4b-bf16-base.off.mtp0",
+      "ckpt_key": "gemma4a4b-bf16-base",
+      "checkpoint_path": "/home/gopal21/.cache/task4_reshard/gemma-4-26B-A4B-it",
+      "adapter_path": null,
+      "run_dir": "runs/gemma4a4b-bf16-base.off.mtp0/eval-20261018T221221019881",
+      "remote_run_dir": "results/ece2k7-20261018/runs/gemma4a4b-bf16-base.off.mtp0/eval-20261018T221221019881",
+      "job_id": "870",
+      "runtime": {
+        "engine": "vLLM",
+        "vllm_version": "0.30.0"
+      },
+      "runtime_evidence": "derived from run_meta.vllm_version and served_flags",
+      "format": "bf16",
+      "diagnostic_only": false,
+      "capacity_comparable_recorded": null,
+      "memory_comparable_recorded": null,
+      "in_qualified_core_chart_view": false,
+      "n_questions": 72,
+      "n_records": 72,
+      "n_errors": 0,
+      "correct": 70,
+      "rules_version": "1.1",
+      "evidence_sha256": {
+        "records.jsonl": "5aed2c6149d9a734695cb6e94c27c462bf7990dbc301439f401563887898123a",
+        "run_meta.json": "18955a8e1d8a49f1faa087c94c7ff919b2fb843a9753036f15c7317c6dbc84a2",
+        "grades.jsonl": "9f05d6f9af08c013ba8f3c69cd9c5895ed6b3bd37562bd393a0f9eb4d1fc19f0",
+        "grades_meta.json": "a203a1c73af56a944899f3d8e9d2ac477ec161142c0f14823bf90de958e2d6ad"
+      }
+    },
+    {
+      "config_id": "gemma4e2b-bf16-base.off.mtp0",
+      "ckpt_key": "gemma4e2b-bf16-base",
+      "checkpoint_path": "/home/gopal21/.cache/huggingface/hub/models--google--gemma-4-E2B-it/snapshots/3e22461f65e89153144f8adb70e3b8c2cc9845a7",
+      "adapter_path": null,
+      "run_dir": "runs/gemma4e2b-bf16-base.off.mtp0/eval-20261018T215133189325",
+      "remote_run_dir": "results/ece2k7-20261018/runs/gemma4e2b-bf16-base.off.mtp0/eval-20261018T215133189325",
+      "job_id": "866",
+      "runtime": {
+        "engine": "vLLM",
+        "vllm_version": "0.30.0"
+      },
+      "runtime_evidence": "derived from run_meta.vllm_version and served_flags",
+      "format": "bf16",
+      "diagnostic_only": false,
+      "capacity_comparable_recorded": null,
+      "memory_comparable_recorded": null,
+      "in_qualified_core_chart_view": false,
+      "n_questions": 72,
+      "n_records": 72,
+      "n_errors": 0,
+      "correct": 45,
+      "rules_version": "1.1",
+      "evidence_sha256": {
+        "records.jsonl": "f056388afd52e1a3f17c7e2bd31e4cd65e0fd53bc3756ccb6220e35af7577dc8",
+        "run_meta.json": "e4bdad454bfe36024b0c3493b494f51d061bfbd0ab5c678191d7b6f753d2aa7e",
+        "grades.jsonl": "711f7f0afc39d595e9c464386f4b0d24c8ac1149d47612981c64a199d67eedec",
+        "grades_meta.json": "7a8989124a1b96787abd4dcb0f7e98aa2a7a0bf67ea5fbd0192e01bce0281fad"
+      }
+    },
+    {
+      "config_id": "gemma4e2b-bf16-qlora.off.mtp0",
+      "ckpt_key": "gemma4e2b-bf16-qlora",
+      "checkpoint_path": "/home/gopal21/.cache/huggingface/hub/models--google--gemma-4-E2B-it/snapshots/3e22461f65e89153144f8adb70e3b8c2cc9845a7",
+      "adapter_path": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/qlora/outputs/e2b/adapter",
+      "run_dir": "runs/gemma4e2b-bf16-qlora.off.mtp0/eval-20261018T220148837951",
+      "remote_run_dir": "results/ece2k7-20261018/runs/gemma4e2b-bf16-qlora.off.mtp0/eval-20261018T220148837951",
+      "job_id": "868",
+      "runtime": {
+        "engine": "vLLM",
+        "vllm_version": "0.30.0"
+      },
+      "runtime_evidence": "derived from run_meta.vllm_version and served_flags",
+      "format": "bf16",
+      "diagnostic_only": false,
+      "capacity_comparable_recorded": null,
+      "memory_comparable_recorded": null,
+      "in_qualified_core_chart_view": false,
+      "n_questions": 72,
+      "n_records": 72,
+      "n_errors": 1,
+      "correct": 10,
+      "rules_version": "1.1",
+      "evidence_sha256": {
+        "records.jsonl": "da2a5fecb7c6ecaece2761c7345681350f0e351e39bcd65d15b2fc9c6cfbb736",
+        "run_meta.json": "0c42d087cd51a24b66ccd0fa343c075df9e4e67cb735d383711bd9ca28ace4e9",
+        "grades.jsonl": "541256677d08d4ea995975570eb28cad85b1a8fdd12f9508d35839dba556cdf9",
+        "grades_meta.json": "23ebbae724d8be0ad5705bfc0d8921fa0569cc4079244f644d0110fdc37641ab"
+      }
+    },
+    {
+      "config_id": "nemo74b-iq2-base.off.dfl0",
+      "ckpt_key": "nemo74b-iq2-base",
+      "checkpoint_path": "/home/gopal21/.cache/huggingface/hub/models--nvidia--NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB/snapshots/c6cc2e8ffa353403213d6b9b18aaf8eb684d705a",
+      "adapter_path": null,
+      "run_dir": "runs/nemo74b-iq2-base.off.dfl0/eval-20261018T214846366267",
+      "remote_run_dir": "results/ece2k7-20261018/runs/nemo74b-iq2-base.off.dfl0/eval-20261018T214846366267",
+      "job_id": "865",
+      "runtime": "ctr-nightly; B12X; FlashInfer; fp8 KV",
+      "runtime_evidence": "run_meta.runtime",
+      "format": "iq2",
+      "diagnostic_only": false,
+      "capacity_comparable_recorded": null,
+      "memory_comparable_recorded": null,
+      "in_qualified_core_chart_view": false,
+      "n_questions": 72,
+      "n_records": 72,
+      "n_errors": 0,
+      "correct": 71,
+      "rules_version": "1.1",
+      "evidence_sha256": {
+        "records.jsonl": "4d16fc7c7215bd090fd65f37f8d120f3393bcb7478b009b11486456611b1dde1",
+        "run_meta.json": "1e0293d2bcd29e10fab277611ddc1261d3ea069590163024e3fb32dc2e9ea729",
+        "grades.jsonl": "9777e1f43b270525c33e564c6e2ddaaab182bc9a13324c61263e01caa842ba2c",
+        "grades_meta.json": "13db569d84a3de6fe0f75254d56115493e5046c5102f486ed14db7a8d7808d1b"
+      }
+    },
+    {
+      "config_id": "ornith9b-bf16-base.off.mtp0",
+      "ckpt_key": "ornith9b-bf16-base",
+      "checkpoint_path": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/ornith9b-bf16-base",
+      "adapter_path": null,
+      "run_dir": "runs/ornith9b-bf16-base.off.mtp0/eval-20261018T220747767911",
+      "remote_run_dir": "results/ece2k7-20261018/runs/ornith9b-bf16-base.off.mtp0/eval-20261018T220747767911",
+      "job_id": "864",
+      "runtime": {
+        "engine": "vLLM",
+        "vllm_version": "0.30.0"
+      },
+      "runtime_evidence": "derived from run_meta.vllm_version and served_flags",
+      "format": "bf16",
+      "diagnostic_only": false,
+      "capacity_comparable_recorded": null,
+      "memory_comparable_recorded": null,
+      "in_qualified_core_chart_view": true,
+      "n_questions": 72,
+      "n_records": 72,
+      "n_errors": 0,
+      "correct": 71,
+      "rules_version": "1.1",
+      "evidence_sha256": {
+        "records.jsonl": "90ddf1ac88bf0795be1b6554b7ebc2982abbbb11d4818ab08f749ad8eaa8d723",
+        "run_meta.json": "d43875ed65b32a3a0c477623920d15b25705eccd7793ce298c66398635bed5ab",
+        "grades.jsonl": "6033dc4b079adc62e91fad2c98a96e5f8506248168c9d2340f0aea1ac73156c7",
+        "grades_meta.json": "15d02a7161597b4729956b8609477f798fb3422d08b59b0118afc588834460cf"
+      }
+    },
+    {
+      "config_id": "ornith9b-nvfp4-base.off.mtp0",
+      "ckpt_key": "ornith9b-nvfp4-base",
+      "checkpoint_path": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/ornith9b-nvfp4-base",
+      "adapter_path": null,
+      "run_dir": "runs/ornith9b-nvfp4-base.off.mtp0/eval-20261018T233014206550",
+      "remote_run_dir": "results/ece2k7-20261018/runs/ornith9b-nvfp4-base.off.mtp0/eval-20261018T233014206550",
+      "job_id": "880",
+      "runtime": {
+        "engine": "vLLM",
+        "vllm_version": "0.30.0"
+      },
+      "runtime_evidence": "derived from run_meta.vllm_version and served_flags",
+      "format": "nvfp4",
+      "diagnostic_only": false,
+      "capacity_comparable_recorded": null,
+      "memory_comparable_recorded": null,
+      "in_qualified_core_chart_view": true,
+      "n_questions": 72,
+      "n_records": 72,
+      "n_errors": 0,
+      "correct": 68,
+      "rules_version": "1.1",
+      "evidence_sha256": {
+        "records.jsonl": "8bb26b296ad7e10c7a072ff8bf4af9f8c29919c002b48b744ea8bb8e57fda494",
+        "run_meta.json": "d22093ce9ddf48ac3c73b0d2c5c1185502e56b45bd12be0d24468580a15f9508",
+        "grades.jsonl": "05426daa7cc484512593d81b2f19f75a59b2335fdcfee73f0d6a5adfe2b702ca",
+        "grades_meta.json": "011e2cb1c52b720109adb1dfb824f1d5416d154169ba19ed51eaf84281978d19"
+      }
+    },
+    {
+      "config_id": "ornith9bsmoke-bf16-qlora.off.mtp0",
+      "ckpt_key": "ornith9bsmoke-bf16-qlora",
+      "checkpoint_path": "/home/gopal21/.cache/huggingface/hub/models--ukisai--Swift-1.5-Ornith-9B/snapshots/bae03b94f4a635f6d2b347ebfc6cba8c7fd08ef6",
+      "adapter_path": "/scratch/rowdy/gopal21/gb10_sweep/adapters/ornith9b-bf16-qlora-smoke/adapter",
+      "run_dir": "runs/ornith9bsmoke-bf16-qlora.off.mtp0/eval-20261018T230338905363",
+      "remote_run_dir": "results/ece2k7-20261018/runs/ornith9bsmoke-bf16-qlora.off.mtp0/eval-20261018T230338905363",
+      "job_id": "877",
+      "runtime": {
+        "engine": "vLLM",
+        "vllm_version": "0.30.0"
+      },
+      "runtime_evidence": "derived from run_meta.vllm_version and served_flags",
+      "format": "bf16",
+      "diagnostic_only": true,
+      "capacity_comparable_recorded": null,
+      "memory_comparable_recorded": null,
+      "in_qualified_core_chart_view": false,
+      "n_questions": 72,
+      "n_records": 72,
+      "n_errors": 0,
+      "correct": 66,
+      "rules_version": "1.1",
+      "evidence_sha256": {
+        "records.jsonl": "55f4d379f23ce317fc6de42ba9d7aa371df53ceb6766276795bfbc08a11bf0a2",
+        "run_meta.json": "02ab4bd87059d01a16cceb41c78ddd3703a96fa35950c5c72a04b419914e08db",
+        "grades.jsonl": "336ba4afdeba882bc015bb4c8c8b954e9e99bdfd1b3c17c4182a32092a9837d6",
+        "grades_meta.json": "7c17dbb7dd9ef11f86193dbfaf21a19b74ec0901db1254777dd4c7793c0565b8"
+      }
+    },
+    {
+      "config_id": "q36a3b-nvfp4-base.off.mtp0",
+      "ckpt_key": "q36a3b-nvfp4-base",
+      "checkpoint_path": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/q36a3b-nvfp4-base",
+      "adapter_path": null,
+      "run_dir": "runs/q36a3b-nvfp4-base.off.mtp0/eval-20261019T012307092835",
+      "remote_run_dir": "results/ece2k7-20261018/runs/q36a3b-nvfp4-base.off.mtp0/eval-20261019T012307092835",
+      "job_id": "883",
+      "runtime": {
+        "engine": "vLLM",
+        "vllm_version": "0.30.0"
+      },
+      "runtime_evidence": "derived from run_meta.vllm_version and served_flags",
+      "format": "nvfp4",
+      "diagnostic_only": false,
+      "capacity_comparable_recorded": null,
+      "memory_comparable_recorded": null,
+      "in_qualified_core_chart_view": true,
+      "n_questions": 72,
+      "n_records": 72,
+      "n_errors": 0,
+      "correct": 72,
+      "rules_version": "1.1",
+      "evidence_sha256": {
+        "records.jsonl": "1a74b928b0509af9652373d8857d62f57a4495b947b0207fafeab593bf941db1",
+        "run_meta.json": "65110601afb2c3888cef0e2cc336b796e920076c77d357041ea9320e67cbeb3c",
+        "grades.jsonl": "4aea049743b2a821c7fd554d33cbbf579be74376ef964ebde8a9141733a759a3",
+        "grades_meta.json": "6139dfd72c034f8ba057a2b3ddf5cd07560a78479c8bca922497e78f3d26c3b9"
+      }
+    },
+    {
+      "config_id": "qwen359b-bf16-base.off.mtp0",
+      "ckpt_key": "qwen359b-bf16-base",
+      "checkpoint_path": "/home/gopal21/.cache/huggingface/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+      "adapter_path": null,
+      "run_dir": "runs/qwen359b-bf16-base.off.mtp0/eval-20261018T215334224497",
+      "remote_run_dir": "results/ece2k7-20261018/runs/qwen359b-bf16-base.off.mtp0/eval-20261018T215334224497",
+      "job_id": "867",
+      "runtime": {
+        "engine": "vLLM",
+        "vllm_version": "0.30.0"
+      },
+      "runtime_evidence": "derived from run_meta.vllm_version and served_flags",
+      "format": "bf16",
+      "diagnostic_only": false,
+      "capacity_comparable_recorded": null,
+      "memory_comparable_recorded": null,
+      "in_qualified_core_chart_view": false,
+      "n_questions": 72,
+      "n_records": 72,
+      "n_errors": 0,
+      "correct": 72,
+      "rules_version": "1.1",
+      "evidence_sha256": {
+        "records.jsonl": "6a73fb12f88925f673098706e4a3a159df466f66cfd4bbc5716aa7e0b2bdbc14",
+        "run_meta.json": "d4be40d8bc6532929539bba3461a92ca74342cd8a8f3eab795dcc2cb9ad340fb",
+        "grades.jsonl": "c723e231ca138448974c80e9763fa1bc2bd409950f22c3dcb51582a4638debcd",
+        "grades_meta.json": "6dbb43aa397d48fcb9f62f2484c58a24380ed5529316c067809832553621d0cc"
+      }
+    },
+    {
+      "config_id": "qwen36a3b-fp8-base.off.mtp0",
+      "ckpt_key": "qwen36a3b-fp8-base",
+      "checkpoint_path": "/home/gopal21/.cache/huggingface/hub/models--Qwen--Qwen3.6-35B-A3B-FP8/snapshots/95a723d08a9490559dae23d0cff1d9466213d989",
+      "adapter_path": null,
+      "run_dir": "runs/qwen36a3b-fp8-base.off.mtp0/eval-20261018T222614678026",
+      "remote_run_dir": "results/ece2k7-20261018/runs/qwen36a3b-fp8-base.off.mtp0/eval-20261018T222614678026",
+      "job_id": "872",
+      "runtime": {
+        "engine": "vLLM",
+        "vllm_version": "0.30.0"
+      },
+      "runtime_evidence": "derived from run_meta.vllm_version and served_flags",
+      "format": "fp8",
+      "diagnostic_only": false,
+      "capacity_comparable_recorded": null,
+      "memory_comparable_recorded": null,
+      "in_qualified_core_chart_view": false,
+      "n_questions": 72,
+      "n_records": 72,
+      "n_errors": 0,
+      "correct": 71,
+      "rules_version": "1.1",
+      "evidence_sha256": {
+        "records.jsonl": "50ce695513356145c39feb8c70ff455364ec038556df1e698e67205c8c0e6763",
+        "run_meta.json": "e120ed7da9aa7af5adf11854595e9df8304bbd4fdd2797e3e6d82f88d898e458",
+        "grades.jsonl": "f100586eb6e194a0158e6f49d6e3ce77f69f3d3747fe36b69c8eb952f27c84b3",
+        "grades_meta.json": "c5ab53bf501e8d7579dbc84691d73879c2c2636f18b0cb947fc15a5c2c170554"
+      }
+    },
+    {
+      "config_id": "qwen3827b-fp8-base.off.mtp0",
+      "ckpt_key": "qwen3827b-fp8-base",
+      "checkpoint_path": "/home/gopal21/.cache/huggingface/hub/models--Qwen--Qwen3.8-27B-FP8/snapshots/017b9c7af6b5689d5dd426a76e0bc077eb5ca20a",
+      "adapter_path": null,
+      "run_dir": "runs/qwen3827b-fp8-base.off.mtp0/eval-20261018T220635280712",
+      "remote_run_dir": "results/ece2k7-20261018/runs/qwen3827b-fp8-base.off.mtp0/eval-20261018T220635280712",
+      "job_id": "869",
+      "runtime": {
+        "engine": "vLLM",
+        "vllm_version": "0.30.0"
+      },
+      "runtime_evidence": "derived from run_meta.vllm_version and served_flags",
+      "format": "fp8",
+      "diagnostic_only": false,
+      "capacity_comparable_recorded": null,
+      "memory_comparable_recorded": null,
+      "in_qualified_core_chart_view": false,
+      "n_questions": 72,
+      "n_records": 72,
+      "n_errors": 0,
+      "correct": 70,
+      "rules_version": "1.1",
+      "evidence_sha256": {
+        "records.jsonl": "b0da9eb216bb0791220e892d67f06dd5aba67f1513dbfd44e0a297e7bea2cc54",
+        "run_meta.json": "c31616ec2660d5c59535872ff5dd8268bd3c37bc4843373f0bd282822e5579c0",
+        "grades.jsonl": "9278f5a315126a2994519963c4428cfc00feb73bebecc098461674f0931167aa",
+        "grades_meta.json": "57dbe33f2bbcb9430382d3d3a5d5bc3c2cedfa72f8cbef70c40b9870f22fbe28"
+      }
+    },
+    {
+      "config_id": "swift27b-bf16-base.off.mtp0",
+      "ckpt_key": "swift27b-bf16-base",
+      "checkpoint_path": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/swift27b-bf16-base",
+      "adapter_path": null,
+      "run_dir": "runs/swift27b-bf16-base.off.mtp0/eval-20261019T001412504434",
+      "remote_run_dir": "results/ece2k7-20261018/runs/swift27b-bf16-base.off.mtp0/eval-20261019T001412504434",
+      "job_id": "879",
+      "runtime": {
+        "engine": "vLLM",
+        "vllm_version": "0.30.0"
+      },
+      "runtime_evidence": "derived from run_meta.vllm_version and served_flags",
+      "format": "bf16",
+      "diagnostic_only": false,
+      "capacity_comparable_recorded": null,
+      "memory_comparable_recorded": null,
+      "in_qualified_core_chart_view": true,
+      "n_questions": 72,
+      "n_records": 72,
+      "n_errors": 0,
+      "correct": 70,
+      "rules_version": "1.1",
+      "evidence_sha256": {
+        "records.jsonl": "e175e97b5ee7b7d0e1ea33832045be419d7ce170e5022307f62e697aa7d3de0e",
+        "run_meta.json": "67c7bc142d64b6111d9d7e8b8630801a18d6419dbee322a76972af51491a27f2",
+        "grades.jsonl": "b7c4e8a6a96a1eec38b89e8153ec0e4d9f02f2d7971c3c24ff8a555b1704b98f",
+        "grades_meta.json": "2ca038c35c68e589e52692345aff741e3379c5d22096a9001a0d16ab70099d9e"
+      }
+    },
+    {
+      "config_id": "swift27b-nvfp4-base-ukisai.off.mtp0",
+      "ckpt_key": "swift27b-nvfp4-base-ukisai",
+      "checkpoint_path": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/swift27b-nvfp4-base-ukisai",
+      "adapter_path": null,
+      "run_dir": "runs/swift27b-nvfp4-base-ukisai.off.mtp0/eval-20261019T021528056220",
+      "remote_run_dir": "results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.off.mtp0/eval-20261019T021528056220",
+      "job_id": "887",
+      "runtime": {
+        "engine": "vLLM",
+        "vllm_version": "0.30.0"
+      },
+      "runtime_evidence": "derived from run_meta.vllm_version and served_flags",
+      "format": "nvfp4",
+      "diagnostic_only": false,
+      "capacity_comparable_recorded": null,
+      "memory_comparable_recorded": null,
+      "in_qualified_core_chart_view": true,
+      "n_questions": 72,
+      "n_records": 72,
+      "n_errors": 0,
+      "correct": 71,
+      "rules_version": "1.1",
+      "evidence_sha256": {
+        "records.jsonl": "22ec6bc916c1ff684d0912c29b8911d6d3bd92db2da0015d5cfbc8bc734ce620",
+        "run_meta.json": "0e78bffdd393169336a067b21a599fa86e7fa3b25fdb4916d7e6f41f026e92d4",
+        "grades.jsonl": "51a105b5bfa99240b86765ae75b022ae4a0f58ab4d4fd904d5adf569ddca5c00",
+        "grades_meta.json": "e5773bf0bf3c1f6c694aaa7d666461b816b2d694b65db3d7cdbee5bc9cbff731"
+      }
+    },
+    {
+      "config_id": "swiftv127b-bf16-base.off.mtp0",
+      "ckpt_key": "swiftv127b-bf16-base",
+      "checkpoint_path": "/home/gopal21/.cache/huggingface/hub/models--ukisai--Swift-Qwen3.8-27b/snapshots/6bc57e4eca31ee61d4e92a631978655a78bfa465",
+      "adapter_path": null,
+      "run_dir": "runs/swiftv127b-bf16-base.off.mtp0/eval-20261018T223944026329",
+      "remote_run_dir": "results/ece2k7-20261018/runs/swiftv127b-bf16-base.off.mtp0/eval-20261018T223944026329",
+      "job_id": "873",
+      "runtime": {
+        "engine": "vLLM",
+        "vllm_version": "0.30.0"
+      },
+      "runtime_evidence": "derived from run_meta.vllm_version and served_flags",
+      "format": "bf16",
+      "diagnostic_only": false,
+      "capacity_comparable_recorded": null,
+      "memory_comparable_recorded": null,
+      "in_qualified_core_chart_view": false,
+      "n_questions": 72,
+      "n_records": 72,
+      "n_errors": 0,
+      "correct": 72,
+      "rules_version": "1.1",
+      "evidence_sha256": {
+        "records.jsonl": "56fedfc83b0ac6077c938ecc5da8dbd846ce5c6f60c6428565e3473ea32c1e7d",
+        "run_meta.json": "c11035d812fc45fdb90f8ad17e69cc1e591ee94569402a388b3abccaf765d574",
+        "grades.jsonl": "c3dc693f7f7c4f53bf38bad44e8828554162d2c0b8adc92ba4ecac2e64b033d6",
+        "grades_meta.json": "c51169c6e1db5f81eec289eedb9cc82ffb286e9c6ebfd1071eb9153339e03a30"
+      }
+    }
+  ],
+  "deduplicated_alias_groups": [
+    {
+      "kind": "resharded_format_alias",
+      "original": "/home/gopal21/.cache/huggingface/hub/models--google--gemma-4-26B-A4B-it/snapshots/4d7ae4984b7db7de8f8457170b3f1a419ee76d52",
+      "served": "/home/gopal21/.cache/task4_reshard/gemma-4-26B-A4B-it",
+      "model": "google/gemma-4-26B-A4B-it",
+      "evidence": "sweep/gemma_ece2k7.json profile and successful run_meta checkpoint_path",
+      "count_as_additional_model": false
+    },
+    {
+      "kind": "resharded_format_alias",
+      "original": "/home/gopal21/.cache/huggingface/hub/models--google--gemma-4-31B-it/snapshots/842da3794eaa0b77d5f08bae87a17459d91ff475",
+      "served": "/home/gopal21/.cache/task4_reshard/gemma-4-31B-it",
+      "model": "google/gemma-4-31B-it",
+      "evidence": "sweep/gemma_ece2k7.json profile and successful run_meta checkpoint_path",
+      "count_as_additional_model": false
+    },
+    {
+      "kind": "vllm_adapter_interface_copy",
+      "original": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/qlora/outputs/31b/adapter",
+      "served": "/home/gopal21/.cache/task4_adapters/31b_vllm",
+      "evidence": "sweep/gemma_ece2k7.json adapter_source; same adapter represented for vLLM",
+      "count_as_additional_model": false
+    }
+  ],
+  "exclusions": [
+    {
+      "path": "/home/gopal21/.cache/huggingface/hub/models--nvidia--NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-LiLiCorr/snapshots/4c6a5613b6d887194a3a5493e3a18a5b3930bb86",
+      "hf_repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-LiLiCorr",
+      "reason": "LiLiCorr draft-model dependency, not a standalone chat model; no tokenizer assets. It is not an omitted independent baseline.",
+      "evidence": "inventory_validated.json tokenizer error and Nemotron launch configuration"
+    }
+  ],
+  "scanner_classification_overrides": [
+    {
+      "path": "/home/gopal21/.cache/huggingface/hub/models--unsloth--gemma-4-31B-it-qat-GGUF/snapshots/43cc1aeb31adf47ec06a854507ce552cd9862e6f",
+      "scanner_status": "incomplete",
+      "verified_status": "runtime_loaded_and_evaluated",
+      "reason": "GGUF embeds model/tokenizer metadata and is not a safetensors layout.",
+      "evidence": {
+        "job_id": "886",
+        "run_dir": "runs/gemma431b-gguf_ud_q4_k_xl-base.off.mtp0/eval-20261019T011631388956",
+        "n_records": 72,
+        "n_errors": 0,
+        "runtime": {
+          "engine": "llama.cpp",
+          "ctr_path": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/ctr",
+          "code_root": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/source",
+          "python_executable": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/bin/python",
+          "python_version": "3.12.14",
+          "vllm_version": null,
+          "dtype_flags": {
+            "dtype": "auto",
+            "quantization": "auto"
+          },
+          "model_dtype": null,
+          "weight_format": "gguf_ud_q4_k_xl",
+          "quantization_config": null,
+          "source_commit": "ff5a23376725e5a889fa0bfb987b7541dc304da0",
+          "binary": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/llama.cpp/build-ece2k7-sm121/bin/llama-server",
+          "cuda_arch": 121,
+          "build_parallelism": 6,
+          "allocation": "cudaMallocManaged",
+          "mmap_enabled": false,
+          "version_output": "version: 0.7.0-dev (build 1, commit ff5a233)\nbuilt with GNU 13.3.0 for Linux aarch64\n",
+          "source_url": "https://github.com/ggml-org/llama.cpp"
+        }
+      }
+    }
+  ],
+  "chart_audit": {
+    "qualified_frontier": "core/frontier.csv",
+    "rows_checked": 68,
+    "allowed_ckpt_keys": [
+      "ornith9b-bf16-base",
+      "ornith9b-nvfp4-base",
+      "q36a3b-nvfp4-base",
+      "swift27b-bf16-base",
+      "swift27b-nvfp4-base-ukisai"
+    ],
+    "actual_ckpt_keys": [
+      "ornith9b-bf16-base",
+      "ornith9b-nvfp4-base",
+      "q36a3b-nvfp4-base",
+      "swift27b-bf16-base",
+      "swift27b-nvfp4-base-ukisai"
+    ],
+    "excluded_runtime_variants_present": false,
+    "limitation": "sweep.frontier does not itself enforce capacity_comparable/memory_comparable; use the qualified core view. The earlier mixed frontier is archived under historical_analysis."
+  }
+}

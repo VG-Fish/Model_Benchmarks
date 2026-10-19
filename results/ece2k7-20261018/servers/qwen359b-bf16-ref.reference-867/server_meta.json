@@ -1,0 +1,102 @@
+{
+ "ckpt_key": "qwen359b-bf16-ref",
+ "k": 0,
+ "tools": 0,
+ "model_path": "/home/gopal21/.cache/huggingface/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+ "port": 20867,
+ "base_url": "http://127.0.0.1:20867/v1",
+ "job_id": "867",
+ "node": "c003.rowdy.rcac.purdue.edu",
+ "t_launch": 1792360233.255012,
+ "t_ready": 1792360412.6546285,
+ "ready": 1,
+ "job_end": 1792363815,
+ "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/servers/qwen359b-bf16-ref.reference-867",
+ "startup_s": 179.4,
+ "vllm_log": {
+  "model_loading": {
+   "weights_gib": 16.8,
+   "load_s": 47.989603
+  },
+  "loading_weights": {
+   "s": 44.83
+  },
+  "kv_reserved": {
+   "initial_free_gib": 114.04,
+   "kv_reserved_gib": 32.0
+  },
+  "kv_tokens": {
+   "tokens": 929206.0
+  },
+  "max_concurrency": {
+   "tokens": 16384.0,
+   "x": 56.71
+  },
+  "graph_capture": {
+   "s": 21.0,
+   "gib": 0.26
+  },
+  "torch_compile": {
+   "s": 19.34
+  },
+  "init_engine": {
+   "s": 65.11
+  },
+  "log_bytes": 54997
+ },
+ "spec_decode_log": [],
+ "warnings": [
+  "(APIServer pid=266334) WARNING 10-18 17:57:18 [utils.py:652] [shutdown] Process manager: force killing remaining processes count=1",
+  "(APIServer pid=266334) WARNING 10-18 17:57:18 [utils.py:657] [shutdown] Process manager: force killing remaining process EngineCore pid 266803"
+ ],
+ "fp4_kernel_lines": [],
+ "mem": {
+  "n_samples": 386,
+  "interval_s": 1.06,
+  "mem_total_gib": 123.764,
+  "sys_used_idle_gib": 6.947,
+  "sys_used_at_ready_gib": 65.084,
+  "sys_used_peak_startup_gib": 65.089,
+  "sys_used_peak_bench_gib": 65.255,
+  "sys_used_peak_gib": 65.255,
+  "vllm_rss_at_ready_gib": 5.119,
+  "vllm_rss_peak_gib": 13.698,
+  "page_cache_peak_gib": 21.069,
+  "smi_apps_peak_mib": 51848.0,
+  "smi_apps_at_ready_mib": 50976.0,
+  "smi_raw_examples": [
+   "266803, 17754",
+   "266803, 17994",
+   "266803, 18004",
+   "266803, 18006",
+   "266803, 18130"
+  ],
+  "footprint_at_ready_gib": 58.14,
+  "footprint_peak_startup_gib": 58.14,
+  "footprint_peak_bench_gib": 58.31,
+  "footprint_peak_gib": 58.31
+ },
+ "serve_args": [
+  "/home/gopal21/.cache/huggingface/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+  "--served-model-name",
+  "qwen359b-bf16-ref",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "20867",
+  "--max-model-len",
+  "16384",
+  "--language-model-only",
+  "--kv-cache-memory-bytes",
+  "32G",
+  "--safetensors-load-strategy",
+  "eager",
+  "--no-enable-prefix-caching",
+  "--seed",
+  "0",
+  "--gpu-memory-utilization",
+  "0.85",
+  "--reasoning-parser",
+  "qwen3"
+ ]
+}

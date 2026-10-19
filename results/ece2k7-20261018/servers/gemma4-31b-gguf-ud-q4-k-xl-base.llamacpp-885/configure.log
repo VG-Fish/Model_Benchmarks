@@ -1,0 +1,27 @@
+-- llama.cpp version: 0.7.0-dev
+CMAKE_BUILD_TYPE=Release
+-- Warning: ccache not found - consider installing it for faster compilation or disable this warning with GGML_CCACHE=OFF
+-- CMAKE_SYSTEM_PROCESSOR: aarch64
+-- GGML_SYSTEM_ARCH: ARM
+-- Including CPU backend
+-- ARM detected
+-- Checking for ARM features using flags:
+-- Adding CPU backend variant ggml-cpu:  
+-- CUDA Toolkit found
+-- Replacing 121 in CMAKE_CUDA_ARCHITECTURES with 121a
+-- Replacing 121-real in CMAKE_CUDA_ARCHITECTURES_NATIVE with 121a-real
+-- Using CMAKE_CUDA_ARCHITECTURES=121a CMAKE_CUDA_ARCHITECTURES_NATIVE=121a-real
+-- FlashAttention K-V type combinations: f16-f16
+-- CUDA host compiler is GNU 13.3.0
+-- Including CUDA backend
+-- ggml version: 0.27.0
+-- ggml commit:  ff5a233
+-- Could NOT find OpenSSL, try to set the path to OpenSSL root folder in the system variable OPENSSL_ROOT_DIR (missing: OPENSSL_CRYPTO_LIBRARY OPENSSL_INCLUDE_DIR) 
+CMake Warning at vendor/cpp-httplib/CMakeLists.txt:154 (message):
+  OpenSSL not found, HTTPS support disabled
+
+
+-- Generating embedded license file for target: llama-app
+-- Configuring done (1.3s)
+-- Generating done (1.4s)
+-- Build files have been written to: /scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/llama.cpp/build-ece2k7-sm121

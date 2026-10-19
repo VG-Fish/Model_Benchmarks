@@ -1,0 +1,3 @@
+config_id,level,sampling,correct,samples,questions,accuracy,p90_total_s,errors,finish_length_rate,runtime,fmt,diagnostic_only,run_dir
+ornith9b-nvfp4-base.off.mtp0,off,card,197,216,72,0.9120370370370371,12.2849,0,0.0,0.30.0,nvfp4,False,runs/ornith9b-nvfp4-base.off.mtp0/eval-20261019T060812446063
+q36a3b-nvfp4-base.off.mtp0,off,card,212,216,72,0.9814814814814815,16.4267,0,0.0,0.30.0,nvfp4,False,runs/q36a3b-nvfp4-base.off.mtp0/eval-20261019T140347906988

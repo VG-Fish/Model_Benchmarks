@@ -1,0 +1,107 @@
+{
+ "ckpt_key": "ornith9bsmoke-bf16-ref",
+ "k": 0,
+ "tools": 0,
+ "model_path": "/home/gopal21/.cache/huggingface/hub/models--ukisai--Swift-1.5-Ornith-9B/snapshots/bae03b94f4a635f6d2b347ebfc6cba8c7fd08ef6",
+ "port": 20877,
+ "base_url": "http://127.0.0.1:20877/v1",
+ "job_id": "877",
+ "node": "c002.rowdy.rcac.purdue.edu",
+ "t_launch": 1792364397.3620818,
+ "t_ready": 1792364617.3730292,
+ "ready": 1,
+ "job_end": 1792367981,
+ "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/servers/ornith9bsmoke-bf16-ref.reference-877",
+ "startup_s": 220.0,
+ "vllm_log": {
+  "model_loading": {
+   "weights_gib": 16.91,
+   "load_s": 30.32411
+  },
+  "loading_weights": {
+   "s": 26.8
+  },
+  "kv_reserved": {
+   "initial_free_gib": 113.79,
+   "kv_reserved_gib": 32.0
+  },
+  "kv_tokens": {
+   "tokens": 929206.0
+  },
+  "max_concurrency": {
+   "tokens": 16384.0,
+   "x": 56.71
+  },
+  "graph_capture": {
+   "s": 55.0,
+   "gib": 1.0
+  },
+  "torch_compile": {
+   "s": 38.19
+  },
+  "init_engine": {
+   "s": 121.39
+  },
+  "log_bytes": 59550
+ },
+ "spec_decode_log": [],
+ "warnings": [
+  "(EngineCore pid=292766) WARNING 10-18 19:02:14 [utils.py:279] Using default LoRA kernel configs",
+  "(APIServer pid=292224) WARNING 10-18 19:03:40 [input_processor.py:196] vLLM has deprecated support for supporting different tokenizers for different LoRAs. By default, vLLM uses base model's tokenizer. If you are using a LoRA with its own tokenizer, consider specifying `--tokenizer [lora_path]` to use the LoRA tokenizer.",
+  "(APIServer pid=292224) WARNING 10-18 19:06:32 [utils.py:652] [shutdown] Process manager: force killing remaining processes count=1",
+  "(APIServer pid=292224) WARNING 10-18 19:06:32 [utils.py:657] [shutdown] Process manager: force killing remaining process EngineCore pid 292766"
+ ],
+ "fp4_kernel_lines": [],
+ "mem": {
+  "n_samples": 373,
+  "interval_s": 1.07,
+  "mem_total_gib": 123.764,
+  "sys_used_idle_gib": 7.025,
+  "sys_used_at_ready_gib": 66.483,
+  "sys_used_peak_startup_gib": 66.54,
+  "sys_used_peak_bench_gib": 66.483,
+  "sys_used_peak_gib": 66.54,
+  "vllm_rss_at_ready_gib": 5.976,
+  "vllm_rss_peak_gib": 15.372,
+  "page_cache_peak_gib": 21.393,
+  "smi_apps_peak_mib": 51946.0,
+  "smi_apps_at_ready_mib": 51462.0,
+  "smi_raw_examples": [
+   "292766, 17868",
+   "292766, 18108",
+   "292766, 18122",
+   "292766, 18130",
+   "292766, 19848"
+  ],
+  "footprint_at_ready_gib": 59.46,
+  "footprint_peak_startup_gib": 59.52,
+  "footprint_peak_bench_gib": 59.46,
+  "footprint_peak_gib": 59.52
+ },
+ "serve_args": [
+  "/home/gopal21/.cache/huggingface/hub/models--ukisai--Swift-1.5-Ornith-9B/snapshots/bae03b94f4a635f6d2b347ebfc6cba8c7fd08ef6",
+  "--served-model-name",
+  "ornith9bsmoke-bf16-ref-base",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "20877",
+  "--max-model-len",
+  "16384",
+  "--language-model-only",
+  "--kv-cache-memory-bytes",
+  "32G",
+  "--safetensors-load-strategy",
+  "eager",
+  "--no-enable-prefix-caching",
+  "--seed",
+  "0",
+  "--gpu-memory-utilization",
+  "0.85",
+  "--reasoning-parser",
+  "qwen3",
+  "--enable-lora",
+  "--lora-modules",
+  "ornith9bsmoke-bf16-ref=/scratch/rowdy/gopal21/gb10_sweep/adapters/ornith9b-bf16-qlora-smoke/adapter"
+ ]
+}

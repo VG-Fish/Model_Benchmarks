@@ -1,0 +1,37 @@
+{
+  "judge": null,
+  "judge_url": null,
+  "judge_served_root": null,
+  "judge_prompt_version": null,
+  "rules_version": "1.1",
+  "eval_file": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/source/evals/ece2k7.jsonl",
+  "eval_sha256": "4dc95ae12b845aff3f182f82ef1aaab5de44de97763cf6bedd0bd1bbdd5f4898",
+  "eval_sha256_mismatch": false,
+  "n_records": 72,
+  "n_graded": 72,
+  "n_ungraded": 0,
+  "n_pass": 72,
+  "mean_score": 1.0,
+  "by_method": {
+    "exact": 24,
+    "numeric": 48
+  },
+  "by_category": {
+    "capacitors_inductors": 1.0,
+    "circuit_equivalents": 1.0,
+    "dc_measurement": 1.0,
+    "diodes_rectifiers": 1.0,
+    "operational_amplifiers": 1.0,
+    "passive_filters": 1.0,
+    "rc_timing": 1.0,
+    "rl_transients": 1.0,
+    "scope_triggering": 1.0,
+    "scope_waveforms": 1.0,
+    "sensors_bridges": 1.0,
+    "transformers_regulation": 1.0
+  },
+  "missing_items": [],
+  "unknown_questions": [],
+  "forced_mix": false,
+  "graded_at": "20261019T061611"
+}

@@ -1,0 +1,20 @@
+{
+  "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.high.mtp2/mtpcheck-20261019T020509627581",
+  "archive": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.high.mtp2/mtpcheck-20261019T020509627581/grading_history/1.0",
+  "old_rules_version": "1.0",
+  "new_rules_version": "1.1",
+  "old_pass": 50,
+  "raw_sha256_before": {
+    "records.jsonl": "2a50e223d9990967610d0d53acbd1e9b55049790b9bf6f7c193ccaa1fbedc74c",
+    "run_meta.json": "1563ae469f910587233174004e912cdde7a981969a0e549a47224dff6e0f0e25"
+  },
+  "state": "complete",
+  "action": "regraded",
+  "new_pass": 50,
+  "raw_sha256_after": {
+    "records.jsonl": "2a50e223d9990967610d0d53acbd1e9b55049790b9bf6f7c193ccaa1fbedc74c",
+    "run_meta.json": "1563ae469f910587233174004e912cdde7a981969a0e549a47224dff6e0f0e25"
+  },
+  "completed_at_utc": "2026-10-19T06:16:12+00:00",
+  "pass_delta": 0
+}

@@ -1,0 +1,21 @@
+{
+  "pid": 3973415,
+  "command": [
+    "/usr/bin/python3",
+    "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/run_core.py",
+    "--lane",
+    "swift",
+    "--ckpt",
+    "swift27b-bf16-base",
+    "--ckpt",
+    "swift27b-nvfp4-base-ukisai",
+    "--resume"
+  ],
+  "cwd": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/source",
+  "utc": "2026-10-19T15:44:50.227461+00:00",
+  "reused_completed_jobs": [
+    "898",
+    "903"
+  ],
+  "reason": "Complete remaining depth3 after interrupted planned external handoff"
+}

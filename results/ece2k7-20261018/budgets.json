@@ -1,0 +1,22 @@
+{
+ "ornith9b": {
+  "p25": 248,
+  "median": 320,
+  "source_run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.high.mtp0/pilot-20261018T214535803430",
+  "n": 30,
+  "mean": 342.8,
+  "cap_hits": 0,
+  "ckpt_key": "ornith9b-bf16-base",
+  "created": "2026-10-18T21:49:28+00:00"
+ },
+ "q36a3b": {
+  "p25": 733,
+  "median": 1252,
+  "source_run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.high.mtp0/pilot-20261019T010403017047",
+  "n": 30,
+  "mean": 1381.6,
+  "cap_hits": 0,
+  "ckpt_key": "q36a3b-nvfp4-base",
+  "created": "2026-10-19T01:07:32+00:00"
+ }
+}

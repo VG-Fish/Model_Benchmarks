@@ -1,0 +1,93 @@
+{
+  "stage": "pilot",
+  "launches": [
+    {
+      "key": "ornith9b-bf16-base",
+      "k": 0,
+      "levels": [
+        "high"
+      ],
+      "kind": "pilot",
+      "stress": false,
+      "option": null,
+      "sampling": "greedy",
+      "seeds": 0,
+      "command": [
+        "bash",
+        "sweep/submit.sh",
+        "--wait",
+        "--time",
+        "03:00:00",
+        "--parsable",
+        "-J",
+        "ev-ornith9b-bf16-base-k0",
+        "sweep/launch.sbatch",
+        "ornith9b-bf16-base",
+        "0",
+        "pilot",
+        "high",
+        "evals/ece2k7.jsonl"
+      ],
+      "env": {
+        "STRESS": "0",
+        "QUESTIONS_PER_STUDENT": "2",
+        "LATENCY_TARGET": "30.0",
+        "RESULTS_ROOT": "results/ece2k7-20261018",
+        "OPTION": "",
+        "SAMPLING": "greedy",
+        "SEEDS": "0",
+        "CONC": "8",
+        "BUDGETS": "results/ece2k7-20261018/budgets.json",
+        "JUDGE": "",
+        "JUDGE_BASE_URL": ""
+      },
+      "blocked": [
+        "checkpoint is not present on this host"
+      ]
+    },
+    {
+      "key": "q36a3b-nvfp4-base",
+      "k": 0,
+      "levels": [
+        "high"
+      ],
+      "kind": "pilot",
+      "stress": false,
+      "option": null,
+      "sampling": "greedy",
+      "seeds": 0,
+      "command": [
+        "bash",
+        "sweep/submit.sh",
+        "--wait",
+        "--time",
+        "03:00:00",
+        "--parsable",
+        "-J",
+        "ev-q36a3b-nvfp4-base-k0",
+        "sweep/launch.sbatch",
+        "q36a3b-nvfp4-base",
+        "0",
+        "pilot",
+        "high",
+        "evals/ece2k7.jsonl"
+      ],
+      "env": {
+        "STRESS": "0",
+        "QUESTIONS_PER_STUDENT": "2",
+        "LATENCY_TARGET": "30.0",
+        "RESULTS_ROOT": "results/ece2k7-20261018",
+        "OPTION": "",
+        "SAMPLING": "greedy",
+        "SEEDS": "0",
+        "CONC": "8",
+        "BUDGETS": "results/ece2k7-20261018/budgets.json",
+        "JUDGE": "",
+        "JUDGE_BASE_URL": ""
+      },
+      "blocked": [
+        "checkpoint is not present on this host"
+      ]
+    }
+  ]
+}

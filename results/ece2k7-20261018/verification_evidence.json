@@ -1,0 +1,39 @@
+{
+  "tests_passed": 630,
+  "suite": "python -m pytest sweep quant_qlora results/ece2k7-20261018/tests -q",
+  "source_sha256": {
+    "sweep/grade.py": "7269987635ef7b407774d1c9cf9c72354fbc735d5ebb1eed64d2c2f8bed7f4da",
+    "sweep/frontier.py": "81a822543511c5af4e37986d66c748ed97c495257ccd799945a2cd04fe725158",
+    "sweep/run_eval.py": "62bc70aa12c6ceaa411dce98bdfbbe3f0a2247f74d433bc1d4c5d85aff05e999",
+    "sweep/stress.py": "ddfd7c390c00611cdf9aaccd8c39dc64c81694de5c847179bfb8c0e54f6d8261",
+    "sweep/reference_eval.py": "4cd241a51c471bc9bf70bdb3aa53d0ebcfee162cc3e30c556ef1af7bb697ae58",
+    "sweep/gguf_ece2k7.py": "441f71aecdc5c02c32ce5c79a58ba1ee6c12e02927f7af31f81db1d71d80a326",
+    "sweep/charts.py": "559cf2e7fec53c1208c9f4e2e13b166803462613791a8b16eea52b8aef86fa58",
+    "sweep/audit_mtp_grid.py": "d9f27cfbccd4219ba3629d3364e4fc6de8c74882ce37332e9067304dc3d52823",
+    "results/ece2k7-20261018/finalize.py": "98230d14e0f6845aa5f684d0af64d6244024f7a9de1c38483d33fd878b950661",
+    "results/ece2k7-20261018/collect_results.py": "4b8f76b2210f4c2c9ce2aee1bb4cbb000dc7ae9ebc6d275bbe2e551ae81dafe9",
+    "results/ece2k7-20261018/verify_completion.py": "36df481988414b32e488f20048e60aefd47a13e05dee107f21e0fe341b3f22e7"
+  },
+  "operational_controller_tests_passed": 9,
+  "rules_version": "1.1",
+  "grading_upgrade_receipt": "grading_upgrade_initial.json",
+  "test_duration": "67.25s (0:01:07)",
+  "validated_utc": "2026-10-19T15:54:17+00:00",
+  "regression_log": "regression_tests.log",
+  "completion_guard_regressions": {
+    "mtp_grid": 13,
+    "collector": 9,
+    "finalizer": 3,
+    "included_in_full_suite": true
+  },
+  "benchmark_status_at_verification": {
+    "baselines": 19,
+    "full_greedy_configs": 37,
+    "card_configs": 2,
+    "mtp_agreements": 76,
+    "capacity_ramps": 76,
+    "expected_grid_cells": 80,
+    "pending_job_id": "913",
+    "complete": false
+  }
+}

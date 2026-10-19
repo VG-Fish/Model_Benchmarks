@@ -1,0 +1,8 @@
+{"reuse_job": "874", "key": "ornith9b-bf16-base", "k": 0, "kind": "smoke"}
+{"reuse_job": "880", "key": "ornith9b-nvfp4-base", "k": 0, "kind": "mtpcheck,eval"}
+{"reuse_job": "882", "key": "ornith9b-bf16-base", "k": 1, "kind": "mtpcheck"}
+{"key": "ornith9b-bf16-base", "k": 2, "kind": "mtpcheck", "levels": "off,low,medium,high", "limit": null, "job_id": "888", "state": "submitted"}
+{"key": "ornith9b-bf16-base", "k": 3, "kind": "mtpcheck", "levels": "off,low,medium,high", "limit": null, "job_id": "890", "state": "submitted"}
+{"key": "ornith9b-nvfp4-base", "k": 1, "kind": "mtpcheck", "levels": "off,low,medium,high", "limit": null, "job_id": "895", "state": "submitted"}
+{"key": "ornith9b-nvfp4-base", "k": 2, "kind": "mtpcheck", "levels": "off,low,medium,high", "limit": null, "job_id": "897", "state": "submitted"}
+{"key": "ornith9b-nvfp4-base", "k": 3, "kind": "mtpcheck", "levels": "off,low,medium,high", "limit": null, "job_id": "902", "state": "submitted"}

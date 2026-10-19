@@ -1,0 +1,4288 @@
+{
+  "checkpoints": [
+    {
+      "chat_template_present": true,
+      "errors": [],
+      "hf_refs": [
+        "main"
+      ],
+      "hf_repo": "Qwen/Qwen3.5-9B",
+      "hf_revision": "c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+      "kind": "model",
+      "model_config": {
+        "architectures": [
+          "Qwen3_5ForConditionalGeneration"
+        ],
+        "dtype": "bfloat16",
+        "eos_token_id": 248044,
+        "hidden_size": 4096,
+        "max_position_embeddings": 262144,
+        "model_type": "qwen3_5_text",
+        "mtp_num_hidden_layers": 1,
+        "num_hidden_layers": 32,
+        "tie_word_embeddings": false,
+        "vocab_size": 248320
+      },
+      "mtp_tensor_count": 15,
+      "origin": "hf_snapshot",
+      "other_weight_artifacts": [],
+      "path": "/home/gopal21/.cache/huggingface/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+      "status": "structurally_complete",
+      "structural_only": true,
+      "tensor_count": 775,
+      "tensor_dtypes": {
+        "BF16": 727,
+        "F32": 48
+      },
+      "tokenizer_assets": [
+        {
+          "bytes": 7756,
+          "exists": true,
+          "name": "chat_template.jinja",
+          "symlink": true
+        },
+        {
+          "bytes": 3353259,
+          "exists": true,
+          "name": "merges.txt",
+          "symlink": true
+        },
+        {
+          "bytes": 12807982,
+          "exists": true,
+          "name": "tokenizer.json",
+          "symlink": true
+        },
+        {
+          "bytes": 16710,
+          "exists": true,
+          "name": "tokenizer_config.json",
+          "symlink": true
+        },
+        {
+          "bytes": 6722759,
+          "exists": true,
+          "name": "vocab.json",
+          "symlink": true
+        }
+      ],
+      "tokenizer_metadata": {
+        "add_bos_token": false,
+        "model_max_length": 262144,
+        "tokenizer_class": "Qwen2Tokenizer"
+      },
+      "unreferenced_safetensors": [],
+      "warnings": [],
+      "weight_bytes": 19306310880,
+      "weight_files": [
+        {
+          "exists": true,
+          "file_bytes": 5276436216,
+          "header_bytes": 1784,
+          "name": "model.safetensors-00001-of-00004.safetensors",
+          "symlink": true,
+          "tensor_count": 14
+        },
+        {
+          "exists": true,
+          "file_bytes": 5335161512,
+          "header_bytes": 6824,
+          "name": "model.safetensors-00002-of-00004.safetensors",
+          "symlink": true,
+          "tensor_count": 53
+        },
+        {
+          "exists": true,
+          "file_bytes": 5368717440,
+          "header_bytes": 8320,
+          "name": "model.safetensors-00003-of-00004.safetensors",
+          "symlink": true,
+          "tensor_count": 63
+        },
+        {
+          "exists": true,
+          "file_bytes": 3325995712,
+          "header_bytes": 77536,
+          "name": "model.safetensors-00004-of-00004.safetensors",
+          "symlink": true,
+          "tensor_count": 645
+        }
+      ],
+      "weight_gib": 17.9804,
+      "weight_index": "model.safetensors.index.json"
+    },
+    {
+      "chat_template_present": true,
+      "errors": [],
+      "hf_refs": [
+        "main"
+      ],
+      "hf_repo": "Qwen/Qwen3.6-35B-A3B-FP8",
+      "hf_revision": "95a723d08a9490559dae23d0cff1d9466213d989",
+      "kind": "model",
+      "model_config": {
+        "architectures": [
+          "Qwen3_5MoeForConditionalGeneration"
+        ],
+        "bos_token_id": 248044,
+        "dtype": "bfloat16",
+        "eos_token_id": 248044,
+        "hidden_size": 2048,
+        "max_position_embeddings": 262144,
+        "model_type": "qwen3_5_moe_text",
+        "mtp_num_hidden_layers": 1,
+        "num_experts": 256,
+        "num_experts_per_tok": 8,
+        "num_hidden_layers": 40,
+        "tie_word_embeddings": false,
+        "vocab_size": 248320
+      },
+      "mtp_tensor_count": 1560,
+      "origin": "hf_snapshot",
+      "other_weight_artifacts": [],
+      "path": "/home/gopal21/.cache/huggingface/hub/models--Qwen--Qwen3.6-35B-A3B-FP8/snapshots/95a723d08a9490559dae23d0cff1d9466213d989",
+      "quantization_config": {
+        "activation_scheme": "dynamic",
+        "quant_method": "fp8",
+        "weight_block_size": [
+          128,
+          128
+        ]
+      },
+      "status": "structurally_complete",
+      "structural_only": true,
+      "tensor_count": 64196,
+      "tensor_dtypes": {
+        "BF16": 32451,
+        "F8_E4M3": 31745
+      },
+      "tokenizer_assets": [
+        {
+          "bytes": 7764,
+          "exists": true,
+          "name": "chat_template.jinja",
+          "symlink": true
+        },
+        {
+          "bytes": 3353259,
+          "exists": true,
+          "name": "merges.txt",
+          "symlink": true
+        },
+        {
+          "bytes": 12807982,
+          "exists": true,
+          "name": "tokenizer.json",
+          "symlink": true
+        },
+        {
+          "bytes": 16718,
+          "exists": true,
+          "name": "tokenizer_config.json",
+          "symlink": true
+        },
+        {
+          "bytes": 6722759,
+          "exists": true,
+          "name": "vocab.json",
+          "symlink": true
+        }
+      ],
+      "tokenizer_metadata": {
+        "add_bos_token": false,
+        "model_max_length": 262144,
+        "tokenizer_class": "Qwen2Tokenizer"
+      },
+      "unreferenced_safetensors": [],
+      "warnings": [],
+      "weight_bytes": 37463662160,
+      "weight_files": [
+        {
+          "exists": true,
+          "file_bytes": 843713608,
+          "header_bytes": 215368,
+          "name": "layers-0.safetensors",
+          "symlink": true,
+          "tensor_count": 1558
+        },
+        {
+          "exists": true,
+          "file_bytes": 843713608,
+          "header_bytes": 215368,
+          "name": "layers-1.safetensors",
+          "symlink": true,
+          "tensor_count": 1558
+        },
+        {
+          "exists": true,
+          "file_bytes": 843715168,
+          "header_bytes": 216928,
+          "name": "layers-10.safetensors",
+          "symlink": true,
+          "tensor_count": 1558
+        },
+        {
+          "exists": true,
+          "file_bytes": 837094000,
+          "header_bytes": 215024,
+          "name": "layers-11.safetensors",
+          "symlink": true,
+          "tensor_count": 1556
+        },
+        {
+          "exists": true,
+          "file_bytes": 843715168,
+          "header_bytes": 216928,
+          "name": "layers-12.safetensors",
+          "symlink": true,
+          "tensor_count": 1558
+        },
+        {
+          "exists": true,
+          "file_bytes": 843715168,
+          "header_bytes": 216928,
+          "name": "layers-13.safetensors",
+          "symlink": true,
+          "tensor_count": 1558
+        },
+        {
+          "exists": true,
+          "file_bytes": 843715168,
+          "header_bytes": 216928,
+          "name": "layers-14.safetensors",
+          "symlink": true,
+          "tensor_count": 1558
+        },
+        {
+          "exists": true,
+          "file_bytes": 837094000,
+          "header_bytes": 215024,
+          "name": "layers-15.safetensors",
+          "symlink": true,
+          "tensor_count": 1556
+        },
+        {
+          "exists": true,
+          "file_bytes": 843715168,
+          "header_bytes": 216928,
+          "name": "layers-16.safetensors",
+          "symlink": true,
+          "tensor_count": 1558
+        },
+        {
+          "exists": true,
+          "file_bytes": 843715168,
+          "header_bytes": 216928,
+          "name": "layers-17.safetensors",
+          "symlink": true,
+          "tensor_count": 1558
+        },
+        {
+          "exists": true,
+          "file_bytes": 843715168,
+          "header_bytes": 216928,
+          "name": "layers-18.safetensors",
+          "symlink": true,
+          "tensor_count": 1558
+        },
+        {
+          "exists": true,
+          "file_bytes": 837094000,
+          "header_bytes": 215024,
+          "name": "layers-19.safetensors",
+          "symlink": true,
+          "tensor_count": 1556
+        },
+        {
+          "exists": true,
+          "file_bytes": 843713608,
+          "header_bytes": 215368,
+          "name": "layers-2.safetensors",
+          "symlink": true,
+          "tensor_count": 1558
+        },
+        {
+          "exists": true,
+          "file_bytes": 843715168,
+          "header_bytes": 216928,
+          "name": "layers-20.safetensors",
+          "symlink": true,
+          "tensor_count": 1558
+        },
+        {
+          "exists": true,
+          "file_bytes": 843715168,
+          "header_bytes": 216928,
+          "name": "layers-21.safetensors",
+          "symlink": true,
+          "tensor_count": 1558
+        },
+        {
+          "exists": true,
+          "file_bytes": 843715168,
+          "header_bytes": 216928,
+          "name": "layers-22.safetensors",
+          "symlink": true,
+          "tensor_count": 1558
+        },
+        {
+          "exists": true,
+          "file_bytes": 837094000,
+          "header_bytes": 215024,
+          "name": "layers-23.safetensors",
+          "symlink": true,
+          "tensor_count": 1556
+        },
+        {
+          "exists": true,
+          "file_bytes": 843715168,
+          "header_bytes": 216928,
+          "name": "layers-24.safetensors",
+          "symlink": true,
+          "tensor_count": 1558
+        },
+        {
+          "exists": true,
+          "file_bytes": 843715168,
+          "header_bytes": 216928,
+          "name": "layers-25.safetensors",
+          "symlink": true,
+          "tensor_count": 1558
+        },
+        {
+          "exists": true,
+          "file_bytes": 843715168,
+          "header_bytes": 216928,
+          "name": "layers-26.safetensors",
+          "symlink": true,
+          "tensor_count": 1558
+        },
+        {
+          "exists": true,
+          "file_bytes": 837094000,
+          "header_bytes": 215024,
+          "name": "layers-27.safetensors",
+          "symlink": true,
+          "tensor_count": 1556
+        },
+        {
+          "exists": true,
+          "file_bytes": 843715168,
+          "header_bytes": 216928,
+          "name": "layers-28.safetensors",
+          "symlink": true,
+          "tensor_count": 1558
+        },
+        {
+          "exists": true,
+          "file_bytes": 843715168,
+          "header_bytes": 216928,
+          "name": "layers-29.safetensors",
+          "symlink": true,
+          "tensor_count": 1558
+        },
+        {
+          "exists": true,
+          "file_bytes": 837092440,
+          "header_bytes": 213464,
+          "name": "layers-3.safetensors",
+          "symlink": true,
+          "tensor_count": 1556
+        },
+        {
+          "exists": true,
+          "file_bytes": 843715168,
+          "header_bytes": 216928,
+          "name": "layers-30.safetensors",
+          "symlink": true,
+          "tensor_count": 1558
+        },
+        {
+          "exists": true,
+          "file_bytes": 837094000,
+          "header_bytes": 215024,
+          "name": "layers-31.safetensors",
+          "symlink": true,
+          "tensor_count": 1556
+        },
+        {
+          "exists": true,
+          "file_bytes": 843715168,
+          "header_bytes": 216928,
+          "name": "layers-32.safetensors",
+          "symlink": true,
+          "tensor_count": 1558
+        },
+        {
+          "exists": true,
+          "file_bytes": 843715168,
+          "header_bytes": 216928,
+          "name": "layers-33.safetensors",
+          "symlink": true,
+          "tensor_count": 1558
+        },
+        {
+          "exists": true,
+          "file_bytes": 843715168,
+          "header_bytes": 216928,
+          "name": "layers-34.safetensors",
+          "symlink": true,
+          "tensor_count": 1558
+        },
+        {
+          "exists": true,
+          "file_bytes": 837094000,
+          "header_bytes": 215024,
+          "name": "layers-35.safetensors",
+          "symlink": true,
+          "tensor_count": 1556
+        },
+        {
+          "exists": true,
+          "file_bytes": 843715168,
+          "header_bytes": 216928,
+          "name": "layers-36.safetensors",
+          "symlink": true,
+          "tensor_count": 1558
+        },
+        {
+          "exists": true,
+          "file_bytes": 843715168,
+          "header_bytes": 216928,
+          "name": "layers-37.safetensors",
+          "symlink": true,
+          "tensor_count": 1558
+        },
+        {
+          "exists": true,
+          "file_bytes": 843715168,
+          "header_bytes": 216928,
+          "name": "layers-38.safetensors",
+          "symlink": true,
+          "tensor_count": 1558
+        },
+        {
+          "exists": true,
+          "file_bytes": 837094000,
+          "header_bytes": 215024,
+          "name": "layers-39.safetensors",
+          "symlink": true,
+          "tensor_count": 1556
+        },
+        {
+          "exists": true,
+          "file_bytes": 843713608,
+          "header_bytes": 215368,
+          "name": "layers-4.safetensors",
+          "symlink": true,
+          "tensor_count": 1558
+        },
+        {
+          "exists": true,
+          "file_bytes": 843713608,
+          "header_bytes": 215368,
+          "name": "layers-5.safetensors",
+          "symlink": true,
+          "tensor_count": 1558
+        },
+        {
+          "exists": true,
+          "file_bytes": 843713608,
+          "header_bytes": 215368,
+          "name": "layers-6.safetensors",
+          "symlink": true,
+          "tensor_count": 1558
+        },
+        {
+          "exists": true,
+          "file_bytes": 837092440,
+          "header_bytes": 213464,
+          "name": "layers-7.safetensors",
+          "symlink": true,
+          "tensor_count": 1556
+        },
+        {
+          "exists": true,
+          "file_bytes": 843713608,
+          "header_bytes": 215368,
+          "name": "layers-8.safetensors",
+          "symlink": true,
+          "tensor_count": 1558
+        },
+        {
+          "exists": true,
+          "file_bytes": 843713608,
+          "header_bytes": 215368,
+          "name": "layers-9.safetensors",
+          "symlink": true,
+          "tensor_count": 1558
+        },
+        {
+          "exists": true,
+          "file_bytes": 853860608,
+          "header_bytes": 192128,
+          "name": "mtp.safetensors",
+          "symlink": true,
+          "tensor_count": 1560
+        },
+        {
+          "exists": true,
+          "file_bytes": 2927422112,
+          "header_bytes": 38080,
+          "name": "outside.safetensors",
+          "symlink": true,
+          "tensor_count": 336
+        }
+      ],
+      "weight_gib": 34.8908,
+      "weight_index": "model.safetensors.index.json"
+    },
+    {
+      "chat_template_present": true,
+      "errors": [],
+      "hf_refs": [
+        "main"
+      ],
+      "hf_repo": "Qwen/Qwen3.8-27B-FP8",
+      "hf_revision": "017b9c7af6b5689d5dd426a76e0bc077eb5ca20a",
+      "kind": "model",
+      "model_config": {
+        "architectures": [
+          "Qwen3_5ForConditionalGeneration"
+        ],
+        "bos_token_id": 248044,
+        "dtype": "bfloat16",
+        "eos_token_id": 248044,
+        "hidden_size": 5120,
+        "max_position_embeddings": 262144,
+        "model_type": "qwen3_5_text",
+        "mtp_num_hidden_layers": 1,
+        "num_hidden_layers": 64,
+        "tie_word_embeddings": false,
+        "vocab_size": 248320
+      },
+      "mtp_tensor_count": 22,
+      "origin": "hf_snapshot",
+      "other_weight_artifacts": [],
+      "path": "/home/gopal21/.cache/huggingface/hub/models--Qwen--Qwen3.8-27B-FP8/snapshots/017b9c7af6b5689d5dd426a76e0bc077eb5ca20a",
+      "quantization_config": {
+        "activation_scheme": "dynamic",
+        "quant_method": "fp8",
+        "weight_block_size": [
+          128,
+          128
+        ]
+      },
+      "status": "structurally_complete",
+      "structural_only": true,
+      "tensor_count": 1606,
+      "tensor_dtypes": {
+        "BF16": 1199,
+        "F8_E4M3": 407
+      },
+      "tokenizer_assets": [
+        {
+          "bytes": 8952,
+          "exists": true,
+          "name": "chat_template.jinja",
+          "symlink": true
+        },
+        {
+          "bytes": 3353259,
+          "exists": true,
+          "name": "merges.txt",
+          "symlink": true
+        },
+        {
+          "bytes": 12809320,
+          "exists": true,
+          "name": "tokenizer.json",
+          "symlink": true
+        },
+        {
+          "bytes": 17928,
+          "exists": true,
+          "name": "tokenizer_config.json",
+          "symlink": true
+        },
+        {
+          "bytes": 6722759,
+          "exists": true,
+          "name": "vocab.json",
+          "symlink": true
+        }
+      ],
+      "tokenizer_metadata": {
+        "add_bos_token": false,
+        "model_max_length": 262144,
+        "tokenizer_class": "Qwen2Tokenizer"
+      },
+      "unreferenced_safetensors": [],
+      "warnings": [],
+      "weight_bytes": 30866866928,
+      "weight_files": [
+        {
+          "exists": true,
+          "file_bytes": 383865448,
+          "header_bytes": 2600,
+          "name": "layers-0.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 383865448,
+          "header_bytes": 2600,
+          "name": "layers-1.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 383865472,
+          "header_bytes": 2624,
+          "name": "layers-10.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 372313760,
+          "header_bytes": 2336,
+          "name": "layers-11.safetensors",
+          "symlink": true,
+          "tensor_count": 18
+        },
+        {
+          "exists": true,
+          "file_bytes": 383865472,
+          "header_bytes": 2624,
+          "name": "layers-12.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 383865472,
+          "header_bytes": 2624,
+          "name": "layers-13.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 383865472,
+          "header_bytes": 2624,
+          "name": "layers-14.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 372313760,
+          "header_bytes": 2336,
+          "name": "layers-15.safetensors",
+          "symlink": true,
+          "tensor_count": 18
+        },
+        {
+          "exists": true,
+          "file_bytes": 383865472,
+          "header_bytes": 2624,
+          "name": "layers-16.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 383865472,
+          "header_bytes": 2624,
+          "name": "layers-17.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 383865472,
+          "header_bytes": 2624,
+          "name": "layers-18.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 372313760,
+          "header_bytes": 2336,
+          "name": "layers-19.safetensors",
+          "symlink": true,
+          "tensor_count": 18
+        },
+        {
+          "exists": true,
+          "file_bytes": 383865448,
+          "header_bytes": 2600,
+          "name": "layers-2.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 383865472,
+          "header_bytes": 2624,
+          "name": "layers-20.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 383865472,
+          "header_bytes": 2624,
+          "name": "layers-21.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 383865472,
+          "header_bytes": 2624,
+          "name": "layers-22.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 372313760,
+          "header_bytes": 2336,
+          "name": "layers-23.safetensors",
+          "symlink": true,
+          "tensor_count": 18
+        },
+        {
+          "exists": true,
+          "file_bytes": 383865472,
+          "header_bytes": 2624,
+          "name": "layers-24.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 383865472,
+          "header_bytes": 2624,
+          "name": "layers-25.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 383865472,
+          "header_bytes": 2624,
+          "name": "layers-26.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 372313760,
+          "header_bytes": 2336,
+          "name": "layers-27.safetensors",
+          "symlink": true,
+          "tensor_count": 18
+        },
+        {
+          "exists": true,
+          "file_bytes": 383865472,
+          "header_bytes": 2624,
+          "name": "layers-28.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 383865472,
+          "header_bytes": 2624,
+          "name": "layers-29.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 372313744,
+          "header_bytes": 2320,
+          "name": "layers-3.safetensors",
+          "symlink": true,
+          "tensor_count": 18
+        },
+        {
+          "exists": true,
+          "file_bytes": 383865472,
+          "header_bytes": 2624,
+          "name": "layers-30.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 372313760,
+          "header_bytes": 2336,
+          "name": "layers-31.safetensors",
+          "symlink": true,
+          "tensor_count": 18
+        },
+        {
+          "exists": true,
+          "file_bytes": 383865472,
+          "header_bytes": 2624,
+          "name": "layers-32.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 383865472,
+          "header_bytes": 2624,
+          "name": "layers-33.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 383865472,
+          "header_bytes": 2624,
+          "name": "layers-34.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 372313760,
+          "header_bytes": 2336,
+          "name": "layers-35.safetensors",
+          "symlink": true,
+          "tensor_count": 18
+        },
+        {
+          "exists": true,
+          "file_bytes": 383865472,
+          "header_bytes": 2624,
+          "name": "layers-36.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 383865472,
+          "header_bytes": 2624,
+          "name": "layers-37.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 383865472,
+          "header_bytes": 2624,
+          "name": "layers-38.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 372313760,
+          "header_bytes": 2336,
+          "name": "layers-39.safetensors",
+          "symlink": true,
+          "tensor_count": 18
+        },
+        {
+          "exists": true,
+          "file_bytes": 383865448,
+          "header_bytes": 2600,
+          "name": "layers-4.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 383865472,
+          "header_bytes": 2624,
+          "name": "layers-40.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 383865472,
+          "header_bytes": 2624,
+          "name": "layers-41.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 383865472,
+          "header_bytes": 2624,
+          "name": "layers-42.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 372313760,
+          "header_bytes": 2336,
+          "name": "layers-43.safetensors",
+          "symlink": true,
+          "tensor_count": 18
+        },
+        {
+          "exists": true,
+          "file_bytes": 383865472,
+          "header_bytes": 2624,
+          "name": "layers-44.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 383865472,
+          "header_bytes": 2624,
+          "name": "layers-45.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 383865472,
+          "header_bytes": 2624,
+          "name": "layers-46.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 372313760,
+          "header_bytes": 2336,
+          "name": "layers-47.safetensors",
+          "symlink": true,
+          "tensor_count": 18
+        },
+        {
+          "exists": true,
+          "file_bytes": 383865472,
+          "header_bytes": 2624,
+          "name": "layers-48.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 383865472,
+          "header_bytes": 2624,
+          "name": "layers-49.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 383865448,
+          "header_bytes": 2600,
+          "name": "layers-5.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 383865472,
+          "header_bytes": 2624,
+          "name": "layers-50.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 372313760,
+          "header_bytes": 2336,
+          "name": "layers-51.safetensors",
+          "symlink": true,
+          "tensor_count": 18
+        },
+        {
+          "exists": true,
+          "file_bytes": 383865472,
+          "header_bytes": 2624,
+          "name": "layers-52.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 383865472,
+          "header_bytes": 2624,
+          "name": "layers-53.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 383865472,
+          "header_bytes": 2624,
+          "name": "layers-54.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 372313760,
+          "header_bytes": 2336,
+          "name": "layers-55.safetensors",
+          "symlink": true,
+          "tensor_count": 18
+        },
+        {
+          "exists": true,
+          "file_bytes": 383865472,
+          "header_bytes": 2624,
+          "name": "layers-56.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 383865472,
+          "header_bytes": 2624,
+          "name": "layers-57.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 383865472,
+          "header_bytes": 2624,
+          "name": "layers-58.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 372313760,
+          "header_bytes": 2336,
+          "name": "layers-59.safetensors",
+          "symlink": true,
+          "tensor_count": 18
+        },
+        {
+          "exists": true,
+          "file_bytes": 383865448,
+          "header_bytes": 2600,
+          "name": "layers-6.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 383865472,
+          "header_bytes": 2624,
+          "name": "layers-60.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 383865472,
+          "header_bytes": 2624,
+          "name": "layers-61.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 383865472,
+          "header_bytes": 2624,
+          "name": "layers-62.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 372313760,
+          "header_bytes": 2336,
+          "name": "layers-63.safetensors",
+          "symlink": true,
+          "tensor_count": 18
+        },
+        {
+          "exists": true,
+          "file_bytes": 372313744,
+          "header_bytes": 2320,
+          "name": "layers-7.safetensors",
+          "symlink": true,
+          "tensor_count": 18
+        },
+        {
+          "exists": true,
+          "file_bytes": 383865448,
+          "header_bytes": 2600,
+          "name": "layers-8.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 383865448,
+          "header_bytes": 2600,
+          "name": "layers-9.safetensors",
+          "symlink": true,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 477202224,
+          "header_bytes": 2480,
+          "name": "mtp.safetensors",
+          "symlink": true,
+          "tensor_count": 22
+        },
+        {
+          "exists": true,
+          "file_bytes": 6007102112,
+          "header_bytes": 38080,
+          "name": "outside.safetensors",
+          "symlink": true,
+          "tensor_count": 336
+        }
+      ],
+      "weight_gib": 28.747,
+      "weight_index": "model.safetensors.index.json"
+    },
+    {
+      "chat_template_present": true,
+      "errors": [],
+      "hf_refs": [
+        "main"
+      ],
+      "hf_repo": "google/gemma-4-26B-A4B-it",
+      "hf_revision": "4d7ae4984b7db7de8f8457170b3f1a419ee76d52",
+      "kind": "model",
+      "model_config": {
+        "architectures": [
+          "Gemma4ForConditionalGeneration"
+        ],
+        "bos_token_id": 2,
+        "dtype": "bfloat16",
+        "eos_token_id": 1,
+        "hidden_size": 2816,
+        "max_position_embeddings": 262144,
+        "model_type": "gemma4_text",
+        "num_experts": 128,
+        "num_hidden_layers": 30,
+        "tie_word_embeddings": true,
+        "vocab_size": 262144
+      },
+      "mtp_tensor_count": 0,
+      "origin": "hf_snapshot",
+      "other_weight_artifacts": [],
+      "path": "/home/gopal21/.cache/huggingface/hub/models--google--gemma-4-26B-A4B-it/snapshots/4d7ae4984b7db7de8f8457170b3f1a419ee76d52",
+      "status": "structurally_complete",
+      "structural_only": true,
+      "tensor_count": 1013,
+      "tensor_dtypes": {
+        "BF16": 1013
+      },
+      "tokenizer_assets": [
+        {
+          "bytes": 18683,
+          "exists": true,
+          "name": "chat_template.jinja",
+          "symlink": true
+        },
+        {
+          "bytes": 32169626,
+          "exists": true,
+          "name": "tokenizer.json",
+          "symlink": true
+        },
+        {
+          "bytes": 3082,
+          "exists": true,
+          "name": "tokenizer_config.json",
+          "symlink": true
+        }
+      ],
+      "tokenizer_metadata": {
+        "model_max_length": 1000000000000000019884624838656,
+        "padding_side": "left",
+        "tokenizer_class": "GemmaTokenizer"
+      },
+      "unreferenced_safetensors": [],
+      "warnings": [],
+      "weight_bytes": 51612009916,
+      "weight_files": [
+        {
+          "exists": true,
+          "file_bytes": 49907246508,
+          "header_bytes": 129808,
+          "name": "model-00001-of-00002.safetensors",
+          "symlink": true,
+          "tensor_count": 955
+        },
+        {
+          "exists": true,
+          "file_bytes": 1704763408,
+          "header_bytes": 7696,
+          "name": "model-00002-of-00002.safetensors",
+          "symlink": true,
+          "tensor_count": 58
+        }
+      ],
+      "weight_gib": 48.0674,
+      "weight_index": "model.safetensors.index.json"
+    },
+    {
+      "chat_template_present": true,
+      "errors": [],
+      "hf_refs": [
+        "main"
+      ],
+      "hf_repo": "google/gemma-4-31B-it-qat-w4a16-ct",
+      "hf_revision": "52f3f65bc7a02d555763bc923bd1d9094898219d",
+      "kind": "model",
+      "model_config": {
+        "architectures": [
+          "Gemma4ForConditionalGeneration"
+        ],
+        "bos_token_id": 2,
+        "dtype": "bfloat16",
+        "eos_token_id": 1,
+        "hidden_size": 5376,
+        "max_position_embeddings": 262144,
+        "model_type": "gemma4_text",
+        "num_experts": null,
+        "num_experts_per_tok": null,
+        "num_hidden_layers": 60,
+        "tie_word_embeddings": true,
+        "vocab_size": 262144
+      },
+      "mtp_tensor_count": 0,
+      "origin": "hf_snapshot",
+      "other_weight_artifacts": [],
+      "path": "/home/gopal21/.cache/huggingface/hub/models--google--gemma-4-31B-it-qat-w4a16-ct/snapshots/52f3f65bc7a02d555763bc923bd1d9094898219d",
+      "quantization_config": {
+        "format": "pack-quantized",
+        "ignore": [
+          "model.vision_tower.patch_embedder.input_proj",
+          "model.vision_tower.encoder.layers.0.self_attn.q_proj.linear",
+          "model.vision_tower.encoder.layers.0.self_attn.k_proj.linear",
+          "model.vision_tower.encoder.layers.0.self_attn.v_proj.linear",
+          "model.vision_tower.encoder.layers.0.self_attn.o_proj.linear",
+          "model.vision_tower.encoder.layers.0.mlp.gate_proj.linear",
+          "model.vision_tower.encoder.layers.0.mlp.up_proj.linear",
+          "model.vision_tower.encoder.layers.0.mlp.down_proj.linear",
+          "model.vision_tower.encoder.layers.1.self_attn.q_proj.linear",
+          "model.vision_tower.encoder.layers.1.self_attn.k_proj.linear",
+          "model.vision_tower.encoder.layers.1.self_attn.v_proj.linear",
+          "model.vision_tower.encoder.layers.1.self_attn.o_proj.linear",
+          "model.vision_tower.encoder.layers.1.mlp.gate_proj.linear",
+          "model.vision_tower.encoder.layers.1.mlp.up_proj.linear",
+          "model.vision_tower.encoder.layers.1.mlp.down_proj.linear",
+          "model.vision_tower.encoder.layers.2.self_attn.q_proj.linear",
+          "model.vision_tower.encoder.layers.2.self_attn.k_proj.linear",
+          "model.vision_tower.encoder.layers.2.self_attn.v_proj.linear",
+          "model.vision_tower.encoder.layers.2.self_attn.o_proj.linear",
+          "model.vision_tower.encoder.layers.2.mlp.gate_proj.linear",
+          "model.vision_tower.encoder.layers.2.mlp.up_proj.linear",
+          "model.vision_tower.encoder.layers.2.mlp.down_proj.linear",
+          "model.vision_tower.encoder.layers.3.self_attn.q_proj.linear",
+          "model.vision_tower.encoder.layers.3.self_attn.k_proj.linear",
+          "model.vision_tower.encoder.layers.3.self_attn.v_proj.linear",
+          "model.vision_tower.encoder.layers.3.self_attn.o_proj.linear",
+          "model.vision_tower.encoder.layers.3.mlp.gate_proj.linear",
+          "model.vision_tower.encoder.layers.3.mlp.up_proj.linear",
+          "model.vision_tower.encoder.layers.3.mlp.down_proj.linear",
+          "model.vision_tower.encoder.layers.4.self_attn.q_proj.linear",
+          "model.vision_tower.encoder.layers.4.self_attn.k_proj.linear",
+          "model.vision_tower.encoder.layers.4.self_attn.v_proj.linear",
+          "model.vision_tower.encoder.layers.4.self_attn.o_proj.linear",
+          "model.vision_tower.encoder.layers.4.mlp.gate_proj.linear",
+          "model.vision_tower.encoder.layers.4.mlp.up_proj.linear",
+          "model.vision_tower.encoder.layers.4.mlp.down_proj.linear",
+          "model.vision_tower.encoder.layers.5.self_attn.q_proj.linear",
+          "model.vision_tower.encoder.layers.5.self_attn.k_proj.linear",
+          "model.vision_tower.encoder.layers.5.self_attn.v_proj.linear",
+          "model.vision_tower.encoder.layers.5.self_attn.o_proj.linear",
+          "model.vision_tower.encoder.layers.5.mlp.gate_proj.linear",
+          "model.vision_tower.encoder.layers.5.mlp.up_proj.linear",
+          "model.vision_tower.encoder.layers.5.mlp.down_proj.linear",
+          "model.vision_tower.encoder.layers.6.self_attn.q_proj.linear",
+          "model.vision_tower.encoder.layers.6.self_attn.k_proj.linear",
+          "model.vision_tower.encoder.layers.6.self_attn.v_proj.linear",
+          "model.vision_tower.encoder.layers.6.self_attn.o_proj.linear",
+          "model.vision_tower.encoder.layers.6.mlp.gate_proj.linear",
+          "model.vision_tower.encoder.layers.6.mlp.up_proj.linear",
+          "model.vision_tower.encoder.layers.6.mlp.down_proj.linear",
+          "model.vision_tower.encoder.layers.7.self_attn.q_proj.linear",
+          "model.vision_tower.encoder.layers.7.self_attn.k_proj.linear",
+          "model.vision_tower.encoder.layers.7.self_attn.v_proj.linear",
+          "model.vision_tower.encoder.layers.7.self_attn.o_proj.linear",
+          "model.vision_tower.encoder.layers.7.mlp.gate_proj.linear",
+          "model.vision_tower.encoder.layers.7.mlp.up_proj.linear",
+          "model.vision_tower.encoder.layers.7.mlp.down_proj.linear",
+          "model.vision_tower.encoder.layers.8.self_attn.q_proj.linear",
+          "model.vision_tower.encoder.layers.8.self_attn.k_proj.linear",
+          "model.vision_tower.encoder.layers.8.self_attn.v_proj.linear",
+          "model.vision_tower.encoder.layers.8.self_attn.o_proj.linear",
+          "model.vision_tower.encoder.layers.8.mlp.gate_proj.linear",
+          "model.vision_tower.encoder.layers.8.mlp.up_proj.linear",
+          "model.vision_tower.encoder.layers.8.mlp.down_proj.linear",
+          "model.vision_tower.encoder.layers.9.self_attn.q_proj.linear",
+          "model.vision_tower.encoder.layers.9.self_attn.k_proj.linear",
+          "model.vision_tower.encoder.layers.9.self_attn.v_proj.linear",
+          "model.vision_tower.encoder.layers.9.self_attn.o_proj.linear",
+          "model.vision_tower.encoder.layers.9.mlp.gate_proj.linear",
+          "model.vision_tower.encoder.layers.9.mlp.up_proj.linear",
+          "model.vision_tower.encoder.layers.9.mlp.down_proj.linear",
+          "model.vision_tower.encoder.layers.10.self_attn.q_proj.linear",
+          "model.vision_tower.encoder.layers.10.self_attn.k_proj.linear",
+          "model.vision_tower.encoder.layers.10.self_attn.v_proj.linear",
+          "model.vision_tower.encoder.layers.10.self_attn.o_proj.linear",
+          "model.vision_tower.encoder.layers.10.mlp.gate_proj.linear",
+          "model.vision_tower.encoder.layers.10.mlp.up_proj.linear",
+          "model.vision_tower.encoder.layers.10.mlp.down_proj.linear",
+          "model.vision_tower.encoder.layers.11.self_attn.q_proj.linear",
+          "model.vision_tower.encoder.layers.11.self_attn.k_proj.linear",
+          "model.vision_tower.encoder.layers.11.self_attn.v_proj.linear",
+          "model.vision_tower.encoder.layers.11.self_attn.o_proj.linear",
+          "model.vision_tower.encoder.layers.11.mlp.gate_proj.linear",
+          "model.vision_tower.encoder.layers.11.mlp.up_proj.linear",
+          "model.vision_tower.encoder.layers.11.mlp.down_proj.linear",
+          "model.vision_tower.encoder.layers.12.self_attn.q_proj.linear",
+          "model.vision_tower.encoder.layers.12.self_attn.k_proj.linear",
+          "model.vision_tower.encoder.layers.12.self_attn.v_proj.linear",
+          "model.vision_tower.encoder.layers.12.self_attn.o_proj.linear",
+          "model.vision_tower.encoder.layers.12.mlp.gate_proj.linear",
+          "model.vision_tower.encoder.layers.12.mlp.up_proj.linear",
+          "model.vision_tower.encoder.layers.12.mlp.down_proj.linear",
+          "model.vision_tower.encoder.layers.13.self_attn.q_proj.linear",
+          "model.vision_tower.encoder.layers.13.self_attn.k_proj.linear",
+          "model.vision_tower.encoder.layers.13.self_attn.v_proj.linear",
+          "model.vision_tower.encoder.layers.13.self_attn.o_proj.linear",
+          "model.vision_tower.encoder.layers.13.mlp.gate_proj.linear",
+          "model.vision_tower.encoder.layers.13.mlp.up_proj.linear",
+          "model.vision_tower.encoder.layers.13.mlp.down_proj.linear",
+          "model.vision_tower.encoder.layers.14.self_attn.q_proj.linear",
+          "model.vision_tower.encoder.layers.14.self_attn.k_proj.linear",
+          "model.vision_tower.encoder.layers.14.self_attn.v_proj.linear",
+          "model.vision_tower.encoder.layers.14.self_attn.o_proj.linear",
+          "model.vision_tower.encoder.layers.14.mlp.gate_proj.linear",
+          "model.vision_tower.encoder.layers.14.mlp.up_proj.linear",
+          "model.vision_tower.encoder.layers.14.mlp.down_proj.linear",
+          "model.vision_tower.encoder.layers.15.self_attn.q_proj.linear",
+          "model.vision_tower.encoder.layers.15.self_attn.k_proj.linear",
+          "model.vision_tower.encoder.layers.15.self_attn.v_proj.linear",
+          "model.vision_tower.encoder.layers.15.self_attn.o_proj.linear",
+          "model.vision_tower.encoder.layers.15.mlp.gate_proj.linear",
+          "model.vision_tower.encoder.layers.15.mlp.up_proj.linear",
+          "model.vision_tower.encoder.layers.15.mlp.down_proj.linear",
+          "model.vision_tower.encoder.layers.16.self_attn.q_proj.linear",
+          "model.vision_tower.encoder.layers.16.self_attn.k_proj.linear",
+          "model.vision_tower.encoder.layers.16.self_attn.v_proj.linear",
+          "model.vision_tower.encoder.layers.16.self_attn.o_proj.linear",
+          "model.vision_tower.encoder.layers.16.mlp.gate_proj.linear",
+          "model.vision_tower.encoder.layers.16.mlp.up_proj.linear",
+          "model.vision_tower.encoder.layers.16.mlp.down_proj.linear",
+          "model.vision_tower.encoder.layers.17.self_attn.q_proj.linear",
+          "model.vision_tower.encoder.layers.17.self_attn.k_proj.linear",
+          "model.vision_tower.encoder.layers.17.self_attn.v_proj.linear",
+          "model.vision_tower.encoder.layers.17.self_attn.o_proj.linear",
+          "model.vision_tower.encoder.layers.17.mlp.gate_proj.linear",
+          "model.vision_tower.encoder.layers.17.mlp.up_proj.linear",
+          "model.vision_tower.encoder.layers.17.mlp.down_proj.linear",
+          "model.vision_tower.encoder.layers.18.self_attn.q_proj.linear",
+          "model.vision_tower.encoder.layers.18.self_attn.k_proj.linear",
+          "model.vision_tower.encoder.layers.18.self_attn.v_proj.linear",
+          "model.vision_tower.encoder.layers.18.self_attn.o_proj.linear",
+          "model.vision_tower.encoder.layers.18.mlp.gate_proj.linear",
+          "model.vision_tower.encoder.layers.18.mlp.up_proj.linear",
+          "model.vision_tower.encoder.layers.18.mlp.down_proj.linear",
+          "model.vision_tower.encoder.layers.19.self_attn.q_proj.linear",
+          "model.vision_tower.encoder.layers.19.self_attn.k_proj.linear",
+          "model.vision_tower.encoder.layers.19.self_attn.v_proj.linear",
+          "model.vision_tower.encoder.layers.19.self_attn.o_proj.linear",
+          "model.vision_tower.encoder.layers.19.mlp.gate_proj.linear",
+          "model.vision_tower.encoder.layers.19.mlp.up_proj.linear",
+          "model.vision_tower.encoder.layers.19.mlp.down_proj.linear",
+          "model.vision_tower.encoder.layers.20.self_attn.q_proj.linear",
+          "model.vision_tower.encoder.layers.20.self_attn.k_proj.linear",
+          "model.vision_tower.encoder.layers.20.self_attn.v_proj.linear",
+          "model.vision_tower.encoder.layers.20.self_attn.o_proj.linear",
+          "model.vision_tower.encoder.layers.20.mlp.gate_proj.linear",
+          "model.vision_tower.encoder.layers.20.mlp.up_proj.linear",
+          "model.vision_tower.encoder.layers.20.mlp.down_proj.linear",
+          "model.vision_tower.encoder.layers.21.self_attn.q_proj.linear",
+          "model.vision_tower.encoder.layers.21.self_attn.k_proj.linear",
+          "model.vision_tower.encoder.layers.21.self_attn.v_proj.linear",
+          "model.vision_tower.encoder.layers.21.self_attn.o_proj.linear",
+          "model.vision_tower.encoder.layers.21.mlp.gate_proj.linear",
+          "model.vision_tower.encoder.layers.21.mlp.up_proj.linear",
+          "model.vision_tower.encoder.layers.21.mlp.down_proj.linear",
+          "model.vision_tower.encoder.layers.22.self_attn.q_proj.linear",
+          "model.vision_tower.encoder.layers.22.self_attn.k_proj.linear",
+          "model.vision_tower.encoder.layers.22.self_attn.v_proj.linear",
+          "model.vision_tower.encoder.layers.22.self_attn.o_proj.linear",
+          "model.vision_tower.encoder.layers.22.mlp.gate_proj.linear",
+          "model.vision_tower.encoder.layers.22.mlp.up_proj.linear",
+          "model.vision_tower.encoder.layers.22.mlp.down_proj.linear",
+          "model.vision_tower.encoder.layers.23.self_attn.q_proj.linear",
+          "model.vision_tower.encoder.layers.23.self_attn.k_proj.linear",
+          "model.vision_tower.encoder.layers.23.self_attn.v_proj.linear",
+          "model.vision_tower.encoder.layers.23.self_attn.o_proj.linear",
+          "model.vision_tower.encoder.layers.23.mlp.gate_proj.linear",
+          "model.vision_tower.encoder.layers.23.mlp.up_proj.linear",
+          "model.vision_tower.encoder.layers.23.mlp.down_proj.linear",
+          "model.vision_tower.encoder.layers.24.self_attn.q_proj.linear",
+          "model.vision_tower.encoder.layers.24.self_attn.k_proj.linear",
+          "model.vision_tower.encoder.layers.24.self_attn.v_proj.linear",
+          "model.vision_tower.encoder.layers.24.self_attn.o_proj.linear",
+          "model.vision_tower.encoder.layers.24.mlp.gate_proj.linear",
+          "model.vision_tower.encoder.layers.24.mlp.up_proj.linear",
+          "model.vision_tower.encoder.layers.24.mlp.down_proj.linear",
+          "model.vision_tower.encoder.layers.25.self_attn.q_proj.linear",
+          "model.vision_tower.encoder.layers.25.self_attn.k_proj.linear",
+          "model.vision_tower.encoder.layers.25.self_attn.v_proj.linear",
+          "model.vision_tower.encoder.layers.25.self_attn.o_proj.linear",
+          "model.vision_tower.encoder.layers.25.mlp.gate_proj.linear",
+          "model.vision_tower.encoder.layers.25.mlp.up_proj.linear",
+          "model.vision_tower.encoder.layers.25.mlp.down_proj.linear",
+          "model.vision_tower.encoder.layers.26.self_attn.q_proj.linear",
+          "model.vision_tower.encoder.layers.26.self_attn.k_proj.linear",
+          "model.vision_tower.encoder.layers.26.self_attn.v_proj.linear",
+          "model.vision_tower.encoder.layers.26.self_attn.o_proj.linear",
+          "model.vision_tower.encoder.layers.26.mlp.gate_proj.linear",
+          "model.vision_tower.encoder.layers.26.mlp.up_proj.linear",
+          "model.vision_tower.encoder.layers.26.mlp.down_proj.linear",
+          "model.embed_vision.embedding_projection",
+          "lm_head"
+        ],
+        "kv_cache_scheme": null,
+        "quant_method": "compressed-tensors"
+      },
+      "status": "structurally_complete",
+      "structural_only": true,
+      "tensor_count": 2009,
+      "tensor_dtypes": {
+        "BF16": 1189,
+        "I32": 410,
+        "I64": 410
+      },
+      "tokenizer_assets": [
+        {
+          "bytes": 18683,
+          "exists": true,
+          "name": "chat_template.jinja",
+          "symlink": true
+        },
+        {
+          "bytes": 32169626,
+          "exists": true,
+          "name": "tokenizer.json",
+          "symlink": true
+        },
+        {
+          "bytes": 3728,
+          "exists": true,
+          "name": "tokenizer_config.json",
+          "symlink": true
+        }
+      ],
+      "tokenizer_metadata": {
+        "model_max_length": 1000000000000000019884624838656,
+        "padding_side": "left",
+        "tokenizer_class": "GemmaTokenizer"
+      },
+      "unreferenced_safetensors": [],
+      "warnings": [],
+      "weight_bytes": 23265352448,
+      "weight_files": [
+        {
+          "exists": true,
+          "file_bytes": 23265352448,
+          "header_bytes": 266888,
+          "name": "model.safetensors",
+          "symlink": true,
+          "tensor_count": 2009
+        }
+      ],
+      "weight_gib": 21.6675
+    },
+    {
+      "chat_template_present": true,
+      "errors": [],
+      "hf_refs": [
+        "main"
+      ],
+      "hf_repo": "google/gemma-4-31B-it",
+      "hf_revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+      "kind": "model",
+      "model_config": {
+        "architectures": [
+          "Gemma4ForConditionalGeneration"
+        ],
+        "bos_token_id": 2,
+        "dtype": "bfloat16",
+        "eos_token_id": 1,
+        "hidden_size": 5376,
+        "max_position_embeddings": 262144,
+        "model_type": "gemma4_text",
+        "num_experts": null,
+        "num_hidden_layers": 60,
+        "tie_word_embeddings": true,
+        "vocab_size": 262144
+      },
+      "mtp_tensor_count": 0,
+      "origin": "hf_snapshot",
+      "other_weight_artifacts": [],
+      "path": "/home/gopal21/.cache/huggingface/hub/models--google--gemma-4-31B-it/snapshots/842da3794eaa0b77d5f08bae87a17459d91ff475",
+      "status": "structurally_complete",
+      "structural_only": true,
+      "tensor_count": 1188,
+      "tensor_dtypes": {
+        "BF16": 1188
+      },
+      "tokenizer_assets": [
+        {
+          "bytes": 18683,
+          "exists": true,
+          "name": "chat_template.jinja",
+          "symlink": true
+        },
+        {
+          "bytes": 32169626,
+          "exists": true,
+          "name": "tokenizer.json",
+          "symlink": true
+        },
+        {
+          "bytes": 3082,
+          "exists": true,
+          "name": "tokenizer_config.json",
+          "symlink": true
+        }
+      ],
+      "tokenizer_metadata": {
+        "model_max_length": 1000000000000000019884624838656,
+        "padding_side": "left",
+        "tokenizer_class": "GemmaTokenizer"
+      },
+      "unreferenced_safetensors": [],
+      "warnings": [],
+      "weight_bytes": 62546338248,
+      "weight_files": [
+        {
+          "exists": true,
+          "file_bytes": 49784788364,
+          "header_bytes": 136904,
+          "name": "model-00001-of-00002.safetensors",
+          "symlink": true,
+          "tensor_count": 1009
+        },
+        {
+          "exists": true,
+          "file_bytes": 12761549884,
+          "header_bytes": 23592,
+          "name": "model-00002-of-00002.safetensors",
+          "symlink": true,
+          "tensor_count": 179
+        }
+      ],
+      "weight_gib": 58.2508,
+      "weight_index": "model.safetensors.index.json"
+    },
+    {
+      "chat_template_present": true,
+      "errors": [],
+      "hf_refs": [
+        "main"
+      ],
+      "hf_repo": "google/gemma-4-E2B-it",
+      "hf_revision": "3e22461f65e89153144f8adb70e3b8c2cc9845a7",
+      "kind": "model",
+      "model_config": {
+        "architectures": [
+          "Gemma4ForConditionalGeneration"
+        ],
+        "bos_token_id": 2,
+        "dtype": "bfloat16",
+        "eos_token_id": 1,
+        "hidden_size": 1536,
+        "max_position_embeddings": 131072,
+        "model_type": "gemma4_text",
+        "num_experts": null,
+        "num_hidden_layers": 35,
+        "tie_word_embeddings": true,
+        "vocab_size": 262144
+      },
+      "mtp_tensor_count": 0,
+      "origin": "hf_snapshot",
+      "other_weight_artifacts": [],
+      "path": "/home/gopal21/.cache/huggingface/hub/models--google--gemma-4-E2B-it/snapshots/3e22461f65e89153144f8adb70e3b8c2cc9845a7",
+      "status": "structurally_complete",
+      "structural_only": true,
+      "tensor_count": 2011,
+      "tensor_dtypes": {
+        "BF16": 2011
+      },
+      "tokenizer_assets": [
+        {
+          "bytes": 18569,
+          "exists": true,
+          "name": "chat_template.jinja",
+          "symlink": true
+        },
+        {
+          "bytes": 32169626,
+          "exists": true,
+          "name": "tokenizer.json",
+          "symlink": true
+        },
+        {
+          "bytes": 3082,
+          "exists": true,
+          "name": "tokenizer_config.json",
+          "symlink": true
+        }
+      ],
+      "tokenizer_metadata": {
+        "model_max_length": 1000000000000000019884624838656,
+        "padding_side": "left",
+        "tokenizer_class": "GemmaTokenizer"
+      },
+      "unreferenced_safetensors": [],
+      "warnings": [],
+      "weight_bytes": 10246621918,
+      "weight_files": [
+        {
+          "exists": true,
+          "file_bytes": 10246621918,
+          "header_bytes": 263960,
+          "name": "model.safetensors",
+          "symlink": true,
+          "tensor_count": 2011
+        }
+      ],
+      "weight_gib": 9.5429
+    },
+    {
+      "chat_template_present": false,
+      "errors": [
+        "no tokenizer vocabulary/model assets found"
+      ],
+      "hf_quant_config": {
+        "quantization": {
+          "exclude_modules": [
+            "layers.0.attention_conv*",
+            "layers.0.mlp_conv*",
+            "layers.0.self_attn*",
+            "layers.1.attention_conv*",
+            "layers.1.mlp_conv*",
+            "layers.1.self_attn*",
+            "layers.2.attention_conv*",
+            "layers.2.mlp_conv*",
+            "layers.2.self_attn*",
+            "layers.3.attention_conv*",
+            "layers.3.mlp_conv*",
+            "layers.3.self_attn*",
+            "layers.4.attention_conv*",
+            "layers.4.mlp_conv*",
+            "layers.4.self_attn*",
+            "lilicorr.anchor_out_head",
+            "lilicorr.factor_input_proj",
+            "lilicorr.feature_mlp*",
+            "lilicorr.in_head",
+            "lilicorr.out_head",
+            "hidden_norm",
+            "*hidden_norm",
+            "layers.0.attention_conv.kernel_projection",
+            "*layers.0.attention_conv.kernel_projection",
+            "layers.0.input_layernorm",
+            "*layers.0.input_layernorm",
+            "layers.0.mlp_conv.kernel_projection",
+            "*layers.0.mlp_conv.kernel_projection",
+            "layers.0.post_attention_layernorm",
+            "*layers.0.post_attention_layernorm",
+            "layers.0.self_attn.k_norm",
+            "*layers.0.self_attn.k_norm",
+            "layers.0.self_attn.k_proj",
+            "*layers.0.self_attn.k_proj",
+            "layers.0.self_attn.o_proj",
+            "*layers.0.self_attn.o_proj",
+            "layers.0.self_attn.q_norm",
+            "*layers.0.self_attn.q_norm",
+            "layers.0.self_attn.q_proj",
+            "*layers.0.self_attn.q_proj",
+            "layers.0.self_attn.v_proj",
+            "*layers.0.self_attn.v_proj",
+            "layers.1.attention_conv.kernel_projection",
+            "*layers.1.attention_conv.kernel_projection",
+            "layers.1.input_layernorm",
+            "*layers.1.input_layernorm",
+            "layers.1.mlp_conv.kernel_projection",
+            "*layers.1.mlp_conv.kernel_projection",
+            "layers.1.post_attention_layernorm",
+            "*layers.1.post_attention_layernorm",
+            "layers.1.self_attn.k_norm",
+            "*layers.1.self_attn.k_norm",
+            "layers.1.self_attn.k_proj",
+            "*layers.1.self_attn.k_proj",
+            "layers.1.self_attn.o_proj",
+            "*layers.1.self_attn.o_proj",
+            "layers.1.self_attn.q_norm",
+            "*layers.1.self_attn.q_norm",
+            "layers.1.self_attn.q_proj",
+            "*layers.1.self_attn.q_proj",
+            "layers.1.self_attn.v_proj",
+            "*layers.1.self_attn.v_proj",
+            "layers.2.attention_conv.kernel_projection",
+            "*layers.2.attention_conv.kernel_projection",
+            "layers.2.input_layernorm",
+            "*layers.2.input_layernorm",
+            "layers.2.mlp_conv.kernel_projection",
+            "*layers.2.mlp_conv.kernel_projection",
+            "layers.2.post_attention_layernorm",
+            "*layers.2.post_attention_layernorm",
+            "layers.2.self_attn.k_norm",
+            "*layers.2.self_attn.k_norm",
+            "layers.2.self_attn.k_proj",
+            "*layers.2.self_attn.k_proj",
+            "layers.2.self_attn.o_proj",
+            "*layers.2.self_attn.o_proj",
+            "layers.2.self_attn.q_norm",
+            "*layers.2.self_attn.q_norm",
+            "layers.2.self_attn.q_proj",
+            "*layers.2.self_attn.q_proj",
+            "layers.2.self_attn.v_proj",
+            "*layers.2.self_attn.v_proj",
+            "layers.3.attention_conv.kernel_projection",
+            "*layers.3.attention_conv.kernel_projection",
+            "layers.3.input_layernorm",
+            "*layers.3.input_layernorm",
+            "layers.3.mlp_conv.kernel_projection",
+            "*layers.3.mlp_conv.kernel_projection",
+            "layers.3.post_attention_layernorm",
+            "*layers.3.post_attention_layernorm",
+            "layers.3.self_attn.k_norm",
+            "*layers.3.self_attn.k_norm",
+            "layers.3.self_attn.k_proj",
+            "*layers.3.self_attn.k_proj",
+            "layers.3.self_attn.o_proj",
+            "*layers.3.self_attn.o_proj",
+            "layers.3.self_attn.q_norm",
+            "*layers.3.self_attn.q_norm",
+            "layers.3.self_attn.q_proj",
+            "*layers.3.self_attn.q_proj",
+            "layers.3.self_attn.v_proj",
+            "*layers.3.self_attn.v_proj",
+            "layers.4.attention_conv.kernel_projection",
+            "*layers.4.attention_conv.kernel_projection",
+            "layers.4.input_layernorm",
+            "*layers.4.input_layernorm",
+            "layers.4.mlp_conv.kernel_projection",
+            "*layers.4.mlp_conv.kernel_projection",
+            "layers.4.post_attention_layernorm",
+            "*layers.4.post_attention_layernorm",
+            "layers.4.self_attn.k_norm",
+            "*layers.4.self_attn.k_norm",
+            "layers.4.self_attn.k_proj",
+            "*layers.4.self_attn.k_proj",
+            "layers.4.self_attn.o_proj",
+            "*layers.4.self_attn.o_proj",
+            "layers.4.self_attn.q_norm",
+            "*layers.4.self_attn.q_norm",
+            "layers.4.self_attn.q_proj",
+            "*layers.4.self_attn.q_proj",
+            "layers.4.self_attn.v_proj",
+            "*layers.4.self_attn.v_proj",
+            "lilicorr.anchor_norm",
+            "*lilicorr.anchor_norm",
+            "*lilicorr.anchor_out_head",
+            "*lilicorr.factor_input_proj",
+            "lilicorr.feature_mlp.down_proj",
+            "*lilicorr.feature_mlp.down_proj",
+            "lilicorr.feature_mlp.up_proj",
+            "*lilicorr.feature_mlp.up_proj",
+            "lilicorr.feature_norm",
+            "*lilicorr.feature_norm",
+            "*lilicorr.in_head",
+            "lilicorr.layers.0.attn_norm",
+            "*lilicorr.layers.0.attn_norm",
+            "lilicorr.layers.0.mlp_norm",
+            "*lilicorr.layers.0.mlp_norm",
+            "lilicorr.layers.1.attn_norm",
+            "*lilicorr.layers.1.attn_norm",
+            "lilicorr.layers.1.mlp_norm",
+            "*lilicorr.layers.1.mlp_norm",
+            "*lilicorr.out_head",
+            "lilicorr.output_norm",
+            "*lilicorr.output_norm",
+            "norm",
+            "*norm",
+            "lm_head",
+            "*lm_head",
+            "*qkv_proj"
+          ],
+          "group_size": 16,
+          "kv_cache_quant_algo": null,
+          "quant_algo": "W4A16_NVFP4"
+        }
+      },
+      "hf_refs": [
+        "main"
+      ],
+      "hf_repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-LiLiCorr",
+      "hf_revision": "4c6a5613b6d887194a3a5493e3a18a5b3930bb86",
+      "kind": "model",
+      "model_config": {
+        "architectures": [
+          "LiLiCorrDraftModel"
+        ],
+        "hidden_size": 4096,
+        "max_position_embeddings": 262144,
+        "model_type": "qwen3",
+        "num_hidden_layers": 5,
+        "tie_word_embeddings": false,
+        "torch_dtype": "bfloat16",
+        "vocab_size": 131072
+      },
+      "mtp_tensor_count": 0,
+      "origin": "hf_snapshot",
+      "other_weight_artifacts": [],
+      "path": "/home/gopal21/.cache/huggingface/hub/models--nvidia--NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB-LiLiCorr/snapshots/4c6a5613b6d887194a3a5493e3a18a5b3930bb86",
+      "quantization_config": {
+        "exclude_modules": [
+          "*attention_conv*",
+          "*mlp_conv*",
+          "*self_attn*",
+          "*norm",
+          "*lilicorr.anchor_out_head",
+          "*lilicorr.factor_input_proj",
+          "lilicorr.feature_mlp*",
+          "*lilicorr.feature_mlp.up_proj",
+          "*lilicorr.feature_mlp.down_proj",
+          "*lilicorr.in_head",
+          "*lilicorr.out_head",
+          "*qkv_proj",
+          "*lm_head"
+        ],
+        "group_size": 16,
+        "ignore": [
+          "*attention_conv*",
+          "*mlp_conv*",
+          "*self_attn*",
+          "*norm",
+          "*lilicorr.anchor_out_head",
+          "*lilicorr.factor_input_proj",
+          "lilicorr.feature_mlp*",
+          "*lilicorr.feature_mlp.up_proj",
+          "*lilicorr.feature_mlp.down_proj",
+          "*lilicorr.in_head",
+          "*lilicorr.out_head",
+          "*qkv_proj",
+          "*lm_head"
+        ],
+        "kv_cache_quant_algo": null,
+        "quant_algo": "W4A16_NVFP4",
+        "quant_method": "modelopt_fp4"
+      },
+      "status": "incomplete",
+      "structural_only": true,
+      "tensor_count": 179,
+      "tensor_dtypes": {
+        "BF16": 104,
+        "F32": 25,
+        "F8_E4M3": 25,
+        "U8": 25
+      },
+      "tokenizer_assets": [],
+      "tokenizer_metadata": {},
+      "unreferenced_safetensors": [],
+      "warnings": [
+        "chat template not found; may require an explicit serving template"
+      ],
+      "weight_bytes": 962485872,
+      "weight_files": [
+        {
+          "exists": true,
+          "file_bytes": 962485872,
+          "header_bytes": 18872,
+          "name": "model.safetensors",
+          "symlink": true,
+          "tensor_count": 179
+        }
+      ],
+      "weight_gib": 0.8964
+    },
+    {
+      "chat_template_present": true,
+      "errors": [],
+      "hf_quant_config": {
+        "quantization": {
+          "kv_cache_quant_algo": null,
+          "quant_algo": "MIXED_PRECISION"
+        }
+      },
+      "hf_refs": [
+        "main"
+      ],
+      "hf_repo": "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",
+      "hf_revision": "c6cc2e8ffa353403213d6b9b18aaf8eb684d705a",
+      "kind": "model",
+      "model_config": {
+        "architectures": [
+          "NemotronH_Omni_Reasoning_V3"
+        ],
+        "dtype": "bfloat16",
+        "eos_token_id": 11,
+        "model_type": "nemotron_h_omni",
+        "tie_word_embeddings": false
+      },
+      "mtp_tensor_count": 0,
+      "origin": "hf_snapshot",
+      "other_weight_artifacts": [],
+      "path": "/home/gopal21/.cache/huggingface/hub/models--nvidia--NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB/snapshots/c6cc2e8ffa353403213d6b9b18aaf8eb684d705a",
+      "quantization_config": {
+        "ignore": [],
+        "quant_algo": "MIXED_PRECISION",
+        "quant_method": "modelopt"
+      },
+      "status": "structurally_complete",
+      "structural_only": true,
+      "tensor_count": 28885,
+      "tensor_dtypes": {
+        "BF16": 761,
+        "F32": 122,
+        "F8_E4M3": 80,
+        "I64": 1,
+        "U8": 27921
+      },
+      "tokenizer_assets": [
+        {
+          "bytes": 12514,
+          "exists": true,
+          "name": "chat_template.jinja",
+          "symlink": true
+        },
+        {
+          "bytes": 17077366,
+          "exists": true,
+          "name": "tokenizer.json",
+          "symlink": true
+        },
+        {
+          "bytes": 617,
+          "exists": true,
+          "name": "tokenizer_config.json",
+          "symlink": true
+        }
+      ],
+      "tokenizer_metadata": {
+        "model_max_length": 262144,
+        "padding_side": "left",
+        "tokenizer_class": "TokenizersBackend"
+      },
+      "unreferenced_safetensors": [],
+      "warnings": [],
+      "weight_bytes": 24083745496,
+      "weight_files": [
+        {
+          "exists": true,
+          "file_bytes": 1644175760,
+          "header_bytes": 400,
+          "name": "model-00001-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 3
+        },
+        {
+          "exists": true,
+          "file_bytes": 61765944,
+          "header_bytes": 1584,
+          "name": "model-00002-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 13
+        },
+        {
+          "exists": true,
+          "file_bytes": 281832856,
+          "header_bytes": 68056,
+          "name": "model-00003-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 487
+        },
+        {
+          "exists": true,
+          "file_bytes": 61765944,
+          "header_bytes": 1584,
+          "name": "model-00004-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 13
+        },
+        {
+          "exists": true,
+          "file_bytes": 216952088,
+          "header_bytes": 67928,
+          "name": "model-00005-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 487
+        },
+        {
+          "exists": true,
+          "file_bytes": 61765944,
+          "header_bytes": 1584,
+          "name": "model-00006-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 13
+        },
+        {
+          "exists": true,
+          "file_bytes": 281832856,
+          "header_bytes": 68056,
+          "name": "model-00007-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 487
+        },
+        {
+          "exists": true,
+          "file_bytes": 61765944,
+          "header_bytes": 1584,
+          "name": "model-00008-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 13
+        },
+        {
+          "exists": true,
+          "file_bytes": 37888672,
+          "header_bytes": 672,
+          "name": "model-00009-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 5
+        },
+        {
+          "exists": true,
+          "file_bytes": 392672584,
+          "header_bytes": 86152,
+          "name": "model-00010-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 615
+        },
+        {
+          "exists": true,
+          "file_bytes": 61765944,
+          "header_bytes": 1584,
+          "name": "model-00011-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 13
+        },
+        {
+          "exists": true,
+          "file_bytes": 314273704,
+          "header_bytes": 68584,
+          "name": "model-00012-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 487
+        },
+        {
+          "exists": true,
+          "file_bytes": 61765960,
+          "header_bytes": 1600,
+          "name": "model-00013-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 13
+        },
+        {
+          "exists": true,
+          "file_bytes": 281833344,
+          "header_bytes": 68544,
+          "name": "model-00014-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 487
+        },
+        {
+          "exists": true,
+          "file_bytes": 61765960,
+          "header_bytes": 1600,
+          "name": "model-00015-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 13
+        },
+        {
+          "exists": true,
+          "file_bytes": 281833344,
+          "header_bytes": 68544,
+          "name": "model-00016-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 487
+        },
+        {
+          "exists": true,
+          "file_bytes": 61765960,
+          "header_bytes": 1600,
+          "name": "model-00017-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 13
+        },
+        {
+          "exists": true,
+          "file_bytes": 37888680,
+          "header_bytes": 680,
+          "name": "model-00018-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 5
+        },
+        {
+          "exists": true,
+          "file_bytes": 392673200,
+          "header_bytes": 86768,
+          "name": "model-00019-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 615
+        },
+        {
+          "exists": true,
+          "file_bytes": 61765960,
+          "header_bytes": 1600,
+          "name": "model-00020-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 13
+        },
+        {
+          "exists": true,
+          "file_bytes": 351582080,
+          "header_bytes": 86720,
+          "name": "model-00021-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 615
+        },
+        {
+          "exists": true,
+          "file_bytes": 61765960,
+          "header_bytes": 1600,
+          "name": "model-00022-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 13
+        },
+        {
+          "exists": true,
+          "file_bytes": 607865224,
+          "header_bytes": 123592,
+          "name": "model-00023-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 871
+        },
+        {
+          "exists": true,
+          "file_bytes": 61765960,
+          "header_bytes": 1600,
+          "name": "model-00024-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 13
+        },
+        {
+          "exists": true,
+          "file_bytes": 549472184,
+          "header_bytes": 123128,
+          "name": "model-00025-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 871
+        },
+        {
+          "exists": true,
+          "file_bytes": 61765960,
+          "header_bytes": 1600,
+          "name": "model-00026-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 13
+        },
+        {
+          "exists": true,
+          "file_bytes": 37888680,
+          "header_bytes": 680,
+          "name": "model-00027-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 5
+        },
+        {
+          "exists": true,
+          "file_bytes": 281833344,
+          "header_bytes": 68544,
+          "name": "model-00028-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 487
+        },
+        {
+          "exists": true,
+          "file_bytes": 61765960,
+          "header_bytes": 1600,
+          "name": "model-00029-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 13
+        },
+        {
+          "exists": true,
+          "file_bytes": 549472184,
+          "header_bytes": 123128,
+          "name": "model-00030-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 871
+        },
+        {
+          "exists": true,
+          "file_bytes": 61765960,
+          "header_bytes": 1600,
+          "name": "model-00031-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 13
+        },
+        {
+          "exists": true,
+          "file_bytes": 433764608,
+          "header_bytes": 87104,
+          "name": "model-00032-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 615
+        },
+        {
+          "exists": true,
+          "file_bytes": 61765960,
+          "header_bytes": 1600,
+          "name": "model-00033-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 13
+        },
+        {
+          "exists": true,
+          "file_bytes": 392673200,
+          "header_bytes": 86768,
+          "name": "model-00034-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 615
+        },
+        {
+          "exists": true,
+          "file_bytes": 61765960,
+          "header_bytes": 1600,
+          "name": "model-00035-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 13
+        },
+        {
+          "exists": true,
+          "file_bytes": 549472184,
+          "header_bytes": 123128,
+          "name": "model-00036-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 871
+        },
+        {
+          "exists": true,
+          "file_bytes": 61765960,
+          "header_bytes": 1600,
+          "name": "model-00037-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 13
+        },
+        {
+          "exists": true,
+          "file_bytes": 37888680,
+          "header_bytes": 680,
+          "name": "model-00038-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 5
+        },
+        {
+          "exists": true,
+          "file_bytes": 471072688,
+          "header_bytes": 104944,
+          "name": "model-00039-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 743
+        },
+        {
+          "exists": true,
+          "file_bytes": 61765960,
+          "header_bytes": 1600,
+          "name": "model-00040-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 13
+        },
+        {
+          "exists": true,
+          "file_bytes": 421330824,
+          "header_bytes": 104904,
+          "name": "model-00041-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 743
+        },
+        {
+          "exists": true,
+          "file_bytes": 61765960,
+          "header_bytes": 1600,
+          "name": "model-00042-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 13
+        },
+        {
+          "exists": true,
+          "file_bytes": 471072688,
+          "header_bytes": 104944,
+          "name": "model-00043-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 743
+        },
+        {
+          "exists": true,
+          "file_bytes": 61765960,
+          "header_bytes": 1600,
+          "name": "model-00044-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 13
+        },
+        {
+          "exists": true,
+          "file_bytes": 607865224,
+          "header_bytes": 123592,
+          "name": "model-00045-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 871
+        },
+        {
+          "exists": true,
+          "file_bytes": 61765960,
+          "header_bytes": 1600,
+          "name": "model-00046-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 13
+        },
+        {
+          "exists": true,
+          "file_bytes": 520814912,
+          "header_bytes": 105344,
+          "name": "model-00047-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 743
+        },
+        {
+          "exists": true,
+          "file_bytes": 61765960,
+          "header_bytes": 1600,
+          "name": "model-00048-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 13
+        },
+        {
+          "exists": true,
+          "file_bytes": 37888680,
+          "header_bytes": 680,
+          "name": "model-00049-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 5
+        },
+        {
+          "exists": true,
+          "file_bytes": 694915528,
+          "header_bytes": 141832,
+          "name": "model-00050-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 999
+        },
+        {
+          "exists": true,
+          "file_bytes": 61765960,
+          "header_bytes": 1600,
+          "name": "model-00051-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 13
+        },
+        {
+          "exists": true,
+          "file_bytes": 607865224,
+          "header_bytes": 123592,
+          "name": "model-00052-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 871
+        },
+        {
+          "exists": true,
+          "file_bytes": 61765960,
+          "header_bytes": 1600,
+          "name": "model-00053-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 13
+        },
+        {
+          "exists": true,
+          "file_bytes": 314273704,
+          "header_bytes": 68584,
+          "name": "model-00054-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 487
+        },
+        {
+          "exists": true,
+          "file_bytes": 61765960,
+          "header_bytes": 1600,
+          "name": "model-00055-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 13
+        },
+        {
+          "exists": true,
+          "file_bytes": 471072688,
+          "header_bytes": 104944,
+          "name": "model-00056-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 743
+        },
+        {
+          "exists": true,
+          "file_bytes": 61765960,
+          "header_bytes": 1600,
+          "name": "model-00057-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 13
+        },
+        {
+          "exists": true,
+          "file_bytes": 520814912,
+          "header_bytes": 105344,
+          "name": "model-00058-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 743
+        },
+        {
+          "exists": true,
+          "file_bytes": 61765960,
+          "header_bytes": 1600,
+          "name": "model-00059-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 13
+        },
+        {
+          "exists": true,
+          "file_bytes": 37888680,
+          "header_bytes": 680,
+          "name": "model-00060-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 5
+        },
+        {
+          "exists": true,
+          "file_bytes": 351582080,
+          "header_bytes": 86720,
+          "name": "model-00061-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 615
+        },
+        {
+          "exists": true,
+          "file_bytes": 61765960,
+          "header_bytes": 1600,
+          "name": "model-00062-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 13
+        },
+        {
+          "exists": true,
+          "file_bytes": 314273704,
+          "header_bytes": 68584,
+          "name": "model-00063-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 487
+        },
+        {
+          "exists": true,
+          "file_bytes": 61765960,
+          "header_bytes": 1600,
+          "name": "model-00064-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 13
+        },
+        {
+          "exists": true,
+          "file_bytes": 314273704,
+          "header_bytes": 68584,
+          "name": "model-00065-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 487
+        },
+        {
+          "exists": true,
+          "file_bytes": 61765960,
+          "header_bytes": 1600,
+          "name": "model-00066-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 13
+        },
+        {
+          "exists": true,
+          "file_bytes": 281833344,
+          "header_bytes": 68544,
+          "name": "model-00067-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 487
+        },
+        {
+          "exists": true,
+          "file_bytes": 61765960,
+          "header_bytes": 1600,
+          "name": "model-00068-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 13
+        },
+        {
+          "exists": true,
+          "file_bytes": 281833344,
+          "header_bytes": 68544,
+          "name": "model-00069-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 487
+        },
+        {
+          "exists": true,
+          "file_bytes": 61765960,
+          "header_bytes": 1600,
+          "name": "model-00070-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 13
+        },
+        {
+          "exists": true,
+          "file_bytes": 37888680,
+          "header_bytes": 680,
+          "name": "model-00071-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 5
+        },
+        {
+          "exists": true,
+          "file_bytes": 421330824,
+          "header_bytes": 104904,
+          "name": "model-00072-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 743
+        },
+        {
+          "exists": true,
+          "file_bytes": 61765960,
+          "header_bytes": 1600,
+          "name": "model-00073-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 13
+        },
+        {
+          "exists": true,
+          "file_bytes": 471072688,
+          "header_bytes": 104944,
+          "name": "model-00074-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 743
+        },
+        {
+          "exists": true,
+          "file_bytes": 61765960,
+          "header_bytes": 1600,
+          "name": "model-00075-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 13
+        },
+        {
+          "exists": true,
+          "file_bytes": 549472184,
+          "header_bytes": 123128,
+          "name": "model-00076-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 871
+        },
+        {
+          "exists": true,
+          "file_bytes": 61765960,
+          "header_bytes": 1600,
+          "name": "model-00077-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 13
+        },
+        {
+          "exists": true,
+          "file_bytes": 607865224,
+          "header_bytes": 123592,
+          "name": "model-00078-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 871
+        },
+        {
+          "exists": true,
+          "file_bytes": 61765960,
+          "header_bytes": 1600,
+          "name": "model-00079-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 13
+        },
+        {
+          "exists": true,
+          "file_bytes": 37888680,
+          "header_bytes": 680,
+          "name": "model-00080-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 5
+        },
+        {
+          "exists": true,
+          "file_bytes": 694915528,
+          "header_bytes": 141832,
+          "name": "model-00081-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 999
+        },
+        {
+          "exists": true,
+          "file_bytes": 61765960,
+          "header_bytes": 1600,
+          "name": "model-00082-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 13
+        },
+        {
+          "exists": true,
+          "file_bytes": 607865224,
+          "header_bytes": 123592,
+          "name": "model-00083-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 871
+        },
+        {
+          "exists": true,
+          "file_bytes": 61765960,
+          "header_bytes": 1600,
+          "name": "model-00084-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 13
+        },
+        {
+          "exists": true,
+          "file_bytes": 607865224,
+          "header_bytes": 123592,
+          "name": "model-00085-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 871
+        },
+        {
+          "exists": true,
+          "file_bytes": 61765960,
+          "header_bytes": 1600,
+          "name": "model-00086-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 13
+        },
+        {
+          "exists": true,
+          "file_bytes": 694915528,
+          "header_bytes": 141832,
+          "name": "model-00087-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 999
+        },
+        {
+          "exists": true,
+          "file_bytes": 61765960,
+          "header_bytes": 1600,
+          "name": "model-00088-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 13
+        },
+        {
+          "exists": true,
+          "file_bytes": 520814912,
+          "header_bytes": 105344,
+          "name": "model-00089-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 743
+        },
+        {
+          "exists": true,
+          "file_bytes": 1684771096,
+          "header_bytes": 50416,
+          "name": "model-00090-of-00090.safetensors",
+          "symlink": true,
+          "tensor_count": 394
+        }
+      ],
+      "weight_gib": 22.4297,
+      "weight_index": "model.safetensors.index.json"
+    },
+    {
+      "chat_template_present": true,
+      "errors": [],
+      "hf_quant_config": {
+        "quantization": {
+          "exclude_modules": [
+            "mtp.layers.0*",
+            "mtp*"
+          ],
+          "kv_cache_quant_algo": "FP8",
+          "quant_algo": "MIXED_PRECISION"
+        }
+      },
+      "hf_refs": [
+        "main"
+      ],
+      "hf_repo": "nvidia/Qwen3.6-35B-A3B-NVFP4",
+      "hf_revision": "1355db6a052410cfd62085d94b58866fd0f2c3c5",
+      "kind": "model",
+      "model_config": {
+        "architectures": [
+          "Qwen3_5MoeForConditionalGeneration"
+        ],
+        "bos_token_id": 248044,
+        "dtype": "bfloat16",
+        "eos_token_id": 248044,
+        "hidden_size": 2048,
+        "max_position_embeddings": 262144,
+        "model_type": "qwen3_5_moe_text",
+        "mtp_num_hidden_layers": 1,
+        "num_experts": 256,
+        "num_experts_per_tok": 8,
+        "num_hidden_layers": 40,
+        "tie_word_embeddings": false,
+        "vocab_size": 248320
+      },
+      "mtp_tensor_count": 19,
+      "origin": "hf_snapshot",
+      "other_weight_artifacts": [],
+      "path": "/home/gopal21/.cache/huggingface/hub/models--nvidia--Qwen3.6-35B-A3B-NVFP4/snapshots/1355db6a052410cfd62085d94b58866fd0f2c3c5",
+      "quantization_config": {
+        "ignore": [
+          "mtp.layers.0*",
+          "mtp*"
+        ],
+        "quant_algo": "MIXED_PRECISION",
+        "quant_method": "modelopt"
+      },
+      "status": "structurally_complete",
+      "structural_only": true,
+      "tensor_count": 124468,
+      "tensor_dtypes": {
+        "BF16": 714,
+        "F32": 61942,
+        "F8_E4M3": 30971,
+        "U8": 30841
+      },
+      "tokenizer_assets": [
+        {
+          "bytes": 7764,
+          "exists": true,
+          "name": "chat_template.jinja",
+          "symlink": true
+        },
+        {
+          "bytes": 12807982,
+          "exists": true,
+          "name": "tokenizer.json",
+          "symlink": true
+        },
+        {
+          "bytes": 16718,
+          "exists": true,
+          "name": "tokenizer_config.json",
+          "symlink": true
+        },
+        {
+          "bytes": 6722759,
+          "exists": true,
+          "name": "vocab.json",
+          "symlink": true
+        }
+      ],
+      "tokenizer_metadata": {
+        "add_bos_token": false,
+        "model_max_length": 262144,
+        "tokenizer_class": "Qwen2Tokenizer"
+      },
+      "unreferenced_safetensors": [],
+      "warnings": [],
+      "weight_bytes": 23424338320,
+      "weight_files": [
+        {
+          "exists": true,
+          "file_bytes": 10006877608,
+          "header_bytes": 6937608,
+          "name": "model-00001-of-00003.safetensors",
+          "symlink": true,
+          "tensor_count": 51662
+        },
+        {
+          "exists": true,
+          "file_bytes": 10003595752,
+          "header_bytes": 8566496,
+          "name": "model-00002-of-00003.safetensors",
+          "symlink": true,
+          "tensor_count": 63484
+        },
+        {
+          "exists": true,
+          "file_bytes": 3413864960,
+          "header_bytes": 1253360,
+          "name": "model-00003-of-00003.safetensors",
+          "symlink": true,
+          "tensor_count": 9322
+        }
+      ],
+      "weight_gib": 21.8156,
+      "weight_index": "model.safetensors.index.json"
+    },
+    {
+      "chat_template_present": true,
+      "errors": [],
+      "hf_refs": [
+        "main"
+      ],
+      "hf_repo": "ukisai/Swift-1.5-Ornith-9B",
+      "hf_revision": "bae03b94f4a635f6d2b347ebfc6cba8c7fd08ef6",
+      "kind": "model",
+      "model_config": {
+        "architectures": [
+          "Qwen3_5ForConditionalGeneration"
+        ],
+        "bos_token_id": null,
+        "dtype": "bfloat16",
+        "eos_token_id": 248044,
+        "hidden_size": 4096,
+        "max_position_embeddings": 262144,
+        "model_type": "qwen3_5_text",
+        "mtp_num_hidden_layers": 1,
+        "num_hidden_layers": 32,
+        "tie_word_embeddings": false,
+        "vocab_size": 248320
+      },
+      "mtp_tensor_count": 15,
+      "origin": "hf_snapshot",
+      "other_weight_artifacts": [],
+      "path": "/home/gopal21/.cache/huggingface/hub/models--ukisai--Swift-1.5-Ornith-9B/snapshots/bae03b94f4a635f6d2b347ebfc6cba8c7fd08ef6",
+      "status": "structurally_complete",
+      "structural_only": true,
+      "tensor_count": 775,
+      "tensor_dtypes": {
+        "BF16": 775
+      },
+      "tokenizer_assets": [
+        {
+          "bytes": 7593,
+          "exists": true,
+          "name": "chat_template.jinja",
+          "symlink": true
+        },
+        {
+          "bytes": 3353259,
+          "exists": true,
+          "name": "merges.txt",
+          "symlink": true
+        },
+        {
+          "bytes": 12807982,
+          "exists": true,
+          "name": "tokenizer.json",
+          "symlink": true
+        },
+        {
+          "bytes": 16710,
+          "exists": true,
+          "name": "tokenizer_config.json",
+          "symlink": true
+        },
+        {
+          "bytes": 6722759,
+          "exists": true,
+          "name": "vocab.json",
+          "symlink": true
+        }
+      ],
+      "tokenizer_metadata": {
+        "add_bos_token": false,
+        "model_max_length": 262144,
+        "tokenizer_class": "Qwen2Tokenizer"
+      },
+      "unreferenced_safetensors": [],
+      "warnings": [],
+      "weight_bytes": 19306303976,
+      "weight_files": [
+        {
+          "exists": true,
+          "file_bytes": 4911674520,
+          "header_bytes": 46264,
+          "name": "model-00001-of-00004.safetensors",
+          "symlink": true,
+          "tensor_count": 398
+        },
+        {
+          "exists": true,
+          "file_bytes": 4954211184,
+          "header_bytes": 19312,
+          "name": "model-00002-of-00004.safetensors",
+          "symlink": true,
+          "tensor_count": 148
+        },
+        {
+          "exists": true,
+          "file_bytes": 4988356944,
+          "header_bytes": 20432,
+          "name": "model-00003-of-00004.safetensors",
+          "symlink": true,
+          "tensor_count": 156
+        },
+        {
+          "exists": true,
+          "file_bytes": 4452061328,
+          "header_bytes": 9232,
+          "name": "model-00004-of-00004.safetensors",
+          "symlink": true,
+          "tensor_count": 73
+        }
+      ],
+      "weight_gib": 17.9804,
+      "weight_index": "model.safetensors.index.json"
+    },
+    {
+      "chat_template_present": true,
+      "errors": [],
+      "hf_quant_config": {
+        "quantization": {
+          "exclude_modules": [
+            "mtp*",
+            "mtp.layers.0*"
+          ],
+          "kv_cache_quant_algo": null,
+          "quant_algo": "MIXED_PRECISION"
+        }
+      },
+      "hf_refs": [
+        "main"
+      ],
+      "hf_repo": "ukisai/Swift-1.5-Qwen3.8-27b-NVFP4",
+      "hf_revision": "25482027debd5485e8108897ba9fed8d3ba16595",
+      "kind": "model",
+      "model_config": {
+        "architectures": [
+          "Qwen3_5ForConditionalGeneration"
+        ],
+        "bos_token_id": 248044,
+        "dtype": "bfloat16",
+        "eos_token_id": 248044,
+        "hidden_size": 5120,
+        "max_position_embeddings": 262144,
+        "model_type": "qwen3_5_text",
+        "mtp_num_hidden_layers": 1,
+        "num_hidden_layers": 64,
+        "tie_word_embeddings": false,
+        "vocab_size": 248320
+      },
+      "mtp_tensor_count": 15,
+      "origin": "hf_snapshot",
+      "other_weight_artifacts": [],
+      "path": "/home/gopal21/.cache/huggingface/hub/models--ukisai--Swift-1.5-Qwen3.8-27b-NVFP4/snapshots/25482027debd5485e8108897ba9fed8d3ba16595",
+      "quantization_config": {
+        "ignore": [
+          "mtp*",
+          "mtp.layers.0*"
+        ],
+        "quant_algo": "MIXED_PRECISION",
+        "quant_method": "modelopt"
+      },
+      "status": "structurally_complete",
+      "structural_only": true,
+      "tensor_count": 2194,
+      "tensor_dtypes": {
+        "BF16": 798,
+        "F32": 802,
+        "F8_E4M3": 401,
+        "U8": 193
+      },
+      "tokenizer_assets": [
+        {
+          "bytes": 8952,
+          "exists": true,
+          "name": "chat_template.jinja",
+          "symlink": true
+        },
+        {
+          "bytes": 3353259,
+          "exists": true,
+          "name": "merges.txt",
+          "symlink": true
+        },
+        {
+          "bytes": 12809320,
+          "exists": true,
+          "name": "tokenizer.json",
+          "symlink": true
+        },
+        {
+          "bytes": 17928,
+          "exists": true,
+          "name": "tokenizer_config.json",
+          "symlink": true
+        },
+        {
+          "bytes": 6722759,
+          "exists": true,
+          "name": "vocab.json",
+          "symlink": true
+        }
+      ],
+      "tokenizer_metadata": {
+        "add_bos_token": false,
+        "model_max_length": 262144,
+        "tokenizer_class": "Qwen2Tokenizer"
+      },
+      "unreferenced_safetensors": [],
+      "warnings": [],
+      "weight_bytes": 21921695568,
+      "weight_files": [
+        {
+          "exists": true,
+          "file_bytes": 4998045552,
+          "header_bytes": 58296,
+          "name": "model-00001-of-00005.safetensors",
+          "symlink": true,
+          "tensor_count": 498
+        },
+        {
+          "exists": true,
+          "file_bytes": 4967606040,
+          "header_bytes": 67296,
+          "name": "model-00002-of-00005.safetensors",
+          "symlink": true,
+          "tensor_count": 545
+        },
+        {
+          "exists": true,
+          "file_bytes": 4962035216,
+          "header_bytes": 67040,
+          "name": "model-00003-of-00005.safetensors",
+          "symlink": true,
+          "tensor_count": 542
+        },
+        {
+          "exists": true,
+          "file_bytes": 4991280104,
+          "header_bytes": 67072,
+          "name": "model-00004-of-00005.safetensors",
+          "symlink": true,
+          "tensor_count": 542
+        },
+        {
+          "exists": true,
+          "file_bytes": 2002728656,
+          "header_bytes": 7792,
+          "name": "model-00005-of-00005.safetensors",
+          "symlink": true,
+          "tensor_count": 67
+        }
+      ],
+      "weight_gib": 20.4162,
+      "weight_index": "model.safetensors.index.json"
+    },
+    {
+      "chat_template_present": true,
+      "errors": [],
+      "hf_refs": [
+        "main"
+      ],
+      "hf_repo": "ukisai/Swift-1.5-Qwen3.8-27b",
+      "hf_revision": "b4c84d42903a8646b25857eb2827288d92ed85a4",
+      "kind": "model",
+      "model_config": {
+        "architectures": [
+          "Qwen3_5ForConditionalGeneration"
+        ],
+        "bos_token_id": 248044,
+        "dtype": "bfloat16",
+        "eos_token_id": 248044,
+        "hidden_size": 5120,
+        "max_position_embeddings": 262144,
+        "model_type": "qwen3_5_text",
+        "mtp_num_hidden_layers": 1,
+        "num_hidden_layers": 64,
+        "tie_word_embeddings": false,
+        "vocab_size": 248320
+      },
+      "mtp_tensor_count": 15,
+      "origin": "hf_snapshot",
+      "other_weight_artifacts": [],
+      "path": "/home/gopal21/.cache/huggingface/hub/models--ukisai--Swift-1.5-Qwen3.8-27b/snapshots/b4c84d42903a8646b25857eb2827288d92ed85a4",
+      "status": "structurally_complete",
+      "structural_only": true,
+      "tensor_count": 1199,
+      "tensor_dtypes": {
+        "BF16": 1199
+      },
+      "tokenizer_assets": [
+        {
+          "bytes": 8952,
+          "exists": true,
+          "name": "chat_template.jinja",
+          "symlink": true
+        },
+        {
+          "bytes": 3353259,
+          "exists": true,
+          "name": "merges.txt",
+          "symlink": true
+        },
+        {
+          "bytes": 12809320,
+          "exists": true,
+          "name": "tokenizer.json",
+          "symlink": true
+        },
+        {
+          "bytes": 17928,
+          "exists": true,
+          "name": "tokenizer_config.json",
+          "symlink": true
+        },
+        {
+          "bytes": 6722759,
+          "exists": true,
+          "name": "vocab.json",
+          "symlink": true
+        }
+      ],
+      "tokenizer_metadata": {
+        "add_bos_token": false,
+        "model_max_length": 262144,
+        "tokenizer_class": "Qwen2Tokenizer"
+      },
+      "unreferenced_safetensors": [],
+      "warnings": [],
+      "weight_bytes": 55563006776,
+      "weight_files": [
+        {
+          "exists": true,
+          "file_bytes": 3966730552,
+          "header_bytes": 45400,
+          "name": "model-00001-of-00018.safetensors",
+          "symlink": true,
+          "tensor_count": 392
+        },
+        {
+          "exists": true,
+          "file_bytes": 3043080328,
+          "header_bytes": 6152,
+          "name": "model-00002-of-00018.safetensors",
+          "symlink": true,
+          "tensor_count": 47
+        },
+        {
+          "exists": true,
+          "file_bytes": 2542796952,
+          "header_bytes": 152,
+          "name": "model-00003-of-00018.safetensors",
+          "symlink": true,
+          "tensor_count": 1
+        },
+        {
+          "exists": true,
+          "file_bytes": 3988973152,
+          "header_bytes": 9056,
+          "name": "model-00004-of-00018.safetensors",
+          "symlink": true,
+          "tensor_count": 69
+        },
+        {
+          "exists": true,
+          "file_bytes": 2099339864,
+          "header_bytes": 4824,
+          "name": "model-00005-of-00018.safetensors",
+          "symlink": true,
+          "tensor_count": 37
+        },
+        {
+          "exists": true,
+          "file_bytes": 3979553696,
+          "header_bytes": 9952,
+          "name": "model-00006-of-00018.safetensors",
+          "symlink": true,
+          "tensor_count": 76
+        },
+        {
+          "exists": true,
+          "file_bytes": 2108759344,
+          "header_bytes": 3952,
+          "name": "model-00007-of-00018.safetensors",
+          "symlink": true,
+          "tensor_count": 30
+        },
+        {
+          "exists": true,
+          "file_bytes": 3979553696,
+          "header_bytes": 9952,
+          "name": "model-00008-of-00018.safetensors",
+          "symlink": true,
+          "tensor_count": 76
+        },
+        {
+          "exists": true,
+          "file_bytes": 2108759344,
+          "header_bytes": 3952,
+          "name": "model-00009-of-00018.safetensors",
+          "symlink": true,
+          "tensor_count": 30
+        },
+        {
+          "exists": true,
+          "file_bytes": 3979553696,
+          "header_bytes": 9952,
+          "name": "model-00010-of-00018.safetensors",
+          "symlink": true,
+          "tensor_count": 76
+        },
+        {
+          "exists": true,
+          "file_bytes": 2108759344,
+          "header_bytes": 3952,
+          "name": "model-00011-of-00018.safetensors",
+          "symlink": true,
+          "tensor_count": 30
+        },
+        {
+          "exists": true,
+          "file_bytes": 3979553696,
+          "header_bytes": 9952,
+          "name": "model-00012-of-00018.safetensors",
+          "symlink": true,
+          "tensor_count": 76
+        },
+        {
+          "exists": true,
+          "file_bytes": 2108759344,
+          "header_bytes": 3952,
+          "name": "model-00013-of-00018.safetensors",
+          "symlink": true,
+          "tensor_count": 30
+        },
+        {
+          "exists": true,
+          "file_bytes": 3979553696,
+          "header_bytes": 9952,
+          "name": "model-00014-of-00018.safetensors",
+          "symlink": true,
+          "tensor_count": 76
+        },
+        {
+          "exists": true,
+          "file_bytes": 2108759344,
+          "header_bytes": 3952,
+          "name": "model-00015-of-00018.safetensors",
+          "symlink": true,
+          "tensor_count": 30
+        },
+        {
+          "exists": true,
+          "file_bytes": 3979564040,
+          "header_bytes": 10056,
+          "name": "model-00016-of-00018.safetensors",
+          "symlink": true,
+          "tensor_count": 77
+        },
+        {
+          "exists": true,
+          "file_bytes": 2108759344,
+          "header_bytes": 3952,
+          "name": "model-00017-of-00018.safetensors",
+          "symlink": true,
+          "tensor_count": 30
+        },
+        {
+          "exists": true,
+          "file_bytes": 3392197344,
+          "header_bytes": 1760,
+          "name": "model-00018-of-00018.safetensors",
+          "symlink": true,
+          "tensor_count": 16
+        }
+      ],
+      "weight_gib": 51.7471,
+      "weight_index": "model.safetensors.index.json"
+    },
+    {
+      "chat_template_present": true,
+      "errors": [],
+      "hf_refs": [
+        "main"
+      ],
+      "hf_repo": "ukisai/Swift-Qwen3.8-27b",
+      "hf_revision": "6bc57e4eca31ee61d4e92a631978655a78bfa465",
+      "kind": "model",
+      "model_config": {
+        "architectures": [
+          "Qwen3_5ForConditionalGeneration"
+        ],
+        "bos_token_id": 248044,
+        "dtype": "bfloat16",
+        "eos_token_id": 248044,
+        "hidden_size": 5120,
+        "max_position_embeddings": 262144,
+        "model_type": "qwen3_5_text",
+        "mtp_num_hidden_layers": 1,
+        "num_hidden_layers": 64,
+        "tie_word_embeddings": false,
+        "vocab_size": 248320
+      },
+      "mtp_tensor_count": 15,
+      "origin": "hf_snapshot",
+      "other_weight_artifacts": [],
+      "path": "/home/gopal21/.cache/huggingface/hub/models--ukisai--Swift-Qwen3.8-27b/snapshots/6bc57e4eca31ee61d4e92a631978655a78bfa465",
+      "status": "structurally_complete",
+      "structural_only": true,
+      "tensor_count": 1199,
+      "tensor_dtypes": {
+        "BF16": 1199
+      },
+      "tokenizer_assets": [
+        {
+          "bytes": 8952,
+          "exists": true,
+          "name": "chat_template.jinja",
+          "symlink": true
+        },
+        {
+          "bytes": 3353259,
+          "exists": true,
+          "name": "merges.txt",
+          "symlink": true
+        },
+        {
+          "bytes": 12809320,
+          "exists": true,
+          "name": "tokenizer.json",
+          "symlink": true
+        },
+        {
+          "bytes": 17928,
+          "exists": true,
+          "name": "tokenizer_config.json",
+          "symlink": true
+        },
+        {
+          "bytes": 6722759,
+          "exists": true,
+          "name": "vocab.json",
+          "symlink": true
+        }
+      ],
+      "tokenizer_metadata": {
+        "add_bos_token": false,
+        "model_max_length": 262144,
+        "tokenizer_class": "Qwen2Tokenizer"
+      },
+      "unreferenced_safetensors": [],
+      "warnings": [],
+      "weight_bytes": 55563006776,
+      "weight_files": [
+        {
+          "exists": true,
+          "file_bytes": 3966730552,
+          "header_bytes": 45400,
+          "name": "model-00001-of-00018.safetensors",
+          "symlink": true,
+          "tensor_count": 392
+        },
+        {
+          "exists": true,
+          "file_bytes": 3043080328,
+          "header_bytes": 6152,
+          "name": "model-00002-of-00018.safetensors",
+          "symlink": true,
+          "tensor_count": 47
+        },
+        {
+          "exists": true,
+          "file_bytes": 2542796952,
+          "header_bytes": 152,
+          "name": "model-00003-of-00018.safetensors",
+          "symlink": true,
+          "tensor_count": 1
+        },
+        {
+          "exists": true,
+          "file_bytes": 3988973152,
+          "header_bytes": 9056,
+          "name": "model-00004-of-00018.safetensors",
+          "symlink": true,
+          "tensor_count": 69
+        },
+        {
+          "exists": true,
+          "file_bytes": 2099339864,
+          "header_bytes": 4824,
+          "name": "model-00005-of-00018.safetensors",
+          "symlink": true,
+          "tensor_count": 37
+        },
+        {
+          "exists": true,
+          "file_bytes": 3979553696,
+          "header_bytes": 9952,
+          "name": "model-00006-of-00018.safetensors",
+          "symlink": true,
+          "tensor_count": 76
+        },
+        {
+          "exists": true,
+          "file_bytes": 2108759344,
+          "header_bytes": 3952,
+          "name": "model-00007-of-00018.safetensors",
+          "symlink": true,
+          "tensor_count": 30
+        },
+        {
+          "exists": true,
+          "file_bytes": 3979553696,
+          "header_bytes": 9952,
+          "name": "model-00008-of-00018.safetensors",
+          "symlink": true,
+          "tensor_count": 76
+        },
+        {
+          "exists": true,
+          "file_bytes": 2108759344,
+          "header_bytes": 3952,
+          "name": "model-00009-of-00018.safetensors",
+          "symlink": true,
+          "tensor_count": 30
+        },
+        {
+          "exists": true,
+          "file_bytes": 3979553696,
+          "header_bytes": 9952,
+          "name": "model-00010-of-00018.safetensors",
+          "symlink": true,
+          "tensor_count": 76
+        },
+        {
+          "exists": true,
+          "file_bytes": 2108759344,
+          "header_bytes": 3952,
+          "name": "model-00011-of-00018.safetensors",
+          "symlink": true,
+          "tensor_count": 30
+        },
+        {
+          "exists": true,
+          "file_bytes": 3979553696,
+          "header_bytes": 9952,
+          "name": "model-00012-of-00018.safetensors",
+          "symlink": true,
+          "tensor_count": 76
+        },
+        {
+          "exists": true,
+          "file_bytes": 2108759344,
+          "header_bytes": 3952,
+          "name": "model-00013-of-00018.safetensors",
+          "symlink": true,
+          "tensor_count": 30
+        },
+        {
+          "exists": true,
+          "file_bytes": 3979553696,
+          "header_bytes": 9952,
+          "name": "model-00014-of-00018.safetensors",
+          "symlink": true,
+          "tensor_count": 76
+        },
+        {
+          "exists": true,
+          "file_bytes": 2108759344,
+          "header_bytes": 3952,
+          "name": "model-00015-of-00018.safetensors",
+          "symlink": true,
+          "tensor_count": 30
+        },
+        {
+          "exists": true,
+          "file_bytes": 3979564040,
+          "header_bytes": 10056,
+          "name": "model-00016-of-00018.safetensors",
+          "symlink": true,
+          "tensor_count": 77
+        },
+        {
+          "exists": true,
+          "file_bytes": 2108759344,
+          "header_bytes": 3952,
+          "name": "model-00017-of-00018.safetensors",
+          "symlink": true,
+          "tensor_count": 30
+        },
+        {
+          "exists": true,
+          "file_bytes": 3392197344,
+          "header_bytes": 1760,
+          "name": "model-00018-of-00018.safetensors",
+          "symlink": true,
+          "tensor_count": 16
+        }
+      ],
+      "weight_gib": 51.7471,
+      "weight_index": "model.safetensors.index.json"
+    },
+    {
+      "chat_template_present": false,
+      "errors": [
+        "missing or unreadable config.json",
+        "no tokenizer vocabulary/model assets found",
+        "no safetensors weights found"
+      ],
+      "hf_refs": [
+        "main"
+      ],
+      "hf_repo": "unsloth/gemma-4-31B-it-qat-GGUF",
+      "hf_revision": "43cc1aeb31adf47ec06a854507ce552cd9862e6f",
+      "kind": "model",
+      "model_config": {},
+      "mtp_tensor_count": 0,
+      "origin": "hf_snapshot",
+      "other_weight_artifacts": [
+        "gemma-4-31B-it-qat-UD-Q4_K_XL.gguf"
+      ],
+      "path": "/home/gopal21/.cache/huggingface/hub/models--unsloth--gemma-4-31B-it-qat-GGUF/snapshots/43cc1aeb31adf47ec06a854507ce552cd9862e6f",
+      "status": "incomplete",
+      "structural_only": true,
+      "tensor_count": 0,
+      "tensor_dtypes": {},
+      "tokenizer_assets": [],
+      "tokenizer_metadata": {},
+      "unreferenced_safetensors": [],
+      "warnings": [
+        "config does not declare architectures; serving capability unverified",
+        "chat template not found; may require an explicit serving template",
+        "non-safetensors weight artifacts found; not opened or structurally validated"
+      ],
+      "weight_bytes": 0,
+      "weight_files": [],
+      "weight_gib": 0.0
+    },
+    {
+      "adapter_config": {
+        "base_model_name_or_path": "google/gemma-4-31B-it",
+        "bias": "none",
+        "lora_alpha": 32,
+        "peft_type": "LORA",
+        "r": 16,
+        "revision": null,
+        "target_modules": "^model\\.language_model\\.layers\\.\\d+\\.(self_attn\\.(q_proj|k_proj|v_proj|o_proj)|mlp\\.(gate_proj|up_proj|down_proj))$",
+        "task_type": "CAUSAL_LM",
+        "use_dora": false,
+        "use_rslora": false
+      },
+      "chat_template_present": false,
+      "errors": [],
+      "kind": "adapter",
+      "mtp_tensor_count": 0,
+      "origin": "local",
+      "other_weight_artifacts": [],
+      "path": "/home/gopal21/.cache/task4_adapters/31b_vllm",
+      "requires_base_model": true,
+      "status": "structurally_complete",
+      "structural_only": true,
+      "tensor_count": 840,
+      "tensor_dtypes": {
+        "F32": 840
+      },
+      "tokenizer_assets": [],
+      "tokenizer_metadata": {},
+      "unreferenced_safetensors": [],
+      "warnings": [],
+      "weight_bytes": 494595208,
+      "weight_files": [
+        {
+          "exists": true,
+          "file_bytes": 494595208,
+          "header_bytes": 126088,
+          "name": "adapter_model.safetensors",
+          "symlink": false,
+          "tensor_count": 840
+        }
+      ],
+      "weight_gib": 0.4606
+    },
+    {
+      "chat_template_present": true,
+      "errors": [],
+      "kind": "model",
+      "model_config": {
+        "architectures": [
+          "Gemma4ForConditionalGeneration"
+        ],
+        "bos_token_id": 2,
+        "dtype": "bfloat16",
+        "eos_token_id": 1,
+        "hidden_size": 2816,
+        "max_position_embeddings": 262144,
+        "model_type": "gemma4_text",
+        "num_experts": 128,
+        "num_hidden_layers": 30,
+        "tie_word_embeddings": true,
+        "vocab_size": 262144
+      },
+      "mtp_tensor_count": 0,
+      "origin": "local",
+      "other_weight_artifacts": [],
+      "path": "/home/gopal21/.cache/task4_reshard/gemma-4-26B-A4B-it",
+      "status": "structurally_complete",
+      "structural_only": true,
+      "tensor_count": 1013,
+      "tensor_dtypes": {
+        "BF16": 1013
+      },
+      "tokenizer_assets": [
+        {
+          "bytes": 18683,
+          "exists": true,
+          "name": "chat_template.jinja",
+          "symlink": false
+        },
+        {
+          "bytes": 32169626,
+          "exists": true,
+          "name": "tokenizer.json",
+          "symlink": false
+        },
+        {
+          "bytes": 3082,
+          "exists": true,
+          "name": "tokenizer_config.json",
+          "symlink": false
+        }
+      ],
+      "tokenizer_metadata": {
+        "model_max_length": 1000000000000000019884624838656,
+        "padding_side": "left",
+        "tokenizer_class": "GemmaTokenizer"
+      },
+      "unreferenced_safetensors": [],
+      "warnings": [],
+      "weight_bytes": 51612008364,
+      "weight_files": [
+        {
+          "exists": true,
+          "file_bytes": 3618587074,
+          "header_bytes": 3264,
+          "name": "model-00001-of-00014.safetensors",
+          "symlink": false,
+          "tensor_count": 25
+        },
+        {
+          "exists": true,
+          "file_bytes": 4277182086,
+          "header_bytes": 6528,
+          "name": "model-00002-of-00014.safetensors",
+          "symlink": false,
+          "tensor_count": 50
+        },
+        {
+          "exists": true,
+          "file_bytes": 3856172708,
+          "header_bytes": 6304,
+          "name": "model-00003-of-00014.safetensors",
+          "symlink": false,
+          "tensor_count": 48
+        },
+        {
+          "exists": true,
+          "file_bytes": 4283308190,
+          "header_bytes": 6296,
+          "name": "model-00004-of-00014.safetensors",
+          "symlink": false,
+          "tensor_count": 48
+        },
+        {
+          "exists": true,
+          "file_bytes": 3342535652,
+          "header_bytes": 6368,
+          "name": "model-00005-of-00014.safetensors",
+          "symlink": false,
+          "tensor_count": 49
+        },
+        {
+          "exists": true,
+          "file_bytes": 4283308174,
+          "header_bytes": 6280,
+          "name": "model-00006-of-00014.safetensors",
+          "symlink": false,
+          "tensor_count": 48
+        },
+        {
+          "exists": true,
+          "file_bytes": 3350145060,
+          "header_bytes": 7968,
+          "name": "model-00007-of-00014.safetensors",
+          "symlink": false,
+          "tensor_count": 61
+        },
+        {
+          "exists": true,
+          "file_bytes": 4287593694,
+          "header_bytes": 4824,
+          "name": "model-00008-of-00014.safetensors",
+          "symlink": false,
+          "tensor_count": 37
+        },
+        {
+          "exists": true,
+          "file_bytes": 3845761068,
+          "header_bytes": 7976,
+          "name": "model-00009-of-00014.safetensors",
+          "symlink": false,
+          "tensor_count": 61
+        },
+        {
+          "exists": true,
+          "file_bytes": 3861947270,
+          "header_bytes": 6784,
+          "name": "model-00010-of-00014.safetensors",
+          "symlink": false,
+          "tensor_count": 52
+        },
+        {
+          "exists": true,
+          "file_bytes": 3756287172,
+          "header_bytes": 4288,
+          "name": "model-00011-of-00014.safetensors",
+          "symlink": false,
+          "tensor_count": 33
+        },
+        {
+          "exists": true,
+          "file_bytes": 4283308142,
+          "header_bytes": 6248,
+          "name": "model-00012-of-00014.safetensors",
+          "symlink": false,
+          "tensor_count": 48
+        },
+        {
+          "exists": true,
+          "file_bytes": 3985468890,
+          "header_bytes": 59768,
+          "name": "model-00013-of-00014.safetensors",
+          "symlink": false,
+          "tensor_count": 430
+        },
+        {
+          "exists": true,
+          "file_bytes": 580403184,
+          "header_bytes": 3056,
+          "name": "model-00014-of-00014.safetensors",
+          "symlink": false,
+          "tensor_count": 23
+        }
+      ],
+      "weight_gib": 48.0674,
+      "weight_index": "model.safetensors.index.json"
+    },
+    {
+      "chat_template_present": true,
+      "errors": [],
+      "kind": "model",
+      "model_config": {
+        "architectures": [
+          "Gemma4ForConditionalGeneration"
+        ],
+        "bos_token_id": 2,
+        "dtype": "bfloat16",
+        "eos_token_id": 1,
+        "hidden_size": 5376,
+        "max_position_embeddings": 262144,
+        "model_type": "gemma4_text",
+        "num_experts": null,
+        "num_hidden_layers": 60,
+        "tie_word_embeddings": true,
+        "vocab_size": 262144
+      },
+      "mtp_tensor_count": 0,
+      "origin": "local",
+      "other_weight_artifacts": [],
+      "path": "/home/gopal21/.cache/task4_reshard/gemma-4-31B-it",
+      "status": "structurally_complete",
+      "structural_only": true,
+      "tensor_count": 1188,
+      "tensor_dtypes": {
+        "BF16": 1188
+      },
+      "tokenizer_assets": [
+        {
+          "bytes": 18683,
+          "exists": true,
+          "name": "chat_template.jinja",
+          "symlink": false
+        },
+        {
+          "bytes": 32169626,
+          "exists": true,
+          "name": "tokenizer.json",
+          "symlink": false
+        },
+        {
+          "bytes": 3082,
+          "exists": true,
+          "name": "tokenizer_config.json",
+          "symlink": false
+        }
+      ],
+      "tokenizer_metadata": {
+        "model_max_length": 1000000000000000019884624838656,
+        "padding_side": "left",
+        "tokenizer_class": "GemmaTokenizer"
+      },
+      "unreferenced_safetensors": [],
+      "warnings": [],
+      "weight_bytes": 62546336480,
+      "weight_files": [
+        {
+          "exists": true,
+          "file_bytes": 4251312164,
+          "header_bytes": 2592,
+          "name": "model-00001-of-00015.safetensors",
+          "symlink": false,
+          "tensor_count": 20
+        },
+        {
+          "exists": true,
+          "file_bytes": 4095923226,
+          "header_bytes": 8208,
+          "name": "model-00002-of-00015.safetensors",
+          "symlink": false,
+          "tensor_count": 63
+        },
+        {
+          "exists": true,
+          "file_bytes": 4294092192,
+          "header_bytes": 7576,
+          "name": "model-00003-of-00015.safetensors",
+          "symlink": false,
+          "tensor_count": 58
+        },
+        {
+          "exists": true,
+          "file_bytes": 4095889930,
+          "header_bytes": 7680,
+          "name": "model-00004-of-00015.safetensors",
+          "symlink": false,
+          "tensor_count": 59
+        },
+        {
+          "exists": true,
+          "file_bytes": 4283083048,
+          "header_bytes": 7968,
+          "name": "model-00005-of-00015.safetensors",
+          "symlink": false,
+          "tensor_count": 61
+        },
+        {
+          "exists": true,
+          "file_bytes": 4106931738,
+          "header_bytes": 7696,
+          "name": "model-00006-of-00015.safetensors",
+          "symlink": false,
+          "tensor_count": 59
+        },
+        {
+          "exists": true,
+          "file_bytes": 4283093944,
+          "header_bytes": 8112,
+          "name": "model-00007-of-00015.safetensors",
+          "symlink": false,
+          "tensor_count": 62
+        },
+        {
+          "exists": true,
+          "file_bytes": 4106855522,
+          "header_bytes": 6744,
+          "name": "model-00008-of-00015.safetensors",
+          "symlink": false,
+          "tensor_count": 52
+        },
+        {
+          "exists": true,
+          "file_bytes": 4095923242,
+          "header_bytes": 8224,
+          "name": "model-00009-of-00015.safetensors",
+          "symlink": false,
+          "tensor_count": 63
+        },
+        {
+          "exists": true,
+          "file_bytes": 4294092200,
+          "header_bytes": 7584,
+          "name": "model-00010-of-00015.safetensors",
+          "symlink": false,
+          "tensor_count": 58
+        },
+        {
+          "exists": true,
+          "file_bytes": 4095889914,
+          "header_bytes": 7664,
+          "name": "model-00011-of-00015.safetensors",
+          "symlink": false,
+          "tensor_count": 59
+        },
+        {
+          "exists": true,
+          "file_bytes": 4244176326,
+          "header_bytes": 56160,
+          "name": "model-00012-of-00015.safetensors",
+          "symlink": false,
+          "tensor_count": 403
+        },
+        {
+          "exists": true,
+          "file_bytes": 4129039446,
+          "header_bytes": 7248,
+          "name": "model-00013-of-00015.safetensors",
+          "symlink": false,
+          "tensor_count": 55
+        },
+        {
+          "exists": true,
+          "file_bytes": 4151137022,
+          "header_bytes": 8440,
+          "name": "model-00014-of-00015.safetensors",
+          "symlink": false,
+          "tensor_count": 64
+        },
+        {
+          "exists": true,
+          "file_bytes": 4018896566,
+          "header_bytes": 6832,
+          "name": "model-00015-of-00015.safetensors",
+          "symlink": false,
+          "tensor_count": 52
+        }
+      ],
+      "weight_gib": 58.2508,
+      "weight_index": "model.safetensors.index.json"
+    },
+    {
+      "adapter_config": {
+        "base_model_name_or_path": "google/gemma-4-31B-it",
+        "bias": "none",
+        "lora_alpha": 32,
+        "peft_type": "LORA",
+        "r": 16,
+        "revision": null,
+        "target_modules": "^model\\.language_model\\.layers\\.\\d+\\.(self_attn\\.(q_proj|k_proj|v_proj|o_proj)|mlp\\.(gate_proj|up_proj|down_proj))$",
+        "task_type": "CAUSAL_LM",
+        "use_dora": false,
+        "use_rslora": false
+      },
+      "chat_template_present": false,
+      "errors": [],
+      "kind": "adapter",
+      "mtp_tensor_count": 0,
+      "origin": "local",
+      "other_weight_artifacts": [],
+      "path": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/qlora/outputs/31b/adapter",
+      "requires_base_model": true,
+      "status": "structurally_complete",
+      "structural_only": true,
+      "tensor_count": 820,
+      "tensor_dtypes": {
+        "F32": 820
+      },
+      "tokenizer_assets": [],
+      "tokenizer_metadata": {},
+      "unreferenced_safetensors": [],
+      "warnings": [],
+      "weight_bytes": 489840816,
+      "weight_files": [
+        {
+          "exists": true,
+          "file_bytes": 489840816,
+          "header_bytes": 123056,
+          "name": "adapter_model.safetensors",
+          "symlink": false,
+          "tensor_count": 820
+        }
+      ],
+      "weight_gib": 0.4562
+    },
+    {
+      "adapter_config": {
+        "base_model_name_or_path": "google/gemma-4-E2B-it",
+        "bias": "none",
+        "lora_alpha": 32,
+        "peft_type": "LORA",
+        "r": 16,
+        "revision": null,
+        "target_modules": "^model\\.language_model\\.layers\\.\\d+\\.(self_attn\\.(q_proj|k_proj|v_proj|o_proj)|mlp\\.(gate_proj|up_proj|down_proj))$",
+        "task_type": "CAUSAL_LM",
+        "use_dora": false,
+        "use_rslora": false
+      },
+      "chat_template_present": false,
+      "errors": [],
+      "kind": "adapter",
+      "mtp_tensor_count": 0,
+      "origin": "local",
+      "other_weight_artifacts": [],
+      "path": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/qlora/outputs/e2b/adapter",
+      "requires_base_model": true,
+      "status": "structurally_complete",
+      "structural_only": true,
+      "tensor_count": 410,
+      "tensor_dtypes": {
+        "F32": 410
+      },
+      "tokenizer_assets": [],
+      "tokenizer_metadata": {},
+      "unreferenced_safetensors": [],
+      "warnings": [],
+      "weight_bytes": 96693360,
+      "weight_files": [
+        {
+          "exists": true,
+          "file_bytes": 96693360,
+          "header_bytes": 60528,
+          "name": "adapter_model.safetensors",
+          "symlink": false,
+          "tensor_count": 410
+        }
+      ],
+      "weight_gib": 0.0901
+    },
+    {
+      "adapter_config": {
+        "base_model_name_or_path": "ukisai/Swift-1.5-Ornith-9B",
+        "bias": "none",
+        "lora_alpha": 32,
+        "peft_type": "LORA",
+        "r": 16,
+        "revision": null,
+        "target_modules": "^model\\.language_model\\.layers\\.\\d+\\.(self_attn\\.(q_proj|k_proj|v_proj|o_proj)|linear_attn\\.(in_proj_qkv|in_proj_z|out_proj)|mlp\\.(gate_proj|up_proj|down_proj))$",
+        "task_type": "CAUSAL_LM",
+        "use_dora": false,
+        "use_rslora": false
+      },
+      "chat_template_present": false,
+      "errors": [],
+      "kind": "adapter",
+      "mtp_tensor_count": 0,
+      "origin": "local",
+      "other_weight_artifacts": [],
+      "path": "/scratch/rowdy/gopal21/gb10_sweep/adapters/ornith9b-bf16-qlora-smoke/adapter",
+      "requires_base_model": true,
+      "status": "structurally_complete",
+      "structural_only": true,
+      "tensor_count": 400,
+      "tensor_dtypes": {
+        "F32": 400
+      },
+      "tokenizer_assets": [],
+      "tokenizer_metadata": {},
+      "unreferenced_safetensors": [],
+      "warnings": [],
+      "weight_bytes": 160492456,
+      "weight_files": [
+        {
+          "exists": true,
+          "file_bytes": 160492456,
+          "header_bytes": 60328,
+          "name": "adapter_model.safetensors",
+          "symlink": false,
+          "tensor_count": 400
+        }
+      ],
+      "weight_gib": 0.1495
+    },
+    {
+      "chat_template_present": true,
+      "errors": [],
+      "hf_quant_config": {
+        "quantization": {
+          "exclude_modules": [
+            "mtp*"
+          ],
+          "kv_cache_quant_algo": null,
+          "quant_algo": "MIXED_PRECISION"
+        }
+      },
+      "kind": "model",
+      "model_config": {
+        "architectures": [
+          "Qwen3_5ForConditionalGeneration"
+        ],
+        "bos_token_id": null,
+        "dtype": "bfloat16",
+        "eos_token_id": 248044,
+        "hidden_size": 4096,
+        "max_position_embeddings": 262144,
+        "model_type": "qwen3_5_text",
+        "mtp_num_hidden_layers": 1,
+        "num_hidden_layers": 32,
+        "tie_word_embeddings": false,
+        "vocab_size": 248320
+      },
+      "mtp_tensor_count": 15,
+      "origin": "local",
+      "other_weight_artifacts": [],
+      "path": "/scratch/rowdy/gopal21/gb10_sweep/ckpts/ornith9b-nvfp4-base",
+      "quantization_config": {
+        "ignore": [
+          "mtp*"
+        ],
+        "quant_algo": "MIXED_PRECISION",
+        "quant_method": "modelopt"
+      },
+      "status": "structurally_complete",
+      "structural_only": true,
+      "sweep_metadata": {
+        "created": "2026-10-16T01:42:13Z",
+        "fmt": "nvfp4",
+        "key": "ornith9b-nvfp4-base",
+        "model": "ornith9b",
+        "mtp_layers": 1,
+        "notes": "calib /scratch/rowdy/gopal21/gb10_sweep/calib/ornith9b/calib.jsonl (512 chats, 1415160 tokens, 256 with thinking, max_len 4096, traces by ornith9b-bf16-base); MTP copied bit-exact from source: True; weights 9.6 GiB; peak node mem 36.7 GiB; src snapshot /home/gopal21/.cache/huggingface/hub/models--ukisai--Swift-1.5-Ornith-9B/snapshots/bae03b94f4a635f6d2b347ebfc6cba8c7fd08ef6",
+        "source": "ukisai/Swift-1.5-Ornith-9B",
+        "train": "base"
+      },
+      "tensor_count": 1271,
+      "tensor_dtypes": {
+        "BF16": 575,
+        "F32": 400,
+        "F8_E4M3": 200,
+        "U8": 96
+      },
+      "tokenizer_assets": [
+        {
+          "bytes": 7593,
+          "exists": true,
+          "name": "chat_template.jinja",
+          "symlink": false
+        },
+        {
+          "bytes": 3353259,
+          "exists": true,
+          "name": "merges.txt",
+          "symlink": false
+        },
+        {
+          "bytes": 12807982,
+          "exists": true,
+          "name": "tokenizer.json",
+          "symlink": false
+        },
+        {
+          "bytes": 16710,
+          "exists": true,
+          "name": "tokenizer_config.json",
+          "symlink": false
+        },
+        {
+          "bytes": 6722759,
+          "exists": true,
+          "name": "vocab.json",
+          "symlink": false
+        }
+      ],
+      "tokenizer_metadata": {
+        "add_bos_token": false,
+        "model_max_length": 262144,
+        "tokenizer_class": "Qwen2Tokenizer"
+      },
+      "unreferenced_safetensors": [],
+      "warnings": [],
+      "weight_bytes": 10280221592,
+      "weight_files": [
+        {
+          "exists": true,
+          "file_bytes": 3977566048,
+          "header_bytes": 62256,
+          "name": "model-00001-of-00003.safetensors",
+          "symlink": false,
+          "tensor_count": 530
+        },
+        {
+          "exists": true,
+          "file_bytes": 3781835096,
+          "header_bytes": 89448,
+          "name": "model-00002-of-00003.safetensors",
+          "symlink": false,
+          "tensor_count": 725
+        },
+        {
+          "exists": true,
+          "file_bytes": 2520820448,
+          "header_bytes": 1760,
+          "name": "model-00003-of-00003.safetensors",
+          "symlink": false,
+          "tensor_count": 16
+        }
+      ],
+      "weight_gib": 9.5742,
+      "weight_index": "model.safetensors.index.json"
+    }
+  ],
+  "generated_utc": "2026-10-18T21:44:23+00:00",
+  "limitations": [
+    "Only JSON metadata and safetensors headers were read; tensor payloads were not read.",
+    "No cryptographic hashes, model loading, architecture compatibility, inference, or gates validated.",
+    "Adapters require a compatible base; reshard/merged aliases are not automatically deduplicated.",
+    "Missing/broken shards are errors; orphan and unindexed layouts require review.",
+    "A structurally_complete result does not certify that this is a runnable chat model."
+  ],
+  "repo": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks",
+  "scan_roots": [
+    {
+      "exists": true,
+      "kind": "hf_hub",
+      "path": "/home/gopal21/.cache/huggingface/hub"
+    },
+    {
+      "errors": [],
+      "exists": true,
+      "kind": "local_root",
+      "path": "/scratch/rowdy/gopal21/gb10_sweep/ckpts"
+    },
+    {
+      "errors": [],
+      "exists": true,
+      "kind": "local_root",
+      "path": "/scratch/rowdy/gopal21/gb10_sweep/adapters"
+    },
+    {
+      "errors": [],
+      "exists": true,
+      "kind": "local_root",
+      "path": "/home/gopal21/.cache/task4_reshard"
+    },
+    {
+      "errors": [],
+      "exists": false,
+      "kind": "local_root",
+      "path": "/home/gopal21/.cache/task4_merged"
+    },
+    {
+      "errors": [],
+      "exists": true,
+      "kind": "local_root",
+      "path": "/home/gopal21/.cache/task4_adapters"
+    },
+    {
+      "errors": [],
+      "exists": true,
+      "kind": "local_root",
+      "path": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/qlora/outputs"
+    }
+  ],
+  "schema_version": 1,
+  "status_counts": {
+    "incomplete": 2,
+    "structurally_complete": 20
+  },
+  "structural_only": true
+}

@@ -186,7 +186,8 @@ class StressRunner(run_eval.Runner):
             room = self.max_model_len - pt - 16
             if room < 16:
                 raise ValueError(f"{item['id']}: prompt leaves no generation room in max_model_len={self.max_model_len}")
-            prepared.append((dict(item, messages=messages), min(cap + a.answer_max, room), pt))
+            completion_tokens = (cap if level != "off" else 0) + a.answer_max
+            prepared.append((dict(item, messages=messages), min(completion_tokens, room), pt))
 
         base = dict(config_id=cid, kind="stress", level=level, **description,
                     temperature=sampling.get("temperature", 0), seed=0,

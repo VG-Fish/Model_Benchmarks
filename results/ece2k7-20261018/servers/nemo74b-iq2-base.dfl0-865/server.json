@@ -1,0 +1,35 @@
+{
+  "hf_id": "nvidia/NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB",
+  "checkpoint_path": "/home/gopal21/.cache/huggingface/hub/models--nvidia--NVIDIA-Nemotron-3.5-Bolt-74B-A9B-24GB/snapshots/c6cc2e8ffa353403213d6b9b18aaf8eb684d705a",
+  "hf_revision": "c6cc2e8ffa353403213d6b9b18aaf8eb684d705a",
+  "eval_file": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/source/evals/ece2k7.jsonl",
+  "eval_sha256": "4dc95ae12b845aff3f182f82ef1aaab5de44de97763cf6bedd0bd1bbdd5f4898",
+  "config_sha256": "cf4e46f4d6d241e67a91ed949681531d3f378ca0a7e04e3f8af66324098d9587",
+  "template_sha256": "6521afc75afb0661e3558e7e6dee5f2d15de8be1c4dece8171935e778ea283f4",
+  "architectures": [
+    "NemotronH_Omni_Reasoning_V3"
+  ],
+  "quant_method": "modelopt",
+  "quant_algo": "MIXED_PRECISION",
+  "quant_layer_counts": {
+    "Q8_0": 113,
+    "W4A16_NVFP4": 80,
+    "IQ2_XXS": 27728
+  },
+  "runtime": "ctr-nightly; B12X; FlashInfer; fp8 KV",
+  "kv_cache_dtype": "fp8",
+  "kv_cache_bytes": "32G",
+  "ckpt_key": "nemo74b-iq2-base",
+  "spec": "dfl0",
+  "dflash_k": 0,
+  "k": 0,
+  "ready": 1,
+  "t_launch": 1792359869.6177034,
+  "t_ready": 1792360123.1838222,
+  "base_url": "http://127.0.0.1:20865/v1",
+  "port": 20865,
+  "job_id": "865",
+  "job_end": 1792370652,
+  "node": "c001.rowdy.rcac.purdue.edu",
+  "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/servers/nemo74b-iq2-base.dfl0-865"
+}

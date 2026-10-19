@@ -1,0 +1,20 @@
+{
+  "lane": "swift",
+  "keys": [
+    "swift27b-bf16-base",
+    "swift27b-nvfp4-base-ukisai"
+  ],
+  "status": "running",
+  "jobs": [
+    {
+      "key": "swift27b-bf16-base",
+      "k": 0,
+      "kind": "mtpcheck,eval",
+      "levels": "off,low,medium,high",
+      "job_id": "879",
+      "state": "submitted"
+    }
+  ],
+  "failures": [],
+  "updated_utc": "2026-10-18T23:10:44Z"
+}

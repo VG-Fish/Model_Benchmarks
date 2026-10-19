@@ -1,0 +1,244 @@
+{
+ "ornith9b-bf16-base": {
+  "off": {
+   "ckpt_key": "ornith9b-bf16-base",
+   "level": "off",
+   "option": null,
+   "best_k": 0,
+   "min_match": 1.0,
+   "depths": {
+    "0": {
+     "run": "results/ece2k7-20261018/core/runs/ornith9b-bf16-base.off.mtp0/mtpcheck-20261018T214928273635",
+     "p90_total_s": 21.5714,
+     "exact_match_vs_mtp0": 1.0,
+     "mtp_mean_accept_len": null,
+     "n_ok": 50,
+     "eligible": true
+    },
+    "1": {
+     "run": "results/ece2k7-20261018/core/runs/ornith9b-bf16-base.off.mtp1/mtpcheck-20261019T004746483138",
+     "p90_total_s": 14.9111,
+     "exact_match_vs_mtp0": 0.3,
+     "mtp_mean_accept_len": 1.8335,
+     "n_ok": 50,
+     "eligible": false
+    }
+   }
+  },
+  "low": {
+   "ckpt_key": "ornith9b-bf16-base",
+   "level": "low",
+   "option": null,
+   "best_k": 0,
+   "min_match": 1.0,
+   "depths": {
+    "0": {
+     "run": "results/ece2k7-20261018/core/runs/ornith9b-bf16-base.low.mtp0/mtpcheck-20261018T215206165498",
+     "p90_total_s": 38.1332,
+     "exact_match_vs_mtp0": 1.0,
+     "mtp_mean_accept_len": null,
+     "n_ok": 50,
+     "eligible": true
+    },
+    "1": {
+     "run": "results/ece2k7-20261018/core/runs/ornith9b-bf16-base.low.mtp1/mtpcheck-20261019T004929904991",
+     "p90_total_s": 22.8955,
+     "exact_match_vs_mtp0": 0.2,
+     "mtp_mean_accept_len": 1.8623,
+     "n_ok": 50,
+     "eligible": false
+    }
+   }
+  },
+  "medium": {
+   "ckpt_key": "ornith9b-bf16-base",
+   "level": "medium",
+   "option": null,
+   "best_k": 0,
+   "min_match": 1.0,
+   "depths": {
+    "0": {
+     "run": "results/ece2k7-20261018/core/runs/ornith9b-bf16-base.medium.mtp0/mtpcheck-20261018T215656968529",
+     "p90_total_s": 42.412,
+     "exact_match_vs_mtp0": 1.0,
+     "mtp_mean_accept_len": null,
+     "n_ok": 50,
+     "eligible": true
+    },
+    "1": {
+     "run": "results/ece2k7-20261018/core/runs/ornith9b-bf16-base.medium.mtp1/mtpcheck-20261019T005215507793",
+     "p90_total_s": 27.4764,
+     "exact_match_vs_mtp0": 0.1,
+     "mtp_mean_accept_len": 1.8723,
+     "n_ok": 50,
+     "eligible": false
+    }
+   }
+  },
+  "high": {
+   "ckpt_key": "ornith9b-bf16-base",
+   "level": "high",
+   "option": null,
+   "best_k": 0,
+   "min_match": 1.0,
+   "depths": {
+    "0": {
+     "run": "results/ece2k7-20261018/core/runs/ornith9b-bf16-base.high.mtp0/mtpcheck-20261018T220145866988",
+     "p90_total_s": 61.6611,
+     "exact_match_vs_mtp0": 1.0,
+     "mtp_mean_accept_len": null,
+     "n_ok": 50,
+     "eligible": true
+    },
+    "1": {
+     "run": "results/ece2k7-20261018/core/runs/ornith9b-bf16-base.high.mtp1/mtpcheck-20261019T005518150360",
+     "p90_total_s": 36.1613,
+     "exact_match_vs_mtp0": 0.12,
+     "mtp_mean_accept_len": 1.8747,
+     "n_ok": 50,
+     "eligible": false
+    }
+   }
+  }
+ },
+ "ornith9b-nvfp4-base": {
+  "off": {
+   "ckpt_key": "ornith9b-nvfp4-base",
+   "level": "off",
+   "option": null,
+   "best_k": 0,
+   "min_match": 1.0,
+   "depths": {
+    "0": {
+     "run": "results/ece2k7-20261018/core/runs/ornith9b-nvfp4-base.off.mtp0/mtpcheck-20261018T232218522014",
+     "p90_total_s": 9.0829,
+     "exact_match_vs_mtp0": 1.0,
+     "mtp_mean_accept_len": null,
+     "n_ok": 50,
+     "eligible": true
+    }
+   }
+  },
+  "low": {
+   "ckpt_key": "ornith9b-nvfp4-base",
+   "level": "low",
+   "option": null,
+   "best_k": 0,
+   "min_match": 1.0,
+   "depths": {
+    "0": {
+     "run": "results/ece2k7-20261018/core/runs/ornith9b-nvfp4-base.low.mtp0/mtpcheck-20261018T232322596573",
+     "p90_total_s": 17.9718,
+     "exact_match_vs_mtp0": 1.0,
+     "mtp_mean_accept_len": null,
+     "n_ok": 50,
+     "eligible": true
+    }
+   }
+  },
+  "medium": {
+   "ckpt_key": "ornith9b-nvfp4-base",
+   "level": "medium",
+   "option": null,
+   "best_k": 0,
+   "min_match": 1.0,
+   "depths": {
+    "0": {
+     "run": "results/ece2k7-20261018/core/runs/ornith9b-nvfp4-base.medium.mtp0/mtpcheck-20261018T232520294789",
+     "p90_total_s": 20.1507,
+     "exact_match_vs_mtp0": 1.0,
+     "mtp_mean_accept_len": null,
+     "n_ok": 50,
+     "eligible": true
+    }
+   }
+  },
+  "high": {
+   "ckpt_key": "ornith9b-nvfp4-base",
+   "level": "high",
+   "option": null,
+   "best_k": 0,
+   "min_match": 1.0,
+   "depths": {
+    "0": {
+     "run": "results/ece2k7-20261018/core/runs/ornith9b-nvfp4-base.high.mtp0/mtpcheck-20261018T232733058729",
+     "p90_total_s": 24.7942,
+     "exact_match_vs_mtp0": 1.0,
+     "mtp_mean_accept_len": null,
+     "n_ok": 50,
+     "eligible": true
+    }
+   }
+  }
+ },
+ "swift27b-bf16-base": {
+  "off": {
+   "ckpt_key": "swift27b-bf16-base",
+   "level": "off",
+   "option": null,
+   "best_k": 0,
+   "min_match": 1.0,
+   "depths": {
+    "0": {
+     "run": "results/ece2k7-20261018/core/runs/swift27b-bf16-base.off.mtp0/mtpcheck-20261018T231609984164",
+     "p90_total_s": 112.3102,
+     "exact_match_vs_mtp0": 1.0,
+     "mtp_mean_accept_len": null,
+     "n_ok": 50,
+     "eligible": true
+    }
+   }
+  },
+  "low": {
+   "ckpt_key": "swift27b-bf16-base",
+   "level": "low",
+   "option": null,
+   "best_k": 0,
+   "min_match": 1.0,
+   "depths": {
+    "0": {
+     "run": "results/ece2k7-20261018/core/runs/swift27b-bf16-base.low.mtp0/mtpcheck-20261018T232758023608",
+     "p90_total_s": 147.9969,
+     "exact_match_vs_mtp0": 1.0,
+     "mtp_mean_accept_len": null,
+     "n_ok": 50,
+     "eligible": true
+    }
+   }
+  },
+  "medium": {
+   "ckpt_key": "swift27b-bf16-base",
+   "level": "medium",
+   "option": null,
+   "best_k": 0,
+   "min_match": 1.0,
+   "depths": {
+    "0": {
+     "run": "results/ece2k7-20261018/core/runs/swift27b-bf16-base.medium.mtp0/mtpcheck-20261018T234249237360",
+     "p90_total_s": 190.5951,
+     "exact_match_vs_mtp0": 1.0,
+     "mtp_mean_accept_len": null,
+     "n_ok": 50,
+     "eligible": true
+    }
+   }
+  },
+  "high": {
+   "ckpt_key": "swift27b-bf16-base",
+   "level": "high",
+   "option": null,
+   "best_k": 0,
+   "min_match": 1.0,
+   "depths": {
+    "0": {
+     "run": "results/ece2k7-20261018/core/runs/swift27b-bf16-base.high.mtp0/mtpcheck-20261019T000316806530",
+     "p90_total_s": 101.7028,
+     "exact_match_vs_mtp0": 1.0,
+     "mtp_mean_accept_len": null,
+     "n_ok": 50,
+     "eligible": true
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,3 @@
+students,passed,fail_rule,p50_ttft,p90_ttft,p50_ttfa,p90_ttfa,p50_total,p90_total,tok_s_total,tok_s_per_student,kv_usage_max,preemptions,mtp_accept_len,errors
+1,1,,0.1839,0.1952,11.2146,12.2714,21.5153,21.6116,13.6644,13.6644,0.002,0,,0
+2,0,latency,0.2274,0.2549,17.1534,21.0319,29.5905,36.0969,28.8433,14.4216,0.005,0,,0

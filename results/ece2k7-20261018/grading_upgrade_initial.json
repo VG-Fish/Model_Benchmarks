@@ -1,0 +1,2251 @@
+{
+  "rules_version": "1.1",
+  "eval_sha256": "4dc95ae12b845aff3f182f82ef1aaab5de44de97763cf6bedd0bd1bbdd5f4898",
+  "grade_module": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/sweep/grade.py",
+  "updated": [
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/gemma431b-bf16-base.off.mtp0/eval-20261018T222526228037",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/gemma431b-bf16-base.off.mtp0/eval-20261018T222526228037/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 69,
+      "raw_sha256_before": {
+        "records.jsonl": "cea69e817c95d80747df9fb310d17404cb38c2d13c3dd8c452f2590402bf19d9",
+        "run_meta.json": "8a6c2d3fc9949a1df0f5ab91e38ec0978867b4d09cca81b55f592b2d463b1cec"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 69,
+      "raw_sha256_after": {
+        "records.jsonl": "cea69e817c95d80747df9fb310d17404cb38c2d13c3dd8c452f2590402bf19d9",
+        "run_meta.json": "8a6c2d3fc9949a1df0f5ab91e38ec0978867b4d09cca81b55f592b2d463b1cec"
+      },
+      "completed_at_utc": "2026-10-19T06:14:47+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/gemma431b-bf16-qlora.off.mtp0/eval-20261018T225702307273",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/gemma431b-bf16-qlora.off.mtp0/eval-20261018T225702307273/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 70,
+      "raw_sha256_before": {
+        "records.jsonl": "3a1a27d764decea0fde246c2faa119c81e32d763ec3ac1ea7f1be0e8d1a13b19",
+        "run_meta.json": "e55ef7b01e0f5d33edc9d97aef4800860fbcf027ca2f281b9757fe64bc0fd6af"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 70,
+      "raw_sha256_after": {
+        "records.jsonl": "3a1a27d764decea0fde246c2faa119c81e32d763ec3ac1ea7f1be0e8d1a13b19",
+        "run_meta.json": "e55ef7b01e0f5d33edc9d97aef4800860fbcf027ca2f281b9757fe64bc0fd6af"
+      },
+      "completed_at_utc": "2026-10-19T06:14:47+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/gemma431b-gguf_ud_q4_k_xl-base.off.mtp0/eval-20261019T011631388956",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/gemma431b-gguf_ud_q4_k_xl-base.off.mtp0/eval-20261019T011631388956/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 70,
+      "raw_sha256_before": {
+        "records.jsonl": "36730263ddf2c769f3c4f77b3c17a4100d7e71ac4193ca9a346e8a3b462da53a",
+        "run_meta.json": "40aeca44c463c5f64d07f52b4f1fe23286110843bb57428bfa0e49e018aca3c2"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 70,
+      "raw_sha256_after": {
+        "records.jsonl": "36730263ddf2c769f3c4f77b3c17a4100d7e71ac4193ca9a346e8a3b462da53a",
+        "run_meta.json": "40aeca44c463c5f64d07f52b4f1fe23286110843bb57428bfa0e49e018aca3c2"
+      },
+      "completed_at_utc": "2026-10-19T06:14:47+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/gemma431b-w4a16-base.off.mtp0/eval-20261018T224310278507",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/gemma431b-w4a16-base.off.mtp0/eval-20261018T224310278507/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 69,
+      "raw_sha256_before": {
+        "records.jsonl": "bf48b5500a11b1b94f25e5646bd2b420852ab63a23344c223df5c8ec3ad0fa85",
+        "run_meta.json": "86c7d31e6534ee4fd44a5d5dcd3d4811e5c48518f60ca5d9fae751c0a3ae9c82"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 69,
+      "raw_sha256_after": {
+        "records.jsonl": "bf48b5500a11b1b94f25e5646bd2b420852ab63a23344c223df5c8ec3ad0fa85",
+        "run_meta.json": "86c7d31e6534ee4fd44a5d5dcd3d4811e5c48518f60ca5d9fae751c0a3ae9c82"
+      },
+      "completed_at_utc": "2026-10-19T06:14:47+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/gemma431b-w4a16-qlora.off.mtp0/eval-20261018T231344964503",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/gemma431b-w4a16-qlora.off.mtp0/eval-20261018T231344964503/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 64,
+      "raw_sha256_before": {
+        "records.jsonl": "a653e9824945a1774c94955fe6e5e0aa9a01825a14471a12b0f15813bc013bdd",
+        "run_meta.json": "15a152a625871a9995abb6a7dca4bb73a417f271f45d79fefb7fa69eb2a560c9"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 64,
+      "raw_sha256_after": {
+        "records.jsonl": "a653e9824945a1774c94955fe6e5e0aa9a01825a14471a12b0f15813bc013bdd",
+        "run_meta.json": "15a152a625871a9995abb6a7dca4bb73a417f271f45d79fefb7fa69eb2a560c9"
+      },
+      "completed_at_utc": "2026-10-19T06:14:47+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/gemma4a4b-bf16-base.off.mtp0/eval-20261018T221221019881",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/gemma4a4b-bf16-base.off.mtp0/eval-20261018T221221019881/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 70,
+      "raw_sha256_before": {
+        "records.jsonl": "5aed2c6149d9a734695cb6e94c27c462bf7990dbc301439f401563887898123a",
+        "run_meta.json": "18955a8e1d8a49f1faa087c94c7ff919b2fb843a9753036f15c7317c6dbc84a2"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 70,
+      "raw_sha256_after": {
+        "records.jsonl": "5aed2c6149d9a734695cb6e94c27c462bf7990dbc301439f401563887898123a",
+        "run_meta.json": "18955a8e1d8a49f1faa087c94c7ff919b2fb843a9753036f15c7317c6dbc84a2"
+      },
+      "completed_at_utc": "2026-10-19T06:14:47+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/gemma4e2b-bf16-base.off.mtp0/eval-20261018T215133189325",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/gemma4e2b-bf16-base.off.mtp0/eval-20261018T215133189325/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 44,
+      "raw_sha256_before": {
+        "records.jsonl": "f056388afd52e1a3f17c7e2bd31e4cd65e0fd53bc3756ccb6220e35af7577dc8",
+        "run_meta.json": "e4bdad454bfe36024b0c3493b494f51d061bfbd0ab5c678191d7b6f753d2aa7e"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 45,
+      "raw_sha256_after": {
+        "records.jsonl": "f056388afd52e1a3f17c7e2bd31e4cd65e0fd53bc3756ccb6220e35af7577dc8",
+        "run_meta.json": "e4bdad454bfe36024b0c3493b494f51d061bfbd0ab5c678191d7b6f753d2aa7e"
+      },
+      "completed_at_utc": "2026-10-19T06:14:47+00:00",
+      "pass_delta": 1
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/gemma4e2b-bf16-qlora.off.mtp0/eval-20261018T220148837951",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/gemma4e2b-bf16-qlora.off.mtp0/eval-20261018T220148837951/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 10,
+      "raw_sha256_before": {
+        "records.jsonl": "da2a5fecb7c6ecaece2761c7345681350f0e351e39bcd65d15b2fc9c6cfbb736",
+        "run_meta.json": "0c42d087cd51a24b66ccd0fa343c075df9e4e67cb735d383711bd9ca28ace4e9"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 10,
+      "raw_sha256_after": {
+        "records.jsonl": "da2a5fecb7c6ecaece2761c7345681350f0e351e39bcd65d15b2fc9c6cfbb736",
+        "run_meta.json": "0c42d087cd51a24b66ccd0fa343c075df9e4e67cb735d383711bd9ca28ace4e9"
+      },
+      "completed_at_utc": "2026-10-19T06:14:47+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/nemo74b-iq2-base.high.dfl0/eval-20261018T220235640659",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/nemo74b-iq2-base.high.dfl0/eval-20261018T220235640659/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 72,
+      "raw_sha256_before": {
+        "records.jsonl": "399072c868305d0ef48f865e560e58879ac600c360f6d1265aa664ecdbef16a0",
+        "run_meta.json": "2f879750941cddbedc1d47d345283ea46377cbd375691963f552ef92d456a130"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 72,
+      "raw_sha256_after": {
+        "records.jsonl": "399072c868305d0ef48f865e560e58879ac600c360f6d1265aa664ecdbef16a0",
+        "run_meta.json": "2f879750941cddbedc1d47d345283ea46377cbd375691963f552ef92d456a130"
+      },
+      "completed_at_utc": "2026-10-19T06:14:47+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/nemo74b-iq2-base.high.dfl0/pilot-20261018T215037298285",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/nemo74b-iq2-base.high.dfl0/pilot-20261018T215037298285/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 30,
+      "raw_sha256_before": {
+        "records.jsonl": "907ad10eeb0c4c150b81374371643df1f5c5f33836ff800fa53579347aaccbb9",
+        "run_meta.json": "3106095d8bb1ee90d64d1ee356a79f2d7e70c74ee5c18b5383f6f1d280175cb5"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 30,
+      "raw_sha256_after": {
+        "records.jsonl": "907ad10eeb0c4c150b81374371643df1f5c5f33836ff800fa53579347aaccbb9",
+        "run_meta.json": "3106095d8bb1ee90d64d1ee356a79f2d7e70c74ee5c18b5383f6f1d280175cb5"
+      },
+      "completed_at_utc": "2026-10-19T06:14:47+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/nemo74b-iq2-base.low.dfl0/eval-20261018T215424560444",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/nemo74b-iq2-base.low.dfl0/eval-20261018T215424560444/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 71,
+      "raw_sha256_before": {
+        "records.jsonl": "1781cbfff97daa2f3e4d78f473f5e5dc847082c43a7a6674e2fed7018b90662e",
+        "run_meta.json": "522b9c6982e2b9f3c74ed6c766ec8929b5698332b5a34a800d2bb080db96e757"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 71,
+      "raw_sha256_after": {
+        "records.jsonl": "1781cbfff97daa2f3e4d78f473f5e5dc847082c43a7a6674e2fed7018b90662e",
+        "run_meta.json": "522b9c6982e2b9f3c74ed6c766ec8929b5698332b5a34a800d2bb080db96e757"
+      },
+      "completed_at_utc": "2026-10-19T06:14:47+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/nemo74b-iq2-base.medium.dfl0/eval-20261018T215836568337",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/nemo74b-iq2-base.medium.dfl0/eval-20261018T215836568337/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 71,
+      "raw_sha256_before": {
+        "records.jsonl": "b1c84008200adf1d2199028ee5ef87ded3ab21044533b9adfb299beda465f20f",
+        "run_meta.json": "913de9859d5a891542538b2a0a1843184170dad22365130acbebdb56a5a22460"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 71,
+      "raw_sha256_after": {
+        "records.jsonl": "b1c84008200adf1d2199028ee5ef87ded3ab21044533b9adfb299beda465f20f",
+        "run_meta.json": "913de9859d5a891542538b2a0a1843184170dad22365130acbebdb56a5a22460"
+      },
+      "completed_at_utc": "2026-10-19T06:14:47+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/nemo74b-iq2-base.off.dfl0/eval-20261018T214846366267",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/nemo74b-iq2-base.off.dfl0/eval-20261018T214846366267/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 71,
+      "raw_sha256_before": {
+        "records.jsonl": "4d16fc7c7215bd090fd65f37f8d120f3393bcb7478b009b11486456611b1dde1",
+        "run_meta.json": "1e0293d2bcd29e10fab277611ddc1261d3ea069590163024e3fb32dc2e9ea729"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 71,
+      "raw_sha256_after": {
+        "records.jsonl": "4d16fc7c7215bd090fd65f37f8d120f3393bcb7478b009b11486456611b1dde1",
+        "run_meta.json": "1e0293d2bcd29e10fab277611ddc1261d3ea069590163024e3fb32dc2e9ea729"
+      },
+      "completed_at_utc": "2026-10-19T06:14:47+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.high.mtp0/eval-20261018T222347472745",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.high.mtp0/eval-20261018T222347472745/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 71,
+      "raw_sha256_before": {
+        "records.jsonl": "d372bc1a46cd21429cff59955e0b62a8b13f558c30e0d19655f6c388e8ca0456",
+        "run_meta.json": "73f3ee36fe4ccbb8fa74c801f25a89d1479cec887065c9855efbc52f11432f3d"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 71,
+      "raw_sha256_after": {
+        "records.jsonl": "d372bc1a46cd21429cff59955e0b62a8b13f558c30e0d19655f6c388e8ca0456",
+        "run_meta.json": "73f3ee36fe4ccbb8fa74c801f25a89d1479cec887065c9855efbc52f11432f3d"
+      },
+      "completed_at_utc": "2026-10-19T06:14:47+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.high.mtp0/mtpcheck-20261018T220145866988",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.high.mtp0/mtpcheck-20261018T220145866988/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 50,
+      "raw_sha256_before": {
+        "records.jsonl": "610c6ec657045a039028e612b19a86c8ab32e4e27c2e4d2b8ca6e8c51f05a7b0",
+        "run_meta.json": "fc85f0c9ad6925de6081e748f9ce7da7b177bee54635129d2b016142f48177b4"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 50,
+      "raw_sha256_after": {
+        "records.jsonl": "610c6ec657045a039028e612b19a86c8ab32e4e27c2e4d2b8ca6e8c51f05a7b0",
+        "run_meta.json": "fc85f0c9ad6925de6081e748f9ce7da7b177bee54635129d2b016142f48177b4"
+      },
+      "completed_at_utc": "2026-10-19T06:14:47+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.high.mtp0/pilot-20261018T214535803430",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.high.mtp0/pilot-20261018T214535803430/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 30,
+      "raw_sha256_before": {
+        "records.jsonl": "8a34461f16f1051f05b417a9a811504cde02c175ad563c8f9c90224c7beef7fc",
+        "run_meta.json": "9016ce54be60a61254f5194263a5366396dc0371d73da6bb8e4bc68216352f1c"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 30,
+      "raw_sha256_after": {
+        "records.jsonl": "8a34461f16f1051f05b417a9a811504cde02c175ad563c8f9c90224c7beef7fc",
+        "run_meta.json": "9016ce54be60a61254f5194263a5366396dc0371d73da6bb8e4bc68216352f1c"
+      },
+      "completed_at_utc": "2026-10-19T06:14:47+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.high.mtp0/smoke-20261018T224259535118",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.high.mtp0/smoke-20261018T224259535118/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 1,
+      "raw_sha256_before": {
+        "records.jsonl": "8cf7ed0a57b6fd130c47569afec4a6eb6074d41430ba2a50577d97c5d9ba60dc",
+        "run_meta.json": "8a9849c6753963089d0ddf37116046145355f47c1615909591a4369c4165e8b5"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 1,
+      "raw_sha256_after": {
+        "records.jsonl": "8cf7ed0a57b6fd130c47569afec4a6eb6074d41430ba2a50577d97c5d9ba60dc",
+        "run_meta.json": "8a9849c6753963089d0ddf37116046145355f47c1615909591a4369c4165e8b5"
+      },
+      "completed_at_utc": "2026-10-19T06:14:47+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.high.mtp1/mtpcheck-20261019T005518150360",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.high.mtp1/mtpcheck-20261019T005518150360/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 50,
+      "raw_sha256_before": {
+        "records.jsonl": "eff74d0e5b5560458ba310038e35c79eeeab0aa640eaaa48d3fe6a0da45c2e7a",
+        "run_meta.json": "3e33c8166af70e22ae121e561483d1fda427ce8eeaee298dfffa4c86111315c2"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 50,
+      "raw_sha256_after": {
+        "records.jsonl": "eff74d0e5b5560458ba310038e35c79eeeab0aa640eaaa48d3fe6a0da45c2e7a",
+        "run_meta.json": "3e33c8166af70e22ae121e561483d1fda427ce8eeaee298dfffa4c86111315c2"
+      },
+      "completed_at_utc": "2026-10-19T06:14:48+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.high.mtp2/mtpcheck-20261019T020509627581",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.high.mtp2/mtpcheck-20261019T020509627581/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 50,
+      "raw_sha256_before": {
+        "records.jsonl": "2a50e223d9990967610d0d53acbd1e9b55049790b9bf6f7c193ccaa1fbedc74c",
+        "run_meta.json": "1563ae469f910587233174004e912cdde7a981969a0e549a47224dff6e0f0e25"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 50,
+      "raw_sha256_after": {
+        "records.jsonl": "2a50e223d9990967610d0d53acbd1e9b55049790b9bf6f7c193ccaa1fbedc74c",
+        "run_meta.json": "1563ae469f910587233174004e912cdde7a981969a0e549a47224dff6e0f0e25"
+      },
+      "completed_at_utc": "2026-10-19T06:14:48+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.high.mtp3/mtpcheck-20261019T031307835139",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.high.mtp3/mtpcheck-20261019T031307835139/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 50,
+      "raw_sha256_before": {
+        "records.jsonl": "a37e5917028e878fc5d4654bab1fcccb9094acdc0c5483d68ec01bbf39305794",
+        "run_meta.json": "9d2100746dbc4981bd496e77d9aa6554732b7d647d3d2ffbc496975ecee23adc"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 50,
+      "raw_sha256_after": {
+        "records.jsonl": "a37e5917028e878fc5d4654bab1fcccb9094acdc0c5483d68ec01bbf39305794",
+        "run_meta.json": "9d2100746dbc4981bd496e77d9aa6554732b7d647d3d2ffbc496975ecee23adc"
+      },
+      "completed_at_utc": "2026-10-19T06:14:48+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.low.mtp0/eval-20261018T221110066788",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.low.mtp0/eval-20261018T221110066788/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 70,
+      "raw_sha256_before": {
+        "records.jsonl": "1d9b717eaf7e61d0ecf45fe907a2835d9a8f426a0b276035d5402752a1ecc092",
+        "run_meta.json": "81aa37ca4d8339fd09299a8862fd381df904c9bd9e2afe248503e618ec9e653b"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 70,
+      "raw_sha256_after": {
+        "records.jsonl": "1d9b717eaf7e61d0ecf45fe907a2835d9a8f426a0b276035d5402752a1ecc092",
+        "run_meta.json": "81aa37ca4d8339fd09299a8862fd381df904c9bd9e2afe248503e618ec9e653b"
+      },
+      "completed_at_utc": "2026-10-19T06:14:48+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.low.mtp0/mtpcheck-20261018T215206165498",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.low.mtp0/mtpcheck-20261018T215206165498/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 50,
+      "raw_sha256_before": {
+        "records.jsonl": "4ea41c53c180eb7504bc183bf9d5a12f0fac27d705f78df88cff9073ee854559",
+        "run_meta.json": "62955b85e45bf0adfc83e2b21f23b043797e6cdc50559777ff2c28f9615adbec"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 50,
+      "raw_sha256_after": {
+        "records.jsonl": "4ea41c53c180eb7504bc183bf9d5a12f0fac27d705f78df88cff9073ee854559",
+        "run_meta.json": "62955b85e45bf0adfc83e2b21f23b043797e6cdc50559777ff2c28f9615adbec"
+      },
+      "completed_at_utc": "2026-10-19T06:14:48+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.low.mtp0/smoke-20261018T224021788701",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.low.mtp0/smoke-20261018T224021788701/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 1,
+      "raw_sha256_before": {
+        "records.jsonl": "2746826ea2ee5d45d0549e549f1ea44dfe3d14f59244dfb886db3753311ad18c",
+        "run_meta.json": "e8183a7c1a56e4f1e15c948b520c26f7afddfacae6574e9db6729cc0e4220fe2"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 1,
+      "raw_sha256_after": {
+        "records.jsonl": "2746826ea2ee5d45d0549e549f1ea44dfe3d14f59244dfb886db3753311ad18c",
+        "run_meta.json": "e8183a7c1a56e4f1e15c948b520c26f7afddfacae6574e9db6729cc0e4220fe2"
+      },
+      "completed_at_utc": "2026-10-19T06:14:48+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.low.mtp1/mtpcheck-20261019T004929904991",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.low.mtp1/mtpcheck-20261019T004929904991/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 49,
+      "raw_sha256_before": {
+        "records.jsonl": "7cf171e0076339443fcebedafea35b2fa17f36a5666ecdda042d2e0145ff2d1f",
+        "run_meta.json": "5336f6e32c09c7629204b381c3cce581f0319f5164adfda1fda4e67855c4d99c"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 49,
+      "raw_sha256_after": {
+        "records.jsonl": "7cf171e0076339443fcebedafea35b2fa17f36a5666ecdda042d2e0145ff2d1f",
+        "run_meta.json": "5336f6e32c09c7629204b381c3cce581f0319f5164adfda1fda4e67855c4d99c"
+      },
+      "completed_at_utc": "2026-10-19T06:14:48+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.low.mtp2/mtpcheck-20261019T015955320615",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.low.mtp2/mtpcheck-20261019T015955320615/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 50,
+      "raw_sha256_before": {
+        "records.jsonl": "8acfd34815e516428f4511ad1f006dcf10fe3f04ea51ccc8bbcea419e06ea7d0",
+        "run_meta.json": "0048ea002ec3f470c4de5f5a2ae45978d1d8e6038e509ca8046a203f691e47d1"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 50,
+      "raw_sha256_after": {
+        "records.jsonl": "8acfd34815e516428f4511ad1f006dcf10fe3f04ea51ccc8bbcea419e06ea7d0",
+        "run_meta.json": "0048ea002ec3f470c4de5f5a2ae45978d1d8e6038e509ca8046a203f691e47d1"
+      },
+      "completed_at_utc": "2026-10-19T06:14:48+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.low.mtp3/mtpcheck-20261019T030815826014",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.low.mtp3/mtpcheck-20261019T030815826014/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 50,
+      "raw_sha256_before": {
+        "records.jsonl": "b5d953f6fee6e9c1fab036ce792d05a6a1551cc5afa68b504c11b9735f682882",
+        "run_meta.json": "0a4eefe3cbdd9912406e7399c48ad07d8c9f25e0830ce0d8462279d2972805ed"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 50,
+      "raw_sha256_after": {
+        "records.jsonl": "b5d953f6fee6e9c1fab036ce792d05a6a1551cc5afa68b504c11b9735f682882",
+        "run_meta.json": "0a4eefe3cbdd9912406e7399c48ad07d8c9f25e0830ce0d8462279d2972805ed"
+      },
+      "completed_at_utc": "2026-10-19T06:14:48+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.medium.mtp0/eval-20261018T221718857826",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.medium.mtp0/eval-20261018T221718857826/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 70,
+      "raw_sha256_before": {
+        "records.jsonl": "54ec5056339874181290ed58f9c929dc314a246630db66ce52ac242c116351a5",
+        "run_meta.json": "fe2be65e83521346fb88bb88f42d8ef82f10b8b147429c9c77849474ace66ef5"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 70,
+      "raw_sha256_after": {
+        "records.jsonl": "54ec5056339874181290ed58f9c929dc314a246630db66ce52ac242c116351a5",
+        "run_meta.json": "fe2be65e83521346fb88bb88f42d8ef82f10b8b147429c9c77849474ace66ef5"
+      },
+      "completed_at_utc": "2026-10-19T06:14:48+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.medium.mtp0/mtpcheck-20261018T215656968529",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.medium.mtp0/mtpcheck-20261018T215656968529/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 49,
+      "raw_sha256_before": {
+        "records.jsonl": "18280c1666de56c5f5de9052bb238f3cc8d9a44591cb527e419b83a3403e58da",
+        "run_meta.json": "adaa03be275dab598ae82b00afdebd9f129a8397345dda357d1259f2410cc5b4"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 49,
+      "raw_sha256_after": {
+        "records.jsonl": "18280c1666de56c5f5de9052bb238f3cc8d9a44591cb527e419b83a3403e58da",
+        "run_meta.json": "adaa03be275dab598ae82b00afdebd9f129a8397345dda357d1259f2410cc5b4"
+      },
+      "completed_at_utc": "2026-10-19T06:14:48+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.medium.mtp0/smoke-20261018T224136876121",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.medium.mtp0/smoke-20261018T224136876121/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 1,
+      "raw_sha256_before": {
+        "records.jsonl": "1b3a9a9740e56f2c7b6f6f38eedbfb5bc184777801e8723c95aa89cb26700277",
+        "run_meta.json": "fe19973937c153284cd9db0cc0e0fbe4d92117cca44ca053d4f7f833b57f1acb"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 1,
+      "raw_sha256_after": {
+        "records.jsonl": "1b3a9a9740e56f2c7b6f6f38eedbfb5bc184777801e8723c95aa89cb26700277",
+        "run_meta.json": "fe19973937c153284cd9db0cc0e0fbe4d92117cca44ca053d4f7f833b57f1acb"
+      },
+      "completed_at_utc": "2026-10-19T06:14:48+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.medium.mtp1/mtpcheck-20261019T005215507793",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.medium.mtp1/mtpcheck-20261019T005215507793/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 50,
+      "raw_sha256_before": {
+        "records.jsonl": "7308571fe80b77a43c8647e731de667514018fb71f0b3f1892a06af3fc3f4042",
+        "run_meta.json": "4cc3e59034ac9edadd16ec2bf91d782a2c3396ae673b8dad5e1b609057a8634c"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 50,
+      "raw_sha256_after": {
+        "records.jsonl": "7308571fe80b77a43c8647e731de667514018fb71f0b3f1892a06af3fc3f4042",
+        "run_meta.json": "4cc3e59034ac9edadd16ec2bf91d782a2c3396ae673b8dad5e1b609057a8634c"
+      },
+      "completed_at_utc": "2026-10-19T06:14:48+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.medium.mtp2/mtpcheck-20261019T020220325254",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.medium.mtp2/mtpcheck-20261019T020220325254/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 50,
+      "raw_sha256_before": {
+        "records.jsonl": "bd984ebc46d2926910e0186013fea6741a031bc0bf856fd01c7d3ef7ba0006f4",
+        "run_meta.json": "3fb93380275787341c7ab4d7585ff082fb5ee2f798db303ab0f79474426696f6"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 50,
+      "raw_sha256_after": {
+        "records.jsonl": "bd984ebc46d2926910e0186013fea6741a031bc0bf856fd01c7d3ef7ba0006f4",
+        "run_meta.json": "3fb93380275787341c7ab4d7585ff082fb5ee2f798db303ab0f79474426696f6"
+      },
+      "completed_at_utc": "2026-10-19T06:14:48+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.medium.mtp3/mtpcheck-20261019T031037280148",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.medium.mtp3/mtpcheck-20261019T031037280148/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 49,
+      "raw_sha256_before": {
+        "records.jsonl": "9617f27cb401d10aae84289f5fc0bde22332df912324e0fb0a9d88efeb222bee",
+        "run_meta.json": "1191873fe663b27afaeb487d63af0202f04474fc50410423d851615b67918cf3"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 49,
+      "raw_sha256_after": {
+        "records.jsonl": "9617f27cb401d10aae84289f5fc0bde22332df912324e0fb0a9d88efeb222bee",
+        "run_meta.json": "1191873fe663b27afaeb487d63af0202f04474fc50410423d851615b67918cf3"
+      },
+      "completed_at_utc": "2026-10-19T06:14:48+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.off.mtp0/eval-20261018T220747767911",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.off.mtp0/eval-20261018T220747767911/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 71,
+      "raw_sha256_before": {
+        "records.jsonl": "90ddf1ac88bf0795be1b6554b7ebc2982abbbb11d4818ab08f749ad8eaa8d723",
+        "run_meta.json": "d43875ed65b32a3a0c477623920d15b25705eccd7793ce298c66398635bed5ab"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 71,
+      "raw_sha256_after": {
+        "records.jsonl": "90ddf1ac88bf0795be1b6554b7ebc2982abbbb11d4818ab08f749ad8eaa8d723",
+        "run_meta.json": "d43875ed65b32a3a0c477623920d15b25705eccd7793ce298c66398635bed5ab"
+      },
+      "completed_at_utc": "2026-10-19T06:14:48+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.off.mtp0/mtpcheck-20261018T214928273635",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.off.mtp0/mtpcheck-20261018T214928273635/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 50,
+      "raw_sha256_before": {
+        "records.jsonl": "255169c8c91076f7a539e2441d391ee85545179d3a7cce98188a3961584ebe99",
+        "run_meta.json": "95752d638e765736123564cd255fbb4422a38610430e6437d2d14292e37541ba"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 50,
+      "raw_sha256_after": {
+        "records.jsonl": "255169c8c91076f7a539e2441d391ee85545179d3a7cce98188a3961584ebe99",
+        "run_meta.json": "95752d638e765736123564cd255fbb4422a38610430e6437d2d14292e37541ba"
+      },
+      "completed_at_utc": "2026-10-19T06:14:48+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.off.mtp0/smoke-20261018T223928607498",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.off.mtp0/smoke-20261018T223928607498/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 1,
+      "raw_sha256_before": {
+        "records.jsonl": "6bba4a4be380cb5715a4393aee5d78e10f601c2999e844defa7f2f8cec9a4341",
+        "run_meta.json": "c1d2cfaa16a796bceabc82aead7c79d61d6154a8ed39b3f9236edea8ecfc69a1"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 1,
+      "raw_sha256_after": {
+        "records.jsonl": "6bba4a4be380cb5715a4393aee5d78e10f601c2999e844defa7f2f8cec9a4341",
+        "run_meta.json": "c1d2cfaa16a796bceabc82aead7c79d61d6154a8ed39b3f9236edea8ecfc69a1"
+      },
+      "completed_at_utc": "2026-10-19T06:14:48+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.off.mtp1/mtpcheck-20261019T004746483138",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.off.mtp1/mtpcheck-20261019T004746483138/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 49,
+      "raw_sha256_before": {
+        "records.jsonl": "a76cf931f11086a011cea0a220eabc5968f8c3b6c6527fa28ababc5c8acc0be4",
+        "run_meta.json": "7593bc103c8fdddffbb66f22545ea77f0e9c8c0284cf99ac4976ae4dccaf608f"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 49,
+      "raw_sha256_after": {
+        "records.jsonl": "a76cf931f11086a011cea0a220eabc5968f8c3b6c6527fa28ababc5c8acc0be4",
+        "run_meta.json": "7593bc103c8fdddffbb66f22545ea77f0e9c8c0284cf99ac4976ae4dccaf608f"
+      },
+      "completed_at_utc": "2026-10-19T06:14:48+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.off.mtp2/mtpcheck-20261019T015816586344",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.off.mtp2/mtpcheck-20261019T015816586344/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 48,
+      "raw_sha256_before": {
+        "records.jsonl": "570dbfb3b1dcd537d4e8544d58d5d5a389e49062b700971c5e5e45b8e04a3305",
+        "run_meta.json": "50132a4ed04925c62c5c06120f86785548242b7b98171cb8409fe7e594d6a687"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 48,
+      "raw_sha256_after": {
+        "records.jsonl": "570dbfb3b1dcd537d4e8544d58d5d5a389e49062b700971c5e5e45b8e04a3305",
+        "run_meta.json": "50132a4ed04925c62c5c06120f86785548242b7b98171cb8409fe7e594d6a687"
+      },
+      "completed_at_utc": "2026-10-19T06:14:48+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.off.mtp3/mtpcheck-20261019T030639293329",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.off.mtp3/mtpcheck-20261019T030639293329/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 48,
+      "raw_sha256_before": {
+        "records.jsonl": "5a90b7cdc4002b0594c2270366f438f782fc016a76bfb50c7466bad6222eabac",
+        "run_meta.json": "cc91300042212a1bf0c166f9346aa3e31be5cc2c63e0c4baf3e8b51a28be6892"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 48,
+      "raw_sha256_after": {
+        "records.jsonl": "5a90b7cdc4002b0594c2270366f438f782fc016a76bfb50c7466bad6222eabac",
+        "run_meta.json": "cc91300042212a1bf0c166f9346aa3e31be5cc2c63e0c4baf3e8b51a28be6892"
+      },
+      "completed_at_utc": "2026-10-19T06:14:48+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-nvfp4-base.high.mtp0/eval-20261018T233723675938",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-nvfp4-base.high.mtp0/eval-20261018T233723675938/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 71,
+      "raw_sha256_before": {
+        "records.jsonl": "2a6247c34802183367185dd9aac6b26ea30d6b62aa18793799c2efecf41babdf",
+        "run_meta.json": "40f2486fe79a26108651cbe57aaa4cbfa2f2b41626c4fc8899f9e89d7b0f7e78"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 71,
+      "raw_sha256_after": {
+        "records.jsonl": "2a6247c34802183367185dd9aac6b26ea30d6b62aa18793799c2efecf41babdf",
+        "run_meta.json": "40f2486fe79a26108651cbe57aaa4cbfa2f2b41626c4fc8899f9e89d7b0f7e78"
+      },
+      "completed_at_utc": "2026-10-19T06:14:48+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-nvfp4-base.high.mtp0/mtpcheck-20261018T232733058729",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-nvfp4-base.high.mtp0/mtpcheck-20261018T232733058729/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 50,
+      "raw_sha256_before": {
+        "records.jsonl": "5ef1260d44cb881749882edbf33d693470cd120f4ad777dc8e7910cd9ea560bc",
+        "run_meta.json": "964537cfb1a5c63f68b3ab94f965999cb0683c670b05379e72d361af4f12c219"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 50,
+      "raw_sha256_after": {
+        "records.jsonl": "5ef1260d44cb881749882edbf33d693470cd120f4ad777dc8e7910cd9ea560bc",
+        "run_meta.json": "964537cfb1a5c63f68b3ab94f965999cb0683c670b05379e72d361af4f12c219"
+      },
+      "completed_at_utc": "2026-10-19T06:14:48+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-nvfp4-base.high.mtp1/mtpcheck-20261019T041935449859",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-nvfp4-base.high.mtp1/mtpcheck-20261019T041935449859/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 50,
+      "raw_sha256_before": {
+        "records.jsonl": "13fda797cf38414fb56cb5448af4934b655dad09bec376369d9306e63f848d16",
+        "run_meta.json": "56a00860d99eda77ee4f7b8f629636a9426dbb1061793de23ac8053ae9bec9b5"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 50,
+      "raw_sha256_after": {
+        "records.jsonl": "13fda797cf38414fb56cb5448af4934b655dad09bec376369d9306e63f848d16",
+        "run_meta.json": "56a00860d99eda77ee4f7b8f629636a9426dbb1061793de23ac8053ae9bec9b5"
+      },
+      "completed_at_utc": "2026-10-19T06:14:48+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-nvfp4-base.high.mtp2/mtpcheck-20261019T050709138516",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-nvfp4-base.high.mtp2/mtpcheck-20261019T050709138516/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 50,
+      "raw_sha256_before": {
+        "records.jsonl": "a645881c69fcdcbe0c09a4f63ad7f0a1293412d9ba070af69d637cdf4bfddd53",
+        "run_meta.json": "7c27678192bcc51a9a2fbd667c634689bf937f967b7880541c5fa296dd7889f0"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 50,
+      "raw_sha256_after": {
+        "records.jsonl": "a645881c69fcdcbe0c09a4f63ad7f0a1293412d9ba070af69d637cdf4bfddd53",
+        "run_meta.json": "7c27678192bcc51a9a2fbd667c634689bf937f967b7880541c5fa296dd7889f0"
+      },
+      "completed_at_utc": "2026-10-19T06:14:48+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-nvfp4-base.low.mtp0/eval-20261018T233136034864",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-nvfp4-base.low.mtp0/eval-20261018T233136034864/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 70,
+      "raw_sha256_before": {
+        "records.jsonl": "2c365438c61cb896e187c8a692fc55c157550eb793db62cbd68f502cf22d37a0",
+        "run_meta.json": "1643aeb6860db1bfefd6ca27880a1fb6648661f61d61c1ec7a19214cfd333b84"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 70,
+      "raw_sha256_after": {
+        "records.jsonl": "2c365438c61cb896e187c8a692fc55c157550eb793db62cbd68f502cf22d37a0",
+        "run_meta.json": "1643aeb6860db1bfefd6ca27880a1fb6648661f61d61c1ec7a19214cfd333b84"
+      },
+      "completed_at_utc": "2026-10-19T06:14:48+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-nvfp4-base.low.mtp0/mtpcheck-20261018T232322596573",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-nvfp4-base.low.mtp0/mtpcheck-20261018T232322596573/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 49,
+      "raw_sha256_before": {
+        "records.jsonl": "bc6b915c8901fae5f369b8468191afe56670d34f9db50f4754fbc8df9c08e822",
+        "run_meta.json": "0964b0cd0fe3fccc67e5851350f406eddb456d215615e45a1bf6dc7c82866f28"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 49,
+      "raw_sha256_after": {
+        "records.jsonl": "bc6b915c8901fae5f369b8468191afe56670d34f9db50f4754fbc8df9c08e822",
+        "run_meta.json": "0964b0cd0fe3fccc67e5851350f406eddb456d215615e45a1bf6dc7c82866f28"
+      },
+      "completed_at_utc": "2026-10-19T06:14:48+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-nvfp4-base.low.mtp1/mtpcheck-20261019T041611907333",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-nvfp4-base.low.mtp1/mtpcheck-20261019T041611907333/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 50,
+      "raw_sha256_before": {
+        "records.jsonl": "b1f03b477e4e58583de214a22f65eb0a58a9d9b94179931d10a915d5a552bee7",
+        "run_meta.json": "5a6f7467ca6a40cc2bcddac5be0f708be560fae7ed27aa5b427e82734e895838"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 50,
+      "raw_sha256_after": {
+        "records.jsonl": "b1f03b477e4e58583de214a22f65eb0a58a9d9b94179931d10a915d5a552bee7",
+        "run_meta.json": "5a6f7467ca6a40cc2bcddac5be0f708be560fae7ed27aa5b427e82734e895838"
+      },
+      "completed_at_utc": "2026-10-19T06:14:48+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-nvfp4-base.low.mtp2/mtpcheck-20261019T050346302835",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-nvfp4-base.low.mtp2/mtpcheck-20261019T050346302835/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 49,
+      "raw_sha256_before": {
+        "records.jsonl": "aa388c1e94c6da9266c55a4c269945c2d374c6cba4584016de564411aa001f13",
+        "run_meta.json": "7d116dc4c5a0d4376dfabbc44b240670373f0b775a68367f19761bde73cee6b4"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 49,
+      "raw_sha256_after": {
+        "records.jsonl": "aa388c1e94c6da9266c55a4c269945c2d374c6cba4584016de564411aa001f13",
+        "run_meta.json": "7d116dc4c5a0d4376dfabbc44b240670373f0b775a68367f19761bde73cee6b4"
+      },
+      "completed_at_utc": "2026-10-19T06:14:49+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-nvfp4-base.medium.mtp0/eval-20261018T233420555557",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-nvfp4-base.medium.mtp0/eval-20261018T233420555557/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 70,
+      "raw_sha256_before": {
+        "records.jsonl": "35ddb0ee092f3fd5b311f829ed02c0f3f43a9a4f9edbd244e96176ff8dbe3594",
+        "run_meta.json": "4474858635443957056352679b0f8277186efda9956028a7af361e9d37253c73"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 70,
+      "raw_sha256_after": {
+        "records.jsonl": "35ddb0ee092f3fd5b311f829ed02c0f3f43a9a4f9edbd244e96176ff8dbe3594",
+        "run_meta.json": "4474858635443957056352679b0f8277186efda9956028a7af361e9d37253c73"
+      },
+      "completed_at_utc": "2026-10-19T06:14:49+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-nvfp4-base.medium.mtp0/mtpcheck-20261018T232520294789",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-nvfp4-base.medium.mtp0/mtpcheck-20261018T232520294789/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 50,
+      "raw_sha256_before": {
+        "records.jsonl": "3c7d2d241709071dc5f94ee988a5d9ea4cac7103bda505bdcf2e4246993633cc",
+        "run_meta.json": "e8044e2b81185e8bd9569ef6ab7f8123414de4ee600809a1900cefcc8ee2f5df"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 50,
+      "raw_sha256_after": {
+        "records.jsonl": "3c7d2d241709071dc5f94ee988a5d9ea4cac7103bda505bdcf2e4246993633cc",
+        "run_meta.json": "e8044e2b81185e8bd9569ef6ab7f8123414de4ee600809a1900cefcc8ee2f5df"
+      },
+      "completed_at_utc": "2026-10-19T06:14:49+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-nvfp4-base.medium.mtp1/mtpcheck-20261019T041748066247",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-nvfp4-base.medium.mtp1/mtpcheck-20261019T041748066247/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 50,
+      "raw_sha256_before": {
+        "records.jsonl": "77875c9a9fae13681c1f12a26b9ea7457a4cb320ceb007ecb837236884c53506",
+        "run_meta.json": "4e629dc9b881df3f1c888d811b6a68074a8964407e41ebd5f8ccee17876a3312"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 50,
+      "raw_sha256_after": {
+        "records.jsonl": "77875c9a9fae13681c1f12a26b9ea7457a4cb320ceb007ecb837236884c53506",
+        "run_meta.json": "4e629dc9b881df3f1c888d811b6a68074a8964407e41ebd5f8ccee17876a3312"
+      },
+      "completed_at_utc": "2026-10-19T06:14:49+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-nvfp4-base.medium.mtp2/mtpcheck-20261019T050523255599",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-nvfp4-base.medium.mtp2/mtpcheck-20261019T050523255599/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 50,
+      "raw_sha256_before": {
+        "records.jsonl": "477316c8dfa93e34cba2392063f4122282f45291de28ff4094a0fbe884d7c0a4",
+        "run_meta.json": "e123f3a39afb2ae39564cd7c39c8fc9a24632c4a533619cd1e908c0a42b5b074"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 50,
+      "raw_sha256_after": {
+        "records.jsonl": "477316c8dfa93e34cba2392063f4122282f45291de28ff4094a0fbe884d7c0a4",
+        "run_meta.json": "e123f3a39afb2ae39564cd7c39c8fc9a24632c4a533619cd1e908c0a42b5b074"
+      },
+      "completed_at_utc": "2026-10-19T06:14:49+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-nvfp4-base.off.mtp0/eval-20261018T233014206550",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-nvfp4-base.off.mtp0/eval-20261018T233014206550/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 68,
+      "raw_sha256_before": {
+        "records.jsonl": "8bb26b296ad7e10c7a072ff8bf4af9f8c29919c002b48b744ea8bb8e57fda494",
+        "run_meta.json": "d22093ce9ddf48ac3c73b0d2c5c1185502e56b45bd12be0d24468580a15f9508"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 68,
+      "raw_sha256_after": {
+        "records.jsonl": "8bb26b296ad7e10c7a072ff8bf4af9f8c29919c002b48b744ea8bb8e57fda494",
+        "run_meta.json": "d22093ce9ddf48ac3c73b0d2c5c1185502e56b45bd12be0d24468580a15f9508"
+      },
+      "completed_at_utc": "2026-10-19T06:14:49+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-nvfp4-base.off.mtp0/mtpcheck-20261018T232218522014",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-nvfp4-base.off.mtp0/mtpcheck-20261018T232218522014/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 47,
+      "raw_sha256_before": {
+        "records.jsonl": "5406d7fc65cc3bf2f644a2869156ee3c9f6078dbd193a693af1572680c0e780d",
+        "run_meta.json": "0b2ca4c52aa69541bd75074af1ea82715aab9f64ff807181ec2fe1e22656cc18"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 47,
+      "raw_sha256_after": {
+        "records.jsonl": "5406d7fc65cc3bf2f644a2869156ee3c9f6078dbd193a693af1572680c0e780d",
+        "run_meta.json": "0b2ca4c52aa69541bd75074af1ea82715aab9f64ff807181ec2fe1e22656cc18"
+      },
+      "completed_at_utc": "2026-10-19T06:14:49+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-nvfp4-base.off.mtp1/mtpcheck-20261019T041520036436",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-nvfp4-base.off.mtp1/mtpcheck-20261019T041520036436/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 49,
+      "raw_sha256_before": {
+        "records.jsonl": "d4d3ca6acb92bf3f9438b74e173cf5236c749d30dafac7e6240cb0e91ac6ca6c",
+        "run_meta.json": "14d4542aa0ca341d5a8d78f222fa8ec179b6eef44e4975f3f091b63d9cda5449"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 49,
+      "raw_sha256_after": {
+        "records.jsonl": "d4d3ca6acb92bf3f9438b74e173cf5236c749d30dafac7e6240cb0e91ac6ca6c",
+        "run_meta.json": "14d4542aa0ca341d5a8d78f222fa8ec179b6eef44e4975f3f091b63d9cda5449"
+      },
+      "completed_at_utc": "2026-10-19T06:14:49+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-nvfp4-base.off.mtp2/mtpcheck-20261019T050254217918",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-nvfp4-base.off.mtp2/mtpcheck-20261019T050254217918/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 48,
+      "raw_sha256_before": {
+        "records.jsonl": "5b7715e42f3de62ef5dc205cc7ce6e0653eef309e6663cf39a82168589bdb657",
+        "run_meta.json": "120514cc26557d30135828ec76ded4cae72a6c14f13855045b93acec11e3f933"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 48,
+      "raw_sha256_after": {
+        "records.jsonl": "5b7715e42f3de62ef5dc205cc7ce6e0653eef309e6663cf39a82168589bdb657",
+        "run_meta.json": "120514cc26557d30135828ec76ded4cae72a6c14f13855045b93acec11e3f933"
+      },
+      "completed_at_utc": "2026-10-19T06:14:49+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9bsmoke-bf16-qlora.off.mtp0/eval-20261018T230338905363",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9bsmoke-bf16-qlora.off.mtp0/eval-20261018T230338905363/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 66,
+      "raw_sha256_before": {
+        "records.jsonl": "55f4d379f23ce317fc6de42ba9d7aa371df53ceb6766276795bfbc08a11bf0a2",
+        "run_meta.json": "02ab4bd87059d01a16cceb41c78ddd3703a96fa35950c5c72a04b419914e08db"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 66,
+      "raw_sha256_after": {
+        "records.jsonl": "55f4d379f23ce317fc6de42ba9d7aa371df53ceb6766276795bfbc08a11bf0a2",
+        "run_meta.json": "02ab4bd87059d01a16cceb41c78ddd3703a96fa35950c5c72a04b419914e08db"
+      },
+      "completed_at_utc": "2026-10-19T06:14:49+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.high.mtp0/eval-20261019T013602519671",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.high.mtp0/eval-20261019T013602519671/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 72,
+      "raw_sha256_before": {
+        "records.jsonl": "c1c83799987716178ec8f2aaf1c2efe218fdc55b951ed40ce36438b1d14d9053",
+        "run_meta.json": "e9d0c7ec6a6bf364ef94a7e26886fd880305d94c99bb818f3d854770fa1f6f91"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 72,
+      "raw_sha256_after": {
+        "records.jsonl": "c1c83799987716178ec8f2aaf1c2efe218fdc55b951ed40ce36438b1d14d9053",
+        "run_meta.json": "e9d0c7ec6a6bf364ef94a7e26886fd880305d94c99bb818f3d854770fa1f6f91"
+      },
+      "completed_at_utc": "2026-10-19T06:14:49+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.high.mtp0/mtpcheck-20261019T011711272734",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.high.mtp0/mtpcheck-20261019T011711272734/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 50,
+      "raw_sha256_before": {
+        "records.jsonl": "7489aff87fed30acfda6df7e5f418e198fcf24718fecc1221d252b2fb2519284",
+        "run_meta.json": "b4c5b8e3626f8dd3a70014c90afd24ee2f25d9ea43e8f51fcee7c7ba49dc3589"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 50,
+      "raw_sha256_after": {
+        "records.jsonl": "7489aff87fed30acfda6df7e5f418e198fcf24718fecc1221d252b2fb2519284",
+        "run_meta.json": "b4c5b8e3626f8dd3a70014c90afd24ee2f25d9ea43e8f51fcee7c7ba49dc3589"
+      },
+      "completed_at_utc": "2026-10-19T06:14:49+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.high.mtp0/pilot-20261019T010403017047",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.high.mtp0/pilot-20261019T010403017047/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 30,
+      "raw_sha256_before": {
+        "records.jsonl": "6185771508bdae9e2179c5f4f1f923ffa10eec505cb4d7bb802c5116e1879066",
+        "run_meta.json": "17b9860f353de2d499dd56e16d56d0c9bc422720f2a2f16e4e2a1b64ba9f9940"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 30,
+      "raw_sha256_after": {
+        "records.jsonl": "6185771508bdae9e2179c5f4f1f923ffa10eec505cb4d7bb802c5116e1879066",
+        "run_meta.json": "17b9860f353de2d499dd56e16d56d0c9bc422720f2a2f16e4e2a1b64ba9f9940"
+      },
+      "completed_at_utc": "2026-10-19T06:14:49+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.high.mtp1/mtpcheck-20261019T022405606603",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.high.mtp1/mtpcheck-20261019T022405606603/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 50,
+      "raw_sha256_before": {
+        "records.jsonl": "d9bcedb4c197ba669af70d1839525f3f1ab41bf69ce38db73de1d44a962fb006",
+        "run_meta.json": "10fde66b593de791f71a60aa95760c8541972c8c1b50331a7ee63282adc24f53"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 50,
+      "raw_sha256_after": {
+        "records.jsonl": "d9bcedb4c197ba669af70d1839525f3f1ab41bf69ce38db73de1d44a962fb006",
+        "run_meta.json": "10fde66b593de791f71a60aa95760c8541972c8c1b50331a7ee63282adc24f53"
+      },
+      "completed_at_utc": "2026-10-19T06:14:49+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.high.mtp2/mtpcheck-20261019T031640232532",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.high.mtp2/mtpcheck-20261019T031640232532/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 50,
+      "raw_sha256_before": {
+        "records.jsonl": "9b384eb9c0d6ed0cd96ff33708666c6669b88d96c87f9ee5ff29780a9f889728",
+        "run_meta.json": "e987f5013a0c4e5376b37242e2069d4fc69e2f50bbcfb80088205a223d6f3b86"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 50,
+      "raw_sha256_after": {
+        "records.jsonl": "9b384eb9c0d6ed0cd96ff33708666c6669b88d96c87f9ee5ff29780a9f889728",
+        "run_meta.json": "e987f5013a0c4e5376b37242e2069d4fc69e2f50bbcfb80088205a223d6f3b86"
+      },
+      "completed_at_utc": "2026-10-19T06:14:49+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.high.mtp3/mtpcheck-20261019T040904780912",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.high.mtp3/mtpcheck-20261019T040904780912/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 50,
+      "raw_sha256_before": {
+        "records.jsonl": "f112d71095fc2ffb3087cecffde6cf4d4632c82f23fdeaa75230cfc769f819d6",
+        "run_meta.json": "485546943a4ff29c99f43ff50bd9c129bc4c7a54825b4193ee10844143457d04"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 50,
+      "raw_sha256_after": {
+        "records.jsonl": "f112d71095fc2ffb3087cecffde6cf4d4632c82f23fdeaa75230cfc769f819d6",
+        "run_meta.json": "485546943a4ff29c99f43ff50bd9c129bc4c7a54825b4193ee10844143457d04"
+      },
+      "completed_at_utc": "2026-10-19T06:14:49+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.low.mtp0/eval-20261019T012459456744",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.low.mtp0/eval-20261019T012459456744/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 71,
+      "raw_sha256_before": {
+        "records.jsonl": "a7af28556aa6f09c2bf7e7dd4e514b429ddc9cb625c844e6a2f0f669056df698",
+        "run_meta.json": "bd5d7474e3c837748b622e249b6c6a7f1c1b502d48fa2b205ab26090951a9ec5"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 71,
+      "raw_sha256_after": {
+        "records.jsonl": "a7af28556aa6f09c2bf7e7dd4e514b429ddc9cb625c844e6a2f0f669056df698",
+        "run_meta.json": "bd5d7474e3c837748b622e249b6c6a7f1c1b502d48fa2b205ab26090951a9ec5"
+      },
+      "completed_at_utc": "2026-10-19T06:14:49+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.low.mtp0/mtpcheck-20261019T010852566623",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.low.mtp0/mtpcheck-20261019T010852566623/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 50,
+      "raw_sha256_before": {
+        "records.jsonl": "3418b26862f8c8838b6983e039ccf7e51000f2d403f77852f60c1aed99a2302b",
+        "run_meta.json": "88eb855c68445be97321e05421aa3a6448636b85722ca59f3d44b5a6dd45ae29"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 50,
+      "raw_sha256_after": {
+        "records.jsonl": "3418b26862f8c8838b6983e039ccf7e51000f2d403f77852f60c1aed99a2302b",
+        "run_meta.json": "88eb855c68445be97321e05421aa3a6448636b85722ca59f3d44b5a6dd45ae29"
+      },
+      "completed_at_utc": "2026-10-19T06:14:49+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.low.mtp1/mtpcheck-20261019T021729349850",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.low.mtp1/mtpcheck-20261019T021729349850/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 48,
+      "raw_sha256_before": {
+        "records.jsonl": "ee4d966cb9f3e91f1f28203313a27ce2415f55200ebecf8f0e981cf3cac01ac8",
+        "run_meta.json": "5a81de79350f946ec8733d2504b2c2b2525f7e3aa029f66d500444917495b7c4"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 48,
+      "raw_sha256_after": {
+        "records.jsonl": "ee4d966cb9f3e91f1f28203313a27ce2415f55200ebecf8f0e981cf3cac01ac8",
+        "run_meta.json": "5a81de79350f946ec8733d2504b2c2b2525f7e3aa029f66d500444917495b7c4"
+      },
+      "completed_at_utc": "2026-10-19T06:14:49+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.low.mtp2/mtpcheck-20261019T031048075269",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.low.mtp2/mtpcheck-20261019T031048075269/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 50,
+      "raw_sha256_before": {
+        "records.jsonl": "c8330b2f134cf489d8410278e84f63ee38ab9a81a6254d8d3511d882856e4ada",
+        "run_meta.json": "3ff864aa2dfa34eb47fc5e8d358b4db5609359875b89980297c5baf3387f8caa"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 50,
+      "raw_sha256_after": {
+        "records.jsonl": "c8330b2f134cf489d8410278e84f63ee38ab9a81a6254d8d3511d882856e4ada",
+        "run_meta.json": "3ff864aa2dfa34eb47fc5e8d358b4db5609359875b89980297c5baf3387f8caa"
+      },
+      "completed_at_utc": "2026-10-19T06:14:49+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.low.mtp3/mtpcheck-20261019T040326834689",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.low.mtp3/mtpcheck-20261019T040326834689/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 49,
+      "raw_sha256_before": {
+        "records.jsonl": "9a083d7183f54ef70a4faf124aea5808dac1643f24328380b79b0fd0bfdb06da",
+        "run_meta.json": "482757cba69beba6a4de6575e1a8f75b8ba3f451c9ad20ab95b25ee5c51c4a73"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 49,
+      "raw_sha256_after": {
+        "records.jsonl": "9a083d7183f54ef70a4faf124aea5808dac1643f24328380b79b0fd0bfdb06da",
+        "run_meta.json": "482757cba69beba6a4de6575e1a8f75b8ba3f451c9ad20ab95b25ee5c51c4a73"
+      },
+      "completed_at_utc": "2026-10-19T06:14:49+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.medium.mtp0/eval-20261019T012942619568",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.medium.mtp0/eval-20261019T012942619568/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 72,
+      "raw_sha256_before": {
+        "records.jsonl": "ea39faec0032b3304308c9fda7d8d118999c8ed5d0cd9dd609b293661918cbd4",
+        "run_meta.json": "b0be560b3d57f9b1764a0bfcc77eabfe659af0f0b712857d520dc1a3c7ba3601"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 72,
+      "raw_sha256_after": {
+        "records.jsonl": "ea39faec0032b3304308c9fda7d8d118999c8ed5d0cd9dd609b293661918cbd4",
+        "run_meta.json": "b0be560b3d57f9b1764a0bfcc77eabfe659af0f0b712857d520dc1a3c7ba3601"
+      },
+      "completed_at_utc": "2026-10-19T06:14:49+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.medium.mtp0/mtpcheck-20261019T011235241294",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.medium.mtp0/mtpcheck-20261019T011235241294/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 50,
+      "raw_sha256_before": {
+        "records.jsonl": "9185c706e7b4a95d2d1f5d37b75866e6f6ac2ff839bfb6e095ac7344fc6de993",
+        "run_meta.json": "a5fc7c3836f5e1c790b2175aa4c6312b07150f0491abb1a43617fafbebbc5986"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 50,
+      "raw_sha256_after": {
+        "records.jsonl": "9185c706e7b4a95d2d1f5d37b75866e6f6ac2ff839bfb6e095ac7344fc6de993",
+        "run_meta.json": "a5fc7c3836f5e1c790b2175aa4c6312b07150f0491abb1a43617fafbebbc5986"
+      },
+      "completed_at_utc": "2026-10-19T06:14:49+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.medium.mtp1/mtpcheck-20261019T022022987154",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.medium.mtp1/mtpcheck-20261019T022022987154/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 50,
+      "raw_sha256_before": {
+        "records.jsonl": "d3c223b65ddc3a77572ca57e46c9c67ac5332dbf490eba357fb5f4be37e5a78c",
+        "run_meta.json": "614e2ffd3b56fb0bab257e3225739265281318941f888d48a20f9f1f8816295b"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 50,
+      "raw_sha256_after": {
+        "records.jsonl": "d3c223b65ddc3a77572ca57e46c9c67ac5332dbf490eba357fb5f4be37e5a78c",
+        "run_meta.json": "614e2ffd3b56fb0bab257e3225739265281318941f888d48a20f9f1f8816295b"
+      },
+      "completed_at_utc": "2026-10-19T06:14:49+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.medium.mtp2/mtpcheck-20261019T031322206032",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.medium.mtp2/mtpcheck-20261019T031322206032/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 50,
+      "raw_sha256_before": {
+        "records.jsonl": "984fc291cf27f3e8d3123288ad2297bce77dbca3f815d5422ed7fff14a87fea9",
+        "run_meta.json": "038213f9efdc6e46bce97635eaf5db9031de0478fedf8241c61fa0d503b3db7e"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 50,
+      "raw_sha256_after": {
+        "records.jsonl": "984fc291cf27f3e8d3123288ad2297bce77dbca3f815d5422ed7fff14a87fea9",
+        "run_meta.json": "038213f9efdc6e46bce97635eaf5db9031de0478fedf8241c61fa0d503b3db7e"
+      },
+      "completed_at_utc": "2026-10-19T06:14:49+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.medium.mtp3/mtpcheck-20261019T040551046943",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.medium.mtp3/mtpcheck-20261019T040551046943/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 50,
+      "raw_sha256_before": {
+        "records.jsonl": "eca3a4165b9b29c395f74b5312c83f4387bbcdd118770825abfce33a7c3e32e8",
+        "run_meta.json": "f1bd7d85e0741703d0a353a19be8c75d80c7452f393c78733a2ad1ab374a27a6"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 50,
+      "raw_sha256_after": {
+        "records.jsonl": "eca3a4165b9b29c395f74b5312c83f4387bbcdd118770825abfce33a7c3e32e8",
+        "run_meta.json": "f1bd7d85e0741703d0a353a19be8c75d80c7452f393c78733a2ad1ab374a27a6"
+      },
+      "completed_at_utc": "2026-10-19T06:14:50+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.off.mtp0/eval-20261019T012307092835",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.off.mtp0/eval-20261019T012307092835/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 72,
+      "raw_sha256_before": {
+        "records.jsonl": "1a74b928b0509af9652373d8857d62f57a4495b947b0207fafeab593bf941db1",
+        "run_meta.json": "65110601afb2c3888cef0e2cc336b796e920076c77d357041ea9320e67cbeb3c"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 72,
+      "raw_sha256_after": {
+        "records.jsonl": "1a74b928b0509af9652373d8857d62f57a4495b947b0207fafeab593bf941db1",
+        "run_meta.json": "65110601afb2c3888cef0e2cc336b796e920076c77d357041ea9320e67cbeb3c"
+      },
+      "completed_at_utc": "2026-10-19T06:14:50+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.off.mtp0/mtpcheck-20261019T010732736481",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.off.mtp0/mtpcheck-20261019T010732736481/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 49,
+      "raw_sha256_before": {
+        "records.jsonl": "c6cdfe9b56b797b660186ab953f8fc704ef14a5bebb4cadffd7eef47bb352a87",
+        "run_meta.json": "687c621b96e1fc7c6b1b9470a910e0ddd58ae2f418cd00edac21eb499e68ee2b"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 49,
+      "raw_sha256_after": {
+        "records.jsonl": "c6cdfe9b56b797b660186ab953f8fc704ef14a5bebb4cadffd7eef47bb352a87",
+        "run_meta.json": "687c621b96e1fc7c6b1b9470a910e0ddd58ae2f418cd00edac21eb499e68ee2b"
+      },
+      "completed_at_utc": "2026-10-19T06:14:50+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.off.mtp1/mtpcheck-20261019T021624564578",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.off.mtp1/mtpcheck-20261019T021624564578/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 50,
+      "raw_sha256_before": {
+        "records.jsonl": "994b47432faf39fcc081072a8e0daad495d88af4cda0f97f8c648aeefb5148c2",
+        "run_meta.json": "0362b82ec954898e00e70646b0a0dfd0cad7977a3de6a5d3a852c9c0fc29f183"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 50,
+      "raw_sha256_after": {
+        "records.jsonl": "994b47432faf39fcc081072a8e0daad495d88af4cda0f97f8c648aeefb5148c2",
+        "run_meta.json": "0362b82ec954898e00e70646b0a0dfd0cad7977a3de6a5d3a852c9c0fc29f183"
+      },
+      "completed_at_utc": "2026-10-19T06:14:50+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.off.mtp2/mtpcheck-20261019T030939593948",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.off.mtp2/mtpcheck-20261019T030939593948/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 50,
+      "raw_sha256_before": {
+        "records.jsonl": "3094bc07eb076f755605eb31efe56264df4602d92db7692bdc7406418ce09896",
+        "run_meta.json": "fb7203c817bc98e6ebeca1442d3e1e2428ad4236ddfdb5493d4f7ca6b41992e9"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 50,
+      "raw_sha256_after": {
+        "records.jsonl": "3094bc07eb076f755605eb31efe56264df4602d92db7692bdc7406418ce09896",
+        "run_meta.json": "fb7203c817bc98e6ebeca1442d3e1e2428ad4236ddfdb5493d4f7ca6b41992e9"
+      },
+      "completed_at_utc": "2026-10-19T06:14:50+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.off.mtp3/mtpcheck-20261019T040230307992",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.off.mtp3/mtpcheck-20261019T040230307992/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 49,
+      "raw_sha256_before": {
+        "records.jsonl": "47e8b2e174b1fcc16ef86aae541fbc7fa72d5d4b90cbcad561ca09b79be06cda",
+        "run_meta.json": "44ee9f00ef85910134fc19faf1e583f708d30c048496dcd37b2e3b5821a8b98c"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 49,
+      "raw_sha256_after": {
+        "records.jsonl": "47e8b2e174b1fcc16ef86aae541fbc7fa72d5d4b90cbcad561ca09b79be06cda",
+        "run_meta.json": "44ee9f00ef85910134fc19faf1e583f708d30c048496dcd37b2e3b5821a8b98c"
+      },
+      "completed_at_utc": "2026-10-19T06:14:50+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/qwen359b-bf16-base.off.mtp0/eval-20261018T215334224497",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/qwen359b-bf16-base.off.mtp0/eval-20261018T215334224497/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 72,
+      "raw_sha256_before": {
+        "records.jsonl": "6a73fb12f88925f673098706e4a3a159df466f66cfd4bbc5716aa7e0b2bdbc14",
+        "run_meta.json": "d4be40d8bc6532929539bba3461a92ca74342cd8a8f3eab795dcc2cb9ad340fb"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 72,
+      "raw_sha256_after": {
+        "records.jsonl": "6a73fb12f88925f673098706e4a3a159df466f66cfd4bbc5716aa7e0b2bdbc14",
+        "run_meta.json": "d4be40d8bc6532929539bba3461a92ca74342cd8a8f3eab795dcc2cb9ad340fb"
+      },
+      "completed_at_utc": "2026-10-19T06:14:50+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/qwen36a3b-fp8-base.off.mtp0/eval-20261018T222614678026",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/qwen36a3b-fp8-base.off.mtp0/eval-20261018T222614678026/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 71,
+      "raw_sha256_before": {
+        "records.jsonl": "50ce695513356145c39feb8c70ff455364ec038556df1e698e67205c8c0e6763",
+        "run_meta.json": "e120ed7da9aa7af5adf11854595e9df8304bbd4fdd2797e3e6d82f88d898e458"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 71,
+      "raw_sha256_after": {
+        "records.jsonl": "50ce695513356145c39feb8c70ff455364ec038556df1e698e67205c8c0e6763",
+        "run_meta.json": "e120ed7da9aa7af5adf11854595e9df8304bbd4fdd2797e3e6d82f88d898e458"
+      },
+      "completed_at_utc": "2026-10-19T06:14:50+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/qwen3827b-fp8-base.off.mtp0/eval-20261018T220635280712",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/qwen3827b-fp8-base.off.mtp0/eval-20261018T220635280712/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 70,
+      "raw_sha256_before": {
+        "records.jsonl": "b0da9eb216bb0791220e892d67f06dd5aba67f1513dbfd44e0a297e7bea2cc54",
+        "run_meta.json": "c31616ec2660d5c59535872ff5dd8268bd3c37bc4843373f0bd282822e5579c0"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 70,
+      "raw_sha256_after": {
+        "records.jsonl": "b0da9eb216bb0791220e892d67f06dd5aba67f1513dbfd44e0a297e7bea2cc54",
+        "run_meta.json": "c31616ec2660d5c59535872ff5dd8268bd3c37bc4843373f0bd282822e5579c0"
+      },
+      "completed_at_utc": "2026-10-19T06:14:50+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.high.mtp0/eval-20261019T011609317891",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.high.mtp0/eval-20261019T011609317891/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 70,
+      "raw_sha256_before": {
+        "records.jsonl": "332806472d8c0646ee7ad55db52a587c08efa3362fe27b3a6556beb0a291c28f",
+        "run_meta.json": "35651804e5ee7f9f9d1f5fe44cb64fac5b928b4454d87f074b7425daf1cf98ef"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 70,
+      "raw_sha256_after": {
+        "records.jsonl": "332806472d8c0646ee7ad55db52a587c08efa3362fe27b3a6556beb0a291c28f",
+        "run_meta.json": "35651804e5ee7f9f9d1f5fe44cb64fac5b928b4454d87f074b7425daf1cf98ef"
+      },
+      "completed_at_utc": "2026-10-19T06:14:50+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.high.mtp0/mtpcheck-20261019T000316806530",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.high.mtp0/mtpcheck-20261019T000316806530/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 48,
+      "raw_sha256_before": {
+        "records.jsonl": "1fc090617c3f2be17ecd82e6dfb7cb32d8f8f2a04ea90754449888c5fbf2b760",
+        "run_meta.json": "c09bb6f6768edc4495c0eb2eabda84721247a5305568d6df09b95bacf5266ff6"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 48,
+      "raw_sha256_after": {
+        "records.jsonl": "1fc090617c3f2be17ecd82e6dfb7cb32d8f8f2a04ea90754449888c5fbf2b760",
+        "run_meta.json": "c09bb6f6768edc4495c0eb2eabda84721247a5305568d6df09b95bacf5266ff6"
+      },
+      "completed_at_utc": "2026-10-19T06:14:50+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.high.mtp1/mtpcheck-20261019T033743663775",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.high.mtp1/mtpcheck-20261019T033743663775/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 49,
+      "raw_sha256_before": {
+        "records.jsonl": "2cf19a9493e042327bd1c4a1f00782dbad16052962bab8a8275db4e91e4aaf83",
+        "run_meta.json": "42e474fb753b1c45888d1aabbcc2be589aa18de1be3c90d28b30eaa3939ea778"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 49,
+      "raw_sha256_after": {
+        "records.jsonl": "2cf19a9493e042327bd1c4a1f00782dbad16052962bab8a8275db4e91e4aaf83",
+        "run_meta.json": "42e474fb753b1c45888d1aabbcc2be589aa18de1be3c90d28b30eaa3939ea778"
+      },
+      "completed_at_utc": "2026-10-19T06:14:50+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.high.mtp2/mtpcheck-20261019T043009488638",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.high.mtp2/mtpcheck-20261019T043009488638/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 49,
+      "raw_sha256_before": {
+        "records.jsonl": "ed2f5301d8afe24a2756810025e3c7d1a653f6f9bbef459d4d8a63c399e9d26a",
+        "run_meta.json": "1c198928fb627951a645296ea90fd63c7ff31cfcb48f57a1f1fdf78c57d7d067"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 49,
+      "raw_sha256_after": {
+        "records.jsonl": "ed2f5301d8afe24a2756810025e3c7d1a653f6f9bbef459d4d8a63c399e9d26a",
+        "run_meta.json": "1c198928fb627951a645296ea90fd63c7ff31cfcb48f57a1f1fdf78c57d7d067"
+      },
+      "completed_at_utc": "2026-10-19T06:14:50+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.high.mtp3/mtpcheck-20261019T051708138632",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.high.mtp3/mtpcheck-20261019T051708138632/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 48,
+      "raw_sha256_before": {
+        "records.jsonl": "7963c03ace89bf98c624c80ed416963c71653dd1062e015a5bd5ae85bc95df6e",
+        "run_meta.json": "fc19b323132fea36505129f2ba7ed63f458fe0b3287549af9a4141a76f81c8af"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 48,
+      "raw_sha256_after": {
+        "records.jsonl": "7963c03ace89bf98c624c80ed416963c71653dd1062e015a5bd5ae85bc95df6e",
+        "run_meta.json": "fc19b323132fea36505129f2ba7ed63f458fe0b3287549af9a4141a76f81c8af"
+      },
+      "completed_at_utc": "2026-10-19T06:14:50+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.low.mtp0/eval-20261019T003023029566",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.low.mtp0/eval-20261019T003023029566/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 71,
+      "raw_sha256_before": {
+        "records.jsonl": "f88c95b4049e1563a422885c369e52e0de5dcc49f9533d931bdcb405944f67bb",
+        "run_meta.json": "204542b20cfb10a2fb7b7b4da0f4e79a66eb78bba25155d2b0b4f41be1414ed3"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 71,
+      "raw_sha256_after": {
+        "records.jsonl": "f88c95b4049e1563a422885c369e52e0de5dcc49f9533d931bdcb405944f67bb",
+        "run_meta.json": "204542b20cfb10a2fb7b7b4da0f4e79a66eb78bba25155d2b0b4f41be1414ed3"
+      },
+      "completed_at_utc": "2026-10-19T06:14:50+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.low.mtp0/mtpcheck-20261018T232758023608",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.low.mtp0/mtpcheck-20261018T232758023608/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 49,
+      "raw_sha256_before": {
+        "records.jsonl": "2abdf4a9ed8161a4b03b5368b27a125e6a77629dd63244aed3f24ddef8eaf07a",
+        "run_meta.json": "2ac9ff2555dafb14ae252459f9f669a584571d8727f2297a15b2d2ef587c2596"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 49,
+      "raw_sha256_after": {
+        "records.jsonl": "2abdf4a9ed8161a4b03b5368b27a125e6a77629dd63244aed3f24ddef8eaf07a",
+        "run_meta.json": "2ac9ff2555dafb14ae252459f9f669a584571d8727f2297a15b2d2ef587c2596"
+      },
+      "completed_at_utc": "2026-10-19T06:14:50+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.low.mtp1/mtpcheck-20261019T031643474706",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.low.mtp1/mtpcheck-20261019T031643474706/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 49,
+      "raw_sha256_before": {
+        "records.jsonl": "ad33df0ac4d0980d1871d5b26e99a69b17f643420e0038a624de7ead66878d06",
+        "run_meta.json": "5fd5e96884a1166f8d2f5375ce97fe872a9a8ada6074940d028223a0b68396a3"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 49,
+      "raw_sha256_after": {
+        "records.jsonl": "ad33df0ac4d0980d1871d5b26e99a69b17f643420e0038a624de7ead66878d06",
+        "run_meta.json": "5fd5e96884a1166f8d2f5375ce97fe872a9a8ada6074940d028223a0b68396a3"
+      },
+      "completed_at_utc": "2026-10-19T06:14:50+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.low.mtp2/mtpcheck-20261019T041139534595",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.low.mtp2/mtpcheck-20261019T041139534595/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 49,
+      "raw_sha256_before": {
+        "records.jsonl": "7f799b69aaaa2a31db33b87bc5766502d23dd8747d0dce9f4730823ca15da9f4",
+        "run_meta.json": "fbd0383fcfd561d4d2ef33b65b9850e3839cbbe0118164aa2171189b4a0e60a1"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 49,
+      "raw_sha256_after": {
+        "records.jsonl": "7f799b69aaaa2a31db33b87bc5766502d23dd8747d0dce9f4730823ca15da9f4",
+        "run_meta.json": "fbd0383fcfd561d4d2ef33b65b9850e3839cbbe0118164aa2171189b4a0e60a1"
+      },
+      "completed_at_utc": "2026-10-19T06:14:50+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.low.mtp3/mtpcheck-20261019T045939600344",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.low.mtp3/mtpcheck-20261019T045939600344/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 49,
+      "raw_sha256_before": {
+        "records.jsonl": "e324c0038f3e0abb360c419e2bdcc859db5b27a07cf8f0758cb50095ea0faa04",
+        "run_meta.json": "ea3b37909acc79817c81979c0e7da419c19db7ecb86ece865c3697ae207755ab"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 49,
+      "raw_sha256_after": {
+        "records.jsonl": "e324c0038f3e0abb360c419e2bdcc859db5b27a07cf8f0758cb50095ea0faa04",
+        "run_meta.json": "ea3b37909acc79817c81979c0e7da419c19db7ecb86ece865c3697ae207755ab"
+      },
+      "completed_at_utc": "2026-10-19T06:14:50+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.medium.mtp0/eval-20261019T005024659702",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.medium.mtp0/eval-20261019T005024659702/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 72,
+      "raw_sha256_before": {
+        "records.jsonl": "c42cf2f442d25496bb2009e0546722b0ab6eb2d1dc51f3206aa6af8686004650",
+        "run_meta.json": "5f69040142ec020bcbc6f157a3044f0694a2fc07acc92a33d354c957bab92869"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 72,
+      "raw_sha256_after": {
+        "records.jsonl": "c42cf2f442d25496bb2009e0546722b0ab6eb2d1dc51f3206aa6af8686004650",
+        "run_meta.json": "5f69040142ec020bcbc6f157a3044f0694a2fc07acc92a33d354c957bab92869"
+      },
+      "completed_at_utc": "2026-10-19T06:14:50+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.medium.mtp0/mtpcheck-20261018T234249237360",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.medium.mtp0/mtpcheck-20261018T234249237360/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 50,
+      "raw_sha256_before": {
+        "records.jsonl": "ddb4204f6582ca266e9d1c0238a72682edc0f5295c963dd9b0ad5b5d40f178d8",
+        "run_meta.json": "c8a2599ce926e416fb3abf2be27c0d80e9e4f50382388c997ec2da00528e2e2c"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 50,
+      "raw_sha256_after": {
+        "records.jsonl": "ddb4204f6582ca266e9d1c0238a72682edc0f5295c963dd9b0ad5b5d40f178d8",
+        "run_meta.json": "c8a2599ce926e416fb3abf2be27c0d80e9e4f50382388c997ec2da00528e2e2c"
+      },
+      "completed_at_utc": "2026-10-19T06:14:50+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.medium.mtp1/mtpcheck-20261019T032600579871",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.medium.mtp1/mtpcheck-20261019T032600579871/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 50,
+      "raw_sha256_before": {
+        "records.jsonl": "e11f89c77e1674454254f75b987da7bd55da3a115bd80c1ddbc5a7d8b1fe3cbb",
+        "run_meta.json": "1d53acf8ee2c850d38ab5df409f978c7fbbf4fd16af74b199419bd94a6e23707"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 50,
+      "raw_sha256_after": {
+        "records.jsonl": "e11f89c77e1674454254f75b987da7bd55da3a115bd80c1ddbc5a7d8b1fe3cbb",
+        "run_meta.json": "1d53acf8ee2c850d38ab5df409f978c7fbbf4fd16af74b199419bd94a6e23707"
+      },
+      "completed_at_utc": "2026-10-19T06:14:50+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.medium.mtp2/mtpcheck-20261019T041906148190",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.medium.mtp2/mtpcheck-20261019T041906148190/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 50,
+      "raw_sha256_before": {
+        "records.jsonl": "6947d83ca07b6d9e1047797020cbbbba55c5ed5bb38aa7bb9a8e35a4971e24fc",
+        "run_meta.json": "33f26c8de244ac46b82d0004dc6d53d162ceddeb583cd85ead43b32e8856fa04"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 50,
+      "raw_sha256_after": {
+        "records.jsonl": "6947d83ca07b6d9e1047797020cbbbba55c5ed5bb38aa7bb9a8e35a4971e24fc",
+        "run_meta.json": "33f26c8de244ac46b82d0004dc6d53d162ceddeb583cd85ead43b32e8856fa04"
+      },
+      "completed_at_utc": "2026-10-19T06:14:51+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.medium.mtp3/mtpcheck-20261019T050629980373",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.medium.mtp3/mtpcheck-20261019T050629980373/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 50,
+      "raw_sha256_before": {
+        "records.jsonl": "5a44b91ccd618cab710569535fc3e74a170b5ecf479e4169d532ebc1824bf256",
+        "run_meta.json": "07b71e9847f34ce3122872997afb7ff487d65341eb9891fc11b05b0eafddb6ac"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 50,
+      "raw_sha256_after": {
+        "records.jsonl": "5a44b91ccd618cab710569535fc3e74a170b5ecf479e4169d532ebc1824bf256",
+        "run_meta.json": "07b71e9847f34ce3122872997afb7ff487d65341eb9891fc11b05b0eafddb6ac"
+      },
+      "completed_at_utc": "2026-10-19T06:14:51+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.off.mtp0/eval-20261019T001412504434",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.off.mtp0/eval-20261019T001412504434/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 70,
+      "raw_sha256_before": {
+        "records.jsonl": "e175e97b5ee7b7d0e1ea33832045be419d7ce170e5022307f62e697aa7d3de0e",
+        "run_meta.json": "67c7bc142d64b6111d9d7e8b8630801a18d6419dbee322a76972af51491a27f2"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 70,
+      "raw_sha256_after": {
+        "records.jsonl": "e175e97b5ee7b7d0e1ea33832045be419d7ce170e5022307f62e697aa7d3de0e",
+        "run_meta.json": "67c7bc142d64b6111d9d7e8b8630801a18d6419dbee322a76972af51491a27f2"
+      },
+      "completed_at_utc": "2026-10-19T06:14:51+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.off.mtp0/mtpcheck-20261018T231609984164",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.off.mtp0/mtpcheck-20261018T231609984164/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 48,
+      "raw_sha256_before": {
+        "records.jsonl": "028215485e455ae4a3a27b2315ddc39efe20fe65e7fd237edae81468c286ddee",
+        "run_meta.json": "b87ed101b8b034c2d9b651fe7ff521627189b8167126a2189dfb17b25f996cc2"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 48,
+      "raw_sha256_after": {
+        "records.jsonl": "028215485e455ae4a3a27b2315ddc39efe20fe65e7fd237edae81468c286ddee",
+        "run_meta.json": "b87ed101b8b034c2d9b651fe7ff521627189b8167126a2189dfb17b25f996cc2"
+      },
+      "completed_at_utc": "2026-10-19T06:14:51+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.off.mtp1/mtpcheck-20261019T030954009990",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.off.mtp1/mtpcheck-20261019T030954009990/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 49,
+      "raw_sha256_before": {
+        "records.jsonl": "5205dd96345d5732d6710518a66f63a818919c521f247786885a9e70caa0d87a",
+        "run_meta.json": "0ba86dec8430bb10778bcefc6fd432c3b786e42731f7ebbe7ca562411d95af4b"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 49,
+      "raw_sha256_after": {
+        "records.jsonl": "5205dd96345d5732d6710518a66f63a818919c521f247786885a9e70caa0d87a",
+        "run_meta.json": "0ba86dec8430bb10778bcefc6fd432c3b786e42731f7ebbe7ca562411d95af4b"
+      },
+      "completed_at_utc": "2026-10-19T06:14:51+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.off.mtp2/mtpcheck-20261019T040518839149",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.off.mtp2/mtpcheck-20261019T040518839149/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 49,
+      "raw_sha256_before": {
+        "records.jsonl": "940823b9d28e5aefa67745ff399ae221c27ebd46e9495081f4d91464c8c73af9",
+        "run_meta.json": "90366e57fcadbd4787f136cde498fbc2e1c4cae74d3e97d6079e8699a46400ba"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 49,
+      "raw_sha256_after": {
+        "records.jsonl": "940823b9d28e5aefa67745ff399ae221c27ebd46e9495081f4d91464c8c73af9",
+        "run_meta.json": "90366e57fcadbd4787f136cde498fbc2e1c4cae74d3e97d6079e8699a46400ba"
+      },
+      "completed_at_utc": "2026-10-19T06:14:51+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.off.mtp3/mtpcheck-20261019T045440835326",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.off.mtp3/mtpcheck-20261019T045440835326/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 48,
+      "raw_sha256_before": {
+        "records.jsonl": "a134aabc2809a52533cf33fb887eb59b98161c149aae27d912e9f9970bbfc762",
+        "run_meta.json": "29417a5d84a828068ac33e53652f1f3891f1f64c29df6b05a8016d53a4c8f3ca"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 48,
+      "raw_sha256_after": {
+        "records.jsonl": "a134aabc2809a52533cf33fb887eb59b98161c149aae27d912e9f9970bbfc762",
+        "run_meta.json": "29417a5d84a828068ac33e53652f1f3891f1f64c29df6b05a8016d53a4c8f3ca"
+      },
+      "completed_at_utc": "2026-10-19T06:14:51+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.high.mtp0/eval-20261019T024241424134",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.high.mtp0/eval-20261019T024241424134/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 71,
+      "raw_sha256_before": {
+        "records.jsonl": "dca8809b63bec9efc78b36c3eaa75114b72d1a9d2fdb47d678c17e6088056d26",
+        "run_meta.json": "3989a18a20923b10296e10a22963ac77fd1fe3e775f43afc7e4ec1e89fa658ba"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 71,
+      "raw_sha256_after": {
+        "records.jsonl": "dca8809b63bec9efc78b36c3eaa75114b72d1a9d2fdb47d678c17e6088056d26",
+        "run_meta.json": "3989a18a20923b10296e10a22963ac77fd1fe3e775f43afc7e4ec1e89fa658ba"
+      },
+      "completed_at_utc": "2026-10-19T06:14:51+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.high.mtp0/mtpcheck-20261019T021026570329",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.high.mtp0/mtpcheck-20261019T021026570329/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 49,
+      "raw_sha256_before": {
+        "records.jsonl": "c1e5bec15f26ac1ce6fc51c7e80fd44091f506eb1b438b4e9d54d5765b3bfe62",
+        "run_meta.json": "0e394863c251c43279843544ddba60bfbaca12e8abc7bb18019d0195fb6b6dcb"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 49,
+      "raw_sha256_after": {
+        "records.jsonl": "c1e5bec15f26ac1ce6fc51c7e80fd44091f506eb1b438b4e9d54d5765b3bfe62",
+        "run_meta.json": "0e394863c251c43279843544ddba60bfbaca12e8abc7bb18019d0195fb6b6dcb"
+      },
+      "completed_at_utc": "2026-10-19T06:14:51+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.high.mtp1/mtpcheck-20261019T055531020653",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.high.mtp1/mtpcheck-20261019T055531020653/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 49,
+      "raw_sha256_before": {
+        "records.jsonl": "8b62942198074d1aee46e4473628116891167565657e8c3b4aec47df16d79a2d",
+        "run_meta.json": "47c1d0217e3baf1680027745149844d3592600ca3b6b438b4fd3c429bf782bed"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 49,
+      "raw_sha256_after": {
+        "records.jsonl": "8b62942198074d1aee46e4473628116891167565657e8c3b4aec47df16d79a2d",
+        "run_meta.json": "47c1d0217e3baf1680027745149844d3592600ca3b6b438b4fd3c429bf782bed"
+      },
+      "completed_at_utc": "2026-10-19T06:14:51+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.low.mtp0/eval-20261019T022137257374",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.low.mtp0/eval-20261019T022137257374/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 71,
+      "raw_sha256_before": {
+        "records.jsonl": "fde6ae04e1f84d6a7a78c5df1bd3699503ad7d1aca9637b76995767ec877ab8e",
+        "run_meta.json": "b679daeadbc681919bbc069caa0be1a27b96ab155970df97d9c88c8f31c57a68"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 71,
+      "raw_sha256_after": {
+        "records.jsonl": "fde6ae04e1f84d6a7a78c5df1bd3699503ad7d1aca9637b76995767ec877ab8e",
+        "run_meta.json": "b679daeadbc681919bbc069caa0be1a27b96ab155970df97d9c88c8f31c57a68"
+      },
+      "completed_at_utc": "2026-10-19T06:14:51+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.low.mtp0/mtpcheck-20261019T015638959023",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.low.mtp0/mtpcheck-20261019T015638959023/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 49,
+      "raw_sha256_before": {
+        "records.jsonl": "accfb82567a235980d88899d9f3e4f05d1641e949c386703986517818ee48806",
+        "run_meta.json": "22b69ab6a704ef025add80878c3a26989991f58fd125cd4acc55bec317a70cd9"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 49,
+      "raw_sha256_after": {
+        "records.jsonl": "accfb82567a235980d88899d9f3e4f05d1641e949c386703986517818ee48806",
+        "run_meta.json": "22b69ab6a704ef025add80878c3a26989991f58fd125cd4acc55bec317a70cd9"
+      },
+      "completed_at_utc": "2026-10-19T06:14:51+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.low.mtp1/mtpcheck-20261019T054624952497",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.low.mtp1/mtpcheck-20261019T054624952497/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 49,
+      "raw_sha256_before": {
+        "records.jsonl": "c20e9aae0ca971383742c793c8fcd9c6e614dc719300c5f00da814172442a6dc",
+        "run_meta.json": "797877b9589f747deb4d8471f10a14c61b14e5006bc92e610765667cb17ff64b"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 49,
+      "raw_sha256_after": {
+        "records.jsonl": "c20e9aae0ca971383742c793c8fcd9c6e614dc719300c5f00da814172442a6dc",
+        "run_meta.json": "797877b9589f747deb4d8471f10a14c61b14e5006bc92e610765667cb17ff64b"
+      },
+      "completed_at_utc": "2026-10-19T06:14:51+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.medium.mtp0/eval-20261019T023240236188",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.medium.mtp0/eval-20261019T023240236188/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 72,
+      "raw_sha256_before": {
+        "records.jsonl": "532f0d106d123b4c78ea635d4a99564a6b36d81d75226cec676d063c71dc12ff",
+        "run_meta.json": "3777c6dd483537c15f3c0e95ad0be7c366244f125aee223f23a48daa21e35c70"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 72,
+      "raw_sha256_after": {
+        "records.jsonl": "532f0d106d123b4c78ea635d4a99564a6b36d81d75226cec676d063c71dc12ff",
+        "run_meta.json": "3777c6dd483537c15f3c0e95ad0be7c366244f125aee223f23a48daa21e35c70"
+      },
+      "completed_at_utc": "2026-10-19T06:14:51+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.medium.mtp0/mtpcheck-20261019T020248876062",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.medium.mtp0/mtpcheck-20261019T020248876062/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 50,
+      "raw_sha256_before": {
+        "records.jsonl": "256a09d623ebb80a058757f9b6e3d2229dfab29d1c6cd614825c1615ef1e6b45",
+        "run_meta.json": "40dfa7a1db51d8bd0b6fc6754d561b5c734027a1d5515ab4fe02b712e505b9a0"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 50,
+      "raw_sha256_after": {
+        "records.jsonl": "256a09d623ebb80a058757f9b6e3d2229dfab29d1c6cd614825c1615ef1e6b45",
+        "run_meta.json": "40dfa7a1db51d8bd0b6fc6754d561b5c734027a1d5515ab4fe02b712e505b9a0"
+      },
+      "completed_at_utc": "2026-10-19T06:14:51+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.medium.mtp1/mtpcheck-20261019T055100788318",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.medium.mtp1/mtpcheck-20261019T055100788318/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 50,
+      "raw_sha256_before": {
+        "records.jsonl": "ac8ab4e6f57cfe20c6055e9811e3795c303864358d2eaaf5cc00d3bee9dfaab6",
+        "run_meta.json": "356869e58372cffad52fd5863deaf8b54ad29d477034633c89559c9722ed9b36"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 50,
+      "raw_sha256_after": {
+        "records.jsonl": "ac8ab4e6f57cfe20c6055e9811e3795c303864358d2eaaf5cc00d3bee9dfaab6",
+        "run_meta.json": "356869e58372cffad52fd5863deaf8b54ad29d477034633c89559c9722ed9b36"
+      },
+      "completed_at_utc": "2026-10-19T06:14:51+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.off.mtp0/eval-20261019T021528056220",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.off.mtp0/eval-20261019T021528056220/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 71,
+      "raw_sha256_before": {
+        "records.jsonl": "22ec6bc916c1ff684d0912c29b8911d6d3bd92db2da0015d5cfbc8bc734ce620",
+        "run_meta.json": "0e78bffdd393169336a067b21a599fa86e7fa3b25fdb4916d7e6f41f026e92d4"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 71,
+      "raw_sha256_after": {
+        "records.jsonl": "22ec6bc916c1ff684d0912c29b8911d6d3bd92db2da0015d5cfbc8bc734ce620",
+        "run_meta.json": "0e78bffdd393169336a067b21a599fa86e7fa3b25fdb4916d7e6f41f026e92d4"
+      },
+      "completed_at_utc": "2026-10-19T06:14:51+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.off.mtp0/mtpcheck-20261019T015201177758",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.off.mtp0/mtpcheck-20261019T015201177758/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 50,
+      "raw_sha256_before": {
+        "records.jsonl": "01acd4280cbb4854900a8df4173c0081b48049a8fd2deffd00c61160f4ac8cd6",
+        "run_meta.json": "6fa976490f9d0e3825f97c9495ee4715f1c5f45fb0d0beb25561cb2f8587b969"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 50,
+      "raw_sha256_after": {
+        "records.jsonl": "01acd4280cbb4854900a8df4173c0081b48049a8fd2deffd00c61160f4ac8cd6",
+        "run_meta.json": "6fa976490f9d0e3825f97c9495ee4715f1c5f45fb0d0beb25561cb2f8587b969"
+      },
+      "completed_at_utc": "2026-10-19T06:14:51+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.off.mtp1/mtpcheck-20261019T054324492548",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.off.mtp1/mtpcheck-20261019T054324492548/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 50,
+      "raw_sha256_before": {
+        "records.jsonl": "a6f42ca54aa2b809e89aaa7d2f1758e8641aea3fb7abb26f34180bef6be92163",
+        "run_meta.json": "7e701979cbdc84bde257be78f1b4a0e0c447e0b4007fe077dccadd8f2afba80f"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 50,
+      "raw_sha256_after": {
+        "records.jsonl": "a6f42ca54aa2b809e89aaa7d2f1758e8641aea3fb7abb26f34180bef6be92163",
+        "run_meta.json": "7e701979cbdc84bde257be78f1b4a0e0c447e0b4007fe077dccadd8f2afba80f"
+      },
+      "completed_at_utc": "2026-10-19T06:14:51+00:00",
+      "pass_delta": 0
+    },
+    {
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swiftv127b-bf16-base.off.mtp0/eval-20261018T223944026329",
+      "archive": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swiftv127b-bf16-base.off.mtp0/eval-20261018T223944026329/grading_history/1.0",
+      "old_rules_version": "1.0",
+      "new_rules_version": "1.1",
+      "old_pass": 72,
+      "raw_sha256_before": {
+        "records.jsonl": "56fedfc83b0ac6077c938ecc5da8dbd846ce5c6f60c6428565e3473ea32c1e7d",
+        "run_meta.json": "c11035d812fc45fdb90f8ad17e69cc1e591ee94569402a388b3abccaf765d574"
+      },
+      "state": "complete",
+      "action": "regraded",
+      "new_pass": 72,
+      "raw_sha256_after": {
+        "records.jsonl": "56fedfc83b0ac6077c938ecc5da8dbd846ce5c6f60c6428565e3473ea32c1e7d",
+        "run_meta.json": "c11035d812fc45fdb90f8ad17e69cc1e591ee94569402a388b3abccaf765d574"
+      },
+      "completed_at_utc": "2026-10-19T06:14:51+00:00",
+      "pass_delta": 0
+    }
+  ],
+  "already_current": [],
+  "incomplete": [],
+  "pending": [],
+  "errors": []
+}

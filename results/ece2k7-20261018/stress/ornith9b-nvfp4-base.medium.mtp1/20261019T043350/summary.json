@@ -1,0 +1,61 @@
+{
+  "max_students": 49,
+  "end_rule": "latency",
+  "latency_target_s": 30.0,
+  "n_steps": 12,
+  "min_fail_students": 50,
+  "config_id": "ornith9b-nvfp4-base.medium.mtp1",
+  "ckpt_key": "ornith9b-nvfp4-base",
+  "level": "medium",
+  "k": 1,
+  "option": null,
+  "arrival": "closed",
+  "context_tokens": null,
+  "questions_per_student": 2,
+  "n_questions": 50,
+  "eval_file": "evals/ece2k7.jsonl",
+  "eval_sha256_16": "4dc95ae12b845aff",
+  "sampling": "greedy",
+  "sampling_params": {
+    "temperature": 0.0
+  },
+  "n_samples": 1,
+  "max_model_len": 16384,
+  "request_extras": {
+    "thinking_token_budget": 320,
+    "chat_template_kwargs": {
+      "enable_thinking": true
+    }
+  },
+  "checkpoint_path": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/ornith9b-nvfp4-base",
+  "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/servers/ornith9b-nvfp4-base.mtp1-895",
+  "served_flags": [
+    "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/ornith9b-nvfp4-base",
+    "--served-model-name",
+    "ornith9b-nvfp4-base",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "20895",
+    "--max-model-len",
+    "16384",
+    "--language-model-only",
+    "--kv-cache-memory-bytes",
+    "32G",
+    "--safetensors-load-strategy",
+    "eager",
+    "--no-enable-prefix-caching",
+    "--seed",
+    "0",
+    "--gpu-memory-utilization",
+    "0.85",
+    "--reasoning-parser",
+    "qwen3",
+    "--speculative-config",
+    "{\"method\":\"mtp\",\"num_speculative_tokens\":1}"
+  ],
+  "vllm_version": "0.30.0",
+  "start_epoch": 1792384430.3737757,
+  "complete": true,
+  "end_epoch": 1792385313.2052
+}

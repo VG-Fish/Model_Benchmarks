@@ -1,0 +1,20 @@
+{
+  "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.medium.mtp1/mtpcheck-20261019T032600579871",
+  "archive": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.medium.mtp1/mtpcheck-20261019T032600579871/grading_history/1.0",
+  "old_rules_version": "1.0",
+  "new_rules_version": "1.1",
+  "old_pass": 50,
+  "raw_sha256_before": {
+    "records.jsonl": "e11f89c77e1674454254f75b987da7bd55da3a115bd80c1ddbc5a7d8b1fe3cbb",
+    "run_meta.json": "1d53acf8ee2c850d38ab5df409f978c7fbbf4fd16af74b199419bd94a6e23707"
+  },
+  "state": "complete",
+  "action": "regraded",
+  "new_pass": 50,
+  "raw_sha256_after": {
+    "records.jsonl": "e11f89c77e1674454254f75b987da7bd55da3a115bd80c1ddbc5a7d8b1fe3cbb",
+    "run_meta.json": "1d53acf8ee2c850d38ab5df409f978c7fbbf4fd16af74b199419bd94a6e23707"
+  },
+  "completed_at_utc": "2026-10-19T06:16:21+00:00",
+  "pass_delta": 0
+}

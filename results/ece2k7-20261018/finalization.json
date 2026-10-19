@@ -1,0 +1,120 @@
+{
+  "status": "waiting_for_lanes",
+  "confirmation_jobs": [
+    {
+      "key": "ornith9b-nvfp4-base",
+      "k": 0,
+      "levels": [
+        "off"
+      ],
+      "job_name": "ev-final-0-ornith9b-nvfp4-base-k0-efa79642",
+      "intent_utc": "2026-10-19T06:05:09",
+      "state": "COMPLETED|0:0",
+      "manifest": {
+        "key": "ornith9b-nvfp4-base",
+        "k": 0,
+        "levels": [
+          "off"
+        ],
+        "kind": "eval",
+        "stress": false,
+        "option": null,
+        "sampling": "card",
+        "seeds": 3,
+        "command": [
+          "bash",
+          "sweep/submit.sh",
+          "--wait",
+          "--time",
+          "03:00:00",
+          "--parsable",
+          "-J",
+          "ev-ornith9b-nvfp4-base-k0",
+          "sweep/launch.sbatch",
+          "ornith9b-nvfp4-base",
+          "0",
+          "eval",
+          "off",
+          "evals/ece2k7.jsonl"
+        ],
+        "env": {
+          "STRESS": "0",
+          "QUESTIONS_PER_STUDENT": "2",
+          "LATENCY_TARGET": "30.0",
+          "RESULTS_ROOT": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/core",
+          "OPTION": "",
+          "SAMPLING": "card",
+          "SEEDS": "3",
+          "CONC": "8",
+          "BUDGETS": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/budgets.json",
+          "JUDGE": "",
+          "JUDGE_BASE_URL": "",
+          "STRESS_EXTRA": "1"
+        },
+        "blocked": []
+      },
+      "job_id": "900"
+    },
+    {
+      "key": "q36a3b-nvfp4-base",
+      "k": 0,
+      "levels": [
+        "off"
+      ],
+      "job_name": "ev-final-1-q36a3b-nvfp4-base-k0-61ba5fbb",
+      "intent_utc": "2026-10-19T06:48:10",
+      "state": "COMPLETED|0:0",
+      "manifest": {
+        "key": "q36a3b-nvfp4-base",
+        "k": 0,
+        "levels": [
+          "off"
+        ],
+        "kind": "eval",
+        "stress": false,
+        "option": null,
+        "sampling": "card",
+        "seeds": 3,
+        "command": [
+          "bash",
+          "sweep/submit.sh",
+          "--wait",
+          "--time",
+          "03:00:00",
+          "--parsable",
+          "-J",
+          "ev-q36a3b-nvfp4-base-k0",
+          "sweep/launch.sbatch",
+          "q36a3b-nvfp4-base",
+          "0",
+          "eval",
+          "off",
+          "evals/ece2k7.jsonl"
+        ],
+        "env": {
+          "STRESS": "0",
+          "QUESTIONS_PER_STUDENT": "2",
+          "LATENCY_TARGET": "30.0",
+          "RESULTS_ROOT": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/core",
+          "OPTION": "",
+          "SAMPLING": "card",
+          "SEEDS": "3",
+          "CONC": "8",
+          "BUDGETS": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/budgets.json",
+          "JUDGE": "",
+          "JUDGE_BASE_URL": "",
+          "STRESS_EXTRA": "1"
+        },
+        "blocked": []
+      },
+      "job_id": "910"
+    }
+  ],
+  "failures": [],
+  "recoveries": [],
+  "controller_pid": 3994063,
+  "updated_utc": "2026-10-19T18:32:18+00:00",
+  "pending": [
+    "swift"
+  ]
+}

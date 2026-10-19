@@ -108,6 +108,35 @@ def test_numeric_prefix_and_unit_equivalents():
         assert passes(it, t), t
 
 
+def test_final_latex_prefix_is_used_instead_of_an_earlier_wrong_estimate():
+    text = r"The estimate of 750 Ω is incorrect. Final answer: $3 \text{ k}\Omega$"
+    result = grade_answer(num(3000, "ohm", tol=0.01), text)
+    assert result["score"] == 1.0
+    assert result["detail"]["value"] == 3000
+    assert result["detail"]["from"] == "final_segment"
+
+
+@pytest.mark.parametrize("text,value,unit", [
+    (r"Final answer: $3 \mathrm{k}\Omega$", 3000, "ohm"),
+    (r"Final answer: $47 \text{m}\text{s}$", 0.047, "s"),
+    (r"Final answer: $100 \text{n}\mathrm{F}$", 1e-7, "F"),
+    (r"Final answer: $1.5 \mathrm{M}\Omega$", 1.5e6, "ohm"),
+    (r"Final answer: $1.5 \mathrm{m}\Omega$", 0.0015, "ohm"),
+])
+def test_latex_wrappers_preserve_si_prefix_scale(text, value, unit):
+    assert passes(num(value, unit, tol=0.01), text)
+
+
+@pytest.mark.parametrize("text", [
+    r"Final answer: $3 \text{m}\Omega$",
+    r"Final answer: $3 \text{M}\Omega$",
+    r"Final answer: $3000 \text{m}\Omega$",
+    r"Final answer: $3 \text{k}\mathrm{V}$",
+])
+def test_latex_wrappers_do_not_accept_wrong_prefixes_or_units(text):
+    assert not passes(num(3000, "ohm", tol=0.01), text)
+
+
 def test_numeric_wrong_prefix_wrong_unit_wrong_sign():
     assert not passes(num(0.047, "s"), "τ = 4.7 ms")          # prefix slip
     r = grade_answer(num(0.047, "s"), "The answer is 47 mV")  # right digits, wrong unit
@@ -125,6 +154,30 @@ def test_numeric_tolerances():
     assert passes(item({"type": "numeric", "value": 3.3, "unit": "V", "abs_tol": 0.05}), "3.34 V")
     assert passes(item({"type": "numeric", "value": 0, "unit": "V", "rel_tol": 0.01}), "0.005 V")
     assert not passes(item({"type": "numeric", "value": 0, "unit": "V", "rel_tol": 0.01}), "0.5 V")
+
+
+@pytest.mark.parametrize("text", [
+    "Final answer: 1e309 V",
+    "Final answer: -1e309 V",
+    "Final answer: 1e-999 V",
+    "Final answer: 47 mV to 1e309 V",
+    "Work: 47 mV. Final answer: 1e309 V",
+])
+def test_out_of_range_numeric_answers_are_incorrect(text):
+    for value in (0, 0.047):
+        result = grade_answer(num(value, "V", ranges="contains"), text)
+        assert result["score"] == 0.0 and result["detail"]["pass"] is False
+
+
+@pytest.mark.parametrize("text,value,unit", [
+    ("Final answer: 0.1e309 V", 1e308, "V"),
+    ("Final answer: 1e-320 A", 1e-320, "A"),
+    ("Final answer: 1e-308 pA", 1e-320, "A"),
+    ("Final answer: 0e-999 V", 0, "V"),
+    (r"Final answer: $4.7 \times 10^{-2}\,\mathrm{s}$", 0.047, "s"),
+])
+def test_representable_scientific_answers_keep_their_units(text, value, unit):
+    assert passes(num(value, unit), text)
 
 
 def test_numeric_unit_any_and_none():

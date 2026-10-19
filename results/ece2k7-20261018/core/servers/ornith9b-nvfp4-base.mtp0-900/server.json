@@ -1,0 +1,4 @@
+{"ckpt_key": "ornith9b-nvfp4-base", "k": 0, "tools": 0, "model_path": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/ornith9b-nvfp4-base",
+ "port": 20900, "base_url": "http://127.0.0.1:20900/v1", "job_id": "900", "node": "c003.rowdy.rcac.purdue.edu",
+ "t_launch": 1792389926.804419454, "t_ready": 1792390090.068949921, "ready": 1, "job_end": 1792400710,
+ "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/core/servers/ornith9b-nvfp4-base.mtp0-900"}

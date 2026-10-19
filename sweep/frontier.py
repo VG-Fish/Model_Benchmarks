@@ -24,6 +24,8 @@ question); ``eval_score`` is their mean, so it matches ``summary.json``, whose
 grades remain unranked, as do MTP runs without full matching agreement. Every other metric comes from
 ``summary.json`` first (``p50_/p90_{ttft,ttfa,total}_s``, ``think_mean``, ...), then
 from ``records.jsonl`` / ``run_meta.json``.
+Card-sampled MTP confirmations inherit a current greedy decoding qualification with the same
+checkpoint and workload settings; stochastic samples are never compared for exact agreement.
 
 Dominance with noise
 --------------------
@@ -316,6 +318,100 @@ def latest_eval_run(run_root: Path, sampling: str = "greedy", option: str | None
     return None
 
 
+def _proof_flags(meta: dict, *, ignore_mtp: bool = False) -> tuple | None:
+    """Remove transport addresses; an MTP-0 comparison also removes the verified draft flag."""
+    flags = meta.get("served_flags")
+    if flags is None:
+        return None  # Direct endpoint runs can lack server-side command telemetry on both sides.
+    if not isinstance(flags, list) or any(not isinstance(flag, str) for flag in flags):
+        raise ValueError("invalid served flags")
+    result, i, saw_spec = [], 0, False
+    while i < len(flags):
+        flag = flags[i]
+        if flag in ("--host", "--port"):
+            if i + 1 >= len(flags):
+                raise ValueError("missing transport flag value")
+            i += 2
+            continue
+        if flag.startswith(("--host=", "--port=")):
+            i += 1
+            continue
+        if flag == "--speculative-config" or flag.startswith("--speculative-config="):
+            if flag == "--speculative-config":
+                if i + 1 >= len(flags):
+                    raise ValueError("missing speculative config")
+                config = json.loads(flags[i + 1])
+                i += 2
+            else:
+                config = json.loads(flag.split("=", 1)[1])
+                i += 1
+            if (saw_spec or not isinstance(config, dict) or config.get("method") != "mtp"
+                    or config.get("num_speculative_tokens") != meta.get("k")):
+                raise ValueError("served speculative config differs from run metadata")
+            saw_spec = True
+            if not ignore_mtp:
+                result.extend(("--speculative-config", json.dumps(config, sort_keys=True)))
+            continue
+        result.append(flag)
+        i += 1
+    if bool(meta.get("k")) != saw_spec:
+        raise ValueError("served flags do not establish this MTP depth")
+    return tuple(result)
+
+
+def _same_proof_settings(left: dict, right: dict, *, ignore_mtp: bool = False) -> bool:
+    """Bind qualification to inputs and decoding settings, allowing sampling/seed changes."""
+    fields = ("concurrency", "budget_tokens", "cap_tokens", "max_model_len", "answer_max_tokens",
+              "limit_tokens_sent", "request_extras", "checkpoint_path", "vllm_version", "n_samples",
+              "context_tokens", "context_sha256", "retrieval_sha256")
+    if any(left.get(field) != right.get(field) for field in fields):
+        return False
+    a = left.get("eval_sha256") or left.get("eval_sha256_16")
+    b = right.get("eval_sha256") or right.get("eval_sha256_16")
+    if not isinstance(a, str) or not isinstance(b, str) or not a or not b:
+        return False
+    prefix_length = min(len(a), len(b))
+    if a[:prefix_length] != b[:prefix_length]:
+        return False
+    return _proof_flags(left, ignore_mtp=ignore_mtp) == _proof_flags(right, ignore_mtp=ignore_mtp)
+
+
+def _confirmation_agreement(results: Path, config_id: str, meta: dict) -> dict:
+    """Recompute the greedy proof; a stochastic confirmation carries its qualification forward."""
+    from sweep.mtp_check import compare, latest_run
+
+    try:
+        proof = latest_run(config_id, results_root=results)
+        if proof is None or meta.get("config_id") != config_id:
+            return {}
+        proof_meta = _read_json(proof / "run_meta.json") or {}
+        parts = config_id.split(".")
+        depth = int(parts[2].removeprefix("mtp"))
+        if meta.get("k") != depth or proof_meta.get("k") != depth:
+            return {}
+        parts[2] = "mtp0"
+        reference_id = ".".join(parts)
+        kinds = tuple(dict.fromkeys((proof_meta.get("kind", "mtpcheck"), "mtpcheck", "eval")))
+        reference = latest_run(reference_id, kinds=kinds, results_root=results)
+        if reference is None:
+            return {}
+        reference_meta = _read_json(reference / "run_meta.json") or {}
+        if reference_meta.get("k") != 0:
+            return {}
+        for expected, data in ((config_id, proof_meta), (reference_id, reference_meta)):
+            params = data.get("sampling_params")
+            if (data.get("config_id") != expected or data.get("sampling") != "greedy"
+                    or not isinstance(params, dict) or params.get("temperature") != 0
+                    or data.get("n_errors", 0)):
+                return {}
+        if (not _same_proof_settings(meta, proof_meta)
+                or not _same_proof_settings(proof_meta, reference_meta, ignore_mtp=True)):
+            return {}
+        return compare(proof, reference)
+    except (SystemExit, ValueError, KeyError, IndexError, TypeError, OSError):
+        return {}
+
+
 def load_config(results: Path, config_id: str,
                 sampling: str = "greedy", latency_target_s: float = DEFAULT_LATENCY_TARGET_S
                 ) -> tuple[dict[str, Any], dict[str, float] | None]:
@@ -410,11 +506,16 @@ def load_config(results: Path, config_id: str,
     row["_rankable"] = not ("complete" in meta and scores is None)
     if row["mtp_k"] and row["option"] != "bo3":
         agreement = row["exact_match_vs_mtp0"]
-        if agreement is not None and agreement != 1.0:
-            row["_rankable"] = False
-        # Current harness runs carry `complete`; old imported summaries may lack it.
-        # Recompute against the records rather than trusting a cached success rate.
-        if ev is not None and "complete" in meta:
+        is_card = ev is not None and _run_sampling(ev) == "card"
+        if is_card:
+            checked = _confirmation_agreement(results, config_id, meta)
+            row["_rankable"] &= bool(checked.get("all_match"))
+            row["exact_match_vs_mtp0"] = checked.get("exact_match_vs_mtp0")
+        else:
+            if agreement is not None and agreement != 1.0:
+                row["_rankable"] = False
+        # Greedy full evals still validate their own complete question-by-question output.
+        if ev is not None and "complete" in meta and not is_card:
             from sweep.mtp_check import check_run
             try:
                 checked = check_run(ev, write=False, results_root=results)

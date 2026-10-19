@@ -1,0 +1,15 @@
+{
+  "archived_at_utc": "2026-10-19T06:16:18+00:00",
+  "old_rules_version": "1.0",
+  "upgrade_target": "1.1",
+  "eval_sha256": "4dc95ae12b845aff3f182f82ef1aaab5de44de97763cf6bedd0bd1bbdd5f4898",
+  "raw_sha256": {
+    "records.jsonl": "994b47432faf39fcc081072a8e0daad495d88af4cda0f97f8c648aeefb5148c2",
+    "run_meta.json": "0362b82ec954898e00e70646b0a0dfd0cad7977a3de6a5d3a852c9c0fc29f183"
+  },
+  "files_sha256": {
+    "grades.jsonl": "aa2c0108aae3f4da7e088ce60c1914522971c1474c0355ee332000576e3bb500",
+    "grades_meta.json": "b881bdbc2464d114fac2cb2aba7e36e97464532ab2e65cae6b551a3cf7ca80c9",
+    "summary.json": "4e28f6bb41ca225a0f53cf94a7520f34698baeca3ac9db5694b0ec75fcd3cfd3"
+  }
+}

@@ -1,0 +1,105 @@
+{
+ "ckpt_key": "qwen36a3b-fp8-ref",
+ "k": 0,
+ "tools": 0,
+ "model_path": "/home/gopal21/.cache/huggingface/hub/models--Qwen--Qwen3.6-35B-A3B-FP8/snapshots/95a723d08a9490559dae23d0cff1d9466213d989",
+ "port": 20872,
+ "base_url": "http://127.0.0.1:20872/v1",
+ "job_id": "872",
+ "node": "c002.rowdy.rcac.purdue.edu",
+ "t_launch": 1792362101.8647223,
+ "t_ready": 1792362373.3806138,
+ "ready": 1,
+ "job_end": 1792365678,
+ "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/servers/qwen36a3b-fp8-ref.reference-872",
+ "startup_s": 271.5,
+ "vllm_log": {
+  "model_loading": {
+   "weights_gib": 33.61,
+   "load_s": 111.79236
+  },
+  "loading_weights": {
+   "s": 90.46
+  },
+  "kv_reserved": {
+   "initial_free_gib": 113.97,
+   "kv_reserved_gib": 32.0
+  },
+  "kv_tokens": {
+   "tokens": 1369357.0
+  },
+  "max_concurrency": {
+   "tokens": 16384.0,
+   "x": 83.58
+  },
+  "graph_capture": {
+   "s": 25.0,
+   "gib": 0.32
+  },
+  "torch_compile": {
+   "s": 33.57
+  },
+  "init_engine": {
+   "s": 93.81
+  },
+  "log_bytes": 61626
+ },
+ "spec_decode_log": [],
+ "warnings": [
+  "(APIServer pid=279248) WARNING 10-18 18:22:21 [vllm.py:1387] Auto-disabled DeepGemm for model_type=qwen3_5_moe_text on Blackwell. DeepGemm E8M0 scale format causes accuracy degradation for this architecture. Falling back to CUTLASS. To disable DeepGemm globally, set VLLM_USE_DEEP_GEMM=0.",
+  "(APIServer pid=279248) WARNING 10-18 18:26:12 [model.py:1772] Default vLLM sampling parameters have been overridden by the model's `generation_config.json`: `{'temperature': 1.0, 'top_k': 20, 'top_p': 0.95}`. If this is not intended, please relaunch vLLM instance with `--generation-config vllm`.",
+  "(EngineCore pid=279698) WARNING 10-18 18:26:16 [jit_monitor.py:141] Triton kernel JIT compilation during inference: _count_expert_num_tokens. This causes a latency spike; consider extending warmup to cover this shape/config.",
+  "(APIServer pid=279248) WARNING 10-18 18:29:50 [utils.py:652] [shutdown] Process manager: force killing remaining processes count=1",
+  "(APIServer pid=279248) WARNING 10-18 18:29:50 [utils.py:657] [shutdown] Process manager: force killing remaining process EngineCore pid 279698"
+ ],
+ "fp4_kernel_lines": [],
+ "mem": {
+  "n_samples": 468,
+  "interval_s": 1.06,
+  "mem_total_gib": 123.764,
+  "sys_used_idle_gib": 6.888,
+  "sys_used_at_ready_gib": 84.474,
+  "sys_used_peak_startup_gib": 85.005,
+  "sys_used_peak_bench_gib": 84.526,
+  "sys_used_peak_gib": 85.005,
+  "vllm_rss_at_ready_gib": 5.876,
+  "vllm_rss_peak_gib": 8.285,
+  "page_cache_peak_gib": 38.166,
+  "smi_apps_peak_mib": 69523.0,
+  "smi_apps_at_ready_mib": 69095.0,
+  "smi_raw_examples": [
+   "279698, 276",
+   "279698, 34996",
+   "279698, 35056",
+   "279698, 35112",
+   "279698, 35132"
+  ],
+  "footprint_at_ready_gib": 77.59,
+  "footprint_peak_startup_gib": 78.12,
+  "footprint_peak_bench_gib": 77.64,
+  "footprint_peak_gib": 78.12
+ },
+ "serve_args": [
+  "/home/gopal21/.cache/huggingface/hub/models--Qwen--Qwen3.6-35B-A3B-FP8/snapshots/95a723d08a9490559dae23d0cff1d9466213d989",
+  "--served-model-name",
+  "qwen36a3b-fp8-ref",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "20872",
+  "--max-model-len",
+  "16384",
+  "--language-model-only",
+  "--kv-cache-memory-bytes",
+  "32G",
+  "--safetensors-load-strategy",
+  "eager",
+  "--no-enable-prefix-caching",
+  "--seed",
+  "0",
+  "--gpu-memory-utilization",
+  "0.85",
+  "--reasoning-parser",
+  "qwen3"
+ ]
+}

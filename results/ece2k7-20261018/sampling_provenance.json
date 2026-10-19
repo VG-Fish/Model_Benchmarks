@@ -1,0 +1,143 @@
+{
+  "schema_version": 1,
+  "verified_at_utc": "2026-10-19T01:14:44+00:00",
+  "method": "Read cached official publisher README.md and generation_config.json files from the exact model snapshot revisions on Rowdy; no weights, dependencies or registry entries changed.",
+  "confirmation_protocol": {
+    "sampling": "card",
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "concurrency": 8,
+    "thinking_cap_tokens": 4096,
+    "answer_max_tokens": 2048,
+    "note": "The sweep caps and reference load are experimental controls; publisher benchmark output caps are not reproduced."
+  },
+  "models": {
+    "ornith9b": {
+      "hf_id": "ukisai/Swift-1.5-Ornith-9B",
+      "hf_revision": "bae03b94f4a635f6d2b347ebfc6cba8c7fd08ef6",
+      "sampling_params": {
+        "temperature": 1.0,
+        "top_p": 0.95,
+        "top_k": 20,
+        "min_p": 0.0,
+        "presence_penalty": 0.0,
+        "repetition_penalty": 1.0
+      },
+      "sources": [
+        {
+          "kind": "cached official model card",
+          "remote_path": "/home/gopal21/.cache/huggingface/hub/models--ukisai--Swift-1.5-Ornith-9B/snapshots/bae03b94f4a635f6d2b347ebfc6cba8c7fd08ef6/README.md",
+          "sha256": "6d71488e3b302337f37c1de27b56b891ea242b357bfa160125a2452d94db678e",
+          "lines": [
+            107,
+            140
+          ],
+          "url": "https://huggingface.co/ukisai/Swift-1.5-Ornith-9B/blob/bae03b94f4a635f6d2b347ebfc6cba8c7fd08ef6/README.md"
+        }
+      ],
+      "parameter_evidence": {
+        "temperature": "README.md:107",
+        "top_p": "README.md:107",
+        "top_k": "README.md:107",
+        "min_p": "README.md:107",
+        "presence_penalty": "README.md:107",
+        "repetition_penalty": "neutral runtime default; not explicitly specified in the cited Ornith sampling lines"
+      },
+      "interpretation": "The cited card reports these sampling settings for its evaluations with thinking enabled. Sweep confirmation preserves each selected reasoning control and the sweep token limits."
+    },
+    "swift27b": {
+      "hf_id": "ukisai/Swift-1.5-Qwen3.8-27b",
+      "hf_revision": "b4c84d42903a8646b25857eb2827288d92ed85a4",
+      "sampling_params": {
+        "temperature": 1.0,
+        "top_p": 0.95,
+        "top_k": 20,
+        "min_p": 0.0,
+        "presence_penalty": 0.0,
+        "repetition_penalty": 1.0
+      },
+      "sources": [
+        {
+          "kind": "cached official model card",
+          "remote_path": "/home/gopal21/.cache/huggingface/hub/models--ukisai--Swift-1.5-Qwen3.8-27b/snapshots/b4c84d42903a8646b25857eb2827288d92ed85a4/README.md",
+          "sha256": "cace1a813df19275d880074c92e25d77318233ace94d2d4f536058ee7603d01f",
+          "lines": [
+            129,
+            232,
+            233
+          ],
+          "url": "https://huggingface.co/ukisai/Swift-1.5-Qwen3.8-27b/blob/b4c84d42903a8646b25857eb2827288d92ed85a4/README.md"
+        },
+        {
+          "kind": "cached generation config",
+          "remote_path": "/home/gopal21/.cache/huggingface/hub/models--ukisai--Swift-1.5-Qwen3.8-27b/snapshots/b4c84d42903a8646b25857eb2827288d92ed85a4/generation_config.json",
+          "sha256": "e70c136c1b78ddc1fb0905bac8e733a4dc448d4f852a5dd75143fffc70be550e",
+          "json_values": {
+            "do_sample": true,
+            "temperature": 1.0,
+            "top_p": 0.95,
+            "top_k": 20
+          },
+          "url": "https://huggingface.co/ukisai/Swift-1.5-Qwen3.8-27b/blob/b4c84d42903a8646b25857eb2827288d92ed85a4/generation_config.json"
+        }
+      ],
+      "parameter_evidence": {
+        "temperature": "README.md:129",
+        "top_p": "README.md:129",
+        "top_k": "README.md:129",
+        "min_p": "README.md:129",
+        "presence_penalty": "README.md:129",
+        "repetition_penalty": "README.md:129"
+      },
+      "interpretation": "The cited card reports these sampling settings for its evaluations with thinking enabled. Sweep confirmation preserves each selected reasoning control and the sweep token limits."
+    },
+    "q36a3b": {
+      "hf_id": "nvidia/Qwen3.6-35B-A3B-NVFP4",
+      "hf_revision": "1355db6a052410cfd62085d94b58866fd0f2c3c5",
+      "sampling_params": {
+        "temperature": 1.0,
+        "top_p": 0.95,
+        "top_k": 20,
+        "min_p": 0.0,
+        "presence_penalty": 0.0,
+        "repetition_penalty": 1.0
+      },
+      "sources": [
+        {
+          "kind": "cached official model card",
+          "remote_path": "/home/gopal21/.cache/huggingface/hub/models--nvidia--Qwen3.6-35B-A3B-NVFP4/snapshots/1355db6a052410cfd62085d94b58866fd0f2c3c5/README.md",
+          "sha256": "1ee59fc444f6935222966d9336d1b37c7a1f3bb237ad4a09793ecaa9b462e2ad",
+          "lines": [
+            203
+          ],
+          "url": "https://huggingface.co/nvidia/Qwen3.6-35B-A3B-NVFP4/blob/1355db6a052410cfd62085d94b58866fd0f2c3c5/README.md"
+        },
+        {
+          "kind": "cached generation config",
+          "remote_path": "/home/gopal21/.cache/huggingface/hub/models--nvidia--Qwen3.6-35B-A3B-NVFP4/snapshots/1355db6a052410cfd62085d94b58866fd0f2c3c5/generation_config.json",
+          "sha256": "e70c136c1b78ddc1fb0905bac8e733a4dc448d4f852a5dd75143fffc70be550e",
+          "json_values": {
+            "do_sample": true,
+            "temperature": 1.0,
+            "top_p": 0.95,
+            "top_k": 20
+          },
+          "url": "https://huggingface.co/nvidia/Qwen3.6-35B-A3B-NVFP4/blob/1355db6a052410cfd62085d94b58866fd0f2c3c5/generation_config.json"
+        }
+      ],
+      "parameter_evidence": {
+        "temperature": "README.md:203 and generation_config.json",
+        "top_p": "README.md:203 and generation_config.json",
+        "top_k": "generation_config.json",
+        "min_p": "neutral runtime default, not an NVIDIA card recommendation",
+        "presence_penalty": "neutral runtime default, not an NVIDIA card recommendation",
+        "repetition_penalty": "neutral runtime default, not an NVIDIA card recommendation"
+      },
+      "interpretation": "The NVIDIA card reports temperature 1.0 and top_p 0.95 for its non-SciCode benchmark evaluations. SciCode uses temperature 0.6. This ECE set is not the SciCode benchmark. No separate recommendation for thinking-off mode is stated in this cached card.",
+      "serving_note": "The pinned NVIDIA card recommends Marlin for DGX Spark at README.md:111-133; the measured sweep uses its own fixed 32 GiB KV pool, auto KV dtype, 16k context and disabled prefix caching."
+    }
+  }
+}

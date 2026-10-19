@@ -1,0 +1,4 @@
+{"ckpt_key": "qwen359b-bf16-ref", "k": 0, "tools": 0, "model_path": "/home/gopal21/.cache/huggingface/hub/models--Qwen--Qwen3.5-9B/snapshots/c202236235762e1c871ad0ccb60c8ee5ba337b9a",
+ "port": 20867, "base_url": "http://127.0.0.1:20867/v1", "job_id": "867", "node": "c003.rowdy.rcac.purdue.edu",
+ "t_launch": 1792360233.255012146, "t_ready": 1792360412.654628536, "ready": 1, "job_end": 1792363815,
+ "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/servers/qwen359b-bf16-ref.reference-867"}

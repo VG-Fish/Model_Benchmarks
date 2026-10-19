@@ -65,6 +65,16 @@ def test_mtp_check_on_two_identical_mock_runs(server, tmp_path):
     assert res["exact_match_vs_mtp0"] == 1.0 and res["all_match"]
 
 
+@pytest.mark.parametrize("level,want", [("off", 2048), ("high", 6144)])
+def test_answer_limit_only_adds_thinking_room_when_enabled(server, tmp_path, level, want):
+    st, url = server
+    assert run(url, tmp_path, "--kinds", "smoke", "--levels", level, "--limit", "1", "--k", "0") == 0
+    rd = next((tmp_path / "runs" / f"ornith9b-bf16-base.{level}.mtp0").glob("smoke-*"))
+    records = [json.loads(line) for line in (rd / "records.jsonl").read_text().splitlines()]
+    assert records[0]["max_tokens"] == want
+    assert st.bodies[-1]["max_tokens"] == want
+
+
 def test_card_sampling_seeds(server, tmp_path):
     st, url = server
     assert run(url, tmp_path, "--kinds", "smoke", "--levels", "off", "--limit", "2",

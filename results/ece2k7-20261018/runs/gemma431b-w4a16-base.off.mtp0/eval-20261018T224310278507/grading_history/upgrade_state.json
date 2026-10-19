@@ -1,0 +1,20 @@
+{
+  "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/gemma431b-w4a16-base.off.mtp0/eval-20261018T224310278507",
+  "archive": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/gemma431b-w4a16-base.off.mtp0/eval-20261018T224310278507/grading_history/1.0",
+  "old_rules_version": "1.0",
+  "new_rules_version": "1.1",
+  "old_pass": 69,
+  "raw_sha256_before": {
+    "records.jsonl": "bf48b5500a11b1b94f25e5646bd2b420852ab63a23344c223df5c8ec3ad0fa85",
+    "run_meta.json": "86c7d31e6534ee4fd44a5d5dcd3d4811e5c48518f60ca5d9fae751c0a3ae9c82"
+  },
+  "state": "complete",
+  "action": "regraded",
+  "new_pass": 69,
+  "raw_sha256_after": {
+    "records.jsonl": "bf48b5500a11b1b94f25e5646bd2b420852ab63a23344c223df5c8ec3ad0fa85",
+    "run_meta.json": "86c7d31e6534ee4fd44a5d5dcd3d4811e5c48518f60ca5d9fae751c0a3ae9c82"
+  },
+  "completed_at_utc": "2026-10-19T06:16:10+00:00",
+  "pass_delta": 0
+}

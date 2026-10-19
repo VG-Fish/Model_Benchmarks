@@ -1,0 +1,585 @@
+{
+  "stage": "agreement",
+  "launches": [
+    {
+      "key": "ornith9b-bf16-base",
+      "k": 0,
+      "levels": [
+        "off",
+        "low",
+        "medium",
+        "high"
+      ],
+      "kind": "mtpcheck",
+      "stress": true,
+      "option": null,
+      "sampling": "greedy",
+      "seeds": 0,
+      "command": [
+        "bash",
+        "sweep/submit.sh",
+        "--wait",
+        "--time",
+        "03:00:00",
+        "--parsable",
+        "-J",
+        "ev-ornith9b-bf16-base-k0",
+        "sweep/launch.sbatch",
+        "ornith9b-bf16-base",
+        "0",
+        "mtpcheck",
+        "off,low,medium,high",
+        "evals/ece2k7.jsonl"
+      ],
+      "env": {
+        "STRESS": "1",
+        "QUESTIONS_PER_STUDENT": "2",
+        "LATENCY_TARGET": "30.0",
+        "RESULTS_ROOT": "results/ece2k7-20261018",
+        "OPTION": "",
+        "SAMPLING": "greedy",
+        "SEEDS": "0",
+        "CONC": "8",
+        "BUDGETS": "results/ece2k7-20261018/budgets.json",
+        "JUDGE": "",
+        "JUDGE_BASE_URL": ""
+      },
+      "blocked": [
+        "checkpoint is not present on this host",
+        "\"no p25 budget for 'ornith9b' in budgets.json; run the pilot first (run_eval --kind pilot on ornith9b's base checkpoint)\"",
+        "\"no median budget for 'ornith9b' in budgets.json; run the pilot first (run_eval --kind pilot on ornith9b's base checkpoint)\""
+      ]
+    },
+    {
+      "key": "ornith9b-bf16-base",
+      "k": 1,
+      "levels": [
+        "off",
+        "low",
+        "medium",
+        "high"
+      ],
+      "kind": "mtpcheck",
+      "stress": true,
+      "option": null,
+      "sampling": "greedy",
+      "seeds": 0,
+      "command": [
+        "bash",
+        "sweep/submit.sh",
+        "--wait",
+        "--time",
+        "03:00:00",
+        "--parsable",
+        "-J",
+        "ev-ornith9b-bf16-base-k1",
+        "sweep/launch.sbatch",
+        "ornith9b-bf16-base",
+        "1",
+        "mtpcheck",
+        "off,low,medium,high",
+        "evals/ece2k7.jsonl"
+      ],
+      "env": {
+        "STRESS": "1",
+        "QUESTIONS_PER_STUDENT": "2",
+        "LATENCY_TARGET": "30.0",
+        "RESULTS_ROOT": "results/ece2k7-20261018",
+        "OPTION": "",
+        "SAMPLING": "greedy",
+        "SEEDS": "0",
+        "CONC": "8",
+        "BUDGETS": "results/ece2k7-20261018/budgets.json",
+        "JUDGE": "",
+        "JUDGE_BASE_URL": ""
+      },
+      "blocked": [
+        "checkpoint is not present on this host",
+        "\"no p25 budget for 'ornith9b' in budgets.json; run the pilot first (run_eval --kind pilot on ornith9b's base checkpoint)\"",
+        "\"no median budget for 'ornith9b' in budgets.json; run the pilot first (run_eval --kind pilot on ornith9b's base checkpoint)\""
+      ]
+    },
+    {
+      "key": "ornith9b-bf16-base",
+      "k": 2,
+      "levels": [
+        "off",
+        "low",
+        "medium",
+        "high"
+      ],
+      "kind": "mtpcheck",
+      "stress": true,
+      "option": null,
+      "sampling": "greedy",
+      "seeds": 0,
+      "command": [
+        "bash",
+        "sweep/submit.sh",
+        "--wait",
+        "--time",
+        "03:00:00",
+        "--parsable",
+        "-J",
+        "ev-ornith9b-bf16-base-k2",
+        "sweep/launch.sbatch",
+        "ornith9b-bf16-base",
+        "2",
+        "mtpcheck",
+        "off,low,medium,high",
+        "evals/ece2k7.jsonl"
+      ],
+      "env": {
+        "STRESS": "1",
+        "QUESTIONS_PER_STUDENT": "2",
+        "LATENCY_TARGET": "30.0",
+        "RESULTS_ROOT": "results/ece2k7-20261018",
+        "OPTION": "",
+        "SAMPLING": "greedy",
+        "SEEDS": "0",
+        "CONC": "8",
+        "BUDGETS": "results/ece2k7-20261018/budgets.json",
+        "JUDGE": "",
+        "JUDGE_BASE_URL": ""
+      },
+      "blocked": [
+        "checkpoint is not present on this host",
+        "\"no p25 budget for 'ornith9b' in budgets.json; run the pilot first (run_eval --kind pilot on ornith9b's base checkpoint)\"",
+        "\"no median budget for 'ornith9b' in budgets.json; run the pilot first (run_eval --kind pilot on ornith9b's base checkpoint)\""
+      ]
+    },
+    {
+      "key": "ornith9b-bf16-base",
+      "k": 3,
+      "levels": [
+        "off",
+        "low",
+        "medium",
+        "high"
+      ],
+      "kind": "mtpcheck",
+      "stress": true,
+      "option": null,
+      "sampling": "greedy",
+      "seeds": 0,
+      "command": [
+        "bash",
+        "sweep/submit.sh",
+        "--wait",
+        "--time",
+        "03:00:00",
+        "--parsable",
+        "-J",
+        "ev-ornith9b-bf16-base-k3",
+        "sweep/launch.sbatch",
+        "ornith9b-bf16-base",
+        "3",
+        "mtpcheck",
+        "off,low,medium,high",
+        "evals/ece2k7.jsonl"
+      ],
+      "env": {
+        "STRESS": "1",
+        "QUESTIONS_PER_STUDENT": "2",
+        "LATENCY_TARGET": "30.0",
+        "RESULTS_ROOT": "results/ece2k7-20261018",
+        "OPTION": "",
+        "SAMPLING": "greedy",
+        "SEEDS": "0",
+        "CONC": "8",
+        "BUDGETS": "results/ece2k7-20261018/budgets.json",
+        "JUDGE": "",
+        "JUDGE_BASE_URL": ""
+      },
+      "blocked": [
+        "checkpoint is not present on this host",
+        "\"no p25 budget for 'ornith9b' in budgets.json; run the pilot first (run_eval --kind pilot on ornith9b's base checkpoint)\"",
+        "\"no median budget for 'ornith9b' in budgets.json; run the pilot first (run_eval --kind pilot on ornith9b's base checkpoint)\""
+      ]
+    },
+    {
+      "key": "swift27b-bf16-base",
+      "k": 0,
+      "levels": [
+        "off",
+        "low",
+        "medium",
+        "high"
+      ],
+      "kind": "mtpcheck",
+      "stress": true,
+      "option": null,
+      "sampling": "greedy",
+      "seeds": 0,
+      "command": [
+        "bash",
+        "sweep/submit.sh",
+        "--wait",
+        "--time",
+        "03:00:00",
+        "--parsable",
+        "-J",
+        "ev-swift27b-bf16-base-k0",
+        "sweep/launch.sbatch",
+        "swift27b-bf16-base",
+        "0",
+        "mtpcheck",
+        "off,low,medium,high",
+        "evals/ece2k7.jsonl"
+      ],
+      "env": {
+        "STRESS": "1",
+        "QUESTIONS_PER_STUDENT": "2",
+        "LATENCY_TARGET": "30.0",
+        "RESULTS_ROOT": "results/ece2k7-20261018",
+        "OPTION": "",
+        "SAMPLING": "greedy",
+        "SEEDS": "0",
+        "CONC": "8",
+        "BUDGETS": "results/ece2k7-20261018/budgets.json",
+        "JUDGE": "",
+        "JUDGE_BASE_URL": ""
+      },
+      "blocked": [
+        "checkpoint is not present on this host"
+      ]
+    },
+    {
+      "key": "swift27b-bf16-base",
+      "k": 1,
+      "levels": [
+        "off",
+        "low",
+        "medium",
+        "high"
+      ],
+      "kind": "mtpcheck",
+      "stress": true,
+      "option": null,
+      "sampling": "greedy",
+      "seeds": 0,
+      "command": [
+        "bash",
+        "sweep/submit.sh",
+        "--wait",
+        "--time",
+        "03:00:00",
+        "--parsable",
+        "-J",
+        "ev-swift27b-bf16-base-k1",
+        "sweep/launch.sbatch",
+        "swift27b-bf16-base",
+        "1",
+        "mtpcheck",
+        "off,low,medium,high",
+        "evals/ece2k7.jsonl"
+      ],
+      "env": {
+        "STRESS": "1",
+        "QUESTIONS_PER_STUDENT": "2",
+        "LATENCY_TARGET": "30.0",
+        "RESULTS_ROOT": "results/ece2k7-20261018",
+        "OPTION": "",
+        "SAMPLING": "greedy",
+        "SEEDS": "0",
+        "CONC": "8",
+        "BUDGETS": "results/ece2k7-20261018/budgets.json",
+        "JUDGE": "",
+        "JUDGE_BASE_URL": ""
+      },
+      "blocked": [
+        "checkpoint is not present on this host"
+      ]
+    },
+    {
+      "key": "swift27b-bf16-base",
+      "k": 2,
+      "levels": [
+        "off",
+        "low",
+        "medium",
+        "high"
+      ],
+      "kind": "mtpcheck",
+      "stress": true,
+      "option": null,
+      "sampling": "greedy",
+      "seeds": 0,
+      "command": [
+        "bash",
+        "sweep/submit.sh",
+        "--wait",
+        "--time",
+        "03:00:00",
+        "--parsable",
+        "-J",
+        "ev-swift27b-bf16-base-k2",
+        "sweep/launch.sbatch",
+        "swift27b-bf16-base",
+        "2",
+        "mtpcheck",
+        "off,low,medium,high",
+        "evals/ece2k7.jsonl"
+      ],
+      "env": {
+        "STRESS": "1",
+        "QUESTIONS_PER_STUDENT": "2",
+        "LATENCY_TARGET": "30.0",
+        "RESULTS_ROOT": "results/ece2k7-20261018",
+        "OPTION": "",
+        "SAMPLING": "greedy",
+        "SEEDS": "0",
+        "CONC": "8",
+        "BUDGETS": "results/ece2k7-20261018/budgets.json",
+        "JUDGE": "",
+        "JUDGE_BASE_URL": ""
+      },
+      "blocked": [
+        "checkpoint is not present on this host"
+      ]
+    },
+    {
+      "key": "swift27b-bf16-base",
+      "k": 3,
+      "levels": [
+        "off",
+        "low",
+        "medium",
+        "high"
+      ],
+      "kind": "mtpcheck",
+      "stress": true,
+      "option": null,
+      "sampling": "greedy",
+      "seeds": 0,
+      "command": [
+        "bash",
+        "sweep/submit.sh",
+        "--wait",
+        "--time",
+        "03:00:00",
+        "--parsable",
+        "-J",
+        "ev-swift27b-bf16-base-k3",
+        "sweep/launch.sbatch",
+        "swift27b-bf16-base",
+        "3",
+        "mtpcheck",
+        "off,low,medium,high",
+        "evals/ece2k7.jsonl"
+      ],
+      "env": {
+        "STRESS": "1",
+        "QUESTIONS_PER_STUDENT": "2",
+        "LATENCY_TARGET": "30.0",
+        "RESULTS_ROOT": "results/ece2k7-20261018",
+        "OPTION": "",
+        "SAMPLING": "greedy",
+        "SEEDS": "0",
+        "CONC": "8",
+        "BUDGETS": "results/ece2k7-20261018/budgets.json",
+        "JUDGE": "",
+        "JUDGE_BASE_URL": ""
+      },
+      "blocked": [
+        "checkpoint is not present on this host"
+      ]
+    },
+    {
+      "key": "q36a3b-nvfp4-base",
+      "k": 0,
+      "levels": [
+        "off",
+        "low",
+        "medium",
+        "high"
+      ],
+      "kind": "mtpcheck",
+      "stress": true,
+      "option": null,
+      "sampling": "greedy",
+      "seeds": 0,
+      "command": [
+        "bash",
+        "sweep/submit.sh",
+        "--wait",
+        "--time",
+        "03:00:00",
+        "--parsable",
+        "-J",
+        "ev-q36a3b-nvfp4-base-k0",
+        "sweep/launch.sbatch",
+        "q36a3b-nvfp4-base",
+        "0",
+        "mtpcheck",
+        "off,low,medium,high",
+        "evals/ece2k7.jsonl"
+      ],
+      "env": {
+        "STRESS": "1",
+        "QUESTIONS_PER_STUDENT": "2",
+        "LATENCY_TARGET": "30.0",
+        "RESULTS_ROOT": "results/ece2k7-20261018",
+        "OPTION": "",
+        "SAMPLING": "greedy",
+        "SEEDS": "0",
+        "CONC": "8",
+        "BUDGETS": "results/ece2k7-20261018/budgets.json",
+        "JUDGE": "",
+        "JUDGE_BASE_URL": ""
+      },
+      "blocked": [
+        "checkpoint is not present on this host",
+        "\"no p25 budget for 'q36a3b' in budgets.json; run the pilot first (run_eval --kind pilot on q36a3b's base checkpoint)\"",
+        "\"no median budget for 'q36a3b' in budgets.json; run the pilot first (run_eval --kind pilot on q36a3b's base checkpoint)\""
+      ]
+    },
+    {
+      "key": "q36a3b-nvfp4-base",
+      "k": 1,
+      "levels": [
+        "off",
+        "low",
+        "medium",
+        "high"
+      ],
+      "kind": "mtpcheck",
+      "stress": true,
+      "option": null,
+      "sampling": "greedy",
+      "seeds": 0,
+      "command": [
+        "bash",
+        "sweep/submit.sh",
+        "--wait",
+        "--time",
+        "03:00:00",
+        "--parsable",
+        "-J",
+        "ev-q36a3b-nvfp4-base-k1",
+        "sweep/launch.sbatch",
+        "q36a3b-nvfp4-base",
+        "1",
+        "mtpcheck",
+        "off,low,medium,high",
+        "evals/ece2k7.jsonl"
+      ],
+      "env": {
+        "STRESS": "1",
+        "QUESTIONS_PER_STUDENT": "2",
+        "LATENCY_TARGET": "30.0",
+        "RESULTS_ROOT": "results/ece2k7-20261018",
+        "OPTION": "",
+        "SAMPLING": "greedy",
+        "SEEDS": "0",
+        "CONC": "8",
+        "BUDGETS": "results/ece2k7-20261018/budgets.json",
+        "JUDGE": "",
+        "JUDGE_BASE_URL": ""
+      },
+      "blocked": [
+        "checkpoint is not present on this host",
+        "\"no p25 budget for 'q36a3b' in budgets.json; run the pilot first (run_eval --kind pilot on q36a3b's base checkpoint)\"",
+        "\"no median budget for 'q36a3b' in budgets.json; run the pilot first (run_eval --kind pilot on q36a3b's base checkpoint)\""
+      ]
+    },
+    {
+      "key": "q36a3b-nvfp4-base",
+      "k": 2,
+      "levels": [
+        "off",
+        "low",
+        "medium",
+        "high"
+      ],
+      "kind": "mtpcheck",
+      "stress": true,
+      "option": null,
+      "sampling": "greedy",
+      "seeds": 0,
+      "command": [
+        "bash",
+        "sweep/submit.sh",
+        "--wait",
+        "--time",
+        "03:00:00",
+        "--parsable",
+        "-J",
+        "ev-q36a3b-nvfp4-base-k2",
+        "sweep/launch.sbatch",
+        "q36a3b-nvfp4-base",
+        "2",
+        "mtpcheck",
+        "off,low,medium,high",
+        "evals/ece2k7.jsonl"
+      ],
+      "env": {
+        "STRESS": "1",
+        "QUESTIONS_PER_STUDENT": "2",
+        "LATENCY_TARGET": "30.0",
+        "RESULTS_ROOT": "results/ece2k7-20261018",
+        "OPTION": "",
+        "SAMPLING": "greedy",
+        "SEEDS": "0",
+        "CONC": "8",
+        "BUDGETS": "results/ece2k7-20261018/budgets.json",
+        "JUDGE": "",
+        "JUDGE_BASE_URL": ""
+      },
+      "blocked": [
+        "checkpoint is not present on this host",
+        "\"no p25 budget for 'q36a3b' in budgets.json; run the pilot first (run_eval --kind pilot on q36a3b's base checkpoint)\"",
+        "\"no median budget for 'q36a3b' in budgets.json; run the pilot first (run_eval --kind pilot on q36a3b's base checkpoint)\""
+      ]
+    },
+    {
+      "key": "q36a3b-nvfp4-base",
+      "k": 3,
+      "levels": [
+        "off",
+        "low",
+        "medium",
+        "high"
+      ],
+      "kind": "mtpcheck",
+      "stress": true,
+      "option": null,
+      "sampling": "greedy",
+      "seeds": 0,
+      "command": [
+        "bash",
+        "sweep/submit.sh",
+        "--wait",
+        "--time",
+        "03:00:00",
+        "--parsable",
+        "-J",
+        "ev-q36a3b-nvfp4-base-k3",
+        "sweep/launch.sbatch",
+        "q36a3b-nvfp4-base",
+        "3",
+        "mtpcheck",
+        "off,low,medium,high",
+        "evals/ece2k7.jsonl"
+      ],
+      "env": {
+        "STRESS": "1",
+        "QUESTIONS_PER_STUDENT": "2",
+        "LATENCY_TARGET": "30.0",
+        "RESULTS_ROOT": "results/ece2k7-20261018",
+        "OPTION": "",
+        "SAMPLING": "greedy",
+        "SEEDS": "0",
+        "CONC": "8",
+        "BUDGETS": "results/ece2k7-20261018/budgets.json",
+        "JUDGE": "",
+        "JUDGE_BASE_URL": ""
+      },
+      "blocked": [
+        "checkpoint is not present on this host",
+        "\"no p25 budget for 'q36a3b' in budgets.json; run the pilot first (run_eval --kind pilot on q36a3b's base checkpoint)\"",
+        "\"no median budget for 'q36a3b' in budgets.json; run the pilot first (run_eval --kind pilot on q36a3b's base checkpoint)\""
+      ]
+    }
+  ]
+}

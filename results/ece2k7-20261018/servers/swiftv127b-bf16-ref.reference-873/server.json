@@ -1,0 +1,4 @@
+{"ckpt_key": "swiftv127b-bf16-ref", "k": 0, "tools": 0, "model_path": "/home/gopal21/.cache/huggingface/hub/models--ukisai--Swift-Qwen3.8-27b/snapshots/6bc57e4eca31ee61d4e92a631978655a78bfa465",
+ "port": 20873, "base_url": "http://127.0.0.1:20873/v1", "job_id": "873", "node": "c002.rowdy.rcac.purdue.edu",
+ "t_launch": 1792362875.490290153, "t_ready": 1792363182.774904333, "ready": 1, "job_end": 1792366459,
+ "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/servers/swiftv127b-bf16-ref.reference-873"}

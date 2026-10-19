@@ -1,0 +1,76 @@
+{
+  "checked_utc": "2026-10-19T15:46:47.999582+00:00",
+  "status": "pending_cluster_resources",
+  "complete": false,
+  "remaining_job": {
+    "job_id": "913",
+    "key": "swift27b-nvfp4-base-ukisai",
+    "depth": 3,
+    "kind": "mtpcheck",
+    "levels": [
+      "off",
+      "low",
+      "medium",
+      "high"
+    ],
+    "stress": true,
+    "concurrency": 8,
+    "questions_per_student": 2,
+    "latency_target_s": 30,
+    "time_limit": "03:00:00",
+    "state": "PENDING",
+    "reason": "Resources",
+    "estimated_start_rowdy_local": "2026-10-20T15:22:15",
+    "rowdy_timezone": "EDT UTC-04:00",
+    "estimated_start_utc": "2026-10-20T19:22:15+00:00"
+  },
+  "swift_controller": {
+    "pid": 3973415,
+    "alive": true,
+    "journal": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/core_swift.json",
+    "reused_completed_jobs": [
+      "879",
+      "887",
+      "892",
+      "894",
+      "896",
+      "898",
+      "903"
+    ],
+    "new_jobs": [
+      "913"
+    ],
+    "planned_pause_resolved": true,
+    "failures": [],
+    "source_sha256": "1b361316b8a347c37d7675281e2b4adc5abd863ddb5662bc58cd08705d33b002"
+  },
+  "finalizer": {
+    "pid": 2816793,
+    "alive": true,
+    "state": "waiting_for_lanes",
+    "pending": [
+      "swift"
+    ],
+    "recoveries": [],
+    "failures": []
+  },
+  "accounting": [
+    "898|COMPLETED|0:0|00:52:52",
+    "903|COMPLETED|0:0|01:04:27"
+  ],
+  "queue": [
+    "913|ev-swift-swift27b-nvfp4-base-ukisai-k3|PENDING|2026-10-20T15:22:15|(Resources)"
+  ],
+  "handoff_receipt": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/swift_direct_resume_receipt.json",
+  "automatic_next_actions": [
+    "Wait for Slurm to allocate job 913; collect four greedy agreement checks and capacity ramps.",
+    "Recompute best MTP depth for Swift NVFP4 and run full eval only for any newly eligible selected depths.",
+    "Mark Swift lane complete; finalizer completes reports and manifest; download-only collector refreshes local results."
+  ],
+  "manual_action_required": false,
+  "recovery_if_controller_dead": [
+    "Verify controller PID is absent and preserve every job row.",
+    "Run python3 /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/run_core.py --lane swift --ckpt swift27b-bf16-base --ckpt swift27b-nvfp4-base-ukisai --resume detached; never submit another copy of job 913."
+  ],
+  "time_limit_note": "Kept the reviewed 3-hour limit. Prior NVFP4 depth 2 used 1h04m27s. All five nodes are occupied by long existing allocations, so shortening this job has no evident earlier resource opening and adds timeout risk."
+}

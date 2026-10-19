@@ -1,0 +1,99 @@
+{
+  "lane": "core",
+  "keys": [
+    "ornith9b-bf16-base",
+    "ornith9b-nvfp4-base"
+  ],
+  "status": "complete",
+  "jobs": [
+    {
+      "key": "ornith9b-bf16-base",
+      "k": 0,
+      "kind": "pilot,mtpcheck,eval",
+      "job_id": "864",
+      "state": "COMPLETED|0:0"
+    },
+    {
+      "key": "ornith9b-bf16-base",
+      "k": 0,
+      "kind": "smoke",
+      "levels": "off,low,medium,high",
+      "job_id": "874",
+      "state": "COMPLETED|0:0"
+    },
+    {
+      "key": "ornith9b-nvfp4-base",
+      "k": 0,
+      "kind": "mtpcheck,eval",
+      "levels": "off,low,medium,high",
+      "job_id": "880",
+      "state": "COMPLETED|0:0"
+    },
+    {
+      "key": "ornith9b-bf16-base",
+      "k": 1,
+      "kind": "mtpcheck",
+      "levels": "off,low,medium,high",
+      "job_id": "882",
+      "state": "COMPLETED|0:0"
+    },
+    {
+      "key": "ornith9b-bf16-base",
+      "k": 2,
+      "kind": "mtpcheck",
+      "levels": "off,low,medium,high",
+      "limit": null,
+      "job_id": "888",
+      "state": "COMPLETED|0:0"
+    },
+    {
+      "key": "ornith9b-bf16-base",
+      "k": 3,
+      "kind": "mtpcheck",
+      "levels": "off,low,medium,high",
+      "limit": null,
+      "job_id": "890",
+      "state": "COMPLETED|0:0"
+    },
+    {
+      "key": "ornith9b-nvfp4-base",
+      "k": 1,
+      "kind": "mtpcheck",
+      "levels": "off,low,medium,high",
+      "limit": null,
+      "job_id": "895",
+      "state": "COMPLETED|0:0"
+    },
+    {
+      "key": "ornith9b-nvfp4-base",
+      "k": 2,
+      "kind": "mtpcheck",
+      "levels": "off,low,medium,high",
+      "limit": null,
+      "job_id": "897",
+      "state": "COMPLETED|0:0"
+    },
+    {
+      "key": "ornith9b-nvfp4-base",
+      "k": 3,
+      "kind": "mtpcheck",
+      "levels": "off,low,medium,high",
+      "limit": null,
+      "job_id": "902",
+      "state": "COMPLETED|0:0"
+    }
+  ],
+  "failures": [],
+  "updated_utc": "2026-10-19T07:22:30Z",
+  "resume_history": [
+    {
+      "utc": "2026-10-19T01:08:38Z",
+      "pid": 2282866,
+      "previous_pid": null
+    }
+  ],
+  "controller_pid": 2282866,
+  "existing_zero": {
+    "ornith9b-bf16-base": "864"
+  }
+}

@@ -1,0 +1,1 @@
+This exploratory CSV mixed supplemental references and core models before runtime/qualification filtering. Use ../core/frontier.csv and ../core/charts for comparisons. It is retained only as historical evidence.

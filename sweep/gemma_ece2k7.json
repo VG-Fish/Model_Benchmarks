@@ -1,0 +1,120 @@
+{
+  "description": "Existing Rowdy Gemma weights and adapters for the original ECE 20007 supplemental eval. Pinned paths; no merges, training, conversion, or downloads.",
+  "eval_file": "evals/ece2k7.jsonl",
+  "levels": ["off"],
+  "concurrency": 8,
+  "sampling": "greedy",
+  "request_extras": {"chat_template_kwargs": {"enable_thinking": false}},
+  "profiles": [
+    {
+      "key": "gemma4-e2b-bf16-base",
+      "model_label": "gemma4e2b",
+      "model": "/home/gopal21/.cache/huggingface/hub/models--google--gemma-4-E2B-it/snapshots/3e22461f65e89153144f8adb70e3b8c2cc9845a7",
+      "hf_id": "google/gemma-4-E2B-it",
+      "fmt": "bf16",
+      "parser": "gemma4",
+      "moe": false,
+      "extra_serve_args": ["--chat-template-content-format", "string"]
+    },
+    {
+      "key": "gemma4-26b-a4b-bf16-base",
+      "model_label": "gemma4a4b",
+      "model": "/home/gopal21/.cache/task4_reshard/gemma-4-26B-A4B-it",
+      "hf_id": "google/gemma-4-26B-A4B-it",
+      "revision": "4d7ae4984b7db7de8f8457170b3f1a419ee76d52",
+      "fmt": "bf16",
+      "parser": "gemma4",
+      "moe": true,
+      "extra_serve_args": ["--chat-template-content-format", "string"],
+      "notes": "Use the existing resharded alias to avoid staging a 46 GiB source shard into unified memory."
+    },
+    {
+      "key": "gemma4-31b-bf16-base",
+      "model_label": "gemma431b",
+      "model": "/home/gopal21/.cache/task4_reshard/gemma-4-31B-it",
+      "hf_id": "google/gemma-4-31B-it",
+      "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+      "fmt": "bf16",
+      "parser": "gemma4",
+      "moe": false,
+      "extra_serve_args": ["--chat-template-content-format", "string"],
+      "notes": "Use existing 4 GiB resharded weights; source snapshot is a format alias, not a separate benchmark model."
+    },
+    {
+      "key": "gemma4-31b-w4a16-base",
+      "model_label": "gemma431b",
+      "model": "/home/gopal21/.cache/huggingface/hub/models--google--gemma-4-31B-it-qat-w4a16-ct/snapshots/52f3f65bc7a02d555763bc923bd1d9094898219d",
+      "hf_id": "google/gemma-4-31B-it-qat-w4a16-ct",
+      "fmt": "w4a16",
+      "parser": "gemma4",
+      "moe": false,
+      "extra_serve_args": ["--chat-template-content-format", "string"]
+    },
+    {
+      "key": "gemma4-e2b-bf16-lora",
+      "model_label": "gemma4e2b",
+      "model": "/home/gopal21/.cache/huggingface/hub/models--google--gemma-4-E2B-it/snapshots/3e22461f65e89153144f8adb70e3b8c2cc9845a7",
+      "hf_id": "google/gemma-4-E2B-it",
+      "fmt": "bf16",
+      "parser": "gemma4",
+      "moe": false,
+      "adapter": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/qlora/outputs/e2b/adapter",
+      "notes": "Serve existing LoRA directly; do not create merged weights.",
+      "extra_serve_args": ["--chat-template-content-format", "string", "--enable-lora", "--max-lora-rank", "16", "--max-loras", "1", "--max-cpu-loras", "1"]
+    },
+    {
+      "key": "gemma4-31b-bf16-lora",
+      "model_label": "gemma431b",
+      "model": "/home/gopal21/.cache/task4_reshard/gemma-4-31B-it",
+      "hf_id": "google/gemma-4-31B-it",
+      "fmt": "bf16",
+      "parser": "gemma4",
+      "moe": false,
+      "adapter": "/home/gopal21/.cache/task4_adapters/31b_vllm",
+      "adapter_source": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/qlora/outputs/31b/adapter",
+      "notes": "Existing vLLM representation copies K LoRA to V for tied K/V layers; this represents the original 31B adapter without a new merge or conversion.",
+      "extra_serve_args": ["--chat-template-content-format", "string", "--enable-lora", "--max-lora-rank", "16", "--max-loras", "1", "--max-cpu-loras", "1"]
+    },
+    {
+      "key": "gemma4-31b-w4a16-lora",
+      "model_label": "gemma431b",
+      "model": "/home/gopal21/.cache/huggingface/hub/models--google--gemma-4-31B-it-qat-w4a16-ct/snapshots/52f3f65bc7a02d555763bc923bd1d9094898219d",
+      "hf_id": "google/gemma-4-31B-it-qat-w4a16-ct",
+      "fmt": "w4a16",
+      "parser": "gemma4",
+      "moe": false,
+      "adapter": "/home/gopal21/.cache/task4_adapters/31b_vllm",
+      "adapter_source": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/qlora/outputs/31b/adapter",
+      "notes": "Existing vLLM-compatible representation of the same original 31B adapter, served over QAT weights.",
+      "extra_serve_args": ["--chat-template-content-format", "string", "--enable-lora", "--max-lora-rank", "16", "--max-loras", "1", "--max-cpu-loras", "1"]
+    }
+  ],
+  "additional_artifacts": [
+    {
+      "key": "gemma4-31b-gguf-ud-q4-k-xl-base",
+      "path": "/home/gopal21/.cache/huggingface/hub/models--unsloth--gemma-4-31B-it-qat-GGUF/snapshots/43cc1aeb31adf47ec06a854507ce552cd9862e6f/gemma-4-31B-it-qat-UD-Q4_K_XL.gguf",
+      "fmt": "gguf_ud_q4_k_xl",
+      "size_bytes": 17287670048,
+      "magic": "GGUF",
+      "version": 3,
+      "tensor_count": 833,
+      "metadata_count": 47,
+      "status": "evaluated",
+      "model_load_verified": true,
+      "job_id": "886",
+      "runtime": "llama.cpp",
+      "source_commit": "ff5a23376725e5a889fa0bfb987b7541dc304da0",
+      "capacity_comparable": false,
+      "memory_comparable": false,
+      "n_questions": 72,
+      "n_pass": 70,
+      "n_errors": 0,
+      "p90_total_s": 46.5181,
+      "failed_attempts": [
+        {"job_id": "884", "stage": "weight_upload", "reason": "CUDA unspecified launch failure with default mmap and device allocation; isolated runtime build succeeded."},
+        {"job_id": "885", "stage": "argument_validation", "reason": "Legacy --no-mmap flag rejected by current llama.cpp; corrected to --load-mode none --lazy-mode off."}
+      ],
+      "notes": "Official llama.cpp was built with CUDA architecture 121 and six workers in an isolated scratch environment. Job 886 evaluated the existing GGUF at eight concurrent requests with cudaMallocManaged and resident CPU loading. Native token-sized KV allocation differs from the vLLM fixed 32 GiB pool. No model weights were downloaded, trained, converted, or overwritten."
+    }
+  ]
+}

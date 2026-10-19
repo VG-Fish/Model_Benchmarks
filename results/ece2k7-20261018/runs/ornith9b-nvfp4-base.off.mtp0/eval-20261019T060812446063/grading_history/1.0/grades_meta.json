@@ -1,0 +1,37 @@
+{
+  "judge": null,
+  "judge_url": null,
+  "judge_served_root": null,
+  "judge_prompt_version": null,
+  "rules_version": "1.0",
+  "eval_file": "evals/ece2k7.jsonl",
+  "eval_sha256": "4dc95ae12b845aff3f182f82ef1aaab5de44de97763cf6bedd0bd1bbdd5f4898",
+  "eval_sha256_mismatch": false,
+  "n_records": 216,
+  "n_graded": 216,
+  "n_ungraded": 0,
+  "n_pass": 197,
+  "mean_score": 0.9120370370370371,
+  "by_method": {
+    "exact": 72,
+    "numeric": 144
+  },
+  "by_category": {
+    "capacitors_inductors": 0.9444,
+    "circuit_equivalents": 0.9444,
+    "dc_measurement": 1.0,
+    "diodes_rectifiers": 0.8889,
+    "operational_amplifiers": 1.0,
+    "passive_filters": 0.8333,
+    "rc_timing": 0.8889,
+    "rl_transients": 0.8333,
+    "scope_triggering": 0.7778,
+    "scope_waveforms": 0.8889,
+    "sensors_bridges": 1.0,
+    "transformers_regulation": 0.9444
+  },
+  "missing_items": [],
+  "unknown_questions": [],
+  "forced_mix": false,
+  "graded_at": "20261019T061234"
+}

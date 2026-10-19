@@ -78,7 +78,7 @@ CHARTS: dict[str, ChartSpec] = {
                          "Which configuration is most accurate for its speed?", "log"),
     "capacity": ChartSpec("capacity", "capacity",
                           "Capacity frontier: eval score vs. max students",
-                          "How many students does each one serve before it breaks?", "symlog2"),
+                          "What measured passing load does each configuration serve?", "symlog2"),
     "memory": ChartSpec("memory", "memory",
                         "Memory frontier: eval score vs. serving memory",
                         "Which ones fit beside another model on one node?", "linear"),
@@ -318,7 +318,7 @@ def top_k(an: fx.Analysis, spec: ChartSpec, k: int) -> tuple[list[int], dict[int
     return ranked[:k], layers
 
 
-def render(an: fx.Analysis, chart: str, k: int, out_dir: Path) -> Path:
+def render(an: fx.Analysis, chart: str, k: int, out_dir: Path, *, sampling: str = "greedy") -> Path:
     spec = CHARTS[chart]
     fr = fx.FRONTIERS[spec.frontier]
     shown, layers = top_k(an, spec, k)
@@ -334,12 +334,14 @@ def render(an: fx.Analysis, chart: str, k: int, out_dir: Path) -> Path:
     band = {"latency": "p90 within 5%", "memory": "memory within 5%",
             "capacity": "max students within 10%"}[spec.frontier]
     universe = "Ornith-9B configurations" if spec.only_model else "configurations"
+    protocol = {"greedy": "temperature 0", "card": "model-card sampling; seeds averaged per question",
+                "any": "recorded sampling"}[sampling]
     fig.text(AX_RECT[0], 0.925,
              f"{spec.question}  Top {len(shown)} of {n_members} {universe} by Pareto layer; "
              f"the frontier is computed over all {n_members}.",
              fontsize=9.2, color=INK_2, ha="left", va="center")
     fig.text(AX_RECT[0], 0.014,
-             f"Eval set: {nq_txt} questions, temperature 0, 8 concurrent students.  Dominated = another "
+             f"Eval set: {nq_txt} questions, {protocol}, 8 concurrent students.  Dominated = another "
              f"config beats it outside the tie band on one axis and ties or beats it on the other.\n"
              f"Ties: score difference inside its 95% paired-bootstrap interval; {band}.  "
              f"Layer 1 is the frontier; layer n is the frontier once layers 1..n-1 are removed.",
@@ -548,7 +550,7 @@ def main(argv: Sequence[str] | None = None) -> int:
     out_dir = Path(args.out) if args.out else results.resolve().parent / "charts"
     an = fx.analyse(results, args.latency_target, sampling=args.sampling)
     for chart in (CHARTS if args.chart == "all" else [args.chart]):
-        print(render(an, chart, args.top_k, out_dir))
+        print(render(an, chart, args.top_k, out_dir, sampling=args.sampling))
     return 0
 
 

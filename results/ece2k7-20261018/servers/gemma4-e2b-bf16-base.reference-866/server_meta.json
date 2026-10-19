@@ -1,0 +1,115 @@
+{
+ "ckpt_key": "gemma4-e2b-bf16-base",
+ "k": 0,
+ "tools": 0,
+ "model_path": "/home/gopal21/.cache/huggingface/hub/models--google--gemma-4-E2B-it/snapshots/3e22461f65e89153144f8adb70e3b8c2cc9845a7",
+ "port": 20866,
+ "base_url": "http://127.0.0.1:20866/v1",
+ "job_id": "866",
+ "node": "c002.rowdy.rcac.purdue.edu",
+ "t_launch": 1792360071.2227113,
+ "t_ready": 1792360291.9625108,
+ "ready": 1,
+ "job_end": 1792363652,
+ "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/servers/gemma4-e2b-bf16-base.reference-866",
+ "startup_s": 220.7,
+ "vllm_log": {
+  "model_loading": {
+   "weights_gib": 8.84,
+   "load_s": 27.156257
+  },
+  "loading_weights": {
+   "s": 24.04
+  },
+  "kv_reserved": {
+   "initial_free_gib": 113.57,
+   "kv_reserved_gib": 32.0
+  },
+  "kv_tokens": {
+   "tokens": 3570210.0
+  },
+  "max_concurrency": {
+   "tokens": 16384.0,
+   "x": 217.91
+  },
+  "graph_capture": {
+   "s": 9.0,
+   "gib": -0.05
+  },
+  "torch_compile": {
+   "s": 94.79
+  },
+  "init_engine": {
+   "s": 123.28
+  },
+  "log_bytes": 42417
+ },
+ "spec_decode_log": [],
+ "warnings": [
+  "(APIServer pid=266430) WARNING 10-18 17:51:31 [hf.py:648] You specified `--chat-template-content-format string` which is different from the detected format 'openai'. If our automatic detection is incorrect, please consider opening a GitHub issue so that we can improve it: https://github.com/vllm-project/vllm/issues/new/choose",
+  "(APIServer pid=266430) WARNING 10-18 17:51:31 [model.py:1772] Default vLLM sampling parameters have been overridden by the model's `generation_config.json`: `{'temperature': 1.0, 'top_k': 64, 'top_p': 0.95}`. If this is not intended, please relaunch vLLM instance with `--generation-config vllm`.",
+  "(EngineCore pid=266788) WARNING 10-18 17:51:35 [jit_monitor.py:141] Triton kernel JIT compilation during inference: kernel_unified_attention. This causes a latency spike; consider extending warmup to cover this shape/config.",
+  "(APIServer pid=266430) WARNING 10-18 17:52:48 [utils.py:652] [shutdown] Process manager: force killing remaining processes count=1",
+  "(APIServer pid=266430) WARNING 10-18 17:52:48 [utils.py:657] [shutdown] Process manager: force killing remaining process EngineCore pid 266788",
+  "(APIServer pid=266430) ERROR 10-18 17:52:48 [async_llm.py:843] AsyncLLM output_handler failed.",
+  "(APIServer pid=266430) ERROR 10-18 17:52:48 [async_llm.py:843] Traceback (most recent call last):",
+  "(APIServer pid=266430) ERROR 10-18 17:52:48 [async_llm.py:843]   File \"/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/async_llm.py\", line 789, in output_handler",
+  "(APIServer pid=266430) ERROR 10-18 17:52:48 [async_llm.py:843]     outputs = await engine_core.get_output_async()",
+  "(APIServer pid=266430) ERROR 10-18 17:52:48 [async_llm.py:843]               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+  "(APIServer pid=266430) ERROR 10-18 17:52:48 [async_llm.py:843]   File \"/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/core_client.py\", line 1175, in get_output_async",
+  "(APIServer pid=266430) ERROR 10-18 17:52:48 [async_llm.py:843]     raise self._format_exception(outputs) from None",
+  "(APIServer pid=266430) ERROR 10-18 17:52:48 [async_llm.py:843] vllm.v1.engine.exceptions.EngineDeadError: EngineCore encountered an issue. See stack trace (above) for the root cause."
+ ],
+ "fp4_kernel_lines": [],
+ "mem": {
+  "n_samples": 285,
+  "interval_s": 1.06,
+  "mem_total_gib": 123.764,
+  "sys_used_idle_gib": 7.031,
+  "sys_used_at_ready_gib": 57.964,
+  "sys_used_peak_startup_gib": 57.971,
+  "sys_used_peak_bench_gib": 57.964,
+  "sys_used_peak_gib": 57.971,
+  "vllm_rss_at_ready_gib": 6.403,
+  "vllm_rss_peak_gib": 14.8,
+  "page_cache_peak_gib": 12.567,
+  "smi_apps_peak_mib": 43662.0,
+  "smi_apps_at_ready_mib": 43054.0,
+  "smi_raw_examples": [
+   "266788, 10008",
+   "266788, 11028",
+   "266788, 14274",
+   "266788, 14316",
+   "266788, 42852"
+  ],
+  "footprint_at_ready_gib": 50.93,
+  "footprint_peak_startup_gib": 50.94,
+  "footprint_peak_bench_gib": 50.93,
+  "footprint_peak_gib": 50.94
+ },
+ "serve_args": [
+  "/home/gopal21/.cache/huggingface/hub/models--google--gemma-4-E2B-it/snapshots/3e22461f65e89153144f8adb70e3b8c2cc9845a7",
+  "--served-model-name",
+  "gemma4-e2b-bf16-base",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "20866",
+  "--max-model-len",
+  "16384",
+  "--language-model-only",
+  "--kv-cache-memory-bytes",
+  "32G",
+  "--safetensors-load-strategy",
+  "eager",
+  "--no-enable-prefix-caching",
+  "--seed",
+  "0",
+  "--gpu-memory-utilization",
+  "0.85",
+  "--reasoning-parser",
+  "gemma4",
+  "--chat-template-content-format",
+  "string"
+ ]
+}

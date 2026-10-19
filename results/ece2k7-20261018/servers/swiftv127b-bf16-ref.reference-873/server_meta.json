@@ -1,0 +1,103 @@
+{
+ "ckpt_key": "swiftv127b-bf16-ref",
+ "k": 0,
+ "tools": 0,
+ "model_path": "/home/gopal21/.cache/huggingface/hub/models--ukisai--Swift-Qwen3.8-27b/snapshots/6bc57e4eca31ee61d4e92a631978655a78bfa465",
+ "port": 20873,
+ "base_url": "http://127.0.0.1:20873/v1",
+ "job_id": "873",
+ "node": "c002.rowdy.rcac.purdue.edu",
+ "t_launch": 1792362875.4902902,
+ "t_ready": 1792363182.7749043,
+ "ready": 1,
+ "job_end": 1792366459,
+ "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/servers/swiftv127b-bf16-ref.reference-873",
+ "startup_s": 307.3,
+ "vllm_log": {
+  "model_loading": {
+   "weights_gib": 50.22,
+   "load_s": 117.225492
+  },
+  "loading_weights": {
+   "s": 111.78
+  },
+  "kv_reserved": {
+   "initial_free_gib": 113.54,
+   "kv_reserved_gib": 32.0
+  },
+  "kv_tokens": {
+   "tokens": 456021.0
+  },
+  "max_concurrency": {
+   "tokens": 16384.0,
+   "x": 27.83
+  },
+  "graph_capture": {
+   "s": 57.0,
+   "gib": -0.84
+  },
+  "torch_compile": {
+   "s": 34.15
+  },
+  "init_engine": {
+   "s": 120.9
+  },
+  "log_bytes": 103846
+ },
+ "spec_decode_log": [],
+ "warnings": [
+  "(APIServer pid=285170) WARNING 10-18 18:39:42 [model.py:1772] Default vLLM sampling parameters have been overridden by the model's `generation_config.json`: `{'repetition_penalty': 1.0, 'temperature': 1.0, 'top_k': 20, 'top_p': 0.95, 'min_p': 0}`. If this is not intended, please relaunch vLLM instance with `--generation-config vllm`.",
+  "(APIServer pid=285170) WARNING 10-18 18:55:29 [utils.py:652] [shutdown] Process manager: force killing remaining processes count=1",
+  "(APIServer pid=285170) WARNING 10-18 18:55:29 [utils.py:657] [shutdown] Process manager: force killing remaining process EngineCore pid 285645"
+ ],
+ "fp4_kernel_lines": [],
+ "mem": {
+  "n_samples": 1177,
+  "interval_s": 1.07,
+  "mem_total_gib": 123.764,
+  "sys_used_idle_gib": 7.281,
+  "sys_used_at_ready_gib": 97.399,
+  "sys_used_peak_startup_gib": 97.36,
+  "sys_used_peak_bench_gib": 97.724,
+  "sys_used_peak_gib": 97.724,
+  "vllm_rss_at_ready_gib": 5.467,
+  "vllm_rss_peak_gib": 10.486,
+  "page_cache_peak_gib": 53.119,
+  "smi_apps_peak_mib": 86434.0,
+  "smi_apps_at_ready_mib": 85510.0,
+  "smi_raw_examples": [
+   "285645, 40536",
+   "285645, 51990",
+   "285645, 52290",
+   "285645, 52302",
+   "285645, 52366"
+  ],
+  "footprint_at_ready_gib": 90.12,
+  "footprint_peak_startup_gib": 90.08,
+  "footprint_peak_bench_gib": 90.44,
+  "footprint_peak_gib": 90.44
+ },
+ "serve_args": [
+  "/home/gopal21/.cache/huggingface/hub/models--ukisai--Swift-Qwen3.8-27b/snapshots/6bc57e4eca31ee61d4e92a631978655a78bfa465",
+  "--served-model-name",
+  "swiftv127b-bf16-ref",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "20873",
+  "--max-model-len",
+  "16384",
+  "--language-model-only",
+  "--kv-cache-memory-bytes",
+  "32G",
+  "--safetensors-load-strategy",
+  "eager",
+  "--no-enable-prefix-caching",
+  "--seed",
+  "0",
+  "--gpu-memory-utilization",
+  "0.85",
+  "--reasoning-parser",
+  "qwen3"
+ ]
+}

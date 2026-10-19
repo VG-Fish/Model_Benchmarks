@@ -1,0 +1,11 @@
+{
+  "t_launch": 1792372547.6137414,
+  "t_ready": 1792372589.9189806,
+  "job_id": "886",
+  "node": "c004.rowdy.rcac.purdue.edu",
+  "ready": true,
+  "runtime": "llama.cpp",
+  "model_path": "/home/gopal21/.cache/huggingface/hub/models--unsloth--gemma-4-31B-it-qat-GGUF/snapshots/43cc1aeb31adf47ec06a854507ce552cd9862e6f/gemma-4-31B-it-qat-UD-Q4_K_XL.gguf",
+  "capacity_comparable": false,
+  "memory_comparable": false
+}

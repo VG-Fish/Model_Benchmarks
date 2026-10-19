@@ -1,0 +1,107 @@
+{
+ "ckpt_key": "gemma4-26b-a4b-bf16-base",
+ "k": 0,
+ "tools": 0,
+ "model_path": "/home/gopal21/.cache/task4_reshard/gemma-4-26B-A4B-it",
+ "port": 20870,
+ "base_url": "http://127.0.0.1:20870/v1",
+ "job_id": "870",
+ "node": "c002.rowdy.rcac.purdue.edu",
+ "t_launch": 1792361249.7841947,
+ "t_ready": 1792361539.4215548,
+ "ready": 1,
+ "job_end": 1792364824,
+ "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/servers/gemma4-26b-a4b-bf16-base.reference-870",
+ "startup_s": 289.6,
+ "vllm_log": {
+  "model_loading": {
+   "weights_gib": 47.4,
+   "load_s": 115.777187
+  },
+  "loading_weights": {
+   "s": 110.53
+  },
+  "kv_reserved": {
+   "initial_free_gib": 113.44,
+   "kv_reserved_gib": 32.0
+  },
+  "kv_tokens": {
+   "tokens": 405753.0
+  },
+  "max_concurrency": {
+   "tokens": 16384.0,
+   "x": 24.77
+  },
+  "graph_capture": {
+   "s": 11.0,
+   "gib": -0.39
+  },
+  "torch_compile": {
+   "s": 59.07
+  },
+  "init_engine": {
+   "s": 102.31
+  },
+  "log_bytes": 60622
+ },
+ "spec_decode_log": [],
+ "warnings": [
+  "(APIServer pid=274415) WARNING 10-18 18:12:18 [hf.py:648] You specified `--chat-template-content-format string` which is different from the detected format 'openai'. If our automatic detection is incorrect, please consider opening a GitHub issue so that we can improve it: https://github.com/vllm-project/vllm/issues/new/choose",
+  "(APIServer pid=274415) WARNING 10-18 18:12:18 [model.py:1772] Default vLLM sampling parameters have been overridden by the model's `generation_config.json`: `{'temperature': 1.0, 'top_k': 64, 'top_p': 0.95}`. If this is not intended, please relaunch vLLM instance with `--generation-config vllm`.",
+  "(EngineCore pid=274773) WARNING 10-18 18:12:22 [jit_monitor.py:141] Triton kernel JIT compilation during inference: kernel_unified_attention. This causes a latency spike; consider extending warmup to cover this shape/config.",
+  "(APIServer pid=274415) WARNING 10-18 18:16:14 [utils.py:652] [shutdown] Process manager: force killing remaining processes count=1",
+  "(APIServer pid=274415) WARNING 10-18 18:16:14 [utils.py:657] [shutdown] Process manager: force killing remaining process EngineCore pid 274773"
+ ],
+ "fp4_kernel_lines": [],
+ "mem": {
+  "n_samples": 502,
+  "interval_s": 1.06,
+  "mem_total_gib": 123.764,
+  "sys_used_idle_gib": 7.0,
+  "sys_used_at_ready_gib": 94.319,
+  "sys_used_peak_startup_gib": 94.311,
+  "sys_used_peak_bench_gib": 94.503,
+  "sys_used_peak_gib": 94.503,
+  "vllm_rss_at_ready_gib": 5.353,
+  "vllm_rss_peak_gib": 14.683,
+  "page_cache_peak_gib": 49.389,
+  "smi_apps_peak_mib": 83589.0,
+  "smi_apps_at_ready_mib": 82711.0,
+  "smi_raw_examples": [
+   "274773, 2556",
+   "274773, 49162",
+   "274773, 49362",
+   "274773, 49514",
+   "274773, 49522"
+  ],
+  "footprint_at_ready_gib": 87.32,
+  "footprint_peak_startup_gib": 87.31,
+  "footprint_peak_bench_gib": 87.5,
+  "footprint_peak_gib": 87.5
+ },
+ "serve_args": [
+  "/home/gopal21/.cache/task4_reshard/gemma-4-26B-A4B-it",
+  "--served-model-name",
+  "gemma4-26b-a4b-bf16-base",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "20870",
+  "--max-model-len",
+  "16384",
+  "--language-model-only",
+  "--kv-cache-memory-bytes",
+  "32G",
+  "--safetensors-load-strategy",
+  "eager",
+  "--no-enable-prefix-caching",
+  "--seed",
+  "0",
+  "--gpu-memory-utilization",
+  "0.85",
+  "--reasoning-parser",
+  "gemma4",
+  "--chat-template-content-format",
+  "string"
+ ]
+}

@@ -1,0 +1,120 @@
+{
+ "ckpt_key": "gemma4-31b-w4a16-lora",
+ "k": 0,
+ "tools": 0,
+ "model_path": "/home/gopal21/.cache/huggingface/hub/models--google--gemma-4-31B-it-qat-w4a16-ct/snapshots/52f3f65bc7a02d555763bc923bd1d9094898219d",
+ "port": 20878,
+ "base_url": "http://127.0.0.1:20878/v1",
+ "job_id": "878",
+ "node": "c001.rowdy.rcac.purdue.edu",
+ "t_launch": 1792364929.6896024,
+ "t_ready": 1792365223.6492999,
+ "ready": 1,
+ "job_end": 1792368513,
+ "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/servers/gemma4-31b-w4a16-lora.reference-878",
+ "startup_s": 294.0,
+ "vllm_log": {
+  "model_loading": {
+   "weights_gib": 18.63,
+   "load_s": 36.847921
+  },
+  "loading_weights": {
+   "s": 31.32
+  },
+  "kv_reserved": {
+   "initial_free_gib": 113.37,
+   "kv_reserved_gib": 32.0
+  },
+  "kv_tokens": {
+   "tokens": 101438.0
+  },
+  "max_concurrency": {
+   "tokens": 16384.0,
+   "x": 6.19
+  },
+  "graph_capture": {
+   "s": 64.0,
+   "gib": -0.13
+  },
+  "torch_compile": {
+   "s": 93.12
+  },
+  "init_engine": {
+   "s": 183.19
+  },
+  "log_bytes": 59313
+ },
+ "spec_decode_log": [],
+ "warnings": [
+  "WARNING 10-18 19:09:09 [argparse_utils.py:441] Found duplicate keys --enable-lora",
+  "(EngineCore pid=288528) WARNING 10-18 19:12:10 [utils.py:279] Using default LoRA kernel configs",
+  "(APIServer pid=288114) WARNING 10-18 19:13:43 [hf.py:648] You specified `--chat-template-content-format string` which is different from the detected format 'openai'. If our automatic detection is incorrect, please consider opening a GitHub issue so that we can improve it: https://github.com/vllm-project/vllm/issues/new/choose",
+  "(APIServer pid=288114) WARNING 10-18 19:13:43 [model.py:1772] Default vLLM sampling parameters have been overridden by the model's `generation_config.json`: `{'temperature': 1.0, 'top_k': 64, 'top_p': 0.95}`. If this is not intended, please relaunch vLLM instance with `--generation-config vllm`.",
+  "(APIServer pid=288114) WARNING 10-18 19:13:46 [input_processor.py:196] vLLM has deprecated support for supporting different tokenizers for different LoRAs. By default, vLLM uses base model's tokenizer. If you are using a LoRA with its own tokenizer, consider specifying `--tokenizer [lora_path]` to use the LoRA tokenizer.",
+  "(EngineCore pid=288528) WARNING 10-18 19:13:47 [jit_monitor.py:141] Triton kernel JIT compilation during inference: kernel_unified_attention. This causes a latency spike; consider extending warmup to cover this shape/config.",
+  "(APIServer pid=288114) WARNING 10-18 19:16:23 [utils.py:652] [shutdown] Process manager: force killing remaining processes count=1",
+  "(APIServer pid=288114) WARNING 10-18 19:16:23 [utils.py:657] [shutdown] Process manager: force killing remaining process EngineCore pid 288528"
+ ],
+ "fp4_kernel_lines": [],
+ "mem": {
+  "n_samples": 430,
+  "interval_s": 1.07,
+  "mem_total_gib": 123.764,
+  "sys_used_idle_gib": 7.072,
+  "sys_used_at_ready_gib": 70.953,
+  "sys_used_peak_startup_gib": 70.956,
+  "sys_used_peak_bench_gib": 71.389,
+  "sys_used_peak_gib": 71.389,
+  "vllm_rss_at_ready_gib": 10.503,
+  "vllm_rss_peak_gib": 37.88,
+  "page_cache_peak_gib": 25.613,
+  "smi_apps_peak_mib": 54300.0,
+  "smi_apps_at_ready_mib": 53998.0,
+  "smi_raw_examples": [
+   "288528, 19878",
+   "288528, 20118",
+   "288528, 20298",
+   "288528, 20392",
+   "288528, 21060"
+  ],
+  "footprint_at_ready_gib": 63.88,
+  "footprint_peak_startup_gib": 63.88,
+  "footprint_peak_bench_gib": 64.32,
+  "footprint_peak_gib": 64.32
+ },
+ "serve_args": [
+  "/home/gopal21/.cache/huggingface/hub/models--google--gemma-4-31B-it-qat-w4a16-ct/snapshots/52f3f65bc7a02d555763bc923bd1d9094898219d",
+  "--served-model-name",
+  "gemma4-31b-w4a16-lora-base",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "20878",
+  "--max-model-len",
+  "16384",
+  "--language-model-only",
+  "--kv-cache-memory-bytes",
+  "32G",
+  "--safetensors-load-strategy",
+  "eager",
+  "--no-enable-prefix-caching",
+  "--seed",
+  "0",
+  "--gpu-memory-utilization",
+  "0.85",
+  "--reasoning-parser",
+  "gemma4",
+  "--enable-lora",
+  "--lora-modules",
+  "gemma4-31b-w4a16-lora=/home/gopal21/.cache/task4_adapters/31b_vllm",
+  "--chat-template-content-format",
+  "string",
+  "--enable-lora",
+  "--max-lora-rank",
+  "16",
+  "--max-loras",
+  "1",
+  "--max-cpu-loras",
+  "1"
+ ]
+}

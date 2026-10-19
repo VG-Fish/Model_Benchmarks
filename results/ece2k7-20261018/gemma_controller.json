@@ -1,0 +1,401 @@
+{
+  "started_utc": "2026-10-18T21:47:32+00:00",
+  "controller_pid": 1950861,
+  "state": "finished",
+  "source": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/source",
+  "results_root": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018",
+  "jobs": [
+    {
+      "profile": {
+        "key": "gemma4-e2b-bf16-base",
+        "model_label": "gemma4e2b",
+        "model": "/home/gopal21/.cache/huggingface/hub/models--google--gemma-4-E2B-it/snapshots/3e22461f65e89153144f8adb70e3b8c2cc9845a7",
+        "hf_id": "google/gemma-4-E2B-it",
+        "fmt": "bf16",
+        "parser": "gemma4",
+        "moe": false,
+        "extra_serve_args": [
+          "--chat-template-content-format",
+          "string"
+        ]
+      },
+      "environment": {
+        "SWEEP_ROOT": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/source",
+        "RESULTS_ROOT": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018",
+        "EVAL_FILE": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/source/evals/ece2k7.jsonl",
+        "CONC": "8",
+        "SWEEP_JOB_PREFIX": "ev-gemma-",
+        "ADAPTER_PATH": "",
+        "EXTRA_SERVE_ARGS": "--chat-template-content-format string",
+        "REQUEST_EXTRAS": "{\"chat_template_kwargs\":{\"enable_thinking\":false}}"
+      },
+      "command": [
+        "bash",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/source/sweep/submit.sh",
+        "--parsable",
+        "--wait",
+        "-J",
+        "ev-gemma-gemma4-e2b-bf16-base",
+        "-t",
+        "01:00:00",
+        "-o",
+        "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/logs/%x-%j.out",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/source/sweep/reference.sbatch",
+        "/home/gopal21/.cache/huggingface/hub/models--google--gemma-4-E2B-it/snapshots/3e22461f65e89153144f8adb70e3b8c2cc9845a7",
+        "gemma4-e2b-bf16-base",
+        "gemma4e2b",
+        "bf16",
+        "gemma4",
+        "0"
+      ],
+      "status": "completed",
+      "submitted_utc": "2026-10-18T21:47:32+00:00",
+      "job_id": "866",
+      "returncode": 0,
+      "finished_utc": "2026-10-18T21:57:18+00:00"
+    },
+    {
+      "profile": {
+        "key": "gemma4-e2b-bf16-lora",
+        "model_label": "gemma4e2b",
+        "model": "/home/gopal21/.cache/huggingface/hub/models--google--gemma-4-E2B-it/snapshots/3e22461f65e89153144f8adb70e3b8c2cc9845a7",
+        "hf_id": "google/gemma-4-E2B-it",
+        "fmt": "bf16",
+        "parser": "gemma4",
+        "moe": false,
+        "adapter": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/qlora/outputs/e2b/adapter",
+        "notes": "Serve existing LoRA directly; do not create merged weights.",
+        "extra_serve_args": [
+          "--chat-template-content-format",
+          "string",
+          "--enable-lora",
+          "--max-lora-rank",
+          "16",
+          "--max-loras",
+          "1",
+          "--max-cpu-loras",
+          "1"
+        ]
+      },
+      "environment": {
+        "SWEEP_ROOT": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/source",
+        "RESULTS_ROOT": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018",
+        "EVAL_FILE": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/source/evals/ece2k7.jsonl",
+        "CONC": "8",
+        "SWEEP_JOB_PREFIX": "ev-gemma-",
+        "ADAPTER_PATH": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/qlora/outputs/e2b/adapter",
+        "EXTRA_SERVE_ARGS": "--chat-template-content-format string --enable-lora --max-lora-rank 16 --max-loras 1 --max-cpu-loras 1",
+        "REQUEST_EXTRAS": "{\"chat_template_kwargs\":{\"enable_thinking\":false}}"
+      },
+      "command": [
+        "bash",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/source/sweep/submit.sh",
+        "--parsable",
+        "--wait",
+        "-J",
+        "ev-gemma-gemma4-e2b-bf16-lora",
+        "-t",
+        "01:00:00",
+        "-o",
+        "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/logs/%x-%j.out",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/source/sweep/reference.sbatch",
+        "/home/gopal21/.cache/huggingface/hub/models--google--gemma-4-E2B-it/snapshots/3e22461f65e89153144f8adb70e3b8c2cc9845a7",
+        "gemma4-e2b-bf16-lora",
+        "gemma4e2b",
+        "bf16",
+        "gemma4",
+        "0"
+      ],
+      "status": "failed",
+      "submitted_utc": "2026-10-18T21:57:18+00:00",
+      "job_id": "868",
+      "returncode": 1,
+      "finished_utc": "2026-10-18T22:07:04+00:00"
+    },
+    {
+      "profile": {
+        "key": "gemma4-26b-a4b-bf16-base",
+        "model_label": "gemma4a4b",
+        "model": "/home/gopal21/.cache/task4_reshard/gemma-4-26B-A4B-it",
+        "hf_id": "google/gemma-4-26B-A4B-it",
+        "revision": "4d7ae4984b7db7de8f8457170b3f1a419ee76d52",
+        "fmt": "bf16",
+        "parser": "gemma4",
+        "moe": true,
+        "extra_serve_args": [
+          "--chat-template-content-format",
+          "string"
+        ],
+        "notes": "Use the existing resharded alias to avoid staging a 46 GiB source shard into unified memory."
+      },
+      "environment": {
+        "SWEEP_ROOT": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/source",
+        "RESULTS_ROOT": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018",
+        "EVAL_FILE": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/source/evals/ece2k7.jsonl",
+        "CONC": "8",
+        "SWEEP_JOB_PREFIX": "ev-gemma-",
+        "ADAPTER_PATH": "",
+        "EXTRA_SERVE_ARGS": "--chat-template-content-format string",
+        "REQUEST_EXTRAS": "{\"chat_template_kwargs\":{\"enable_thinking\":false}}"
+      },
+      "command": [
+        "bash",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/source/sweep/submit.sh",
+        "--parsable",
+        "--wait",
+        "-J",
+        "ev-gemma-gemma4-26b-a4b-bf16-base",
+        "-t",
+        "01:00:00",
+        "-o",
+        "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/logs/%x-%j.out",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/source/sweep/reference.sbatch",
+        "/home/gopal21/.cache/task4_reshard/gemma-4-26B-A4B-it",
+        "gemma4-26b-a4b-bf16-base",
+        "gemma4a4b",
+        "bf16",
+        "gemma4",
+        "1"
+      ],
+      "status": "completed",
+      "submitted_utc": "2026-10-18T22:07:04+00:00",
+      "job_id": "870",
+      "returncode": 0,
+      "finished_utc": "2026-10-18T22:20:34+00:00"
+    },
+    {
+      "profile": {
+        "key": "gemma4-31b-bf16-base",
+        "model_label": "gemma431b",
+        "model": "/home/gopal21/.cache/task4_reshard/gemma-4-31B-it",
+        "hf_id": "google/gemma-4-31B-it",
+        "revision": "842da3794eaa0b77d5f08bae87a17459d91ff475",
+        "fmt": "bf16",
+        "parser": "gemma4",
+        "moe": false,
+        "extra_serve_args": [
+          "--chat-template-content-format",
+          "string"
+        ],
+        "notes": "Use existing 4 GiB resharded weights; source snapshot is a format alias, not a separate benchmark model."
+      },
+      "environment": {
+        "SWEEP_ROOT": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/source",
+        "RESULTS_ROOT": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018",
+        "EVAL_FILE": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/source/evals/ece2k7.jsonl",
+        "CONC": "8",
+        "SWEEP_JOB_PREFIX": "ev-gemma-",
+        "ADAPTER_PATH": "",
+        "EXTRA_SERVE_ARGS": "--chat-template-content-format string",
+        "REQUEST_EXTRAS": "{\"chat_template_kwargs\":{\"enable_thinking\":false}}"
+      },
+      "command": [
+        "bash",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/source/sweep/submit.sh",
+        "--parsable",
+        "--wait",
+        "-J",
+        "ev-gemma-gemma4-31b-bf16-base",
+        "-t",
+        "01:00:00",
+        "-o",
+        "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/logs/%x-%j.out",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/source/sweep/reference.sbatch",
+        "/home/gopal21/.cache/task4_reshard/gemma-4-31B-it",
+        "gemma4-31b-bf16-base",
+        "gemma431b",
+        "bf16",
+        "gemma4",
+        "0"
+      ],
+      "status": "completed",
+      "submitted_utc": "2026-10-18T22:20:34+00:00",
+      "job_id": "871",
+      "returncode": 0,
+      "finished_utc": "2026-10-18T22:38:52+00:00"
+    },
+    {
+      "profile": {
+        "key": "gemma4-31b-w4a16-base",
+        "model_label": "gemma431b",
+        "model": "/home/gopal21/.cache/huggingface/hub/models--google--gemma-4-31B-it-qat-w4a16-ct/snapshots/52f3f65bc7a02d555763bc923bd1d9094898219d",
+        "hf_id": "google/gemma-4-31B-it-qat-w4a16-ct",
+        "fmt": "w4a16",
+        "parser": "gemma4",
+        "moe": false,
+        "extra_serve_args": [
+          "--chat-template-content-format",
+          "string"
+        ]
+      },
+      "environment": {
+        "SWEEP_ROOT": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/source",
+        "RESULTS_ROOT": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018",
+        "EVAL_FILE": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/source/evals/ece2k7.jsonl",
+        "CONC": "8",
+        "SWEEP_JOB_PREFIX": "ev-gemma-",
+        "ADAPTER_PATH": "",
+        "EXTRA_SERVE_ARGS": "--chat-template-content-format string",
+        "REQUEST_EXTRAS": "{\"chat_template_kwargs\":{\"enable_thinking\":false}}"
+      },
+      "command": [
+        "bash",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/source/sweep/submit.sh",
+        "--parsable",
+        "--wait",
+        "-J",
+        "ev-gemma-gemma4-31b-w4a16-base",
+        "-t",
+        "01:00:00",
+        "-o",
+        "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/logs/%x-%j.out",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/source/sweep/reference.sbatch",
+        "/home/gopal21/.cache/huggingface/hub/models--google--gemma-4-31B-it-qat-w4a16-ct/snapshots/52f3f65bc7a02d555763bc923bd1d9094898219d",
+        "gemma4-31b-w4a16-base",
+        "gemma431b",
+        "w4a16",
+        "gemma4",
+        "0"
+      ],
+      "status": "completed",
+      "submitted_utc": "2026-10-18T22:38:52+00:00",
+      "job_id": "875",
+      "returncode": 0,
+      "finished_utc": "2026-10-18T22:50:47+00:00"
+    },
+    {
+      "profile": {
+        "key": "gemma4-31b-bf16-lora",
+        "model_label": "gemma431b",
+        "model": "/home/gopal21/.cache/task4_reshard/gemma-4-31B-it",
+        "hf_id": "google/gemma-4-31B-it",
+        "fmt": "bf16",
+        "parser": "gemma4",
+        "moe": false,
+        "adapter": "/home/gopal21/.cache/task4_adapters/31b_vllm",
+        "adapter_source": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/qlora/outputs/31b/adapter",
+        "notes": "Existing vLLM representation copies K LoRA to V for tied K/V layers; this represents the original 31B adapter without a new merge or conversion.",
+        "extra_serve_args": [
+          "--chat-template-content-format",
+          "string",
+          "--enable-lora",
+          "--max-lora-rank",
+          "16",
+          "--max-loras",
+          "1",
+          "--max-cpu-loras",
+          "1"
+        ]
+      },
+      "environment": {
+        "SWEEP_ROOT": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/source",
+        "RESULTS_ROOT": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018",
+        "EVAL_FILE": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/source/evals/ece2k7.jsonl",
+        "CONC": "8",
+        "SWEEP_JOB_PREFIX": "ev-gemma-",
+        "ADAPTER_PATH": "/home/gopal21/.cache/task4_adapters/31b_vllm",
+        "EXTRA_SERVE_ARGS": "--chat-template-content-format string --enable-lora --max-lora-rank 16 --max-loras 1 --max-cpu-loras 1",
+        "REQUEST_EXTRAS": "{\"chat_template_kwargs\":{\"enable_thinking\":false}}"
+      },
+      "command": [
+        "bash",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/source/sweep/submit.sh",
+        "--parsable",
+        "--wait",
+        "-J",
+        "ev-gemma-gemma4-31b-bf16-lora",
+        "-t",
+        "01:00:00",
+        "-o",
+        "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/logs/%x-%j.out",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/source/sweep/reference.sbatch",
+        "/home/gopal21/.cache/task4_reshard/gemma-4-31B-it",
+        "gemma4-31b-bf16-lora",
+        "gemma431b",
+        "bf16",
+        "gemma4",
+        "0"
+      ],
+      "status": "completed",
+      "submitted_utc": "2026-10-18T22:50:47+00:00",
+      "job_id": "876",
+      "returncode": 0,
+      "finished_utc": "2026-10-18T23:08:33+00:00"
+    },
+    {
+      "profile": {
+        "key": "gemma4-31b-w4a16-lora",
+        "model_label": "gemma431b",
+        "model": "/home/gopal21/.cache/huggingface/hub/models--google--gemma-4-31B-it-qat-w4a16-ct/snapshots/52f3f65bc7a02d555763bc923bd1d9094898219d",
+        "hf_id": "google/gemma-4-31B-it-qat-w4a16-ct",
+        "fmt": "w4a16",
+        "parser": "gemma4",
+        "moe": false,
+        "adapter": "/home/gopal21/.cache/task4_adapters/31b_vllm",
+        "adapter_source": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/qlora/outputs/31b/adapter",
+        "notes": "Existing vLLM-compatible representation of the same original 31B adapter, served over QAT weights.",
+        "extra_serve_args": [
+          "--chat-template-content-format",
+          "string",
+          "--enable-lora",
+          "--max-lora-rank",
+          "16",
+          "--max-loras",
+          "1",
+          "--max-cpu-loras",
+          "1"
+        ]
+      },
+      "environment": {
+        "SWEEP_ROOT": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/source",
+        "RESULTS_ROOT": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018",
+        "EVAL_FILE": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/source/evals/ece2k7.jsonl",
+        "CONC": "8",
+        "SWEEP_JOB_PREFIX": "ev-gemma-",
+        "ADAPTER_PATH": "/home/gopal21/.cache/task4_adapters/31b_vllm",
+        "EXTRA_SERVE_ARGS": "--chat-template-content-format string --enable-lora --max-lora-rank 16 --max-loras 1 --max-cpu-loras 1",
+        "REQUEST_EXTRAS": "{\"chat_template_kwargs\":{\"enable_thinking\":false}}"
+      },
+      "command": [
+        "bash",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/source/sweep/submit.sh",
+        "--parsable",
+        "--wait",
+        "-J",
+        "ev-gemma-gemma4-31b-w4a16-lora",
+        "-t",
+        "01:00:00",
+        "-o",
+        "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/logs/%x-%j.out",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/source/sweep/reference.sbatch",
+        "/home/gopal21/.cache/huggingface/hub/models--google--gemma-4-31B-it-qat-w4a16-ct/snapshots/52f3f65bc7a02d555763bc923bd1d9094898219d",
+        "gemma4-31b-w4a16-lora",
+        "gemma431b",
+        "w4a16",
+        "gemma4",
+        "0"
+      ],
+      "status": "completed",
+      "submitted_utc": "2026-10-18T23:08:33+00:00",
+      "job_id": "878",
+      "returncode": 0,
+      "finished_utc": "2026-10-18T23:20:59+00:00"
+    }
+  ],
+  "additional_artifacts": [
+    {
+      "key": "gemma4-31b-gguf-ud-q4-k-xl-base",
+      "path": "/home/gopal21/.cache/huggingface/hub/models--unsloth--gemma-4-31B-it-qat-GGUF/snapshots/43cc1aeb31adf47ec06a854507ce552cd9862e6f/gemma-4-31B-it-qat-UD-Q4_K_XL.gguf",
+      "fmt": "gguf",
+      "size_bytes": 17287670048,
+      "magic": "GGUF",
+      "version": 3,
+      "tensor_count": 833,
+      "metadata_count": 47,
+      "status": "runtime_unavailable",
+      "notes": "No llama-server, llama-cli, llama_cpp, gguf module, or GGUF loader files were found in the existing host/container inference environments or known owned tool directories. No runtime installation or build was attempted. Header exists; full GGUF tensor-offset validation is not claimed."
+    }
+  ],
+  "updated_utc": "2026-10-18T23:20:59+00:00",
+  "finished_utc": "2026-10-18T23:20:59+00:00"
+}

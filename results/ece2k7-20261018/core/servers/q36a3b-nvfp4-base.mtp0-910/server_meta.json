@@ -1,0 +1,125 @@
+{
+ "ckpt_key": "q36a3b-nvfp4-base",
+ "k": 0,
+ "tools": 0,
+ "model_path": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/q36a3b-nvfp4-base",
+ "port": 20910,
+ "base_url": "http://127.0.0.1:20910/v1",
+ "job_id": "910",
+ "node": "c001.rowdy.rcac.purdue.edu",
+ "t_launch": 1792418337.5781744,
+ "t_ready": 1792418625.296346,
+ "ready": 1,
+ "job_end": 1792429110,
+ "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/core/servers/q36a3b-nvfp4-base.mtp0-910",
+ "startup_s": 287.7,
+ "vllm_log": {
+  "model_loading": {
+   "weights_gib": 19.52,
+   "load_s": 134.015981
+  },
+  "loading_weights": {
+   "s": 123.52
+  },
+  "kv_reserved": {
+   "initial_free_gib": 113.7,
+   "kv_reserved_gib": 32.0
+  },
+  "kv_tokens": {
+   "tokens": 1369357.0
+  },
+  "max_concurrency": {
+   "tokens": 16384.0,
+   "x": 83.58
+  },
+  "graph_capture": {
+   "s": 26.0,
+   "gib": -0.01
+  },
+  "torch_compile": {
+   "s": 29.84
+  },
+  "init_engine": {
+   "s": 85.96
+  },
+  "log_bytes": 544328
+ },
+ "spec_decode_log": [],
+ "warnings": [
+  "(EngineCore pid=353538) WARNING 10-19 10:02:09 [modelopt.py:2437] Dropping input_scale from a weight-only W4A16 NVFP4 checkpoint (deprecated).",
+  "(EngineCore pid=353538) WARNING 10-19 10:02:09 [marlin.py:34] Your GPU does not have native support for FP4 computation but FP4 quantization is being used. Weight-only FP4 compression will be used leveraging the Marlin kernel. This may degrade performance for compute-heavy workloads.",
+  "(EngineCore pid=353538) WARNING 10-19 10:02:09 [marlin_utils_fp4.py:348] Your GPU does not have native support for FP4 computation but FP4 quantization is being used. Weight-only FP4 compression will be used leveraging the Marlin kernel. This may degrade performance for compute-heavy workloads.",
+  "(APIServer pid=353073) WARNING 10-19 10:03:44 [model.py:1772] Default vLLM sampling parameters have been overridden by the model's `generation_config.json`: `{'temperature': 1.0, 'top_k': 20, 'top_p': 0.95}`. If this is not intended, please relaunch vLLM instance with `--generation-config vllm`.",
+  "(EngineCore pid=353538) WARNING 10-19 10:03:52 [jit_monitor.py:141] Triton kernel JIT compilation during inference: _topk_topp_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.",
+  "(EngineCore pid=353538) WARNING 10-19 10:03:52 [jit_monitor.py:141] Triton kernel JIT compilation during inference: _topp_sb_stats_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.",
+  "(EngineCore pid=353538) WARNING 10-19 10:03:52 [jit_monitor.py:141] Triton kernel JIT compilation during inference: _topp_sb_step_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.",
+  "(EngineCore pid=353538) WARNING 10-19 10:03:54 [jit_monitor.py:141] Triton kernel JIT compilation during inference: _topp_sb_mask_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.",
+  "(EngineCore pid=353538) WARNING 10-19 10:03:55 [jit_monitor.py:141] Triton kernel JIT compilation during inference: _gumbel_sample_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.",
+  "(APIServer pid=353073) WARNING 10-19 10:27:03 [utils.py:652] [shutdown] Process manager: force killing remaining processes count=1",
+  "(APIServer pid=353073) WARNING 10-19 10:27:03 [utils.py:657] [shutdown] Process manager: force killing remaining process EngineCore pid 353538",
+  "(APIServer pid=353073) ERROR 10-19 10:27:03 [async_llm.py:843] AsyncLLM output_handler failed.",
+  "(APIServer pid=353073) ERROR 10-19 10:27:03 [async_llm.py:843] Traceback (most recent call last):",
+  "(APIServer pid=353073) ERROR 10-19 10:27:03 [async_llm.py:843]   File \"/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/async_llm.py\", line 789, in output_handler",
+  "(APIServer pid=353073) ERROR 10-19 10:27:03 [async_llm.py:843]     outputs = await engine_core.get_output_async()",
+  "(APIServer pid=353073) ERROR 10-19 10:27:03 [async_llm.py:843]               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+  "(APIServer pid=353073) ERROR 10-19 10:27:03 [async_llm.py:843]   File \"/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/core_client.py\", line 1175, in get_output_async",
+  "(APIServer pid=353073) ERROR 10-19 10:27:03 [async_llm.py:843]     raise self._format_exception(outputs) from None",
+  "(APIServer pid=353073) ERROR 10-19 10:27:03 [async_llm.py:843] vllm.v1.engine.exceptions.EngineDeadError: EngineCore encountered an issue. See stack trace (above) for the root cause."
+ ],
+ "fp4_kernel_lines": [
+  "(EngineCore pid=353538) INFO 10-19 10:00:04 [__init__.py:1136] Using MarlinNvFp4LinearKernel for NVFP4 GEMM",
+  "(EngineCore pid=353538) INFO 10-19 10:00:00 [core.py:123] Initializing a V1 LLM engine (v0.30.0) with config: model='/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/q36a3b-nvfp4-base', speculative_config=None, tokenizer='/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/q36a3b-nvfp4-base', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenize",
+  "(EngineCore pid=353538) INFO 10-19 10:00:04 [nvfp4.py:304] Using 'MARLIN' NvFp4 MoE backend out of potential backends: ['FLASHINFER_TRTLLM', 'FLASHINFER_CUTEDSL', 'FLASHINFER_CUTEDSL_BATCHED', 'FLASHINFER_CUTLASS', 'VLLM_CUTLASS', 'MARLIN', 'HUMMING', 'EMULATION'].",
+  "(EngineCore pid=353538) WARNING 10-19 10:02:09 [marlin.py:34] Your GPU does not have native support for FP4 computation but FP4 quantization is being used. Weight-only FP4 compression will be used leveraging the Marlin kernel. This may degrade performance for compute-heavy workloads.",
+  "(EngineCore pid=353538) INFO 10-19 10:02:09 [nvfp4.py:613] Using MoEPrepareAndFinalizeNoDPEPModular"
+ ],
+ "mem": {
+  "n_samples": 1578,
+  "interval_s": 1.07,
+  "mem_total_gib": 123.764,
+  "sys_used_idle_gib": 7.375,
+  "sys_used_at_ready_gib": 86.542,
+  "sys_used_peak_startup_gib": 86.617,
+  "sys_used_peak_bench_gib": 86.62,
+  "sys_used_peak_gib": 86.62,
+  "vllm_rss_at_ready_gib": 21.653,
+  "vllm_rss_peak_gib": 30.981,
+  "page_cache_peak_gib": 25.092,
+  "smi_apps_peak_mib": 55947.0,
+  "smi_apps_at_ready_mib": 55061.0,
+  "smi_raw_examples": [
+   "353538, 1298",
+   "353538, 20912",
+   "353538, 21038",
+   "353538, 21280",
+   "353538, 21300"
+  ],
+  "footprint_at_ready_gib": 79.17,
+  "footprint_peak_startup_gib": 79.24,
+  "footprint_peak_bench_gib": 79.25,
+  "footprint_peak_gib": 79.25
+ },
+ "serve_args": [
+  "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/q36a3b-nvfp4-base",
+  "--served-model-name",
+  "q36a3b-nvfp4-base",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "20910",
+  "--max-model-len",
+  "16384",
+  "--language-model-only",
+  "--kv-cache-memory-bytes",
+  "32G",
+  "--safetensors-load-strategy",
+  "eager",
+  "--no-enable-prefix-caching",
+  "--seed",
+  "0",
+  "--gpu-memory-utilization",
+  "0.85",
+  "--reasoning-parser",
+  "qwen3"
+ ]
+}

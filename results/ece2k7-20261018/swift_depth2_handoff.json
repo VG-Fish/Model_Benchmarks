@@ -1,0 +1,53 @@
+{
+  "key": "swift27b-nvfp4-base-ukisai",
+  "k": 2,
+  "kind": "mtpcheck",
+  "levels": [
+    "off",
+    "low",
+    "medium",
+    "high"
+  ],
+  "limit": null,
+  "state": "submitted",
+  "job_name": "ev-swiftx-swift27b-nvfp4-k2",
+  "command": [
+    "bash",
+    "sweep/submit.sh",
+    "--parsable",
+    "-J",
+    "ev-swiftx-swift27b-nvfp4-k2",
+    "-t",
+    "03:00:00",
+    "sweep/launch.sbatch",
+    "swift27b-nvfp4-base-ukisai",
+    "2",
+    "mtpcheck",
+    "off,low,medium,high",
+    "evals/ece2k7.jsonl"
+  ],
+  "env": {
+    "SWEEP_ROOT": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/source",
+    "SWEEP_CKPT_ROOT": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints",
+    "RESULTS_ROOT": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018",
+    "BUDGETS": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/budgets.json",
+    "SWEEP_JOB_PREFIX": "ev-swiftx-",
+    "CONC": "8",
+    "STRESS": "1",
+    "QUESTIONS_PER_STUDENT": "2",
+    "LATENCY_TARGET": "30",
+    "LIMIT": "",
+    "OPTION": "",
+    "SAMPLING": "greedy",
+    "SEEDS": "0",
+    "RUN_EVAL_ARGS": "",
+    "PASSES": "",
+    "STRESS_EXTRA": "0"
+  },
+  "created_utc": "2026-10-19T06:23:14+00:00",
+  "submission_returncode": 0,
+  "submission_stdout": "903\n",
+  "submission_stderr": "",
+  "job_id": "903",
+  "submitted_utc": "2026-10-19T06:23:14+00:00"
+}

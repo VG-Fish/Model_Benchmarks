@@ -1,0 +1,55 @@
+{
+  "lane": "q36",
+  "keys": [
+    "q36a3b-nvfp4-base"
+  ],
+  "status": "complete",
+  "jobs": [
+    {
+      "key": "q36a3b-nvfp4-base",
+      "k": 0,
+      "kind": "pilot,mtpcheck,eval",
+      "levels": "off,low,medium,high",
+      "job_id": "883",
+      "state": "COMPLETED|0:0"
+    },
+    {
+      "key": "q36a3b-nvfp4-base",
+      "k": 1,
+      "kind": "mtpcheck",
+      "levels": "off,low,medium,high",
+      "limit": null,
+      "job_id": "889",
+      "state": "COMPLETED|0:0"
+    },
+    {
+      "key": "q36a3b-nvfp4-base",
+      "k": 2,
+      "kind": "mtpcheck",
+      "levels": "off,low,medium,high",
+      "limit": null,
+      "job_id": "891",
+      "state": "COMPLETED|0:0"
+    },
+    {
+      "key": "q36a3b-nvfp4-base",
+      "k": 3,
+      "kind": "mtpcheck",
+      "levels": "off,low,medium,high",
+      "limit": null,
+      "job_id": "893",
+      "state": "COMPLETED|0:0"
+    }
+  ],
+  "failures": [],
+  "updated_utc": "2026-10-19T04:51:45Z",
+  "resume_history": [
+    {
+      "utc": "2026-10-19T01:08:25Z",
+      "pid": 2282623,
+      "previous_pid": null
+    }
+  ],
+  "controller_pid": 2282623,
+  "existing_zero": {}
+}

@@ -1,0 +1,20 @@
+{
+  "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/nemo74b-iq2-base.low.dfl0/eval-20261018T215424560444",
+  "archive": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/nemo74b-iq2-base.low.dfl0/eval-20261018T215424560444/grading_history/1.0",
+  "old_rules_version": "1.0",
+  "new_rules_version": "1.1",
+  "old_pass": 71,
+  "raw_sha256_before": {
+    "records.jsonl": "1781cbfff97daa2f3e4d78f473f5e5dc847082c43a7a6674e2fed7018b90662e",
+    "run_meta.json": "522b9c6982e2b9f3c74ed6c766ec8929b5698332b5a34a800d2bb080db96e757"
+  },
+  "state": "complete",
+  "action": "regraded",
+  "new_pass": 71,
+  "raw_sha256_after": {
+    "records.jsonl": "1781cbfff97daa2f3e4d78f473f5e5dc847082c43a7a6674e2fed7018b90662e",
+    "run_meta.json": "522b9c6982e2b9f3c74ed6c766ec8929b5698332b5a34a800d2bb080db96e757"
+  },
+  "completed_at_utc": "2026-10-19T06:16:11+00:00",
+  "pass_delta": 0
+}

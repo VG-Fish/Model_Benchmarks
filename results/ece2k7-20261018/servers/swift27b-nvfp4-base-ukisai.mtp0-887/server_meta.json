@@ -1,0 +1,123 @@
+{
+ "ckpt_key": "swift27b-nvfp4-base-ukisai",
+ "k": 0,
+ "tools": 0,
+ "model_path": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/swift27b-nvfp4-base-ukisai",
+ "port": 20887,
+ "base_url": "http://127.0.0.1:20887/v1",
+ "job_id": "887",
+ "node": "c002.rowdy.rcac.purdue.edu",
+ "t_launch": 1792374436.5652323,
+ "t_ready": 1792374718.4093573,
+ "ready": 1,
+ "job_end": 1792385220,
+ "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/servers/swift27b-nvfp4-base-ukisai.mtp0-887",
+ "startup_s": 281.8,
+ "vllm_log": {
+  "model_loading": {
+   "weights_gib": 18.89,
+   "load_s": 53.531958
+  },
+  "loading_weights": {
+   "s": 48.62
+  },
+  "kv_reserved": {
+   "initial_free_gib": 113.24,
+   "kv_reserved_gib": 32.0
+  },
+  "kv_tokens": {
+   "tokens": 456021.0
+  },
+  "max_concurrency": {
+   "tokens": 16384.0,
+   "x": 27.83
+  },
+  "graph_capture": {
+   "s": 55.0,
+   "gib": 1.05
+  },
+  "torch_compile": {
+   "s": 53.09
+  },
+  "init_engine": {
+   "s": 158.32
+  },
+  "log_bytes": 451456
+ },
+ "spec_decode_log": [],
+ "warnings": [
+  "(EngineCore pid=330594) 2026-10-18 21:50:54,142 - WARNING - autotuner.py:1688 - flashinfer.jit: [AutoTuner]: No tuned config covers fp4_gemm input_shapes=((166, 2560), (2560, 248320), (256, 320), (320, 248320), (), (0,), (166, 248320), (0,), (0,), (33554432,)); falling back to runner=CutlassFp4GemmRunner tactic=-1.  This shape is outside the tuning bucket range -- expand tuning_buckets / max_num_tokens during the next tuning pass to avoid this perf cliff.",
+  "(EngineCore pid=330594) 2026-10-18 21:50:56,745 - WARNING - autotuner.py:1688 - flashinfer.jit: [AutoTuner]: No tuned config covers fp4_gemm input_shapes=((332, 2560), (2560, 248320), (384, 320), (320, 248320), (), (0,), (332, 248320), (0,), (0,), (33554432,)); falling back to runner=CutlassFp4GemmRunner tactic=-1.  This shape is outside the tuning bucket range -- expand tuning_buckets / max_num_tokens during the next tuning pass to avoid this perf cliff.",
+  "(EngineCore pid=330594) 2026-10-18 21:50:58,706 - WARNING - autotuner.py:1688 - flashinfer.jit: [AutoTuner]: No tuned config covers fp4_gemm input_shapes=((2, 2560), (2560, 248320), (128, 320), (320, 248320), (), (0,), (2, 248320), (0,), (0,), (33554432,)); falling back to runner=CutlassFp4GemmRunner tactic=-1.  This shape is outside the tuning bucket range -- expand tuning_buckets / max_num_tokens during the next tuning pass to avoid this perf cliff.",
+  "(EngineCore pid=330594) 2026-10-18 21:50:59,838 - WARNING - autotuner.py:1688 - flashinfer.jit: [AutoTuner]: No tuned config covers fp4_gemm input_shapes=((1, 2560), (2560, 248320), (128, 320), (320, 248320), (), (0,), (1, 248320), (0,), (0,), (33554432,)); falling back to runner=CutlassFp4GemmRunner tactic=-1.  This shape is outside the tuning bucket range -- expand tuning_buckets / max_num_tokens during the next tuning pass to avoid this perf cliff.",
+  "(APIServer pid=330122) WARNING 10-18 21:51:57 [model.py:1772] Default vLLM sampling parameters have been overridden by the model's `generation_config.json`: `{'temperature': 1.0, 'top_k': 20, 'top_p': 0.95}`. If this is not intended, please relaunch vLLM instance with `--generation-config vllm`.",
+  "(EngineCore pid=330594) 2026-10-18 21:52:01,636 - WARNING - autotuner.py:1688 - flashinfer.jit: [AutoTuner]: No tuned config covers fp4_gemm input_shapes=((8, 2560), (2560, 248320), (128, 320), (320, 248320), (), (0,), (8, 248320), (0,), (0,), (33554432,)); falling back to runner=CutlassFp4GemmRunner tactic=-1.  This shape is outside the tuning bucket range -- expand tuning_buckets / max_num_tokens during the next tuning pass to avoid this perf cliff.",
+  "(EngineCore pid=330594) 2026-10-18 21:52:27,530 - WARNING - autotuner.py:1688 - flashinfer.jit: [AutoTuner]: No tuned config covers fp4_gemm input_shapes=((4, 2560), (2560, 248320), (128, 320), (320, 248320), (), (0,), (4, 248320), (0,), (0,), (33554432,)); falling back to runner=CutlassFp4GemmRunner tactic=-1.  This shape is outside the tuning bucket range -- expand tuning_buckets / max_num_tokens during the next tuning pass to avoid this perf cliff.",
+  "(EngineCore pid=330594) WARNING 10-18 21:56:39 [jit_monitor.py:141] Triton kernel JIT compilation during inference: _update_committed_marker_cache_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.",
+  "(EngineCore pid=330594) WARNING 10-18 21:56:39 [jit_monitor.py:141] Triton kernel JIT compilation during inference: _thinking_budget_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.",
+  "(EngineCore pid=330594) WARNING 10-18 21:56:39 [jit_monitor.py:141] Triton kernel JIT compilation during inference: _gumbel_sample_kernel. This causes a latency spike; consider extending warmup to cover this shape/config."
+ ],
+ "fp4_kernel_lines": [
+  "(EngineCore pid=330594) INFO 10-18 21:48:24 [__init__.py:1180] Using FlashInferCutlassNvFp4LinearKernel for NVFP4 GEMM",
+  "(EngineCore pid=330594) INFO 10-18 21:48:22 [core.py:123] Initializing a V1 LLM engine (v0.30.0) with config: model='/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/swift27b-nvfp4-base-ukisai', speculative_config=None, tokenizer='/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/swift27b-nvfp4-base-ukisai', skip_tokenizer_init=False, tokenizer_mode=auto, revis",
+  "[AutoTuner]: Tuning fp4_gemm:   0%|          | 0/16 [00:00<?, ?profile/s]",
+  "[AutoTuner]: Tuning fp4_gemm:   6%|\u258b         | 1/16 [00:00<00:04,  3.41profile/s]",
+  "[AutoTuner]: Tuning fp4_gemm:  12%|\u2588\u258e        | 2/16 [00:00<00:03,  3.66profile/s]",
+  "[AutoTuner]: Tuning fp4_gemm:  19%|\u2588\u2589        | 3/16 [00:00<00:03,  3.49profile/s]",
+  "[AutoTuner]: Tuning fp4_gemm:  25%|\u2588\u2588\u258c       | 4/16 [00:01<00:03,  3.55profile/s]",
+  "[AutoTuner]: Tuning fp4_gemm:  31%|\u2588\u2588\u2588\u258f      | 5/16 [00:01<00:03,  3.57profile/s]",
+  "[AutoTuner]: Tuning fp4_gemm:  38%|\u2588\u2588\u2588\u258a      | 6/16 [00:01<00:02,  3.63profile/s]",
+  "[AutoTuner]: Tuning fp4_gemm:  44%|\u2588\u2588\u2588\u2588\u258d     | 7/16 [00:01<00:02,  3.80profile/s]",
+  "[AutoTuner]: Tuning fp4_gemm:  50%|\u2588\u2588\u2588\u2588\u2588     | 8/16 [00:02<00:02,  3.71profile/s]",
+  "[AutoTuner]: Tuning fp4_gemm:  56%|\u2588\u2588\u2588\u2588\u2588\u258b    | 9/16 [00:02<00:01,  3.52profile/s]"
+ ],
+ "mem": {
+  "n_samples": 4066,
+  "interval_s": 1.07,
+  "mem_total_gib": 123.764,
+  "sys_used_idle_gib": 7.186,
+  "sys_used_at_ready_gib": 68.585,
+  "sys_used_peak_startup_gib": 69.075,
+  "sys_used_peak_bench_gib": 68.585,
+  "sys_used_peak_gib": 69.075,
+  "vllm_rss_at_ready_gib": 6.524,
+  "vllm_rss_peak_gib": 15.385,
+  "page_cache_peak_gib": 23.904,
+  "smi_apps_peak_mib": 54525.0,
+  "smi_apps_at_ready_mib": 53699.0,
+  "smi_raw_examples": [
+   "330594, 19990",
+   "330594, 20250",
+   "330594, 20266",
+   "330594, 20270",
+   "330594, 20282"
+  ],
+  "footprint_at_ready_gib": 61.4,
+  "footprint_peak_startup_gib": 61.89,
+  "footprint_peak_bench_gib": 61.4,
+  "footprint_peak_gib": 61.89
+ },
+ "serve_args": [
+  "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/swift27b-nvfp4-base-ukisai",
+  "--served-model-name",
+  "swift27b-nvfp4-base-ukisai",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "20887",
+  "--max-model-len",
+  "16384",
+  "--language-model-only",
+  "--kv-cache-memory-bytes",
+  "32G",
+  "--safetensors-load-strategy",
+  "eager",
+  "--no-enable-prefix-caching",
+  "--seed",
+  "0",
+  "--gpu-memory-utilization",
+  "0.85",
+  "--reasoning-parser",
+  "qwen3"
+ ]
+}

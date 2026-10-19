@@ -1,0 +1,139 @@
+{
+ "config_id": "q36a3b-nvfp4-base.low.mtp1",
+ "ckpt_key": "q36a3b-nvfp4-base",
+ "model": "q36a3b",
+ "fmt": "nvfp4",
+ "train": "base",
+ "level": "low",
+ "k": 1,
+ "option": null,
+ "kind": "mtpcheck",
+ "mechanism": "budget",
+ "budget_tokens": 733,
+ "cap_tokens": 4096,
+ "limit_tokens_sent": 733,
+ "request_extras": {
+  "thinking_token_budget": 733,
+  "chat_template_kwargs": {
+   "enable_thinking": true
+  }
+ },
+ "sampling": "greedy",
+ "sampling_params": {
+  "temperature": 0.0
+ },
+ "seeds": [
+  0
+ ],
+ "n_samples": 1,
+ "concurrency": 8,
+ "answer_max_tokens": 2048,
+ "max_model_len": 16384,
+ "eval_file": "evals/ece2k7.jsonl",
+ "judge": null,
+ "judge_base_url": null,
+ "eval_sha256_16": "4dc95ae12b845aff",
+ "n_questions": 50,
+ "n_requests": 50,
+ "n_done": 50,
+ "n_errors": 0,
+ "complete": true,
+ "checkpoint_path": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/q36a3b-nvfp4-base",
+ "served_flags": [
+  "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/q36a3b-nvfp4-base",
+  "--served-model-name",
+  "q36a3b-nvfp4-base",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "20889",
+  "--max-model-len",
+  "16384",
+  "--language-model-only",
+  "--kv-cache-memory-bytes",
+  "32G",
+  "--safetensors-load-strategy",
+  "eager",
+  "--no-enable-prefix-caching",
+  "--seed",
+  "0",
+  "--gpu-memory-utilization",
+  "0.85",
+  "--reasoning-parser",
+  "qwen3",
+  "--speculative-config",
+  "{\"method\":\"mtp\",\"num_speculative_tokens\":1}"
+ ],
+ "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/servers/q36a3b-nvfp4-base.mtp1-889",
+ "server_startup_s": 328.3,
+ "vllm_version": "0.30.0",
+ "node": "c003.rowdy.rcac.purdue.edu",
+ "job_id": "889",
+ "budgets_file": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/budgets.json",
+ "start_utc": "2026-10-19T02:17:52+00:00",
+ "end_utc": "2026-10-19T02:20:22+00:00",
+ "start_epoch": 1792376272.123,
+ "end_epoch": 1792376422.355,
+ "wall_s": 150.2,
+ "warmup": {
+  "n": 8,
+  "max_tokens": 1024,
+  "s": 22.8,
+  "errors": 0
+ },
+ "spec_decode_before": {
+  "spec_decode_num_drafts": 14621.0,
+  "spec_decode_num_draft_tokens": 14621.0,
+  "spec_decode_num_accepted_tokens": 13090.0,
+  "num_preemptions": 0.0,
+  "prompt_tokens": 13383.0,
+  "generation_tokens": 27742.0,
+  "request_success": 66.0,
+  "accepted_per_pos": {
+   "0": 13090.0
+  }
+ },
+ "spec_decode_after": {
+  "spec_decode_num_drafts": 41255.0,
+  "spec_decode_num_draft_tokens": 41255.0,
+  "spec_decode_num_accepted_tokens": 37434.0,
+  "num_preemptions": 0.0,
+  "prompt_tokens": 24400.0,
+  "generation_tokens": 78746.0,
+  "request_success": 116.0,
+  "accepted_per_pos": {
+   "0": 37434.0
+  }
+ },
+ "spec_decode_delta": {
+  "spec_decode_num_drafts": 26634.0,
+  "spec_decode_num_draft_tokens": 26634.0,
+  "spec_decode_num_accepted_tokens": 24344.0,
+  "num_preemptions": 0.0,
+  "prompt_tokens": 11017.0,
+  "generation_tokens": 51004.0,
+  "request_success": 50.0
+ },
+ "mtp_mean_accept_len": 1.914,
+ "mtp_draft_accept_rate": 0.914,
+ "mtp_accept_rate_per_pos": [
+  0.914
+ ],
+ "serving_mem_gib": 80.68,
+ "mem": {
+  "serving_mem_gib": 80.68,
+  "footprint_at_run_start_gib": 80.66,
+  "footprint_peak_before_run_gib": 81.22,
+  "sys_used_idle_gib": 7.33,
+  "mem_total_gib": 123.764,
+  "vllm_rss_peak_gib": 31.111
+ },
+ "fp4_kernel_line": "(EngineCore pid=298375) INFO 10-18 22:12:19 [__init__.py:1136] Using MarlinNvFp4LinearKernel for NVFP4 GEMM",
+ "fp4_kernel_lines": [
+  "(EngineCore pid=298375) INFO 10-18 22:12:19 [__init__.py:1136] Using MarlinNvFp4LinearKernel for NVFP4 GEMM",
+  "(EngineCore pid=298375) INFO 10-18 22:12:16 [core.py:123] Initializing a V1 LLM engine (v0.30.0) with config: model='/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/q36a3b-nvfp4-base', speculative_config=SpeculativeConfig(method='mtp', model='/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/q36a3b-nvfp4-base', num_spec_tokens=1), tokenizer='/scratch/rowdy/gop",
+  "(EngineCore pid=298375) INFO 10-18 22:12:19 [nvfp4.py:304] Using 'MARLIN' NvFp4 MoE backend out of potential backends: ['FLASHINFER_TRTLLM', 'FLASHINFER_CUTEDSL', 'FLASHINFER_CUTEDSL_BATCHED', 'FLASHINFER_CUTLASS', 'VLLM_CUTLASS', 'MARLIN', 'HUMMING', 'EMULATION'].",
+  "(EngineCore pid=298375) WARNING 10-18 22:14:08 [marlin.py:34] Your GPU does not have native support for FP4 computation but FP4 quantization is being used. Weight-only FP4 compression will be used leveraging the Marlin kernel. This may degrade performance for compute-heavy workloads.",
+  "(EngineCore pid=298375) INFO 10-18 22:14:08 [nvfp4.py:613] Using MoEPrepareAndFinalizeNoDPEPModular"
+ ]
+}

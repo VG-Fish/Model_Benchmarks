@@ -32,7 +32,7 @@ from pathlib import Path
 
 from sweep.judge import JudgeError, SelfJudgeError, assert_not_under_test
 
-RULES_VERSION = "1.0"
+RULES_VERSION = "1.1"
 RULE_TYPES = ("exact", "numeric", "rubric")
 GRADING_TYPES = RULE_TYPES + ("judge",)
 REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -106,7 +106,7 @@ UNITS = sorted(set(_UNITS.values()))
 
 _NUM = r"(?<![\w.])(-?\d{1,3}(?:,\d{3})+(?:\.\d+)?|-?\d+(?:\.\d+)?|-?\.\d+)"
 _EXP = r"(?:\s*(?:[eE]\s*([-+]?\d+)|(?:×|x|\*)\s*10\s*\^?\s*([-+]?\d+)))?"
-_UNIT = (r"(?:\s*(?:(kilohms?|megohms?)|(p|n|u|µ|μ|m|k|K|M|G)?\s?"
+_UNIT = (r"(?:\s*(?:(kilohms?|megohms?)|(p|n|u|µ|μ|m|k|K|M|G)?\s*"
          r"(Hz|hz|HZ|Ω|[Oo]hms?|Vpp|V_pp|Vp|Vpk|Vrms|V(?:dc|DC|ac|AC)|[Vv]olts?|V|[Aa]mperes?|"
          r"[Aa]mps?|A|W|[Ww]atts?|F|[Ff]arads?|H|[Hh]enr(?:y|ys|ies)|dB|db|sec(?:onds?|s)?|s|"
          r"rad/s|rad(?:ians?)?|bps|baud|%|°|deg(?:rees?)?))(?![A-Za-z]))?")
@@ -133,13 +133,12 @@ def _parse_tokens(t: str) -> list[Quantity]:
     out: list[Quantity] = []
     for m in _TOKEN.finditer(t):
         raw, e1, e2, word_unit, prefix, unit = m.groups()
+        literal, exp = raw.replace(",", ""), e1 or e2
         try:
-            v = float(raw.replace(",", ""))
+            # Parse the complete number without constructing an unbounded integer power.
+            v = float(literal + ("e" + exp if exp else ""))
         except ValueError:
             continue
-        exp = e1 or e2
-        if exp:
-            v *= 10 ** int(exp)
         canon, mult = "", 1.0
         if word_unit:
             mult, canon = _WORD_UNITS[word_unit.lower()]
@@ -148,7 +147,10 @@ def _parse_tokens(t: str) -> list[Quantity]:
             canon = _UNITS.get(u, _UNITS.get(u.rstrip("s"), ""))
             if prefix:
                 mult = _PREFIX[prefix]
-        out.append(Quantity(v * mult, canon, m.start(), m.end(), mult=mult))
+        value = v * mult
+        if value == 0 and any(d in "123456789" for d in literal):
+            value = math.nan  # Underflow is invalid, rather than a correct zero answer.
+        out.append(Quantity(value, canon, m.start(), m.end(), mult=mult))
     seen = {(q.start, q.unit, q.value) for q in out}
     rkm_starts = set()
     for m in _RKM.finditer(t):
@@ -288,6 +290,9 @@ def grade_numeric(text: str, g: dict) -> dict:
         return err(q.value) if not q.is_range else max(err(q.value), err(q.hi))
 
     allq = extract_quantities(text)
+    if any(not math.isfinite(q.value) or (q.hi is not None and not math.isfinite(q.hi)) for q in allq):
+        return {"score": 0.0, "method": "numeric", "detail": {
+            "pass": False, "reason": "numeric value outside finite floating-point range"}}
     cands = [q for q in allq if _unit_ok(q, unit)]
     detail: dict = {"n_candidates": len(cands)}
     wrong_unit = any(not _unit_ok(q, unit) and close(q.value) for q in allq if not q.is_range)

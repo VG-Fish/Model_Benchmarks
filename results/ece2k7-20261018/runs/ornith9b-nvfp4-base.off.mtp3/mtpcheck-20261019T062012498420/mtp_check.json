@@ -1,0 +1,519 @@
+{
+ "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/core/runs/ornith9b-nvfp4-base.off.mtp3/mtpcheck-20261019T062012498420",
+ "ref_run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/core/runs/ornith9b-nvfp4-base.off.mtp0/mtpcheck-20261018T232218522014",
+ "n_compared": 50,
+ "n_matching": 0,
+ "n_errors": 0,
+ "n_missing_in_ref": 0,
+ "n_missing_in_run": 0,
+ "duplicate_keys": false,
+ "incompatibilities": [],
+ "exact_match_vs_mtp0": 0.0,
+ "all_match": false,
+ "reasoning_match_rate": 1.0,
+ "mean_agree_prefix_frac": 0.0471,
+ "p90_total_s": 7.434380000000001,
+ "p90_total_s_ref": 9.082920000000001,
+ "questions": [
+  {
+   "question_id": "ece2k7_scope_sine_rms",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 78,
+   "len_k": 168,
+   "len_0": 153,
+   "agree_prefix_frac": 0.4643
+  },
+  {
+   "question_id": "ece2k7_rl_time_constant",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 45,
+   "len_k": 157,
+   "len_0": 204,
+   "agree_prefix_frac": 0.2206
+  },
+  {
+   "question_id": "ece2k7_lc_dc_limits",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 49,
+   "len_k": 521,
+   "len_0": 581,
+   "agree_prefix_frac": 0.0843
+  },
+  {
+   "question_id": "ece2k7_dc_current_prefix",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 155,
+   "len_k": 324,
+   "len_0": 329,
+   "agree_prefix_frac": 0.4711
+  },
+  {
+   "question_id": "ece2k7_equiv_source_deactivation",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 2,
+   "len_k": 614,
+   "len_0": 644,
+   "agree_prefix_frac": 0.0031
+  },
+  {
+   "question_id": "ece2k7_opamp_noninverting_gain",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 0,
+   "len_k": 286,
+   "len_0": 294,
+   "agree_prefix_frac": 0.0
+  },
+  {
+   "question_id": "ece2k7_trigger_sampling_alias",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 0,
+   "len_k": 745,
+   "len_0": 505,
+   "agree_prefix_frac": 0.0
+  },
+  {
+   "question_id": "ece2k7_filter_highpass_topology",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 10,
+   "len_k": 849,
+   "len_0": 537,
+   "agree_prefix_frac": 0.0118
+  },
+  {
+   "question_id": "ece2k7_sensor_bridge_polarity",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 7,
+   "len_k": 543,
+   "len_0": 502,
+   "agree_prefix_frac": 0.0129
+  },
+  {
+   "question_id": "ece2k7_diode_reversed_led",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 0,
+   "len_k": 541,
+   "len_0": 469,
+   "agree_prefix_frac": 0.0
+  },
+  {
+   "question_id": "ece2k7_regulator_zener_current",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 0,
+   "len_k": 389,
+   "len_0": 919,
+   "agree_prefix_frac": 0.0
+  },
+  {
+   "question_id": "ece2k7_rc_threshold_time",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 0,
+   "len_k": 800,
+   "len_0": 577,
+   "agree_prefix_frac": 0.0
+  },
+  {
+   "question_id": "ece2k7_dc_ammeter_connection",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 0,
+   "len_k": 782,
+   "len_0": 729,
+   "agree_prefix_frac": 0.0
+  },
+  {
+   "question_id": "ece2k7_rc_time_constant",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 0,
+   "len_k": 258,
+   "len_0": 469,
+   "agree_prefix_frac": 0.0
+  },
+  {
+   "question_id": "ece2k7_scope_dc_offset",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 0,
+   "len_k": 430,
+   "len_0": 414,
+   "agree_prefix_frac": 0.0
+  },
+  {
+   "question_id": "ece2k7_trigger_wrong_source",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 3,
+   "len_k": 657,
+   "len_0": 749,
+   "agree_prefix_frac": 0.004
+  },
+  {
+   "question_id": "ece2k7_equiv_two_source_node",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 9,
+   "len_k": 908,
+   "len_0": 905,
+   "agree_prefix_frac": 0.0099
+  },
+  {
+   "question_id": "ece2k7_lc_capacitor_current",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 0,
+   "len_k": 595,
+   "len_0": 426,
+   "agree_prefix_frac": 0.0
+  },
+  {
+   "question_id": "ece2k7_rl_open_switch_spike",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 3,
+   "len_k": 753,
+   "len_0": 779,
+   "agree_prefix_frac": 0.0039
+  },
+  {
+   "question_id": "ece2k7_filter_lowpass_gain",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 0,
+   "len_k": 539,
+   "len_0": 410,
+   "agree_prefix_frac": 0.0
+  },
+  {
+   "question_id": "ece2k7_sensor_buffer_loading",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 0,
+   "len_k": 602,
+   "len_0": 984,
+   "agree_prefix_frac": 0.0
+  },
+  {
+   "question_id": "ece2k7_opamp_weighted_summer",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 2,
+   "len_k": 438,
+   "len_0": 549,
+   "agree_prefix_frac": 0.0036
+  },
+  {
+   "question_id": "ece2k7_diode_capacitor_ripple",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 0,
+   "len_k": 601,
+   "len_0": 596,
+   "agree_prefix_frac": 0.0
+  },
+  {
+   "question_id": "ece2k7_transformer_voltage_ratio",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 0,
+   "len_k": 486,
+   "len_0": 424,
+   "agree_prefix_frac": 0.0
+  },
+  {
+   "question_id": "ece2k7_equiv_thevenin_resistance",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 0,
+   "len_k": 334,
+   "len_0": 271,
+   "agree_prefix_frac": 0.0
+  },
+  {
+   "question_id": "ece2k7_dc_resistor_power",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 0,
+   "len_k": 355,
+   "len_0": 182,
+   "agree_prefix_frac": 0.0
+  },
+  {
+   "question_id": "ece2k7_lc_parallel_capacitance",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 153,
+   "len_k": 337,
+   "len_0": 332,
+   "agree_prefix_frac": 0.454
+  },
+  {
+   "question_id": "ece2k7_scope_ground_clip",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 0,
+   "len_k": 587,
+   "len_0": 741,
+   "agree_prefix_frac": 0.0
+  },
+  {
+   "question_id": "ece2k7_trigger_record_span",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 0,
+   "len_k": 580,
+   "len_0": 496,
+   "agree_prefix_frac": 0.0
+  },
+  {
+   "question_id": "ece2k7_rc_loading_time_constant",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 0,
+   "len_k": 674,
+   "len_0": 692,
+   "agree_prefix_frac": 0.0
+  },
+  {
+   "question_id": "ece2k7_filter_cutoff_phase",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 263,
+   "len_k": 452,
+   "len_0": 423,
+   "agree_prefix_frac": 0.5819
+  },
+  {
+   "question_id": "ece2k7_rl_growth_two_tau",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 0,
+   "len_k": 518,
+   "len_0": 704,
+   "agree_prefix_frac": 0.0
+  },
+  {
+   "question_id": "ece2k7_scope_probe_scale",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 0,
+   "len_k": 167,
+   "len_0": 232,
+   "agree_prefix_frac": 0.0
+  },
+  {
+   "question_id": "ece2k7_sensor_sensitivity",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 0,
+   "len_k": 542,
+   "len_0": 722,
+   "agree_prefix_frac": 0.0
+  },
+  {
+   "question_id": "ece2k7_diode_led_resistor",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 3,
+   "len_k": 599,
+   "len_0": 637,
+   "agree_prefix_frac": 0.0047
+  },
+  {
+   "question_id": "ece2k7_opamp_virtual_ground",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 2,
+   "len_k": 1050,
+   "len_0": 573,
+   "agree_prefix_frac": 0.0019
+  },
+  {
+   "question_id": "ece2k7_transformer_dc_supply",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 2,
+   "len_k": 927,
+   "len_0": 620,
+   "agree_prefix_frac": 0.0022
+  },
+  {
+   "question_id": "ece2k7_dc_series_drop",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 0,
+   "len_k": 584,
+   "len_0": 437,
+   "agree_prefix_frac": 0.0
+  },
+  {
+   "question_id": "ece2k7_rc_charge_one_tau",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 4,
+   "len_k": 443,
+   "len_0": 395,
+   "agree_prefix_frac": 0.009
+  },
+  {
+   "question_id": "ece2k7_trigger_phase_delay",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 0,
+   "len_k": 459,
+   "len_0": 619,
+   "agree_prefix_frac": 0.0
+  },
+  {
+   "question_id": "ece2k7_lc_capacitor_continuity",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 2,
+   "len_k": 746,
+   "len_0": 828,
+   "agree_prefix_frac": 0.0024
+  },
+  {
+   "question_id": "ece2k7_filter_cascade_loading",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 3,
+   "len_k": 457,
+   "len_0": 707,
+   "agree_prefix_frac": 0.0042
+  },
+  {
+   "question_id": "ece2k7_rl_decay_one_tau",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 0,
+   "len_k": 403,
+   "len_0": 644,
+   "agree_prefix_frac": 0.0
+  },
+  {
+   "question_id": "ece2k7_sensor_divider_output",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 0,
+   "len_k": 345,
+   "len_0": 438,
+   "agree_prefix_frac": 0.0
+  },
+  {
+   "question_id": "ece2k7_equiv_meter_loading",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 2,
+   "len_k": 1094,
+   "len_0": 573,
+   "agree_prefix_frac": 0.0018
+  },
+  {
+   "question_id": "ece2k7_opamp_gain_bandwidth",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 0,
+   "len_k": 646,
+   "len_0": 696,
+   "agree_prefix_frac": 0.0
+  },
+  {
+   "question_id": "ece2k7_equiv_loaded_source",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 0,
+   "len_k": 517,
+   "len_0": 736,
+   "agree_prefix_frac": 0.0
+  },
+  {
+   "question_id": "ece2k7_dc_power_rating",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 2,
+   "len_k": 410,
+   "len_0": 521,
+   "agree_prefix_frac": 0.0038
+  },
+  {
+   "question_id": "ece2k7_diode_flyback_orientation",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 0,
+   "len_k": 930,
+   "len_0": 895,
+   "agree_prefix_frac": 0.0
+  },
+  {
+   "question_id": "ece2k7_transformer_primary_current",
+   "seed": 0,
+   "match": false,
+   "reasoning_match": true,
+   "first_diff_char": 0,
+   "len_k": 880,
+   "len_0": 601,
+   "agree_prefix_frac": 0.0
+  }
+ ]
+}

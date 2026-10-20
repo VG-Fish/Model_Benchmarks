@@ -35,5 +35,20 @@
     "expected_grid_cells": 80,
     "pending_job_id": "913",
     "complete": false
+  },
+  "final_benchmark_completion": {
+    "complete": true,
+    "checked_utc": "2026-10-20T02:18:39+00:00",
+    "remote_completed_utc": "2026-10-19T20:20:04+00:00",
+    "local_collected_utc": "2026-10-19T20:22:05+00:00",
+    "agreement_checks": 80,
+    "capacity_ramps": 80,
+    "verified_depth_selections": 20,
+    "best_depths": [
+      0
+    ],
+    "local_verification_complete": true,
+    "missing_configurations": [],
+    "integrity_errors": []
   }
 }

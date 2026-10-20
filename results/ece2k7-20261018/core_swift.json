@@ -4,7 +4,7 @@
     "swift27b-bf16-base",
     "swift27b-nvfp4-base-ukisai"
   ],
-  "status": "running",
+  "status": "complete",
   "jobs": [
     {
       "key": "swift27b-bf16-base",
@@ -77,11 +77,11 @@
       "levels": "off,low,medium,high",
       "limit": null,
       "job_id": "913",
-      "state": "submitted"
+      "state": "COMPLETED|0:0"
     }
   ],
   "failures": [],
-  "updated_utc": "2026-10-19T15:44:50Z",
+  "updated_utc": "2026-10-19T20:18:53Z",
   "resume_history": [
     {
       "utc": "2026-10-19T01:08:17Z",

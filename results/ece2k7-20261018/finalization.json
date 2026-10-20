@@ -1,5 +1,5 @@
 {
-  "status": "waiting_for_lanes",
+  "status": "complete",
   "confirmation_jobs": [
     {
       "key": "ornith9b-nvfp4-base",
@@ -113,8 +113,12 @@
   "failures": [],
   "recoveries": [],
   "controller_pid": 3994063,
-  "updated_utc": "2026-10-19T18:32:18+00:00",
-  "pending": [
-    "swift"
-  ]
+  "updated_utc": "2026-10-19T20:20:04+00:00",
+  "pending": [],
+  "mtp_grid_validation": {
+    "path": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/mtp_grid_validation.json",
+    "agreement_complete": 80,
+    "capacity_complete": 80,
+    "selection_groups_verified": 20
+  }
 }

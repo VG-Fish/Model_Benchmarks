@@ -13,7 +13,7 @@
  "cap_tokens": null,
  "sampling": "greedy",
  "concurrency": 8,
- "run_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.off.mtp1/mtpcheck-20261019T004746483138",
+ "run_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/core/runs/ornith9b-bf16-base.off.mtp1/mtpcheck-20261019T004746483138",
  "complete": true,
  "n": 50,
  "n_ok": 50,
@@ -36,6 +36,7 @@
  "mtp_mean_accept_len": 1.8335,
  "tool_calls_per_q": 0.0,
  "tool_time_s_mean": 0.0,
- "exact_match_vs_mtp0": null,
- "serving_mem_gib": 57.58
+ "exact_match_vs_mtp0": 0.3,
+ "serving_mem_gib": 57.58,
+ "mtp0_ref_run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/core/runs/ornith9b-bf16-base.off.mtp0/mtpcheck-20261018T214928273635"
 }

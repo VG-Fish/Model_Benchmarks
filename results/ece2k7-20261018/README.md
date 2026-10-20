@@ -1,17 +1,17 @@
 # Rowdy ECE 2k7 model evaluation
 
-All **19 stored model/adapter variants** have completed the full 72-question thinking-off evaluation. The five available sweep checkpoints also have full results at all four reasoning levels. Current progress, scores and limitations are in [RESULTS.md](RESULTS.md); [finalization.json](finalization.json) records the remaining MTP checks and sampling confirmations.
+The stored-model evaluation is **complete**. All **19 stored model/adapter variants** completed the 72-question thinking-off evaluation, and all five available sweep checkpoints have full results at every reasoning level. All **80 MTP agreement checks and 80 capacity ramps** are verified, all **20 depth selections** are final, and both three-seed sampling confirmations passed coverage validation. Results and limitations are in [RESULTS.md](RESULTS.md).
 
-The [measured-results summary](BENCHMARK_SUMMARY.md) compares the leading baselines, three-seed confirmations, and context stress results. Live completion is recorded in the controller journals and validation files below; scheduler estimates in the summary are dated observations.
+The [measured-results summary](BENCHMARK_SUMMARY.md) compares the leading baselines, three-seed confirmations, and context stress results. Remote finalization completed at **2026-10-19 20:20 UTC**; local collection and verification finished at **20:22 UTC**.
 
 ## Results
 
 - [All full-evaluation scores](scores.csv), with record directories and actual runtime details.
 - [Model-card sampling confirmations](confirmation_scores.csv), three seeds per selected frontier point.
 - [Core frontier](core/frontier.csv), [MTP qualification](core/mtp_best.json), [greedy charts](core/charts/) and [confirmation charts](core/confirmation_charts/).
-- [Current baseline/card validation](current_baseline_card_validation.json), which verifies question, seed, grade and supplemental-workload coverage for the completed picks.
-- [MTP grid validation](mtp_grid_validation.json), which independently checks the 80 agreement/capacity cells and strict depth selections. Pending cells do not count as complete.
-- [Local collection status](collector_status.json). The finalizer writes `completion_validation.json` after the remaining lane finishes; the collector then writes `local_completion_verification.json` before stopping.
+- [Final baseline/card validation](completion_validation.json), which verifies question, seed, grade and supplemental-workload coverage for the completed picks.
+- [MTP grid validation](mtp_grid_validation.json): all 80 agreement checks, 80 capacity ramps and 20 strict depth selections verified; zero missing cells or integrity errors.
+- [Local collection status](collector_status.json) and [local completion verification](local_completion_verification.json), both finished successfully.
 - [Pinned checkpoint inventory](inventory_validated.json), [Gemma results](gemma_results.json) and [sampling provenance](sampling_provenance.json).
 - [Software verification](verification_evidence.json): 630 regression tests passed, including the MTP grid, finalizer and download collector completion guards.
 

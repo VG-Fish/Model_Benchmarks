@@ -1,0 +1,168 @@
+{
+  "swift27b-nvfp4-base-ukisai": {
+    "off": {
+      "ckpt_key": "swift27b-nvfp4-base-ukisai",
+      "level": "off",
+      "option": null,
+      "best_k": 0,
+      "min_match": 1.0,
+      "depths": {
+        "0": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.off.mtp0/mtpcheck-20261019T015201177758",
+          "p90_total_s": 46.5115,
+          "exact_match_vs_mtp0": 1.0,
+          "mtp_mean_accept_len": null,
+          "n_ok": 50,
+          "eligible": true
+        },
+        "1": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.off.mtp1/mtpcheck-20261019T054324492548",
+          "p90_total_s": 27.6202,
+          "exact_match_vs_mtp0": 0.02,
+          "mtp_mean_accept_len": 1.9231,
+          "n_ok": 50,
+          "eligible": false
+        },
+        "2": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.off.mtp2/mtpcheck-20261019T063021237177",
+          "p90_total_s": 20.6658,
+          "exact_match_vs_mtp0": 0.02,
+          "mtp_mean_accept_len": 2.7166,
+          "n_ok": 50,
+          "eligible": false
+        },
+        "3": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.off.mtp3/mtpcheck-20261019T191814656192",
+          "p90_total_s": 21.5458,
+          "exact_match_vs_mtp0": 0.04,
+          "mtp_mean_accept_len": 3.3864,
+          "n_ok": 50,
+          "eligible": false
+        }
+      }
+    },
+    "low": {
+      "ckpt_key": "swift27b-nvfp4-base-ukisai",
+      "level": "low",
+      "option": null,
+      "best_k": 0,
+      "min_match": 1.0,
+      "depths": {
+        "0": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.low.mtp0/mtpcheck-20261019T015638959023",
+          "p90_total_s": 64.8328,
+          "exact_match_vs_mtp0": 1.0,
+          "mtp_mean_accept_len": null,
+          "n_ok": 50,
+          "eligible": true
+        },
+        "1": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.low.mtp1/mtpcheck-20261019T054624952497",
+          "p90_total_s": 37.9565,
+          "exact_match_vs_mtp0": 0.0,
+          "mtp_mean_accept_len": 1.9125,
+          "n_ok": 50,
+          "eligible": false
+        },
+        "2": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.low.mtp2/mtpcheck-20261019T063236984740",
+          "p90_total_s": 31.8879,
+          "exact_match_vs_mtp0": 0.0,
+          "mtp_mean_accept_len": 2.6605,
+          "n_ok": 50,
+          "eligible": false
+        },
+        "3": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.low.mtp3/mtpcheck-20261019T192013157714",
+          "p90_total_s": 29.951,
+          "exact_match_vs_mtp0": 0.0,
+          "mtp_mean_accept_len": 3.2985,
+          "n_ok": 50,
+          "eligible": false
+        }
+      }
+    },
+    "medium": {
+      "ckpt_key": "swift27b-nvfp4-base-ukisai",
+      "level": "medium",
+      "option": null,
+      "best_k": 0,
+      "min_match": 1.0,
+      "depths": {
+        "0": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.medium.mtp0/mtpcheck-20261019T020248876062",
+          "p90_total_s": 70.4071,
+          "exact_match_vs_mtp0": 1.0,
+          "mtp_mean_accept_len": null,
+          "n_ok": 50,
+          "eligible": true
+        },
+        "1": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.medium.mtp1/mtpcheck-20261019T055100788318",
+          "p90_total_s": 46.2045,
+          "exact_match_vs_mtp0": 0.0,
+          "mtp_mean_accept_len": 1.8986,
+          "n_ok": 50,
+          "eligible": false
+        },
+        "2": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.medium.mtp2/mtpcheck-20261019T063537925686",
+          "p90_total_s": 39.0073,
+          "exact_match_vs_mtp0": 0.0,
+          "mtp_mean_accept_len": 2.6224,
+          "n_ok": 50,
+          "eligible": false
+        },
+        "3": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.medium.mtp3/mtpcheck-20261019T192309295049",
+          "p90_total_s": 38.8802,
+          "exact_match_vs_mtp0": 0.0,
+          "mtp_mean_accept_len": 3.1855,
+          "n_ok": 50,
+          "eligible": false
+        }
+      }
+    },
+    "high": {
+      "ckpt_key": "swift27b-nvfp4-base-ukisai",
+      "level": "high",
+      "option": null,
+      "best_k": 0,
+      "min_match": 1.0,
+      "depths": {
+        "0": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.high.mtp0/mtpcheck-20261019T021026570329",
+          "p90_total_s": 44.8901,
+          "exact_match_vs_mtp0": 1.0,
+          "mtp_mean_accept_len": null,
+          "n_ok": 50,
+          "eligible": true
+        },
+        "1": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.high.mtp1/mtpcheck-20261019T055531020653",
+          "p90_total_s": 24.0862,
+          "exact_match_vs_mtp0": 0.02,
+          "mtp_mean_accept_len": 1.8678,
+          "n_ok": 50,
+          "eligible": false
+        },
+        "2": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.high.mtp2/mtpcheck-20261019T064111254413",
+          "p90_total_s": 22.3146,
+          "exact_match_vs_mtp0": 0.02,
+          "mtp_mean_accept_len": 2.5596,
+          "n_ok": 50,
+          "eligible": false
+        },
+        "3": {
+          "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.high.mtp3/mtpcheck-20261019T192750148938",
+          "p90_total_s": 19.6521,
+          "exact_match_vs_mtp0": 0.0,
+          "mtp_mean_accept_len": 3.0971,
+          "n_ok": 50,
+          "eligible": false
+        }
+      }
+    }
+  }
+}

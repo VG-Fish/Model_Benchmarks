@@ -1,6 +1,6 @@
 # ECE 2k7 model evaluation results
 
-Status: **waiting_for_lanes**. Collected: 2026-10-19T18:32:25+00:00.
+Status: **complete**. Collected: 2026-10-19T20:22:04+00:00.
 
 Every score below covers final answers to all 72 original questions at eight concurrent students, using rule grading without a judge. Explanations are not graded. Pilots and 50-question agreement checks are excluded.
 

@@ -1,6 +1,6 @@
 {
- "run": "results/ece2k7-20261018/runs/ornith9b-bf16-base.off.mtp1/mtpcheck-20261019T004746483138",
- "ref_run": "results/ece2k7-20261018/runs/ornith9b-bf16-base.off.mtp0/mtpcheck-20261018T214928273635",
+ "run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/core/runs/ornith9b-bf16-base.off.mtp1/mtpcheck-20261019T004746483138",
+ "ref_run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/core/runs/ornith9b-bf16-base.off.mtp0/mtpcheck-20261018T214928273635",
  "n_compared": 50,
  "n_matching": 15,
  "n_errors": 0,

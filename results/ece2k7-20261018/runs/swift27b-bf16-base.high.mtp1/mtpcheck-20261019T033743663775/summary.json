@@ -13,7 +13,7 @@
  "cap_tokens": 4096,
  "sampling": "greedy",
  "concurrency": 8,
- "run_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.high.mtp1/mtpcheck-20261019T033743663775",
+ "run_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/core/runs/swift27b-bf16-base.high.mtp1/mtpcheck-20261019T033743663775",
  "complete": true,
  "n": 50,
  "n_ok": 50,
@@ -36,6 +36,7 @@
  "mtp_mean_accept_len": 1.8663,
  "tool_calls_per_q": 0.0,
  "tool_time_s_mean": 0.0,
- "exact_match_vs_mtp0": null,
- "serving_mem_gib": 91.39
+ "exact_match_vs_mtp0": 0.18,
+ "serving_mem_gib": 91.39,
+ "mtp0_ref_run": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/core/runs/swift27b-bf16-base.high.mtp0/mtpcheck-20261019T000316806530"
 }

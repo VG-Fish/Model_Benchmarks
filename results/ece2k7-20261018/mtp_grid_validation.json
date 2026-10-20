@@ -1,21 +1,16 @@
 {
   "schema_version": 1,
-  "generated_utc": "2026-10-19T15:51:37+00:00",
+  "generated_utc": "2026-10-19T20:19:46+00:00",
   "results_root": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018",
   "eval_sha256": "4dc95ae12b845aff3f182f82ef1aaab5de44de97763cf6bedd0bd1bbdd5f4898",
   "agreement_questions_per_configuration": 50,
   "expected_configurations": 80,
-  "agreement_complete": 76,
-  "capacity_complete": 76,
+  "agreement_complete": 80,
+  "capacity_complete": 80,
   "selection_groups_expected": 20,
-  "selection_groups_verified": 16,
-  "status": "incomplete",
-  "missing_configurations": [
-    "swift27b-nvfp4-base-ukisai.off.mtp3",
-    "swift27b-nvfp4-base-ukisai.low.mtp3",
-    "swift27b-nvfp4-base-ukisai.medium.mtp3",
-    "swift27b-nvfp4-base-ukisai.high.mtp3"
-  ],
+  "selection_groups_verified": 20,
+  "status": "complete",
+  "missing_configurations": [],
   "integrity_errors": [],
   "configurations": [
     {
@@ -5718,21 +5713,140 @@
       "level": "off",
       "k": 3,
       "agreement": {
-        "path": null,
-        "complete": false,
+        "path": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.off.mtp3/mtpcheck-20261019T191814656192",
+        "complete": true,
         "integrity_errors": [],
         "invalid_responses": [],
         "eligible": false,
-        "runtime_compatible": false,
-        "n_compared": 0,
-        "n_matching": 0,
-        "exact_match_vs_mtp0": null
+        "runtime_compatible": true,
+        "records": 50,
+        "unique_questions": 50,
+        "records_sha256": "d88fd13feefdf99dfe9892663f3099f7fd431a928c07ae8482cb1ab32f42b0f6",
+        "meta_complete": true,
+        "job_id": "913",
+        "node": "c001.rowdy.rcac.purdue.edu",
+        "runtime": {
+          "engine": "vLLM",
+          "version": "0.30.0",
+          "checkpoint_path": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/swift27b-nvfp4-base-ukisai",
+          "kv_bytes": "32G",
+          "prefix_cache_disabled": true,
+          "speculative_depth": 3,
+          "kv_dtype": "auto"
+        },
+        "p90_total_s": 21.54581,
+        "n_compared": 50,
+        "n_matching": 2,
+        "exact_match_vs_mtp0": 0.04
       },
       "capacity": {
-        "path": null,
-        "complete": false,
+        "path": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/stress/swift27b-nvfp4-base-ukisai.off.mtp3/20261019T193003",
+        "complete": true,
         "integrity_errors": [],
-        "steps": []
+        "steps": [
+          {
+            "students": 1,
+            "n_records": 2,
+            "errors": 0,
+            "passed": true,
+            "fail_rule": null,
+            "p90_total_s": 7.73036,
+            "records_sha256": "778d794358699edba06f30a1515a0d849c802d6d75f55ee6f3880ed13f42af44"
+          },
+          {
+            "students": 2,
+            "n_records": 4,
+            "errors": 0,
+            "passed": true,
+            "fail_rule": null,
+            "p90_total_s": 8.94364,
+            "records_sha256": "27feaab359c385b31d0ab639846984df728515b1eb865b451d4f1251305a0907"
+          },
+          {
+            "students": 4,
+            "n_records": 8,
+            "errors": 0,
+            "passed": true,
+            "fail_rule": null,
+            "p90_total_s": 19.09275,
+            "records_sha256": "017beffe16bcc467b9d74af539eb7bd094dd3449887780188c974ac30da1df52"
+          },
+          {
+            "students": 8,
+            "n_records": 16,
+            "errors": 0,
+            "passed": true,
+            "fail_rule": null,
+            "p90_total_s": 20.7465,
+            "records_sha256": "9ba69ac7fbb115bc7587a67603c79458e70befca7fb1d8fd2507cb154f385bec"
+          },
+          {
+            "students": 16,
+            "n_records": 32,
+            "errors": 0,
+            "passed": true,
+            "fail_rule": null,
+            "p90_total_s": 27.517840000000003,
+            "records_sha256": "173f4732d078f2c49c42326aad2f12e0d4ab1c6e30c0e81aa7a53b948ca1e776"
+          },
+          {
+            "students": 32,
+            "n_records": 64,
+            "errors": 0,
+            "passed": false,
+            "fail_rule": "latency",
+            "p90_total_s": 37.16903000000001,
+            "records_sha256": "a04c6885b5b45542a9334298f7322b5aa9ecdf0509251f265b289169830721a7"
+          },
+          {
+            "students": 24,
+            "n_records": 48,
+            "errors": 0,
+            "passed": false,
+            "fail_rule": "latency",
+            "p90_total_s": 31.83759000000001,
+            "records_sha256": "3e074e1c67cd75fa5bafb3f83a005f0a146bedbb1d7ab74ef62dd9c3ea4779e0"
+          },
+          {
+            "students": 20,
+            "n_records": 40,
+            "errors": 0,
+            "passed": true,
+            "fail_rule": null,
+            "p90_total_s": 28.35668,
+            "records_sha256": "93bdfbfffcc6e1d2623139e7c794d351899c6095178b2e6164234504b07b8e58"
+          },
+          {
+            "students": 22,
+            "n_records": 44,
+            "errors": 0,
+            "passed": true,
+            "fail_rule": null,
+            "p90_total_s": 27.61432,
+            "records_sha256": "130da233e425b5869f0ed50a72b9e6780a04715d1e87055166a6874886656cf3"
+          },
+          {
+            "students": 23,
+            "n_records": 46,
+            "errors": 0,
+            "passed": false,
+            "fail_rule": "latency",
+            "p90_total_s": 30.270249999999997,
+            "records_sha256": "6ac894e82be97450088a010a121579e1d69a319c57158e02adbae245dd196e6f"
+          }
+        ],
+        "runtime": {
+          "engine": "vLLM",
+          "version": "0.30.0",
+          "checkpoint_path": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/swift27b-nvfp4-base-ukisai",
+          "kv_bytes": "32G",
+          "prefix_cache_disabled": true,
+          "speculative_depth": 3,
+          "kv_dtype": "auto"
+        },
+        "max_students": 22,
+        "end_rule": "latency",
+        "job_id": null
       }
     },
     {
@@ -6032,21 +6146,122 @@
       "level": "low",
       "k": 3,
       "agreement": {
-        "path": null,
-        "complete": false,
+        "path": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.low.mtp3/mtpcheck-20261019T192013157714",
+        "complete": true,
         "integrity_errors": [],
         "invalid_responses": [],
         "eligible": false,
-        "runtime_compatible": false,
-        "n_compared": 0,
+        "runtime_compatible": true,
+        "records": 50,
+        "unique_questions": 50,
+        "records_sha256": "95132d71d4c54f33c22c9a095f60f7d03bf7b3005930d08bd4c8758f84d9f1f8",
+        "meta_complete": true,
+        "job_id": "913",
+        "node": "c001.rowdy.rcac.purdue.edu",
+        "runtime": {
+          "engine": "vLLM",
+          "version": "0.30.0",
+          "checkpoint_path": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/swift27b-nvfp4-base-ukisai",
+          "kv_bytes": "32G",
+          "prefix_cache_disabled": true,
+          "speculative_depth": 3,
+          "kv_dtype": "auto"
+        },
+        "p90_total_s": 29.95099,
+        "n_compared": 50,
         "n_matching": 0,
-        "exact_match_vs_mtp0": null
+        "exact_match_vs_mtp0": 0.0
       },
       "capacity": {
-        "path": null,
-        "complete": false,
+        "path": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/stress/swift27b-nvfp4-base-ukisai.low.mtp3/20261019T194248",
+        "complete": true,
         "integrity_errors": [],
-        "steps": []
+        "steps": [
+          {
+            "students": 1,
+            "n_records": 2,
+            "errors": 0,
+            "passed": true,
+            "fail_rule": null,
+            "p90_total_s": 9.84176,
+            "records_sha256": "9eb10d9fc24e794c032076575a8043de2f80419e51309e0857ad008d3e0df334"
+          },
+          {
+            "students": 2,
+            "n_records": 4,
+            "errors": 0,
+            "passed": true,
+            "fail_rule": null,
+            "p90_total_s": 15.044240000000002,
+            "records_sha256": "1318f93db547e4d531ed8f60e05950c2faba1f6581b5579f1b9ba42d29d3abc2"
+          },
+          {
+            "students": 4,
+            "n_records": 8,
+            "errors": 0,
+            "passed": true,
+            "fail_rule": null,
+            "p90_total_s": 17.696379999999998,
+            "records_sha256": "7b83ec8454315035eecaf8903a216afa75524b11ead94a9edfe366834f5edc38"
+          },
+          {
+            "students": 8,
+            "n_records": 16,
+            "errors": 0,
+            "passed": true,
+            "fail_rule": null,
+            "p90_total_s": 27.7866,
+            "records_sha256": "1610009c699f0c58bc3e9d3e9d9198bb382dada4cb0bf6b25c824962fe3889c5"
+          },
+          {
+            "students": 16,
+            "n_records": 32,
+            "errors": 0,
+            "passed": false,
+            "fail_rule": "latency",
+            "p90_total_s": 36.20254,
+            "records_sha256": "9b6cfd7ccbc1f2c5bf0e1f0067cd450a6c5e184013143b162f068a1197d21794"
+          },
+          {
+            "students": 12,
+            "n_records": 24,
+            "errors": 0,
+            "passed": false,
+            "fail_rule": "latency",
+            "p90_total_s": 36.13768,
+            "records_sha256": "e7d2d0ba20a0c875029011c0660050a789f88466233d91d432f92f8f0a4e1720"
+          },
+          {
+            "students": 10,
+            "n_records": 20,
+            "errors": 0,
+            "passed": false,
+            "fail_rule": "latency",
+            "p90_total_s": 31.013170000000002,
+            "records_sha256": "30730ebb312bd5ff28a5b841aa969011e762599c5c603c134b137fb07ab2d79c"
+          },
+          {
+            "students": 9,
+            "n_records": 18,
+            "errors": 0,
+            "passed": false,
+            "fail_rule": "latency",
+            "p90_total_s": 34.83947,
+            "records_sha256": "dfac830cad996288b4a1eb41e1712be12bbf1eace159d1be4c1d0ea71db4eed6"
+          }
+        ],
+        "runtime": {
+          "engine": "vLLM",
+          "version": "0.30.0",
+          "checkpoint_path": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/swift27b-nvfp4-base-ukisai",
+          "kv_bytes": "32G",
+          "prefix_cache_disabled": true,
+          "speculative_depth": 3,
+          "kv_dtype": "auto"
+        },
+        "max_students": 8,
+        "end_rule": "latency",
+        "job_id": null
       }
     },
     {
@@ -6274,21 +6489,104 @@
       "level": "medium",
       "k": 3,
       "agreement": {
-        "path": null,
-        "complete": false,
+        "path": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.medium.mtp3/mtpcheck-20261019T192309295049",
+        "complete": true,
         "integrity_errors": [],
         "invalid_responses": [],
         "eligible": false,
-        "runtime_compatible": false,
-        "n_compared": 0,
+        "runtime_compatible": true,
+        "records": 50,
+        "unique_questions": 50,
+        "records_sha256": "ac1fe877b879273615584a24dda0378bec84770320c1b233c19e39fe44fdbd50",
+        "meta_complete": true,
+        "job_id": "913",
+        "node": "c001.rowdy.rcac.purdue.edu",
+        "runtime": {
+          "engine": "vLLM",
+          "version": "0.30.0",
+          "checkpoint_path": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/swift27b-nvfp4-base-ukisai",
+          "kv_bytes": "32G",
+          "prefix_cache_disabled": true,
+          "speculative_depth": 3,
+          "kv_dtype": "auto"
+        },
+        "p90_total_s": 38.880230000000005,
+        "n_compared": 50,
         "n_matching": 0,
-        "exact_match_vs_mtp0": null
+        "exact_match_vs_mtp0": 0.0
       },
       "capacity": {
-        "path": null,
-        "complete": false,
+        "path": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/stress/swift27b-nvfp4-base-ukisai.medium.mtp3/20261019T195259",
+        "complete": true,
         "integrity_errors": [],
-        "steps": []
+        "steps": [
+          {
+            "students": 1,
+            "n_records": 2,
+            "errors": 0,
+            "passed": true,
+            "fail_rule": null,
+            "p90_total_s": 16.4859,
+            "records_sha256": "3d66a14a33a03c9c6d93e5c6af017a100270e0c5ca3e1ce0fc5a26b0ceeb63a7"
+          },
+          {
+            "students": 2,
+            "n_records": 4,
+            "errors": 0,
+            "passed": true,
+            "fail_rule": null,
+            "p90_total_s": 20.830730000000003,
+            "records_sha256": "300a0a910bb94fc42715c7586eb6d3c58abd3be4b894e515ad462a17759c8856"
+          },
+          {
+            "students": 4,
+            "n_records": 8,
+            "errors": 0,
+            "passed": true,
+            "fail_rule": null,
+            "p90_total_s": 27.198739999999997,
+            "records_sha256": "38d04a16446644fae6607d25f75e0cd7114cd08060f6d26be0a270418a339a12"
+          },
+          {
+            "students": 8,
+            "n_records": 16,
+            "errors": 0,
+            "passed": false,
+            "fail_rule": "latency",
+            "p90_total_s": 33.7195,
+            "records_sha256": "06d435855c05e8d4a40631c84c7a5ef0f02aabc39acf76bc6aa8dc3b880a9429"
+          },
+          {
+            "students": 6,
+            "n_records": 12,
+            "errors": 0,
+            "passed": false,
+            "fail_rule": "latency",
+            "p90_total_s": 37.15776,
+            "records_sha256": "ac764a08ea0a71e9ac9800ffd017eddabadaf890b78eeee3dfe661672e478c82"
+          },
+          {
+            "students": 5,
+            "n_records": 10,
+            "errors": 0,
+            "passed": false,
+            "fail_rule": "latency",
+            "p90_total_s": 30.97739,
+            "records_sha256": "01c32231dc08e1c0598dcf9253d166fdbc2b85717760f670299def3c4f3128ea"
+          }
+        ],
+        "runtime": {
+          "engine": "vLLM",
+          "version": "0.30.0",
+          "checkpoint_path": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/swift27b-nvfp4-base-ukisai",
+          "kv_bytes": "32G",
+          "prefix_cache_disabled": true,
+          "speculative_depth": 3,
+          "kv_dtype": "auto"
+        },
+        "max_students": 4,
+        "end_rule": "latency",
+        "job_id": null
       }
     },
     {
@@ -6597,21 +6895,140 @@
       "level": "high",
       "k": 3,
       "agreement": {
-        "path": null,
-        "complete": false,
+        "path": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.high.mtp3/mtpcheck-20261019T192750148938",
+        "complete": true,
         "integrity_errors": [],
         "invalid_responses": [],
         "eligible": false,
-        "runtime_compatible": false,
-        "n_compared": 0,
+        "runtime_compatible": true,
+        "records": 50,
+        "unique_questions": 50,
+        "records_sha256": "435a6efc4dc0dd3934f81b55ec56b5a5f9f68ccf6718cc2171f2a8f12e0accf0",
+        "meta_complete": true,
+        "job_id": "913",
+        "node": "c001.rowdy.rcac.purdue.edu",
+        "runtime": {
+          "engine": "vLLM",
+          "version": "0.30.0",
+          "checkpoint_path": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/swift27b-nvfp4-base-ukisai",
+          "kv_bytes": "32G",
+          "prefix_cache_disabled": true,
+          "speculative_depth": 3,
+          "kv_dtype": "auto"
+        },
+        "p90_total_s": 19.65211,
+        "n_compared": 50,
         "n_matching": 0,
-        "exact_match_vs_mtp0": null
+        "exact_match_vs_mtp0": 0.0
       },
       "capacity": {
-        "path": null,
-        "complete": false,
+        "path": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/stress/swift27b-nvfp4-base-ukisai.high.mtp3/20261019T200048",
+        "complete": true,
         "integrity_errors": [],
-        "steps": []
+        "steps": [
+          {
+            "students": 1,
+            "n_records": 2,
+            "errors": 0,
+            "passed": true,
+            "fail_rule": null,
+            "p90_total_s": 7.404730000000001,
+            "records_sha256": "f8be6e0e1c458b340919c317325a8d566c90e214e23f3001f5812d67c39070e5"
+          },
+          {
+            "students": 2,
+            "n_records": 4,
+            "errors": 0,
+            "passed": true,
+            "fail_rule": null,
+            "p90_total_s": 16.65415,
+            "records_sha256": "94932a038dd30a2bc5c79cc6fc01a4f8bad6243a4c7dba27377d8f30459990d0"
+          },
+          {
+            "students": 4,
+            "n_records": 8,
+            "errors": 0,
+            "passed": true,
+            "fail_rule": null,
+            "p90_total_s": 18.61044,
+            "records_sha256": "55f97e61792d5638af82a09fdae5db23133c2bcb631668fc9e0d9d4a869a0c3b"
+          },
+          {
+            "students": 8,
+            "n_records": 16,
+            "errors": 0,
+            "passed": true,
+            "fail_rule": null,
+            "p90_total_s": 18.2842,
+            "records_sha256": "8ec1fd732736f5f0590e1f7b853460cb7bb6f5f3682391271983f61351a367c1"
+          },
+          {
+            "students": 16,
+            "n_records": 32,
+            "errors": 0,
+            "passed": true,
+            "fail_rule": null,
+            "p90_total_s": 23.75846,
+            "records_sha256": "beca57ba0295c1bbfeabf03b9c728662c645336ddb022f40d9842b97137eacfc"
+          },
+          {
+            "students": 32,
+            "n_records": 64,
+            "errors": 0,
+            "passed": false,
+            "fail_rule": "latency",
+            "p90_total_s": 39.02131000000001,
+            "records_sha256": "969f708d52b67219467a1067df873420eccc6878f145ec7741d609bbdf6226d1"
+          },
+          {
+            "students": 24,
+            "n_records": 48,
+            "errors": 0,
+            "passed": false,
+            "fail_rule": "latency",
+            "p90_total_s": 31.42548000000001,
+            "records_sha256": "bf10bc791d1c693d2206a67b87b7df7e94e84ef8af6a62495d8d4e5e1602da60"
+          },
+          {
+            "students": 20,
+            "n_records": 40,
+            "errors": 0,
+            "passed": true,
+            "fail_rule": null,
+            "p90_total_s": 28.568970000000004,
+            "records_sha256": "95b1204e09e91bfefc318fbd37020e6034e20bfc7ef11c377e790ac1772303f6"
+          },
+          {
+            "students": 22,
+            "n_records": 44,
+            "errors": 0,
+            "passed": true,
+            "fail_rule": null,
+            "p90_total_s": 27.640070000000005,
+            "records_sha256": "eff9a07d08db0a3586d35c9af2d60ccfd266b1ce8ea74b079c78dd278680f071"
+          },
+          {
+            "students": 23,
+            "n_records": 46,
+            "errors": 0,
+            "passed": false,
+            "fail_rule": "latency",
+            "p90_total_s": 36.882999999999996,
+            "records_sha256": "baa91487f7e6a6bcb3e6f6c0b1a983e1ad0431b251c9c2f31b4ca493a3d1e160"
+          }
+        ],
+        "runtime": {
+          "engine": "vLLM",
+          "version": "0.30.0",
+          "checkpoint_path": "/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/swift27b-nvfp4-base-ukisai",
+          "kv_bytes": "32G",
+          "prefix_cache_disabled": true,
+          "speculative_depth": 3,
+          "kv_dtype": "auto"
+        },
+        "max_students": 22,
+        "end_rule": "latency",
+        "job_id": null
       }
     },
     {
@@ -8628,36 +9045,36 @@
       "ckpt_key": "swift27b-nvfp4-base-ukisai",
       "level": "off",
       "recomputed_best_k": 0,
-      "saved_best_k": null,
-      "saved_selection_valid": null,
-      "provisional": true,
+      "saved_best_k": 0,
+      "saved_selection_valid": true,
+      "provisional": false,
       "integrity_errors": []
     },
     {
       "ckpt_key": "swift27b-nvfp4-base-ukisai",
       "level": "low",
       "recomputed_best_k": 0,
-      "saved_best_k": null,
-      "saved_selection_valid": null,
-      "provisional": true,
+      "saved_best_k": 0,
+      "saved_selection_valid": true,
+      "provisional": false,
       "integrity_errors": []
     },
     {
       "ckpt_key": "swift27b-nvfp4-base-ukisai",
       "level": "medium",
       "recomputed_best_k": 0,
-      "saved_best_k": null,
-      "saved_selection_valid": null,
-      "provisional": true,
+      "saved_best_k": 0,
+      "saved_selection_valid": true,
+      "provisional": false,
       "integrity_errors": []
     },
     {
       "ckpt_key": "swift27b-nvfp4-base-ukisai",
       "level": "high",
       "recomputed_best_k": 0,
-      "saved_best_k": null,
-      "saved_selection_valid": null,
-      "provisional": true,
+      "saved_best_k": 0,
+      "saved_selection_valid": true,
+      "provisional": false,
       "integrity_errors": []
     },
     {

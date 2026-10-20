@@ -1,0 +1,355 @@
+{
+  "complete": true,
+  "missing": [],
+  "quality_issues": [
+    {
+      "config_id": "gemma4e2b-bf16-qlora.off.mtp0",
+      "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/gemma4e2b-bf16-qlora.off.mtp0/eval-20261018T220148837951",
+      "records": 72,
+      "correct": 10,
+      "request_errors": 1,
+      "nonterminal_answers": 1,
+      "empty_answers": 0
+    }
+  ],
+  "evidence": {
+    "standalone_baselines": 19,
+    "core_greedy_configs": 20,
+    "greedy_runs": {
+      "gemma431b-bf16-base.off.mtp0": {
+        "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/gemma431b-bf16-base.off.mtp0/eval-20261018T222526228037",
+        "records": 72,
+        "correct": 69,
+        "request_errors": 0,
+        "nonterminal_answers": 0,
+        "empty_answers": 0
+      },
+      "gemma431b-bf16-qlora.off.mtp0": {
+        "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/gemma431b-bf16-qlora.off.mtp0/eval-20261018T225702307273",
+        "records": 72,
+        "correct": 70,
+        "request_errors": 0,
+        "nonterminal_answers": 0,
+        "empty_answers": 0
+      },
+      "gemma431b-gguf_ud_q4_k_xl-base.off.mtp0": {
+        "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/gemma431b-gguf_ud_q4_k_xl-base.off.mtp0/eval-20261019T011631388956",
+        "records": 72,
+        "correct": 70,
+        "request_errors": 0,
+        "nonterminal_answers": 0,
+        "empty_answers": 0
+      },
+      "gemma431b-w4a16-base.off.mtp0": {
+        "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/gemma431b-w4a16-base.off.mtp0/eval-20261018T224310278507",
+        "records": 72,
+        "correct": 69,
+        "request_errors": 0,
+        "nonterminal_answers": 0,
+        "empty_answers": 0
+      },
+      "gemma431b-w4a16-qlora.off.mtp0": {
+        "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/gemma431b-w4a16-qlora.off.mtp0/eval-20261018T231344964503",
+        "records": 72,
+        "correct": 64,
+        "request_errors": 0,
+        "nonterminal_answers": 0,
+        "empty_answers": 0
+      },
+      "gemma4a4b-bf16-base.off.mtp0": {
+        "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/gemma4a4b-bf16-base.off.mtp0/eval-20261018T221221019881",
+        "records": 72,
+        "correct": 70,
+        "request_errors": 0,
+        "nonterminal_answers": 0,
+        "empty_answers": 0
+      },
+      "gemma4e2b-bf16-base.off.mtp0": {
+        "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/gemma4e2b-bf16-base.off.mtp0/eval-20261018T215133189325",
+        "records": 72,
+        "correct": 45,
+        "request_errors": 0,
+        "nonterminal_answers": 0,
+        "empty_answers": 0
+      },
+      "gemma4e2b-bf16-qlora.off.mtp0": {
+        "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/gemma4e2b-bf16-qlora.off.mtp0/eval-20261018T220148837951",
+        "records": 72,
+        "correct": 10,
+        "request_errors": 1,
+        "nonterminal_answers": 1,
+        "empty_answers": 0
+      },
+      "nemo74b-iq2-base.high.dfl0": {
+        "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/nemo74b-iq2-base.high.dfl0/eval-20261018T220235640659",
+        "records": 72,
+        "correct": 72,
+        "request_errors": 0,
+        "nonterminal_answers": 0,
+        "empty_answers": 0
+      },
+      "nemo74b-iq2-base.low.dfl0": {
+        "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/nemo74b-iq2-base.low.dfl0/eval-20261018T215424560444",
+        "records": 72,
+        "correct": 71,
+        "request_errors": 0,
+        "nonterminal_answers": 0,
+        "empty_answers": 0
+      },
+      "nemo74b-iq2-base.medium.dfl0": {
+        "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/nemo74b-iq2-base.medium.dfl0/eval-20261018T215836568337",
+        "records": 72,
+        "correct": 71,
+        "request_errors": 0,
+        "nonterminal_answers": 0,
+        "empty_answers": 0
+      },
+      "nemo74b-iq2-base.off.dfl0": {
+        "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/nemo74b-iq2-base.off.dfl0/eval-20261018T214846366267",
+        "records": 72,
+        "correct": 71,
+        "request_errors": 0,
+        "nonterminal_answers": 0,
+        "empty_answers": 0
+      },
+      "ornith9b-bf16-base.high.mtp0": {
+        "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/core/runs/ornith9b-bf16-base.high.mtp0/eval-20261018T222347472745",
+        "records": 72,
+        "correct": 71,
+        "request_errors": 0,
+        "nonterminal_answers": 0,
+        "empty_answers": 0
+      },
+      "ornith9b-bf16-base.low.mtp0": {
+        "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/core/runs/ornith9b-bf16-base.low.mtp0/eval-20261018T221110066788",
+        "records": 72,
+        "correct": 70,
+        "request_errors": 0,
+        "nonterminal_answers": 0,
+        "empty_answers": 0
+      },
+      "ornith9b-bf16-base.medium.mtp0": {
+        "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/core/runs/ornith9b-bf16-base.medium.mtp0/eval-20261018T221718857826",
+        "records": 72,
+        "correct": 70,
+        "request_errors": 0,
+        "nonterminal_answers": 0,
+        "empty_answers": 0
+      },
+      "ornith9b-bf16-base.off.mtp0": {
+        "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/core/runs/ornith9b-bf16-base.off.mtp0/eval-20261018T220747767911",
+        "records": 72,
+        "correct": 71,
+        "request_errors": 0,
+        "nonterminal_answers": 0,
+        "empty_answers": 0
+      },
+      "ornith9b-nvfp4-base.high.mtp0": {
+        "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/core/runs/ornith9b-nvfp4-base.high.mtp0/eval-20261018T233723675938",
+        "records": 72,
+        "correct": 71,
+        "request_errors": 0,
+        "nonterminal_answers": 0,
+        "empty_answers": 0
+      },
+      "ornith9b-nvfp4-base.low.mtp0": {
+        "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/core/runs/ornith9b-nvfp4-base.low.mtp0/eval-20261018T233136034864",
+        "records": 72,
+        "correct": 70,
+        "request_errors": 0,
+        "nonterminal_answers": 0,
+        "empty_answers": 0
+      },
+      "ornith9b-nvfp4-base.medium.mtp0": {
+        "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/core/runs/ornith9b-nvfp4-base.medium.mtp0/eval-20261018T233420555557",
+        "records": 72,
+        "correct": 70,
+        "request_errors": 0,
+        "nonterminal_answers": 0,
+        "empty_answers": 0
+      },
+      "ornith9b-nvfp4-base.off.mtp0": {
+        "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/core/runs/ornith9b-nvfp4-base.off.mtp0/eval-20261018T233014206550",
+        "records": 72,
+        "correct": 68,
+        "request_errors": 0,
+        "nonterminal_answers": 0,
+        "empty_answers": 0
+      },
+      "ornith9bsmoke-bf16-qlora.off.mtp0": {
+        "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9bsmoke-bf16-qlora.off.mtp0/eval-20261018T230338905363",
+        "records": 72,
+        "correct": 66,
+        "request_errors": 0,
+        "nonterminal_answers": 0,
+        "empty_answers": 0
+      },
+      "q36a3b-nvfp4-base.high.mtp0": {
+        "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/core/runs/q36a3b-nvfp4-base.high.mtp0/eval-20261019T013602519671",
+        "records": 72,
+        "correct": 72,
+        "request_errors": 0,
+        "nonterminal_answers": 0,
+        "empty_answers": 0
+      },
+      "q36a3b-nvfp4-base.low.mtp0": {
+        "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/core/runs/q36a3b-nvfp4-base.low.mtp0/eval-20261019T012459456744",
+        "records": 72,
+        "correct": 71,
+        "request_errors": 0,
+        "nonterminal_answers": 0,
+        "empty_answers": 0
+      },
+      "q36a3b-nvfp4-base.medium.mtp0": {
+        "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/core/runs/q36a3b-nvfp4-base.medium.mtp0/eval-20261019T012942619568",
+        "records": 72,
+        "correct": 72,
+        "request_errors": 0,
+        "nonterminal_answers": 0,
+        "empty_answers": 0
+      },
+      "q36a3b-nvfp4-base.off.mtp0": {
+        "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/core/runs/q36a3b-nvfp4-base.off.mtp0/eval-20261019T012307092835",
+        "records": 72,
+        "correct": 72,
+        "request_errors": 0,
+        "nonterminal_answers": 0,
+        "empty_answers": 0
+      },
+      "qwen359b-bf16-base.off.mtp0": {
+        "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/qwen359b-bf16-base.off.mtp0/eval-20261018T215334224497",
+        "records": 72,
+        "correct": 72,
+        "request_errors": 0,
+        "nonterminal_answers": 0,
+        "empty_answers": 0
+      },
+      "qwen36a3b-fp8-base.off.mtp0": {
+        "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/qwen36a3b-fp8-base.off.mtp0/eval-20261018T222614678026",
+        "records": 72,
+        "correct": 71,
+        "request_errors": 0,
+        "nonterminal_answers": 0,
+        "empty_answers": 0
+      },
+      "qwen3827b-fp8-base.off.mtp0": {
+        "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/qwen3827b-fp8-base.off.mtp0/eval-20261018T220635280712",
+        "records": 72,
+        "correct": 70,
+        "request_errors": 0,
+        "nonterminal_answers": 0,
+        "empty_answers": 0
+      },
+      "swift27b-bf16-base.high.mtp0": {
+        "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/core/runs/swift27b-bf16-base.high.mtp0/eval-20261019T011609317891",
+        "records": 72,
+        "correct": 70,
+        "request_errors": 0,
+        "nonterminal_answers": 0,
+        "empty_answers": 0
+      },
+      "swift27b-bf16-base.low.mtp0": {
+        "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/core/runs/swift27b-bf16-base.low.mtp0/eval-20261019T003023029566",
+        "records": 72,
+        "correct": 71,
+        "request_errors": 0,
+        "nonterminal_answers": 0,
+        "empty_answers": 0
+      },
+      "swift27b-bf16-base.medium.mtp0": {
+        "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/core/runs/swift27b-bf16-base.medium.mtp0/eval-20261019T005024659702",
+        "records": 72,
+        "correct": 72,
+        "request_errors": 0,
+        "nonterminal_answers": 0,
+        "empty_answers": 0
+      },
+      "swift27b-bf16-base.off.mtp0": {
+        "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/core/runs/swift27b-bf16-base.off.mtp0/eval-20261019T001412504434",
+        "records": 72,
+        "correct": 70,
+        "request_errors": 0,
+        "nonterminal_answers": 0,
+        "empty_answers": 0
+      },
+      "swift27b-nvfp4-base-ukisai.high.mtp0": {
+        "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/core/runs/swift27b-nvfp4-base-ukisai.high.mtp0/eval-20261019T024241424134",
+        "records": 72,
+        "correct": 71,
+        "request_errors": 0,
+        "nonterminal_answers": 0,
+        "empty_answers": 0
+      },
+      "swift27b-nvfp4-base-ukisai.low.mtp0": {
+        "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/core/runs/swift27b-nvfp4-base-ukisai.low.mtp0/eval-20261019T022137257374",
+        "records": 72,
+        "correct": 71,
+        "request_errors": 0,
+        "nonterminal_answers": 0,
+        "empty_answers": 0
+      },
+      "swift27b-nvfp4-base-ukisai.medium.mtp0": {
+        "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/core/runs/swift27b-nvfp4-base-ukisai.medium.mtp0/eval-20261019T023240236188",
+        "records": 72,
+        "correct": 72,
+        "request_errors": 0,
+        "nonterminal_answers": 0,
+        "empty_answers": 0
+      },
+      "swift27b-nvfp4-base-ukisai.off.mtp0": {
+        "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/core/runs/swift27b-nvfp4-base-ukisai.off.mtp0/eval-20261019T021528056220",
+        "records": 72,
+        "correct": 71,
+        "request_errors": 0,
+        "nonterminal_answers": 0,
+        "empty_answers": 0
+      },
+      "swiftv127b-bf16-base.off.mtp0": {
+        "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swiftv127b-bf16-base.off.mtp0/eval-20261018T223944026329",
+        "records": 72,
+        "correct": 72,
+        "request_errors": 0,
+        "nonterminal_answers": 0,
+        "empty_answers": 0
+      }
+    },
+    "card_runs": {
+      "ornith9b-nvfp4-base.off.mtp0": {
+        "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/core/runs/ornith9b-nvfp4-base.off.mtp0/eval-20261019T060812446063",
+        "records": 216,
+        "correct": 197,
+        "request_errors": 0,
+        "nonterminal_answers": 0,
+        "empty_answers": 0
+      },
+      "q36a3b-nvfp4-base.off.mtp0": {
+        "run": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/core/runs/q36a3b-nvfp4-base.off.mtp0/eval-20261019T140347906988",
+        "records": 216,
+        "correct": 212,
+        "request_errors": 0,
+        "nonterminal_answers": 0,
+        "empty_answers": 0
+      }
+    },
+    "stress_extra": {
+      "ornith9b-nvfp4-base.off.mtp0": {
+        "open-retrieved": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/core/stress_extra/ornith9b-nvfp4-base.off.mtp0/20261019T061238-open-retrieved",
+        "closed-2048": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/core/stress_extra/ornith9b-nvfp4-base.off.mtp0/20261019T061819-closed-2048",
+        "closed-8192": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/core/stress_extra/ornith9b-nvfp4-base.off.mtp0/20261019T063330-closed-8192"
+      },
+      "q36a3b-nvfp4-base.off.mtp0": {
+        "open-retrieved": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/core/stress_extra/q36a3b-nvfp4-base.off.mtp0/20261019T140939-open-retrieved",
+        "closed-2048": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/core/stress_extra/q36a3b-nvfp4-base.off.mtp0/20261019T141515-closed-2048",
+        "closed-8192": "/Users/vishy/Desktop/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/core/stress_extra/q36a3b-nvfp4-base.off.mtp0/20261019T142148-closed-8192"
+      }
+    },
+    "eval_sha256": "4dc95ae12b845aff3f182f82ef1aaab5de44de97763cf6bedd0bd1bbdd5f4898"
+  },
+  "mtp_grid": {
+    "status": "complete",
+    "expected_configurations": 80,
+    "agreement_complete": 80,
+    "capacity_complete": 80,
+    "artifact": "local_mtp_grid_validation.json"
+  }
+}

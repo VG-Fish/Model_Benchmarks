@@ -26,13 +26,13 @@ These temperature-zero workloads reuse each confirmation server. They do not mea
 
 The closed-loop context probes stopped at their latency boundaries. Ordinary grid ramps retain their actual stopping rule, including request errors and throughput saturation. A saturation stop provides a largest tested passing load, not proof that the next student count would fail.
 
-## Remaining run and automatic completion
+## Completed run
 
-At **2026-10-19 15:46 UTC**, only the four Swift-27B official NVFP4 MTP-depth-3 agreement checks and their capacity ramps remained. They are submitted together as **Slurm job 913**. The prior depths and all other models are complete. All GB10 nodes were occupied by another user's allocations; Slurm estimated a start of **October 20, 2026 at 3:22 p.m. EDT (19:22 UTC)**. This is an estimate, not a reservation or completion time.
+The final Swift-27B NVFP4 depth-3 allocation, **Slurm job 913**, completed successfully in **1 hour 7 minutes 31 seconds**, earlier than its initial queue estimate. All **80 agreement checks and 80 capacity ramps** are verified, with **zero missing configurations or integrity errors**. All **20 checkpoint/reasoning depth selections** are final and verified. MTP depth 0 remains the only eligible choice at every level; rejected speculative depths remain diagnostic, and no strict agreement rule was relaxed.
 
-The resumed Swift coordinator reuses existing job IDs and waits for job 913. The remote finalizer then recomputes strict MTP qualification, frontiers and confirmation selections, runs any newly required confirmations, and verifies measured artifacts before marking completion. The local collector downloads results and checks terminal coverage. These processes run without a chat turn; local downloads resume when this computer is awake and can reach Rowdy.
+Remote finalization completed at **2026-10-19 20:20 UTC**. Local downloading and validation finished at **20:22 UTC**. All 37 full greedy configurations, both 216-answer sampling confirmations and all six supplemental stress workloads are present locally. The four greedy and four confirmation charts have been regenerated. There are no remaining evaluation jobs or manual completion steps for this stored-model run.
 
-Current state takes precedence over this dated snapshot: [Swift journal](core_swift.json), [finalization](finalization.json), and [collector](collector_status.json). The collector writes `local_completion_verification.json` when the remote finalizer reaches its terminal verification. Rejected speculative depths remain diagnostic; no strict agreement rule was relaxed.
+Evidence: [finalization](finalization.json), [MTP grid validation](mtp_grid_validation.json), [baseline/card validation](completion_validation.json), [local completion verification](local_completion_verification.json), and [collector](collector_status.json).
 
 Software validation passed **630 regression tests**, including failures for missing MTP cells, incompatible runtimes, invalid saved depth selections and premature finalizer/collector completion. See [verification evidence](verification_evidence.json) and [test log](regression_tests.log).
 

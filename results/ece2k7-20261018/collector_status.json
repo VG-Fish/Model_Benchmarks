@@ -4,19 +4,22 @@
   "poll_seconds": 180,
   "staging": "/private/tmp/gb10-ece2k7-download",
   "remote_root": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018",
-  "state": "waiting",
-  "successful_pulls": 71,
+  "state": "finished",
+  "successful_pulls": 107,
   "failed_pulls": 2,
-  "last_attempt_utc": "2026-10-19T18:32:23+00:00",
-  "last_success_utc": "2026-10-19T18:32:25+00:00",
+  "last_attempt_utc": "2026-10-19T20:22:01+00:00",
+  "last_success_utc": "2026-10-19T20:22:05+00:00",
   "last_error": null,
   "last_copy": {
-    "copied": 6,
-    "preserved_newer_local": 3622,
-    "skipped": 152
+    "copied": 140,
+    "preserved_newer_local": 3706,
+    "skipped": 160
   },
-  "remote_status": "waiting_for_lanes",
-  "remote_updated_utc": "2026-10-19T18:32:18+00:00",
+  "remote_status": "complete",
+  "remote_updated_utc": "2026-10-19T20:20:04+00:00",
   "last_failure_utc": "2026-10-19T15:17:57+00:00",
-  "stopped_utc": "2026-10-19T15:51:04+00:00"
+  "stopped_utc": "2026-10-19T15:51:04+00:00",
+  "verification_complete": true,
+  "verification_missing": 0,
+  "mtp_grid_status": "complete"
 }

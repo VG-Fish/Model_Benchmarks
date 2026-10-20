@@ -1,0 +1,44 @@
+{
+  "lane": "large",
+  "models": {
+    "gptoss20b-mxfp4-base": {
+      "status": "submitted",
+      "job_name": "ev-add-large-gptoss20b-mxfp4-base",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--time",
+        "02:00:00",
+        "--job-name",
+        "ev-add-large-gptoss20b-mxfp4-base",
+        "--output",
+        "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/slurm/%x-%j.out",
+        "--chdir",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source/sweep/additional.sbatch",
+        "--manifest",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source/sweep/additional_models.json",
+        "--key",
+        "gptoss20b-mxfp4-base",
+        "--checkpoint-root",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/checkpoints",
+        "--results-root",
+        "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019"
+      ],
+      "submitted_epoch": 1792518348.6095347,
+      "job_id": "936"
+    },
+    "gptoss120b-mxfp4-base": {
+      "status": "waiting_download"
+    },
+    "llama3370b-nvfp4-base": {
+      "status": "waiting_download"
+    },
+    "mistralsmall4119b-nvfp4-base": {
+      "status": "waiting_download"
+    }
+  },
+  "created_epoch": 1792518048.121625,
+  "status": "waiting_job",
+  "updated_epoch": 1792518468.7863705
+}

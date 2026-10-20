@@ -1,0 +1,5 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{"key": "ornith35a3b-nvfp4-base", "status": "complete", "selected_bytes": 23458554817}
+{"key": "ministral38b-fp8-base", "status": "complete", "selected_bytes": 10454524336}
+{"key": "granite418b-fp8-base", "status": "complete", "selected_bytes": 9627043131}
+{"key": "nemo35lightning30b-nvfp4-base", "status": "complete", "selected_bytes": 21583411866}

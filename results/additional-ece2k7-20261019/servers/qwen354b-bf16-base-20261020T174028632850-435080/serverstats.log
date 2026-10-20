@@ -1,0 +1,10 @@
+{
+ "ckpt_key": "qwen354b-bf16-base",
+ "k": 0,
+ "ready": 1,
+ "startup_s": 116.2,
+ "weights_gib": 7.96,
+ "kv_tokens": 929206.0,
+ "footprint_at_ready_gib": 48.48,
+ "fp4_kernel_lines": []
+}

@@ -180,6 +180,37 @@ def test_representable_scientific_answers_keep_their_units(text, value, unit):
     assert passes(num(value, unit), text)
 
 
+def test_real_rl_answer_is_not_rejected_by_its_latex_fraction_explanation():
+    # Qwen3.5-4B's correct 100 us answer previously acquired a spurious exponent of -3470.
+    text = r"""You have identified the correct formula for the time constant in a series RL circuit: $\tau = \frac{L}{R}$.
+
+However, you mentioned using $R/L$, which is actually the reciprocal of the time constant (often denoted as $\alpha$ or $1/\tau$).
+
+Let's calculate the correct value using your given parameters:
+*   Inductance ($L$) = $47 \text{ mH} = 47 \times 10^{-3} \text{ H}$
+*   Resistance ($R$) = $470 \text{ }\Omega$
+
+$$ \tau = \frac{47 \times 10^{-3}}{470} = 1 \times 10^{-4} \text{ s} $$
+
+This converts to $100 \text{ }\mu\text{s}$.
+
+Final answer: 100 us"""
+    result = grade_answer(num(0.0001, "s", tol=0.01), text)
+    assert result["score"] == 1.0
+    assert result["detail"]["value"] == pytest.approx(0.0001)
+    assert result["detail"]["from"] == "final_segment"
+
+
+@pytest.mark.parametrize("text,values", [
+    (r"\frac{47 \times 10^{-3}}{470}", [0.047, 470.0]),
+    (r"\frac{2.2 \times 10^{3}}{1000}", [2200.0, 1000.0]),
+    (r"{12}{34}", [12.0, 34.0]),
+])
+def test_latex_group_boundaries_do_not_join_independent_numeric_tokens(text, values):
+    # A denominator or adjacent group must not become digits of the preceding exponent/number.
+    assert [quantity.value for quantity in extract_quantities(text)] == pytest.approx(values)
+
+
 def test_numeric_unit_any_and_none():
     assert passes(num(11, ""), "The gain is 1 + 10 = **11**")
     assert passes(num(11, "", pick="any"), "gain 11 V/V")

@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "scope": "Observed runtime evidence for the MoE lane; checkpoint suffixes are not compute-path guarantees.",
+  "models": {
+    "ornith35a3b-nvfp4-base": {
+      "job_id": "934",
+      "node": "c002.rowdy.rcac.purdue.edu",
+      "phase": "eval",
+      "server_log": "servers/ornith35a3b-nvfp4-base-20261020T174021663443-499076/vllm_server.log",
+      "vllm_version": "0.30.0",
+      "max_model_len": 16384,
+      "kv_cache_memory_bytes": 34359738368,
+      "kv_cache_dtype_requested": "auto",
+      "kv_cache_dtype_resolved": "fp8_e4m3",
+      "quantization_resolved": "modelopt_mixed",
+      "nvfp4_linear_kernel": "MarlinNvFp4LinearKernel",
+      "nvfp4_moe_backend": "MARLIN",
+      "fp8_linear_kernel": "FlashInferFP8ScaledMMLinearKernel",
+      "attention_backend": "FLASHINFER",
+      "gdn_prefill_kernel": "FlashInfer",
+      "gdn_decode_kernel": "cuda",
+      "checkpoint_size_gib_reported": 21.81,
+      "model_loading_memory_gib_reported": 19.52,
+      "kv_scale_warning": "KV cache scaling factor 1.0 for fp8_e4m3; retained exactly as served.",
+      "smoke_result": {"n_questions": 3, "correct": 3, "n_errors": 0, "p90_total_s": 11.4395},
+      "comparability_note": "Fixed 32 GiB KV pool is preserved, but this checkpoint auto-resolves FP8 E4M3 KV. Treat this as a supplemental serving profile when comparing with prior BF16-KV runs; it is not native W4A4 compute.",
+      "evidence": [
+        "13:41:14 [cache.py:343] Using fp8_e4m3 data type to store kv cache.",
+        "13:41:35 [core.py:123] quantization=modelopt_mixed, kv_cache_dtype=fp8_e4m3, speculative_config=None",
+        "13:41:37 [__init__.py:758] Selected FlashInferFP8ScaledMMLinearKernel for MergedColumnParallelLinear",
+        "13:41:37 [qwen_gdn_linear_attn.py:176] Using FlashInfer GDN prefill kernel",
+        "13:41:37 [qwen_gdn_linear_attn.py:528] GDN decode kernel: cuda",
+        "13:41:39 [__init__.py:1136] Using MarlinNvFp4LinearKernel for NVFP4 GEMM",
+        "13:41:39 [nvfp4.py:304] Using 'MARLIN' NvFp4 MoE backend",
+        "13:41:40 [cuda.py:538] Using FLASHINFER attention backend",
+        "13:41:41 [weight_utils.py:895] Checkpoint size: 21.81 GiB"
+      ]
+    }
+  }
+}

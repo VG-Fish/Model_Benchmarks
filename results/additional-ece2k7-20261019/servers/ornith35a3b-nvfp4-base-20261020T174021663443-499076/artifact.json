@@ -1,0 +1,79 @@
+{
+  "key": "ornith35a3b-nvfp4-base",
+  "repo_id": "ornith-ai/Ornith-1.5-35B-A3B-NVFP4",
+  "revision": "94e431d9cc47fa1986a7a1a4e9a80f7f118b03aa",
+  "format": "nvfp4",
+  "batch": 1,
+  "allow_patterns": [
+    ".quant_summary.txt",
+    "README.md",
+    "chat_template.jinja",
+    "config.json",
+    "generation_config.json",
+    "hf_quant_config.json",
+    "merges.txt",
+    "model-00001-of-00003.safetensors",
+    "model-00002-of-00003.safetensors",
+    "model-00003-of-00003.safetensors",
+    "model.safetensors.index.json",
+    "preprocessor_config.json",
+    "processor_config.json",
+    "tokenizer.json",
+    "tokenizer_config.json",
+    "video_preprocessor_config.json",
+    "vocab.json"
+  ],
+  "ignore_patterns": [
+    "*/*",
+    "*.gguf",
+    "*.bin",
+    "*.pt",
+    "*.pth",
+    "*.onnx"
+  ],
+  "launch": {
+    "family": "qwen3",
+    "mode": "off",
+    "parser": "qwen3",
+    "flags": [],
+    "env": {},
+    "request_extras": {
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      }
+    },
+    "sampling": "greedy",
+    "runtime": "pinned",
+    "tensor_parallel_size": 1,
+    "verification_status": "source_verified_gpu_initialization_pending"
+  },
+  "fallbacks": [
+    {
+      "id": "startup_memory_check",
+      "trigger": "vLLM free memory less than desired utilization",
+      "action": "drop only clean checkpoint file cache, then retry startup once with gpu utilization lower by 0.04",
+      "preserve_checkpoint": true,
+      "preserve_kv_cache_bytes": true,
+      "modify_dependencies": false
+    },
+    {
+      "id": "existing_isolated_nightly",
+      "trigger": "proven pinned-runtime architecture or kernel incompatibility",
+      "action": "retry the exact same checkpoint only in the pre-existing ctr-nightly environment, recording concrete runtime versions and launch flags in a separate run",
+      "ctr_path": "./ctr-nightly",
+      "preserve_checkpoint": true,
+      "modify_dependencies": false
+    }
+  ],
+  "sources": [
+    "https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B-NVFP4/tree/94e431d9cc47fa1986a7a1a4e9a80f7f118b03aa",
+    "https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B-NVFP4/blob/94e431d9cc47fa1986a7a1a4e9a80f7f118b03aa/README.md"
+  ],
+  "fmt": "nvfp4",
+  "source_metadata_sha256": {
+    "config.json": "319ee1293a279a57990fcfc18fdb533101ffaf264a990a7d0bcb1c3d24fc720d",
+    "tokenizer_config.json": "5186f0defcd7f232382c7f0aebcd2252d073bb921ab240e407b7ae8745d2b29b",
+    "chat_template.jinja": "182e77dd83bd8e9ca818b240b82e28f243762cd5dda32e6eef327df7b1cd107e",
+    "hf_quant_config.json": "c619bbfc5a50768332a15ef34ebb96fd3874c64301e0bc462f412920cefa46eb"
+  }
+}

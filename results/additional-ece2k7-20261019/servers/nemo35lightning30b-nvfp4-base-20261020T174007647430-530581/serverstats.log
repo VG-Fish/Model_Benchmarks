@@ -1,0 +1,14 @@
+{
+ "ckpt_key": "nemo35lightning30b-nvfp4-base",
+ "k": 0,
+ "ready": 1,
+ "startup_s": 319.5,
+ "weights_gib": 17.59,
+ "kv_tokens": 5484544.0,
+ "footprint_at_ready_gib": 59.91,
+ "fp4_kernel_lines": [
+  "(EngineCore pid=531034) INFO 10-20 13:41:34 [__init__.py:1136] Using MarlinNvFp4LinearKernel for NVFP4 GEMM",
+  "(APIServer pid=530815) INFO 10-20 13:40:43 [api_utils.py:286] non-default args: {'model_tag': '/home/gopal21/.cache/huggingface/hub/models--nvidia--NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4/snapshots/bee7596271d1495f6992ae224aefde4410e816b8', 'host': '127.0.0.1', 'port': 20933, 'model': '/home/gopal21/.cache/huggingface/hub/models--nvidia--NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4/snapshots/be",
+  "(EngineCore pid=531034) INFO 10-20 13:41:31 [core.py:123] Initializing a V1 LLM engine (v0.30.0) with config: model='/home/gopal21/.cache/huggingface/hub/models--nvidia--NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4/snapshots/bee7596271d1495f6992ae224aefde4410e816b8', speculative_config=None, tokenizer='/home/gopal21/.cache/huggingface/hub/models--nvidia--NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4/"
+ ]
+}

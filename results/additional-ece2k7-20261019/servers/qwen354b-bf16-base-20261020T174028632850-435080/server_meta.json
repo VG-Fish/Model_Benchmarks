@@ -1,0 +1,103 @@
+{
+ "ckpt_key": "qwen354b-bf16-base",
+ "k": 0,
+ "tools": 0,
+ "model_path": "/home/gopal21/.cache/huggingface/hub/models--Qwen--Qwen3.5-4B/snapshots/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+ "port": 20935,
+ "base_url": "http://127.0.0.1:20935/v1",
+ "job_id": "935",
+ "node": "c003.rowdy.rcac.purdue.edu",
+ "t_launch": 1792518037.6884763,
+ "t_ready": 1792518153.8853688,
+ "ready": 1,
+ "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/servers/qwen354b-bf16-base-20261020T174028632850-435080",
+ "startup_s": 116.2,
+ "vllm_log": {
+  "model_loading": {
+   "weights_gib": 7.96,
+   "load_s": 22.083025
+  },
+  "loading_weights": {
+   "s": 18.75
+  },
+  "kv_reserved": {
+   "initial_free_gib": 113.67,
+   "kv_reserved_gib": 32.0
+  },
+  "kv_tokens": {
+   "tokens": 929206.0
+  },
+  "max_concurrency": {
+   "tokens": 16384.0,
+   "x": 56.71
+  },
+  "init_engine": {
+   "s": 28.69
+  },
+  "log_bytes": 38528
+ },
+ "spec_decode_log": [],
+ "warnings": [
+  "(APIServer pid=435303) WARNING 10-20 13:41:17 [vllm.py:1547] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none",
+  "(APIServer pid=435303) WARNING 10-20 13:41:17 [vllm.py:1570] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.",
+  "(EngineCore pid=435616) WARNING 10-20 13:42:32 [vllm.py:1547] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none",
+  "(EngineCore pid=435616) WARNING 10-20 13:42:32 [vllm.py:1570] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.",
+  "(APIServer pid=435303) WARNING 10-20 13:45:38 [utils.py:652] [shutdown] Process manager: force killing remaining processes count=1",
+  "(APIServer pid=435303) WARNING 10-20 13:45:38 [utils.py:657] [shutdown] Process manager: force killing remaining process EngineCore pid 435616"
+ ],
+ "fp4_kernel_lines": [],
+ "mem": {
+  "n_samples": 288,
+  "interval_s": 1.05,
+  "mem_total_gib": 123.764,
+  "sys_used_idle_gib": 7.088,
+  "sys_used_at_ready_gib": 55.57,
+  "sys_used_peak_startup_gib": 55.553,
+  "sys_used_peak_bench_gib": 55.691,
+  "sys_used_peak_gib": 55.691,
+  "vllm_rss_at_ready_gib": 5.499,
+  "vllm_rss_peak_gib": 12.373,
+  "page_cache_peak_gib": 11.5,
+  "smi_apps_peak_mib": 41444.0,
+  "smi_apps_at_ready_mib": 41442.0,
+  "smi_raw_examples": [
+   "435616, 10284",
+   "435616, 21198",
+   "435616, 41440",
+   "435616, 41442",
+   "435616, 41444"
+  ],
+  "footprint_at_ready_gib": 48.48,
+  "footprint_peak_startup_gib": 48.46,
+  "footprint_peak_bench_gib": 48.6,
+  "footprint_peak_gib": 48.6
+ },
+ "serve_args": [
+  "/home/gopal21/.cache/huggingface/hub/models--Qwen--Qwen3.5-4B/snapshots/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "--served-model-name",
+  "qwen354b-bf16-base",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "20935",
+  "--max-model-len",
+  "16384",
+  "--language-model-only",
+  "--kv-cache-memory-bytes",
+  "32G",
+  "--gpu-memory-utilization",
+  "0.85",
+  "--safetensors-load-strategy",
+  "eager",
+  "--enforce-eager",
+  "--no-enable-prefix-caching",
+  "--max-num-seqs",
+  "8",
+  "--seed",
+  "0",
+  "--tensor-parallel-size",
+  "1",
+  "--reasoning-parser",
+  "qwen3"
+ ]
+}

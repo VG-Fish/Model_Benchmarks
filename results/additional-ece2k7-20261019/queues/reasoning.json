@@ -1,0 +1,76 @@
+{
+  "lane": "reasoning",
+  "models": {
+    "nemo35lightning30b-nvfp4-base": {
+      "status": "complete",
+      "job_name": "ev-add-reasoning-nemo35lightning30b-nvfp4-base",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--time",
+        "02:00:00",
+        "--job-name",
+        "ev-add-reasoning-nemo35lightning30b-nvfp4-base",
+        "--output",
+        "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/slurm/%x-%j.out",
+        "--chdir",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source/sweep/additional.sbatch",
+        "--manifest",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source/sweep/additional_models.json",
+        "--key",
+        "nemo35lightning30b-nvfp4-base",
+        "--checkpoint-root",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/checkpoints",
+        "--results-root",
+        "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019"
+      ],
+      "submitted_epoch": 1792518005.1856027,
+      "job_id": "933",
+      "accounting": [
+        "933",
+        "COMPLETED",
+        "0:0"
+      ],
+      "worker_status": "complete",
+      "error": null,
+      "finished_epoch": 1792518456.0262966
+    },
+    "lfm2526b-bf16-base": {
+      "status": "submitted",
+      "job_name": "ev-add-reasoning-lfm2526b-bf16-base",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--time",
+        "02:00:00",
+        "--job-name",
+        "ev-add-reasoning-lfm2526b-bf16-base",
+        "--output",
+        "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/slurm/%x-%j.out",
+        "--chdir",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source/sweep/additional.sbatch",
+        "--manifest",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source/sweep/additional_models.json",
+        "--key",
+        "lfm2526b-bf16-base",
+        "--checkpoint-root",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/checkpoints",
+        "--results-root",
+        "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019"
+      ],
+      "submitted_epoch": 1792518456.0320578,
+      "job_id": "937"
+    },
+    "deepseekr105288b-bf16-base": {
+      "status": "waiting_download"
+    },
+    "phi4reasoning14b-bf16-base": {
+      "status": "waiting_download"
+    }
+  },
+  "created_epoch": 1792518005.164602,
+  "status": "waiting_job",
+  "updated_epoch": 1792518456.0412169
+}

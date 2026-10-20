@@ -1,0 +1,16 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{"key": "gptoss20b-mxfp4-base", "status": "complete", "selected_bytes": 13789262904}
+{"key": "qwen354b-bf16-base", "status": "complete", "selected_bytes": 9342905899}
+{"key": "ornith15native9b-bf16-base", "status": "complete", "selected_bytes": 19329314194}
+{"key": "gemma4e4b-bf16-base", "status": "complete", "selected_bytes": 16024822159}
+{"key": "gemma4e4b-w4a16-base", "status": "complete", "selected_bytes": 11546107413}
+{"key": "lfm2526b-bf16-base", "status": "complete", "selected_bytes": 5412390990}
+{"key": "lfm2524ba2b-bf16-base", "status": "complete", "selected_bytes": 47962793555}
+{"key": "lfm2524ba2b-fp8-base", "status": "complete", "selected_bytes": 24766903651}
+{"key": "llama3370b-nvfp4-base", "status": "complete", "selected_bytes": 42726816601}
+{"key": "mistralsmall4119b-nvfp4-base", "status": "complete", "selected_bytes": 70846526807}
+{"key": "deepseekr105288b-bf16-base", "status": "complete", "selected_bytes": 16388603693}
+{"key": "gptoss120b-mxfp4-base", "status": "complete", "selected_bytes": 65276857639}
+{"key": "granite418b-bf16-base", "status": "complete", "selected_bytes": 17592998436}
+{"key": "phi4reasoning14b-bf16-base", "status": "complete", "selected_bytes": 29327870879}
+{"key": "ornith35a3b-fp8-base", "status": "complete", "selected_bytes": 39394972034}

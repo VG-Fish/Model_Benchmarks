@@ -1,0 +1,74 @@
+{
+  "key": "qwen354b-bf16-base",
+  "repo_id": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "format": "bf16",
+  "batch": 1,
+  "allow_patterns": [
+    "LICENSE",
+    "README.md",
+    "chat_template.jinja",
+    "config.json",
+    "merges.txt",
+    "model.safetensors-00001-of-00002.safetensors",
+    "model.safetensors-00002-of-00002.safetensors",
+    "model.safetensors.index.json",
+    "preprocessor_config.json",
+    "tokenizer.json",
+    "tokenizer_config.json",
+    "video_preprocessor_config.json",
+    "vocab.json"
+  ],
+  "ignore_patterns": [
+    "*/*",
+    "*.gguf",
+    "*.bin",
+    "*.pt",
+    "*.pth",
+    "*.onnx"
+  ],
+  "launch": {
+    "family": "qwen3",
+    "mode": "off",
+    "parser": "qwen3",
+    "flags": [],
+    "env": {},
+    "request_extras": {
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      }
+    },
+    "sampling": "greedy",
+    "runtime": "pinned",
+    "tensor_parallel_size": 1,
+    "verification_status": "source_verified_gpu_initialization_pending"
+  },
+  "fallbacks": [
+    {
+      "id": "startup_memory_check",
+      "trigger": "vLLM free memory less than desired utilization",
+      "action": "drop only clean checkpoint file cache, then retry startup once with gpu utilization lower by 0.04",
+      "preserve_checkpoint": true,
+      "preserve_kv_cache_bytes": true,
+      "modify_dependencies": false
+    },
+    {
+      "id": "existing_isolated_nightly",
+      "trigger": "proven pinned-runtime architecture or kernel incompatibility",
+      "action": "retry the exact same checkpoint only in the pre-existing ctr-nightly environment, recording concrete runtime versions and launch flags in a separate run",
+      "ctr_path": "./ctr-nightly",
+      "preserve_checkpoint": true,
+      "modify_dependencies": false
+    }
+  ],
+  "sources": [
+    "https://huggingface.co/Qwen/Qwen3.5-4B/tree/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+    "https://huggingface.co/Qwen/Qwen3.5-4B/blob/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a/README.md"
+  ],
+  "fmt": "bf16",
+  "source_metadata_sha256": {
+    "config.json": "ddc63e1c717afa86c865bb5e01313d89d72bb53b97ad4a8a03ba8510c0621670",
+    "tokenizer_config.json": "316230d6a809701f4db5ea8f8fc862bc3a6f3229c937c174e674ff3ca0a64ac8",
+    "chat_template.jinja": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715"
+  }
+}

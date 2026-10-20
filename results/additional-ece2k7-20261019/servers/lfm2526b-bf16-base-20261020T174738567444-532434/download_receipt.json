@@ -1,0 +1,23 @@
+{
+  "key": "lfm2526b-bf16-base",
+  "repo_id": "LiquidAI/LFM2.5-2.6B",
+  "revision": "654f9463ce32b05d0429d76fe1f580b27d4c1ac0",
+  "complete": true,
+  "status": "complete",
+  "started_utc": "2026-10-20T03:27:08.841230+00:00",
+  "selected_files": {
+    "LICENSE": 10574,
+    "README.md": 18337,
+    "chat_template.jinja": 5443,
+    "config.json": 1467,
+    "generation_config.json": 327,
+    "model-00001-of-00002.safetensors": 5329406264,
+    "model-00002-of-00002.safetensors": 65021192,
+    "model.safetensors.index.json": 21425,
+    "tokenizer.json": 17905598,
+    "tokenizer_config.json": 363
+  },
+  "selected_bytes": 5412390990,
+  "snapshot_path": "/home/gopal21/.cache/huggingface/hub/models--LiquidAI--LFM2.5-2.6B/snapshots/654f9463ce32b05d0429d76fe1f580b27d4c1ac0",
+  "finished_utc": "2026-10-20T03:27:24.028844+00:00"
+}

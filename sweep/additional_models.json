@@ -1,0 +1,1559 @@
+{
+  "schema_version": 1,
+  "description": "Nineteen additional-model test artifacts; immutable publisher revisions and explicit root serving layouts. Pinned runtime first; failures and any isolated fallback remain visible.",
+  "pinned_runtime": {
+    "vllm": "0.30.0",
+    "transformers": "5.17.0"
+  },
+  "artifacts": [
+    {
+      "key": "ornith35a3b-nvfp4-base",
+      "repo_id": "ornith-ai/Ornith-1.5-35B-A3B-NVFP4",
+      "revision": "94e431d9cc47fa1986a7a1a4e9a80f7f118b03aa",
+      "format": "nvfp4",
+      "batch": 1,
+      "allow_patterns": [
+        ".quant_summary.txt",
+        "README.md",
+        "chat_template.jinja",
+        "config.json",
+        "generation_config.json",
+        "hf_quant_config.json",
+        "merges.txt",
+        "model-00001-of-00003.safetensors",
+        "model-00002-of-00003.safetensors",
+        "model-00003-of-00003.safetensors",
+        "model.safetensors.index.json",
+        "preprocessor_config.json",
+        "processor_config.json",
+        "tokenizer.json",
+        "tokenizer_config.json",
+        "video_preprocessor_config.json",
+        "vocab.json"
+      ],
+      "ignore_patterns": [
+        "*/*",
+        "*.gguf",
+        "*.bin",
+        "*.pt",
+        "*.pth",
+        "*.onnx"
+      ],
+      "launch": {
+        "family": "qwen3",
+        "mode": "off",
+        "parser": "qwen3",
+        "flags": [],
+        "env": {},
+        "request_extras": {
+          "chat_template_kwargs": {
+            "enable_thinking": false
+          }
+        },
+        "sampling": "greedy",
+        "runtime": "pinned",
+        "tensor_parallel_size": 1,
+        "verification_status": "source_verified_gpu_initialization_pending"
+      },
+      "fallbacks": [
+        {
+          "id": "startup_memory_check",
+          "trigger": "vLLM free memory less than desired utilization",
+          "action": "drop only clean checkpoint file cache, then retry startup once with gpu utilization lower by 0.04",
+          "preserve_checkpoint": true,
+          "preserve_kv_cache_bytes": true,
+          "modify_dependencies": false
+        },
+        {
+          "id": "existing_isolated_nightly",
+          "trigger": "proven pinned-runtime architecture or kernel incompatibility",
+          "action": "retry the exact same checkpoint only in the pre-existing ctr-nightly environment, recording concrete runtime versions and launch flags in a separate run",
+          "ctr_path": "./ctr-nightly",
+          "preserve_checkpoint": true,
+          "modify_dependencies": false
+        }
+      ],
+      "sources": [
+        "https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B-NVFP4/tree/94e431d9cc47fa1986a7a1a4e9a80f7f118b03aa",
+        "https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B-NVFP4/blob/94e431d9cc47fa1986a7a1a4e9a80f7f118b03aa/README.md"
+      ],
+      "fmt": "nvfp4",
+      "source_metadata_sha256": {
+        "config.json": "319ee1293a279a57990fcfc18fdb533101ffaf264a990a7d0bcb1c3d24fc720d",
+        "tokenizer_config.json": "5186f0defcd7f232382c7f0aebcd2252d073bb921ab240e407b7ae8745d2b29b",
+        "chat_template.jinja": "182e77dd83bd8e9ca818b240b82e28f243762cd5dda32e6eef327df7b1cd107e",
+        "hf_quant_config.json": "c619bbfc5a50768332a15ef34ebb96fd3874c64301e0bc462f412920cefa46eb"
+      }
+    },
+    {
+      "key": "nemo35lightning30b-nvfp4-base",
+      "repo_id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4",
+      "revision": "bee7596271d1495f6992ae224aefde4410e816b8",
+      "format": "nvfp4",
+      "batch": 1,
+      "allow_patterns": [
+        "LICENSE",
+        "README.md",
+        "chat_template.jinja",
+        "config.json",
+        "generation_config.json",
+        "hf_quant_config.json",
+        "model-00001-of-00052.safetensors",
+        "model-00002-of-00052.safetensors",
+        "model-00003-of-00052.safetensors",
+        "model-00004-of-00052.safetensors",
+        "model-00005-of-00052.safetensors",
+        "model-00006-of-00052.safetensors",
+        "model-00007-of-00052.safetensors",
+        "model-00008-of-00052.safetensors",
+        "model-00009-of-00052.safetensors",
+        "model-00010-of-00052.safetensors",
+        "model-00011-of-00052.safetensors",
+        "model-00012-of-00052.safetensors",
+        "model-00013-of-00052.safetensors",
+        "model-00014-of-00052.safetensors",
+        "model-00015-of-00052.safetensors",
+        "model-00016-of-00052.safetensors",
+        "model-00017-of-00052.safetensors",
+        "model-00018-of-00052.safetensors",
+        "model-00019-of-00052.safetensors",
+        "model-00020-of-00052.safetensors",
+        "model-00021-of-00052.safetensors",
+        "model-00022-of-00052.safetensors",
+        "model-00023-of-00052.safetensors",
+        "model-00024-of-00052.safetensors",
+        "model-00025-of-00052.safetensors",
+        "model-00026-of-00052.safetensors",
+        "model-00027-of-00052.safetensors",
+        "model-00028-of-00052.safetensors",
+        "model-00029-of-00052.safetensors",
+        "model-00030-of-00052.safetensors",
+        "model-00031-of-00052.safetensors",
+        "model-00032-of-00052.safetensors",
+        "model-00033-of-00052.safetensors",
+        "model-00034-of-00052.safetensors",
+        "model-00035-of-00052.safetensors",
+        "model-00036-of-00052.safetensors",
+        "model-00037-of-00052.safetensors",
+        "model-00038-of-00052.safetensors",
+        "model-00039-of-00052.safetensors",
+        "model-00040-of-00052.safetensors",
+        "model-00041-of-00052.safetensors",
+        "model-00042-of-00052.safetensors",
+        "model-00043-of-00052.safetensors",
+        "model-00044-of-00052.safetensors",
+        "model-00045-of-00052.safetensors",
+        "model-00046-of-00052.safetensors",
+        "model-00047-of-00052.safetensors",
+        "model-00048-of-00052.safetensors",
+        "model-00049-of-00052.safetensors",
+        "model-00050-of-00052.safetensors",
+        "model-00051-of-00052.safetensors",
+        "model-00052-of-00052.safetensors",
+        "model.safetensors.index.json",
+        "special_tokens_map.json",
+        "tokenizer.json",
+        "tokenizer_config.json"
+      ],
+      "ignore_patterns": [
+        "*/*",
+        "*.gguf",
+        "*.bin",
+        "*.pt",
+        "*.pth",
+        "*.onnx"
+      ],
+      "launch": {
+        "family": "nemotron",
+        "mode": "off",
+        "parser": "nemotron_v3",
+        "flags": [
+          "--moe-backend",
+          "marlin",
+          "--mamba-backend",
+          "flashinfer",
+          "--mamba-cache-mode",
+          "align",
+          "--kv-cache-dtype",
+          "fp8"
+        ],
+        "env": {},
+        "request_extras": {
+          "chat_template_kwargs": {
+            "enable_thinking": false
+          }
+        },
+        "sampling": "greedy",
+        "runtime": "pinned",
+        "tensor_parallel_size": 1,
+        "profile_notes": "Publisher GB10 backend recipe with speculation/prefix cache disabled; FP8 KV is explicit and supplemental to ordinary BF16-KV comparisons.",
+        "verification_status": "source_verified_gpu_initialization_pending"
+      },
+      "fallbacks": [
+        {
+          "id": "startup_memory_check",
+          "trigger": "vLLM free memory less than desired utilization",
+          "action": "drop only clean checkpoint file cache, then retry startup once with gpu utilization lower by 0.04",
+          "preserve_checkpoint": true,
+          "preserve_kv_cache_bytes": true,
+          "modify_dependencies": false
+        },
+        {
+          "id": "existing_isolated_nightly",
+          "trigger": "proven pinned-runtime architecture or kernel incompatibility",
+          "action": "retry the exact same checkpoint only in the pre-existing ctr-nightly environment, recording concrete runtime versions and launch flags in a separate run",
+          "ctr_path": "./ctr-nightly",
+          "preserve_checkpoint": true,
+          "modify_dependencies": false
+        }
+      ],
+      "sources": [
+        "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4/tree/bee7596271d1495f6992ae224aefde4410e816b8",
+        "https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4/blob/bee7596271d1495f6992ae224aefde4410e816b8/README.md"
+      ],
+      "fmt": "nvfp4",
+      "source_metadata_sha256": {
+        "config.json": "f1d98b530846087dc08b574a219713a94f945bf6583dc7230a19ebf1e8c50933",
+        "tokenizer_config.json": "10f93eabcb9b1602fbb991d6308e787ce1df28ee9cd7a1c6d1e8c3f338b957bc",
+        "chat_template.jinja": "58933db77d3099b4f78c55a38347a72e1ea05b97d6bd8f38775303dc0194e0a9",
+        "hf_quant_config.json": "529a5a524399ff5b68aabf8564db60b2fc62ad0a84b9c5038efc220c375e0938"
+      }
+    },
+    {
+      "key": "qwen354b-bf16-base",
+      "repo_id": "Qwen/Qwen3.5-4B",
+      "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+      "format": "bf16",
+      "batch": 1,
+      "allow_patterns": [
+        "LICENSE",
+        "README.md",
+        "chat_template.jinja",
+        "config.json",
+        "merges.txt",
+        "model.safetensors-00001-of-00002.safetensors",
+        "model.safetensors-00002-of-00002.safetensors",
+        "model.safetensors.index.json",
+        "preprocessor_config.json",
+        "tokenizer.json",
+        "tokenizer_config.json",
+        "video_preprocessor_config.json",
+        "vocab.json"
+      ],
+      "ignore_patterns": [
+        "*/*",
+        "*.gguf",
+        "*.bin",
+        "*.pt",
+        "*.pth",
+        "*.onnx"
+      ],
+      "launch": {
+        "family": "qwen3",
+        "mode": "off",
+        "parser": "qwen3",
+        "flags": [],
+        "env": {},
+        "request_extras": {
+          "chat_template_kwargs": {
+            "enable_thinking": false
+          }
+        },
+        "sampling": "greedy",
+        "runtime": "pinned",
+        "tensor_parallel_size": 1,
+        "verification_status": "source_verified_gpu_initialization_pending"
+      },
+      "fallbacks": [
+        {
+          "id": "startup_memory_check",
+          "trigger": "vLLM free memory less than desired utilization",
+          "action": "drop only clean checkpoint file cache, then retry startup once with gpu utilization lower by 0.04",
+          "preserve_checkpoint": true,
+          "preserve_kv_cache_bytes": true,
+          "modify_dependencies": false
+        },
+        {
+          "id": "existing_isolated_nightly",
+          "trigger": "proven pinned-runtime architecture or kernel incompatibility",
+          "action": "retry the exact same checkpoint only in the pre-existing ctr-nightly environment, recording concrete runtime versions and launch flags in a separate run",
+          "ctr_path": "./ctr-nightly",
+          "preserve_checkpoint": true,
+          "modify_dependencies": false
+        }
+      ],
+      "sources": [
+        "https://huggingface.co/Qwen/Qwen3.5-4B/tree/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+        "https://huggingface.co/Qwen/Qwen3.5-4B/blob/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a/README.md"
+      ],
+      "fmt": "bf16",
+      "source_metadata_sha256": {
+        "config.json": "ddc63e1c717afa86c865bb5e01313d89d72bb53b97ad4a8a03ba8510c0621670",
+        "tokenizer_config.json": "316230d6a809701f4db5ea8f8fc862bc3a6f3229c937c174e674ff3ca0a64ac8",
+        "chat_template.jinja": "a4aee8afcf2e0711942cf848899be66016f8d14a889ff9ede07bca099c28f715"
+      }
+    },
+    {
+      "key": "ministral38b-fp8-base",
+      "repo_id": "mistralai/Ministral-3-8B-Instruct-2512",
+      "revision": "5b26027e7b19eeb4b7352e1fed3926375dd2cb4d",
+      "format": "fp8",
+      "batch": 1,
+      "allow_patterns": [
+        "README.md",
+        "SYSTEM_PROMPT.txt",
+        "chat_template.jinja",
+        "config.json",
+        "consolidated.safetensors",
+        "generation_config.json",
+        "params.json",
+        "processor_config.json",
+        "tekken.json",
+        "tokenizer.json",
+        "tokenizer_config.json"
+      ],
+      "ignore_patterns": [
+        "*/*",
+        "*.gguf",
+        "*.bin",
+        "*.pt",
+        "*.pth",
+        "*.onnx"
+      ],
+      "launch": {
+        "family": "mistral",
+        "mode": "direct",
+        "parser": "none",
+        "flags": [
+          "--tokenizer-mode",
+          "mistral",
+          "--config-format",
+          "mistral",
+          "--load-format",
+          "mistral"
+        ],
+        "env": {},
+        "request_extras": {},
+        "sampling": "greedy",
+        "runtime": "pinned",
+        "tensor_parallel_size": 1,
+        "verification_status": "source_verified_gpu_initialization_pending"
+      },
+      "fallbacks": [
+        {
+          "id": "startup_memory_check",
+          "trigger": "vLLM free memory less than desired utilization",
+          "action": "drop only clean checkpoint file cache, then retry startup once with gpu utilization lower by 0.04",
+          "preserve_checkpoint": true,
+          "preserve_kv_cache_bytes": true,
+          "modify_dependencies": false
+        },
+        {
+          "id": "existing_isolated_nightly",
+          "trigger": "proven pinned-runtime architecture or kernel incompatibility",
+          "action": "retry the exact same checkpoint only in the pre-existing ctr-nightly environment, recording concrete runtime versions and launch flags in a separate run",
+          "ctr_path": "./ctr-nightly",
+          "preserve_checkpoint": true,
+          "modify_dependencies": false
+        }
+      ],
+      "sources": [
+        "https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512/tree/5b26027e7b19eeb4b7352e1fed3926375dd2cb4d",
+        "https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512/blob/5b26027e7b19eeb4b7352e1fed3926375dd2cb4d/README.md"
+      ],
+      "fmt": "fp8",
+      "source_metadata_sha256": {
+        "config.json": "196c38570bb4bc8168a59cc0189c9a9b9974be8dcca6b46dfc109dbd250c01aa",
+        "params.json": "3d7e9a056d06e624e5b2fa81c74c4c58640cd8449f4f864c5da8133118a0b96d",
+        "tokenizer_config.json": "4a05af595aa11c3436d3b68a616219ae99b303426f708a12b31bc9ce32530728",
+        "chat_template.jinja": "74eeb55fd3341286ec3fd44e902b7120721acc81cd394e96b431f85e93a1ea56"
+      }
+    },
+    {
+      "key": "granite418b-fp8-base",
+      "repo_id": "ibm-granite/granite-4.1-8b-fp8",
+      "revision": "070021b3608433b6107a00733d561c9779b9937e",
+      "format": "fp8",
+      "batch": 1,
+      "allow_patterns": [
+        "README.md",
+        "chat_template.jinja",
+        "config.json",
+        "generation_config.json",
+        "merges.txt",
+        "model-00001-of-00002.safetensors",
+        "model-00002-of-00002.safetensors",
+        "model.safetensors.index.json",
+        "special_tokens_map.json",
+        "tokenizer.json",
+        "tokenizer_config.json",
+        "vocab.json"
+      ],
+      "ignore_patterns": [
+        "*/*",
+        "*.gguf",
+        "*.bin",
+        "*.pt",
+        "*.pth",
+        "*.onnx"
+      ],
+      "launch": {
+        "family": "granite",
+        "mode": "direct",
+        "parser": "none",
+        "flags": [],
+        "env": {},
+        "request_extras": {},
+        "sampling": "greedy",
+        "runtime": "pinned",
+        "tensor_parallel_size": 1,
+        "verification_status": "source_verified_gpu_initialization_pending"
+      },
+      "fallbacks": [
+        {
+          "id": "startup_memory_check",
+          "trigger": "vLLM free memory less than desired utilization",
+          "action": "drop only clean checkpoint file cache, then retry startup once with gpu utilization lower by 0.04",
+          "preserve_checkpoint": true,
+          "preserve_kv_cache_bytes": true,
+          "modify_dependencies": false
+        },
+        {
+          "id": "existing_isolated_nightly",
+          "trigger": "proven pinned-runtime architecture or kernel incompatibility",
+          "action": "retry the exact same checkpoint only in the pre-existing ctr-nightly environment, recording concrete runtime versions and launch flags in a separate run",
+          "ctr_path": "./ctr-nightly",
+          "preserve_checkpoint": true,
+          "modify_dependencies": false
+        }
+      ],
+      "sources": [
+        "https://huggingface.co/ibm-granite/granite-4.1-8b-fp8/tree/070021b3608433b6107a00733d561c9779b9937e",
+        "https://huggingface.co/ibm-granite/granite-4.1-8b-fp8/blob/070021b3608433b6107a00733d561c9779b9937e/README.md"
+      ],
+      "fmt": "fp8",
+      "source_metadata_sha256": {
+        "config.json": "c35aed2f3b28f3dd0fbd91ddaeffb69b0218b8dd1643dabad883d3575c8eba30",
+        "tokenizer_config.json": "a5ec5daab12ba090a90f3dd169c8f9c275557013a87b9c1258dc7cb497a35c86",
+        "chat_template.jinja": "fed2756d2d24e127b951dcf139d0b03ab7db8ef23a456128ebc9c2db4901d476"
+      }
+    },
+    {
+      "key": "gptoss20b-mxfp4-base",
+      "repo_id": "openai/gpt-oss-20b",
+      "revision": "6cee5e81ee83917806bbde320786a8fb61efebee",
+      "format": "mxfp4",
+      "batch": 1,
+      "allow_patterns": [
+        "LICENSE",
+        "README.md",
+        "chat_template.jinja",
+        "config.json",
+        "generation_config.json",
+        "model-00000-of-00002.safetensors",
+        "model-00001-of-00002.safetensors",
+        "model-00002-of-00002.safetensors",
+        "model.safetensors.index.json",
+        "special_tokens_map.json",
+        "tokenizer.json",
+        "tokenizer_config.json"
+      ],
+      "ignore_patterns": [
+        "*/*",
+        "*.gguf",
+        "*.bin",
+        "*.pt",
+        "*.pth",
+        "*.onnx"
+      ],
+      "launch": {
+        "family": "gpt_oss",
+        "mode": "native-low",
+        "parser": "openai_gptoss",
+        "flags": [],
+        "env": {},
+        "request_extras": {
+          "reasoning_effort": "low",
+          "chat_template_kwargs": {
+            "reasoning_effort": "low"
+          }
+        },
+        "sampling": "greedy",
+        "runtime": "pinned",
+        "tensor_parallel_size": 1,
+        "profile_notes": "Native low reasoning in Harmony. Tagged parser boundary methods return True; a requested thinking_token_budget is not verified as enforced. The 6144-token overall output limit remains the hard bound.",
+        "verification_status": "source_verified_gpu_initialization_pending"
+      },
+      "fallbacks": [
+        {
+          "id": "startup_memory_check",
+          "trigger": "vLLM free memory less than desired utilization",
+          "action": "drop only clean checkpoint file cache, then retry startup once with gpu utilization lower by 0.04",
+          "preserve_checkpoint": true,
+          "preserve_kv_cache_bytes": true,
+          "modify_dependencies": false
+        },
+        {
+          "id": "existing_isolated_nightly",
+          "trigger": "proven pinned-runtime architecture or kernel incompatibility",
+          "action": "retry the exact same checkpoint only in the pre-existing ctr-nightly environment, recording concrete runtime versions and launch flags in a separate run",
+          "ctr_path": "./ctr-nightly",
+          "preserve_checkpoint": true,
+          "modify_dependencies": false
+        }
+      ],
+      "sources": [
+        "https://huggingface.co/openai/gpt-oss-20b/tree/6cee5e81ee83917806bbde320786a8fb61efebee",
+        "https://huggingface.co/openai/gpt-oss-20b/blob/6cee5e81ee83917806bbde320786a8fb61efebee/README.md"
+      ],
+      "fmt": "mxfp4",
+      "source_metadata_sha256": {
+        "config.json": "3a2a26ded679375b7928ddeca59764df7cea83220c1961035f6d6e232659e9ce",
+        "tokenizer_config.json": "9279e942392b742d633c7adbb89ebe002c98399db8926a7af5125c726f404070",
+        "chat_template.jinja": "a4c9919cbbd4acdd51ccffe22da049264b1b73e59055fa58811a99efbd7c8146"
+      }
+    },
+    {
+      "key": "ornith15native9b-bf16-base",
+      "repo_id": "ornith-ai/Ornith-1.5-9B",
+      "revision": "489cb97981b8654bcfcf30ce1f94ed1b62e07b53",
+      "format": "bf16",
+      "batch": 1,
+      "allow_patterns": [
+        "README.md",
+        "chat_template.jinja",
+        "config.json",
+        "merges.txt",
+        "model-00001-of-00004.safetensors",
+        "model-00002-of-00004.safetensors",
+        "model-00003-of-00004.safetensors",
+        "model-00004-of-00004.safetensors",
+        "model.safetensors.index.json",
+        "preprocessor_config.json",
+        "processor_config.json",
+        "tokenizer.json",
+        "tokenizer_config.json",
+        "video_preprocessor_config.json",
+        "vocab.json"
+      ],
+      "ignore_patterns": [
+        "*/*",
+        "*.gguf",
+        "*.bin",
+        "*.pt",
+        "*.pth",
+        "*.onnx"
+      ],
+      "launch": {
+        "family": "qwen3",
+        "mode": "off",
+        "parser": "qwen3",
+        "flags": [],
+        "env": {},
+        "request_extras": {
+          "chat_template_kwargs": {
+            "enable_thinking": false
+          }
+        },
+        "sampling": "greedy",
+        "runtime": "pinned",
+        "tensor_parallel_size": 1,
+        "verification_status": "source_verified_gpu_initialization_pending"
+      },
+      "fallbacks": [
+        {
+          "id": "startup_memory_check",
+          "trigger": "vLLM free memory less than desired utilization",
+          "action": "drop only clean checkpoint file cache, then retry startup once with gpu utilization lower by 0.04",
+          "preserve_checkpoint": true,
+          "preserve_kv_cache_bytes": true,
+          "modify_dependencies": false
+        },
+        {
+          "id": "existing_isolated_nightly",
+          "trigger": "proven pinned-runtime architecture or kernel incompatibility",
+          "action": "retry the exact same checkpoint only in the pre-existing ctr-nightly environment, recording concrete runtime versions and launch flags in a separate run",
+          "ctr_path": "./ctr-nightly",
+          "preserve_checkpoint": true,
+          "modify_dependencies": false
+        }
+      ],
+      "sources": [
+        "https://huggingface.co/ornith-ai/Ornith-1.5-9B/tree/489cb97981b8654bcfcf30ce1f94ed1b62e07b53",
+        "https://huggingface.co/ornith-ai/Ornith-1.5-9B/blob/489cb97981b8654bcfcf30ce1f94ed1b62e07b53/README.md"
+      ],
+      "fmt": "bf16",
+      "source_metadata_sha256": {
+        "config.json": "1f1b3751c38f16a63340df90a55e870bef0f0b2968d833825a605b7cf930a313",
+        "tokenizer_config.json": "316230d6a809701f4db5ea8f8fc862bc3a6f3229c937c174e674ff3ca0a64ac8",
+        "chat_template.jinja": "9dd2fbd270feaa1fbef2d4f634d7887c9c506e3bde140f8e7351c8944e8fd235"
+      }
+    },
+    {
+      "key": "gemma4e4b-bf16-base",
+      "repo_id": "google/gemma-4-E4B-it",
+      "revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+      "format": "bf16",
+      "fmt": "bf16",
+      "batch": 2,
+      "allow_patterns": [
+        "README.md",
+        "chat_template.jinja",
+        "config.json",
+        "generation_config.json",
+        "model.safetensors",
+        "processor_config.json",
+        "tokenizer.json",
+        "tokenizer_config.json"
+      ],
+      "ignore_patterns": [
+        "*/*",
+        "*.gguf",
+        "*.bin",
+        "*.pt",
+        "*.pth",
+        "*.onnx"
+      ],
+      "launch": {
+        "family": "gemma4",
+        "mode": "off",
+        "parser": "gemma4",
+        "flags": [],
+        "env": {},
+        "request_extras": {
+          "chat_template_kwargs": {
+            "enable_thinking": false
+          }
+        },
+        "sampling": "greedy",
+        "runtime": "pinned",
+        "tensor_parallel_size": 1,
+        "verification_status": "source_verified_gpu_initialization_pending"
+      },
+      "fallbacks": [
+        {
+          "id": "startup_memory_check",
+          "trigger": "vLLM free memory less than desired utilization",
+          "action": "drop only clean checkpoint file cache, then retry startup once with gpu utilization lower by 0.04",
+          "preserve_checkpoint": true,
+          "preserve_kv_cache_bytes": true,
+          "modify_dependencies": false
+        },
+        {
+          "id": "existing_isolated_nightly",
+          "trigger": "proven pinned-runtime architecture or kernel incompatibility",
+          "action": "retry the exact same checkpoint only in the pre-existing ctr-nightly environment, recording concrete runtime versions and launch flags in a separate run",
+          "ctr_path": "./ctr-nightly",
+          "preserve_checkpoint": true,
+          "modify_dependencies": false
+        }
+      ],
+      "sources": [
+        "https://huggingface.co/google/gemma-4-E4B-it/tree/ee0ef6023621cff504d758262d4e04895a5af4a2",
+        "https://huggingface.co/google/gemma-4-E4B-it/blob/ee0ef6023621cff504d758262d4e04895a5af4a2/README.md"
+      ],
+      "source_metadata_sha256": {
+        "config.json": "33b10c02df3c2e8536cf323d29d53262aaa2f4d11dbe19bc729373fbe90295d4",
+        "tokenizer_config.json": "9f4fec4b1dc6ecddf8f4a92e9caea5971c0e67d81309f3f9066a2bee8c362633",
+        "chat_template.jinja": "0a2c8073c878ab1da004bee933a998606537bbb62016310352c7285c3f01c5b5"
+      }
+    },
+    {
+      "key": "gemma4e4b-w4a16-base",
+      "repo_id": "google/gemma-4-E4B-it-qat-w4a16-ct",
+      "revision": "6cd26aaa2357fb2bad8c51699a7558a4d1a965bb",
+      "format": "w4a16",
+      "fmt": "w4a16",
+      "batch": 2,
+      "allow_patterns": [
+        "README.md",
+        "chat_template.jinja",
+        "config.json",
+        "generation_config.json",
+        "model.safetensors",
+        "processor_config.json",
+        "tokenizer.json",
+        "tokenizer_config.json"
+      ],
+      "ignore_patterns": [
+        "*/*",
+        "*.gguf",
+        "*.bin",
+        "*.pt",
+        "*.pth",
+        "*.onnx"
+      ],
+      "launch": {
+        "family": "gemma4",
+        "mode": "off",
+        "parser": "gemma4",
+        "flags": [],
+        "env": {},
+        "request_extras": {
+          "chat_template_kwargs": {
+            "enable_thinking": false
+          }
+        },
+        "sampling": "greedy",
+        "runtime": "pinned",
+        "tensor_parallel_size": 1,
+        "verification_status": "source_verified_gpu_initialization_pending"
+      },
+      "fallbacks": [
+        {
+          "id": "startup_memory_check",
+          "trigger": "vLLM free memory less than desired utilization",
+          "action": "drop only clean checkpoint file cache, then retry startup once with gpu utilization lower by 0.04",
+          "preserve_checkpoint": true,
+          "preserve_kv_cache_bytes": true,
+          "modify_dependencies": false
+        },
+        {
+          "id": "existing_isolated_nightly",
+          "trigger": "proven pinned-runtime architecture or kernel incompatibility",
+          "action": "retry the exact same checkpoint only in the pre-existing ctr-nightly environment, recording concrete runtime versions and launch flags in a separate run",
+          "ctr_path": "./ctr-nightly",
+          "preserve_checkpoint": true,
+          "modify_dependencies": false
+        }
+      ],
+      "sources": [
+        "https://huggingface.co/google/gemma-4-E4B-it-qat-w4a16-ct/tree/6cd26aaa2357fb2bad8c51699a7558a4d1a965bb",
+        "https://huggingface.co/google/gemma-4-E4B-it-qat-w4a16-ct/blob/6cd26aaa2357fb2bad8c51699a7558a4d1a965bb/README.md"
+      ],
+      "source_metadata_sha256": {
+        "config.json": "7f0cd2d17bdb0d5adc6db8e7168bb9a9aa68a6c4ad879d80ecf83e6819c893d3",
+        "tokenizer_config.json": "b8045a4576903e86903291d5cbdd4adfc8859e9ce3c98621bdbd957f73ed394b",
+        "chat_template.jinja": "0a2c8073c878ab1da004bee933a998606537bbb62016310352c7285c3f01c5b5"
+      }
+    },
+    {
+      "key": "lfm2524ba2b-bf16-base",
+      "repo_id": "LiquidAI/LFM2.5-24B-A2B",
+      "revision": "1769516ac588c4c558089c94f27d96b0dc67b183",
+      "format": "bf16",
+      "fmt": "bf16",
+      "batch": 2,
+      "allow_patterns": [
+        "LICENSE",
+        "README.md",
+        "chat_template.jinja",
+        "config.json",
+        "generation_config.json",
+        "model-00001-of-00010.safetensors",
+        "model-00002-of-00010.safetensors",
+        "model-00003-of-00010.safetensors",
+        "model-00004-of-00010.safetensors",
+        "model-00005-of-00010.safetensors",
+        "model-00006-of-00010.safetensors",
+        "model-00007-of-00010.safetensors",
+        "model-00008-of-00010.safetensors",
+        "model-00009-of-00010.safetensors",
+        "model-00010-of-00010.safetensors",
+        "model.safetensors.index.json",
+        "tokenizer.json",
+        "tokenizer_config.json"
+      ],
+      "ignore_patterns": [
+        "*/*",
+        "*.gguf",
+        "*.bin",
+        "*.pt",
+        "*.pth",
+        "*.onnx"
+      ],
+      "launch": {
+        "family": "lfm2",
+        "mode": "native",
+        "parser": "qwen3",
+        "flags": [],
+        "env": {},
+        "request_extras": {},
+        "sampling": "greedy",
+        "runtime": "pinned",
+        "tensor_parallel_size": 1,
+        "verification_status": "source_verified_gpu_initialization_pending"
+      },
+      "fallbacks": [
+        {
+          "id": "startup_memory_check",
+          "trigger": "vLLM free memory less than desired utilization",
+          "action": "drop only clean checkpoint file cache, then retry startup once with gpu utilization lower by 0.04",
+          "preserve_checkpoint": true,
+          "preserve_kv_cache_bytes": true,
+          "modify_dependencies": false
+        },
+        {
+          "id": "existing_isolated_nightly",
+          "trigger": "proven pinned-runtime architecture or kernel incompatibility",
+          "action": "retry the exact same checkpoint only in the pre-existing ctr-nightly environment, recording concrete runtime versions and launch flags in a separate run",
+          "ctr_path": "./ctr-nightly",
+          "preserve_checkpoint": true,
+          "modify_dependencies": false
+        },
+        {
+          "id": "smaller_kv_pool",
+          "trigger": "measured model-loading or KV allocation OOM after page-cache recovery",
+          "action": "evaluate a separately named supplemental profile with 16G KV; do not silently change the 32G comparison",
+          "kv_cache_memory_bytes": "16G",
+          "capacity_comparable_to_32g": false,
+          "modify_dependencies": false
+        }
+      ],
+      "sources": [
+        "https://huggingface.co/LiquidAI/LFM2.5-24B-A2B/tree/1769516ac588c4c558089c94f27d96b0dc67b183",
+        "https://huggingface.co/LiquidAI/LFM2.5-24B-A2B/blob/1769516ac588c4c558089c94f27d96b0dc67b183/README.md"
+      ],
+      "source_metadata_sha256": {
+        "config.json": "b0c46662afe3881e49cf542e683bf5ea8a5e0b780a429b6141a48defc33531bf",
+        "tokenizer_config.json": "11f1de897317b489dd09199284528382eeb17f566398b16e2039bb2266d26b09",
+        "chat_template.jinja": "ea663864491de7ade391839479860ca95541f892f72665c73251fbd4643b1bef"
+      }
+    },
+    {
+      "key": "lfm2524ba2b-fp8-base",
+      "repo_id": "LiquidAI/LFM2.5-24B-A2B-FP8",
+      "revision": "f54bf39547fd5b7955abb9fe8d1b151e31fbbddb",
+      "format": "fp8",
+      "fmt": "fp8",
+      "batch": 2,
+      "allow_patterns": [
+        "LICENSE",
+        "README.md",
+        "chat_template.jinja",
+        "config.json",
+        "conversion_manifest.json",
+        "generation_config.json",
+        "model-00001-of-00010.safetensors",
+        "model-00002-of-00010.safetensors",
+        "model-00003-of-00010.safetensors",
+        "model-00004-of-00010.safetensors",
+        "model-00005-of-00010.safetensors",
+        "model-00006-of-00010.safetensors",
+        "model-00007-of-00010.safetensors",
+        "model-00008-of-00010.safetensors",
+        "model-00009-of-00010.safetensors",
+        "model-00010-of-00010.safetensors",
+        "model.safetensors.index.json",
+        "tokenizer.json",
+        "tokenizer_config.json"
+      ],
+      "ignore_patterns": [
+        "*/*",
+        "*.gguf",
+        "*.bin",
+        "*.pt",
+        "*.pth",
+        "*.onnx"
+      ],
+      "launch": {
+        "family": "lfm2",
+        "mode": "native",
+        "parser": "qwen3",
+        "flags": [],
+        "env": {},
+        "request_extras": {},
+        "sampling": "greedy",
+        "runtime": "pinned",
+        "tensor_parallel_size": 1,
+        "verification_status": "source_verified_gpu_initialization_pending"
+      },
+      "fallbacks": [
+        {
+          "id": "startup_memory_check",
+          "trigger": "vLLM free memory less than desired utilization",
+          "action": "drop only clean checkpoint file cache, then retry startup once with gpu utilization lower by 0.04",
+          "preserve_checkpoint": true,
+          "preserve_kv_cache_bytes": true,
+          "modify_dependencies": false
+        },
+        {
+          "id": "existing_isolated_nightly",
+          "trigger": "proven pinned-runtime architecture or kernel incompatibility",
+          "action": "retry the exact same checkpoint only in the pre-existing ctr-nightly environment, recording concrete runtime versions and launch flags in a separate run",
+          "ctr_path": "./ctr-nightly",
+          "preserve_checkpoint": true,
+          "modify_dependencies": false
+        }
+      ],
+      "sources": [
+        "https://huggingface.co/LiquidAI/LFM2.5-24B-A2B-FP8/tree/f54bf39547fd5b7955abb9fe8d1b151e31fbbddb",
+        "https://huggingface.co/LiquidAI/LFM2.5-24B-A2B-FP8/blob/f54bf39547fd5b7955abb9fe8d1b151e31fbbddb/README.md"
+      ],
+      "source_metadata_sha256": {
+        "config.json": "800080c0870af45ccce6002e8974131ca30994aa321895af09e24e87c97d7e24",
+        "tokenizer_config.json": "11f1de897317b489dd09199284528382eeb17f566398b16e2039bb2266d26b09",
+        "chat_template.jinja": "ea663864491de7ade391839479860ca95541f892f72665c73251fbd4643b1bef"
+      }
+    },
+    {
+      "key": "lfm2526b-bf16-base",
+      "repo_id": "LiquidAI/LFM2.5-2.6B",
+      "revision": "654f9463ce32b05d0429d76fe1f580b27d4c1ac0",
+      "format": "bf16",
+      "fmt": "bf16",
+      "batch": 2,
+      "allow_patterns": [
+        "LICENSE",
+        "README.md",
+        "chat_template.jinja",
+        "config.json",
+        "generation_config.json",
+        "model-00001-of-00002.safetensors",
+        "model-00002-of-00002.safetensors",
+        "model.safetensors.index.json",
+        "tokenizer.json",
+        "tokenizer_config.json"
+      ],
+      "ignore_patterns": [
+        "*/*",
+        "*.gguf",
+        "*.bin",
+        "*.pt",
+        "*.pth",
+        "*.onnx"
+      ],
+      "launch": {
+        "family": "lfm2",
+        "mode": "native",
+        "parser": "qwen3",
+        "flags": [],
+        "env": {},
+        "request_extras": {},
+        "sampling": "greedy",
+        "runtime": "pinned",
+        "tensor_parallel_size": 1,
+        "verification_status": "source_verified_gpu_initialization_pending"
+      },
+      "fallbacks": [
+        {
+          "id": "startup_memory_check",
+          "trigger": "vLLM free memory less than desired utilization",
+          "action": "drop only clean checkpoint file cache, then retry startup once with gpu utilization lower by 0.04",
+          "preserve_checkpoint": true,
+          "preserve_kv_cache_bytes": true,
+          "modify_dependencies": false
+        },
+        {
+          "id": "existing_isolated_nightly",
+          "trigger": "proven pinned-runtime architecture or kernel incompatibility",
+          "action": "retry the exact same checkpoint only in the pre-existing ctr-nightly environment, recording concrete runtime versions and launch flags in a separate run",
+          "ctr_path": "./ctr-nightly",
+          "preserve_checkpoint": true,
+          "modify_dependencies": false
+        }
+      ],
+      "sources": [
+        "https://huggingface.co/LiquidAI/LFM2.5-2.6B/tree/654f9463ce32b05d0429d76fe1f580b27d4c1ac0",
+        "https://huggingface.co/LiquidAI/LFM2.5-2.6B/blob/654f9463ce32b05d0429d76fe1f580b27d4c1ac0/README.md"
+      ],
+      "source_metadata_sha256": {
+        "config.json": "480f63fa8e1efa534ae8b92774b3b53b8d6812d62a726e9ecfc866933662f273",
+        "tokenizer_config.json": "11f1de897317b489dd09199284528382eeb17f566398b16e2039bb2266d26b09",
+        "chat_template.jinja": "ea663864491de7ade391839479860ca95541f892f72665c73251fbd4643b1bef"
+      }
+    },
+    {
+      "key": "llama3370b-nvfp4-base",
+      "repo_id": "nvidia/Llama-3.3-70B-Instruct-NVFP4",
+      "revision": "f792b707002f2c613e0729c6b37bbcedc4efa94e",
+      "format": "nvfp4",
+      "fmt": "nvfp4",
+      "batch": 2,
+      "allow_patterns": [
+        "README.md",
+        "config.json",
+        "generation_config.json",
+        "hf_quant_config.json",
+        "model-00001-of-00009.safetensors",
+        "model-00002-of-00009.safetensors",
+        "model-00003-of-00009.safetensors",
+        "model-00004-of-00009.safetensors",
+        "model-00005-of-00009.safetensors",
+        "model-00006-of-00009.safetensors",
+        "model-00007-of-00009.safetensors",
+        "model-00008-of-00009.safetensors",
+        "model-00009-of-00009.safetensors",
+        "model.safetensors.index.json",
+        "special_tokens_map.json",
+        "tokenizer.json",
+        "tokenizer_config.json"
+      ],
+      "ignore_patterns": [
+        "*/*",
+        "*.gguf",
+        "*.bin",
+        "*.pt",
+        "*.pth",
+        "*.onnx"
+      ],
+      "launch": {
+        "family": "llama",
+        "mode": "direct",
+        "parser": "none",
+        "flags": [],
+        "env": {},
+        "request_extras": {},
+        "sampling": "greedy",
+        "runtime": "pinned",
+        "tensor_parallel_size": 1,
+        "verification_status": "source_verified_gpu_initialization_pending"
+      },
+      "fallbacks": [
+        {
+          "id": "startup_memory_check",
+          "trigger": "vLLM free memory less than desired utilization",
+          "action": "drop only clean checkpoint file cache, then retry startup once with gpu utilization lower by 0.04",
+          "preserve_checkpoint": true,
+          "preserve_kv_cache_bytes": true,
+          "modify_dependencies": false
+        },
+        {
+          "id": "existing_isolated_nightly",
+          "trigger": "proven pinned-runtime architecture or kernel incompatibility",
+          "action": "retry the exact same checkpoint only in the pre-existing ctr-nightly environment, recording concrete runtime versions and launch flags in a separate run",
+          "ctr_path": "./ctr-nightly",
+          "preserve_checkpoint": true,
+          "modify_dependencies": false
+        },
+        {
+          "id": "smaller_kv_pool",
+          "trigger": "measured model-loading or KV allocation OOM after page-cache recovery",
+          "action": "evaluate a separately named supplemental profile with 16G KV; do not silently change the 32G comparison",
+          "kv_cache_memory_bytes": "16G",
+          "capacity_comparable_to_32g": false,
+          "modify_dependencies": false
+        }
+      ],
+      "sources": [
+        "https://huggingface.co/nvidia/Llama-3.3-70B-Instruct-NVFP4/tree/f792b707002f2c613e0729c6b37bbcedc4efa94e",
+        "https://huggingface.co/nvidia/Llama-3.3-70B-Instruct-NVFP4/blob/f792b707002f2c613e0729c6b37bbcedc4efa94e/README.md"
+      ],
+      "source_metadata_sha256": {
+        "config.json": "e7cbee89103cc488ef55c142c2a2a376ea00ce67b49c3ae9282d944107d97c33",
+        "tokenizer_config.json": "5c756ad6048c884974a331963ae3c3e1624b548a11174dadda02a69041c87352",
+        "hf_quant_config.json": "83aec68f59d6d62bf3c43feb439eac248202b017f1aa014450e57af9a55e7282"
+      }
+    },
+    {
+      "key": "gptoss120b-mxfp4-base",
+      "repo_id": "openai/gpt-oss-120b",
+      "revision": "b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
+      "format": "mxfp4",
+      "fmt": "mxfp4",
+      "batch": 2,
+      "allow_patterns": [
+        "LICENSE",
+        "README.md",
+        "chat_template.jinja",
+        "config.json",
+        "generation_config.json",
+        "model-00000-of-00014.safetensors",
+        "model-00001-of-00014.safetensors",
+        "model-00002-of-00014.safetensors",
+        "model-00003-of-00014.safetensors",
+        "model-00004-of-00014.safetensors",
+        "model-00005-of-00014.safetensors",
+        "model-00006-of-00014.safetensors",
+        "model-00007-of-00014.safetensors",
+        "model-00008-of-00014.safetensors",
+        "model-00009-of-00014.safetensors",
+        "model-00010-of-00014.safetensors",
+        "model-00011-of-00014.safetensors",
+        "model-00012-of-00014.safetensors",
+        "model-00013-of-00014.safetensors",
+        "model-00014-of-00014.safetensors",
+        "model.safetensors.index.json",
+        "special_tokens_map.json",
+        "tokenizer.json",
+        "tokenizer_config.json"
+      ],
+      "ignore_patterns": [
+        "*/*",
+        "*.gguf",
+        "*.bin",
+        "*.pt",
+        "*.pth",
+        "*.onnx"
+      ],
+      "launch": {
+        "family": "gpt_oss",
+        "mode": "native-low",
+        "parser": "openai_gptoss",
+        "flags": [],
+        "env": {},
+        "request_extras": {
+          "reasoning_effort": "low",
+          "chat_template_kwargs": {
+            "reasoning_effort": "low"
+          }
+        },
+        "sampling": "greedy",
+        "runtime": "pinned",
+        "tensor_parallel_size": 1,
+        "profile_notes": "Native low reasoning in Harmony. Tagged parser boundary methods return True; a requested thinking_token_budget is not verified as enforced. The 6144-token overall output limit remains the hard bound.",
+        "verification_status": "source_verified_gpu_initialization_pending"
+      },
+      "fallbacks": [
+        {
+          "id": "startup_memory_check",
+          "trigger": "vLLM free memory less than desired utilization",
+          "action": "drop only clean checkpoint file cache, then retry startup once with gpu utilization lower by 0.04",
+          "preserve_checkpoint": true,
+          "preserve_kv_cache_bytes": true,
+          "modify_dependencies": false
+        },
+        {
+          "id": "existing_isolated_nightly",
+          "trigger": "proven pinned-runtime architecture or kernel incompatibility",
+          "action": "retry the exact same checkpoint only in the pre-existing ctr-nightly environment, recording concrete runtime versions and launch flags in a separate run",
+          "ctr_path": "./ctr-nightly",
+          "preserve_checkpoint": true,
+          "modify_dependencies": false
+        },
+        {
+          "id": "smaller_kv_pool",
+          "trigger": "measured model-loading or KV allocation OOM after page-cache recovery",
+          "action": "evaluate a separately named supplemental profile with 16G KV; do not silently change the 32G comparison",
+          "kv_cache_memory_bytes": "16G",
+          "capacity_comparable_to_32g": false,
+          "modify_dependencies": false
+        }
+      ],
+      "sources": [
+        "https://huggingface.co/openai/gpt-oss-120b/tree/b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
+        "https://huggingface.co/openai/gpt-oss-120b/blob/b5c939de8f754692c1647ca79fbf85e8c1e70f8a/README.md"
+      ],
+      "source_metadata_sha256": {
+        "config.json": "933aeb666a3fd851133ddd7686414f369bc564c4185fb5704416550879f10566",
+        "tokenizer_config.json": "9279e942392b742d633c7adbb89ebe002c98399db8926a7af5125c726f404070",
+        "chat_template.jinja": "a4c9919cbbd4acdd51ccffe22da049264b1b73e59055fa58811a99efbd7c8146"
+      }
+    },
+    {
+      "key": "mistralsmall4119b-nvfp4-base",
+      "repo_id": "mistralai/Mistral-Small-4-119B-2603-NVFP4",
+      "revision": "45331841b631f4e281df8e959ea3cc9beb84298a",
+      "format": "nvfp4",
+      "fmt": "nvfp4",
+      "batch": 2,
+      "allow_patterns": [
+        "README.md",
+        "SYSTEM_PROMPT.txt",
+        "chat_template.jinja",
+        "consolidated-00001-of-00013.safetensors",
+        "consolidated-00002-of-00013.safetensors",
+        "consolidated-00003-of-00013.safetensors",
+        "consolidated-00004-of-00013.safetensors",
+        "consolidated-00005-of-00013.safetensors",
+        "consolidated-00006-of-00013.safetensors",
+        "consolidated-00007-of-00013.safetensors",
+        "consolidated-00008-of-00013.safetensors",
+        "consolidated-00009-of-00013.safetensors",
+        "consolidated-00010-of-00013.safetensors",
+        "consolidated-00011-of-00013.safetensors",
+        "consolidated-00012-of-00013.safetensors",
+        "consolidated-00013-of-00013.safetensors",
+        "consolidated.safetensors.index.json",
+        "params.json",
+        "processor_config.json",
+        "tekken.json",
+        "tokenizer.json",
+        "tokenizer_config.json"
+      ],
+      "ignore_patterns": [
+        "*/*",
+        "*.gguf",
+        "*.bin",
+        "*.pt",
+        "*.pth",
+        "*.onnx"
+      ],
+      "launch": {
+        "family": "mistral",
+        "mode": "direct",
+        "parser": "mistral",
+        "flags": [
+          "--tokenizer-mode",
+          "mistral",
+          "--config-format",
+          "mistral",
+          "--load-format",
+          "mistral",
+          "--attention-backend",
+          "TRITON_MLA"
+        ],
+        "env": {},
+        "request_extras": {
+          "reasoning_effort": "none",
+          "chat_template_kwargs": {
+            "reasoning_effort": "none"
+          }
+        },
+        "sampling": "greedy",
+        "runtime": "pinned",
+        "tensor_parallel_size": 1,
+        "profile_notes": "Single GB10 TP1 feasibility experiment. Publisher example uses TP2; do not assume single-GPU success.",
+        "verification_status": "source_verified_gpu_initialization_pending"
+      },
+      "fallbacks": [
+        {
+          "id": "startup_memory_check",
+          "trigger": "vLLM free memory less than desired utilization",
+          "action": "drop only clean checkpoint file cache, then retry startup once with gpu utilization lower by 0.04",
+          "preserve_checkpoint": true,
+          "preserve_kv_cache_bytes": true,
+          "modify_dependencies": false
+        },
+        {
+          "id": "existing_isolated_nightly",
+          "trigger": "proven pinned-runtime architecture or kernel incompatibility",
+          "action": "retry the exact same checkpoint only in the pre-existing ctr-nightly environment, recording concrete runtime versions and launch flags in a separate run",
+          "ctr_path": "./ctr-nightly",
+          "preserve_checkpoint": true,
+          "modify_dependencies": false
+        },
+        {
+          "id": "smaller_kv_pool",
+          "trigger": "measured model-loading or KV allocation OOM after page-cache recovery",
+          "action": "evaluate a separately named supplemental profile with 16G KV; do not silently change the 32G comparison",
+          "kv_cache_memory_bytes": "16G",
+          "capacity_comparable_to_32g": false,
+          "modify_dependencies": false
+        }
+      ],
+      "sources": [
+        "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603-NVFP4/tree/45331841b631f4e281df8e959ea3cc9beb84298a",
+        "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603-NVFP4/blob/45331841b631f4e281df8e959ea3cc9beb84298a/README.md"
+      ],
+      "source_metadata_sha256": {
+        "params.json": "45eabcec1cfb3c2dc1e90f93a2395008ec82f7dd458d12b0b8c9e0aadb6c503d",
+        "tokenizer_config.json": "3652d4cf7e8bd9f8d4cd9fd8df4ae7f47647a9846dadc6e45b1c09d8a88fc7ec",
+        "chat_template.jinja": "de56319deee1deb2b88cf576cf20bdc57a8789723f7ff75f9c54acd740d15ecb"
+      }
+    },
+    {
+      "key": "deepseekr105288b-bf16-base",
+      "repo_id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "revision": "6e8885a6ff5c1dc5201574c8fd700323f23c25fa",
+      "format": "bf16",
+      "fmt": "bf16",
+      "batch": 2,
+      "allow_patterns": [
+        "LICENSE",
+        "README.md",
+        "config.json",
+        "model-00001-of-000002.safetensors",
+        "model-00002-of-000002.safetensors",
+        "model.safetensors.index.json",
+        "tokenizer.json",
+        "tokenizer_config.json"
+      ],
+      "ignore_patterns": [
+        "*/*",
+        "*.gguf",
+        "*.bin",
+        "*.pt",
+        "*.pth",
+        "*.onnx"
+      ],
+      "launch": {
+        "family": "deepseek_r1",
+        "mode": "native",
+        "parser": "deepseek_r1",
+        "flags": [],
+        "env": {},
+        "request_extras": {},
+        "sampling": "greedy",
+        "runtime": "pinned",
+        "tensor_parallel_size": 1,
+        "verification_status": "source_verified_gpu_initialization_pending"
+      },
+      "fallbacks": [
+        {
+          "id": "startup_memory_check",
+          "trigger": "vLLM free memory less than desired utilization",
+          "action": "drop only clean checkpoint file cache, then retry startup once with gpu utilization lower by 0.04",
+          "preserve_checkpoint": true,
+          "preserve_kv_cache_bytes": true,
+          "modify_dependencies": false
+        },
+        {
+          "id": "existing_isolated_nightly",
+          "trigger": "proven pinned-runtime architecture or kernel incompatibility",
+          "action": "retry the exact same checkpoint only in the pre-existing ctr-nightly environment, recording concrete runtime versions and launch flags in a separate run",
+          "ctr_path": "./ctr-nightly",
+          "preserve_checkpoint": true,
+          "modify_dependencies": false
+        }
+      ],
+      "sources": [
+        "https://huggingface.co/deepseek-ai/DeepSeek-R1-0528-Qwen3-8B/tree/6e8885a6ff5c1dc5201574c8fd700323f23c25fa",
+        "https://huggingface.co/deepseek-ai/DeepSeek-R1-0528-Qwen3-8B/blob/6e8885a6ff5c1dc5201574c8fd700323f23c25fa/README.md"
+      ],
+      "source_metadata_sha256": {
+        "config.json": "1b1cbbba841c180e94192f7a25d2d97e21498fc1a0a0b4785942158af5eee183",
+        "tokenizer_config.json": "78872f2c1f0a5fb79d5872dbacb4c83991ef416315a25f34659e6a7c34108027"
+      }
+    },
+    {
+      "key": "phi4reasoning14b-bf16-base",
+      "repo_id": "microsoft/Phi-4-reasoning",
+      "revision": "1de18ec97600877ce63dbf60c73b998da99f0195",
+      "format": "bf16",
+      "fmt": "bf16",
+      "batch": 2,
+      "allow_patterns": [
+        "LICENSE",
+        "README.md",
+        "config.json",
+        "generation_config.json",
+        "model-00001-of-00006.safetensors",
+        "model-00002-of-00006.safetensors",
+        "model-00003-of-00006.safetensors",
+        "model-00004-of-00006.safetensors",
+        "model-00005-of-00006.safetensors",
+        "model-00006-of-00006.safetensors",
+        "model.safetensors.index.json",
+        "special_tokens_map.json",
+        "tokenizer.json",
+        "tokenizer_config.json",
+        "vocab.json"
+      ],
+      "ignore_patterns": [
+        "*/*",
+        "*.gguf",
+        "*.bin",
+        "*.pt",
+        "*.pth",
+        "*.onnx"
+      ],
+      "launch": {
+        "family": "phi4",
+        "mode": "native",
+        "parser": "deepseek_r1",
+        "flags": [],
+        "env": {},
+        "request_extras": {},
+        "sampling": "greedy",
+        "runtime": "pinned",
+        "tensor_parallel_size": 1,
+        "profile_notes": "Publisher tokenizer template replaces/ignores supplied system role with its native reasoning system prompt. Keep this prompt-fidelity limitation explicit.",
+        "verification_status": "source_verified_gpu_initialization_pending"
+      },
+      "fallbacks": [
+        {
+          "id": "startup_memory_check",
+          "trigger": "vLLM free memory less than desired utilization",
+          "action": "drop only clean checkpoint file cache, then retry startup once with gpu utilization lower by 0.04",
+          "preserve_checkpoint": true,
+          "preserve_kv_cache_bytes": true,
+          "modify_dependencies": false
+        },
+        {
+          "id": "existing_isolated_nightly",
+          "trigger": "proven pinned-runtime architecture or kernel incompatibility",
+          "action": "retry the exact same checkpoint only in the pre-existing ctr-nightly environment, recording concrete runtime versions and launch flags in a separate run",
+          "ctr_path": "./ctr-nightly",
+          "preserve_checkpoint": true,
+          "modify_dependencies": false
+        }
+      ],
+      "sources": [
+        "https://huggingface.co/microsoft/Phi-4-reasoning/tree/1de18ec97600877ce63dbf60c73b998da99f0195",
+        "https://huggingface.co/microsoft/Phi-4-reasoning/blob/1de18ec97600877ce63dbf60c73b998da99f0195/README.md"
+      ],
+      "source_metadata_sha256": {
+        "config.json": "0a13d8a96ac97a77871e10739669fd75cb1d7e2e403d5cd6ee0819233a30eff8",
+        "tokenizer_config.json": "6d3efcfa6a8a438e089633132f3bb4ba3d192a5a912f5e908fcce56b1de9d4ce"
+      }
+    },
+    {
+      "key": "ornith35a3b-fp8-base",
+      "repo_id": "ornith-ai/Ornith-1.5-35B-A3B-FP8",
+      "revision": "b93dbd8128d3d2e6655b8570c992de97fc8ece6e",
+      "format": "fp8",
+      "fmt": "fp8",
+      "batch": 2,
+      "allow_patterns": [
+        "README.md",
+        "chat_template.jinja",
+        "config.json",
+        "generation_config.json",
+        "merges.txt",
+        "model-00001-of-00016.safetensors",
+        "model-00002-of-00016.safetensors",
+        "model-00003-of-00016.safetensors",
+        "model-00004-of-00016.safetensors",
+        "model-00005-of-00016.safetensors",
+        "model-00006-of-00016.safetensors",
+        "model-00007-of-00016.safetensors",
+        "model-00008-of-00016.safetensors",
+        "model-00009-of-00016.safetensors",
+        "model-00010-of-00016.safetensors",
+        "model-00011-of-00016.safetensors",
+        "model-00012-of-00016.safetensors",
+        "model-00013-of-00016.safetensors",
+        "model-00014-of-00016.safetensors",
+        "model-00015-of-00016.safetensors",
+        "model-00016-of-00016.safetensors",
+        "model.safetensors.index.json",
+        "preprocessor_config.json",
+        "processor_config.json",
+        "tokenizer.json",
+        "tokenizer_config.json",
+        "video_preprocessor_config.json",
+        "vocab.json"
+      ],
+      "ignore_patterns": [
+        "*/*",
+        "*.gguf",
+        "*.bin",
+        "*.pt",
+        "*.pth",
+        "*.onnx"
+      ],
+      "launch": {
+        "family": "qwen3",
+        "mode": "off",
+        "parser": "qwen3",
+        "flags": [],
+        "env": {},
+        "request_extras": {
+          "chat_template_kwargs": {
+            "enable_thinking": false
+          }
+        },
+        "sampling": "greedy",
+        "runtime": "pinned",
+        "tensor_parallel_size": 1,
+        "verification_status": "source_verified_gpu_initialization_pending"
+      },
+      "fallbacks": [
+        {
+          "id": "startup_memory_check",
+          "trigger": "vLLM free memory less than desired utilization",
+          "action": "drop only clean checkpoint file cache, then retry startup once with gpu utilization lower by 0.04",
+          "preserve_checkpoint": true,
+          "preserve_kv_cache_bytes": true,
+          "modify_dependencies": false
+        },
+        {
+          "id": "existing_isolated_nightly",
+          "trigger": "proven pinned-runtime architecture or kernel incompatibility",
+          "action": "retry the exact same checkpoint only in the pre-existing ctr-nightly environment, recording concrete runtime versions and launch flags in a separate run",
+          "ctr_path": "./ctr-nightly",
+          "preserve_checkpoint": true,
+          "modify_dependencies": false
+        },
+        {
+          "id": "smaller_kv_pool",
+          "trigger": "measured model-loading or KV allocation OOM after page-cache recovery",
+          "action": "evaluate a separately named supplemental profile with 16G KV; do not silently change the 32G comparison",
+          "kv_cache_memory_bytes": "16G",
+          "capacity_comparable_to_32g": false,
+          "modify_dependencies": false
+        }
+      ],
+      "sources": [
+        "https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B-FP8/tree/b93dbd8128d3d2e6655b8570c992de97fc8ece6e",
+        "https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B-FP8/blob/b93dbd8128d3d2e6655b8570c992de97fc8ece6e/README.md"
+      ],
+      "source_metadata_sha256": {
+        "config.json": "ca8e7ecce8e8f949a5a2ec051172be9156c6dd91736cdb03a3d8d651e7990afb",
+        "tokenizer_config.json": "5186f0defcd7f232382c7f0aebcd2252d073bb921ab240e407b7ae8745d2b29b",
+        "chat_template.jinja": "182e77dd83bd8e9ca818b240b82e28f243762cd5dda32e6eef327df7b1cd107e"
+      }
+    },
+    {
+      "key": "granite418b-bf16-base",
+      "repo_id": "ibm-granite/granite-4.1-8b",
+      "revision": "1504002f650e656a0a3789d99574df12e3e94ed0",
+      "format": "bf16",
+      "fmt": "bf16",
+      "batch": 2,
+      "allow_patterns": [
+        "README.md",
+        "chat_template.jinja",
+        "config.json",
+        "generation_config.json",
+        "merges.txt",
+        "model-00001-of-00004.safetensors",
+        "model-00002-of-00004.safetensors",
+        "model-00003-of-00004.safetensors",
+        "model-00004-of-00004.safetensors",
+        "model.safetensors.index.json",
+        "special_tokens_map.json",
+        "tokenizer.json",
+        "tokenizer_config.json",
+        "vocab.json"
+      ],
+      "ignore_patterns": [
+        "*/*",
+        "*.gguf",
+        "*.bin",
+        "*.pt",
+        "*.pth",
+        "*.onnx"
+      ],
+      "launch": {
+        "family": "granite",
+        "mode": "direct",
+        "parser": "none",
+        "flags": [],
+        "env": {},
+        "request_extras": {},
+        "sampling": "greedy",
+        "runtime": "pinned",
+        "tensor_parallel_size": 1,
+        "verification_status": "source_verified_gpu_initialization_pending"
+      },
+      "fallbacks": [
+        {
+          "id": "startup_memory_check",
+          "trigger": "vLLM free memory less than desired utilization",
+          "action": "drop only clean checkpoint file cache, then retry startup once with gpu utilization lower by 0.04",
+          "preserve_checkpoint": true,
+          "preserve_kv_cache_bytes": true,
+          "modify_dependencies": false
+        },
+        {
+          "id": "existing_isolated_nightly",
+          "trigger": "proven pinned-runtime architecture or kernel incompatibility",
+          "action": "retry the exact same checkpoint only in the pre-existing ctr-nightly environment, recording concrete runtime versions and launch flags in a separate run",
+          "ctr_path": "./ctr-nightly",
+          "preserve_checkpoint": true,
+          "modify_dependencies": false
+        }
+      ],
+      "sources": [
+        "https://huggingface.co/ibm-granite/granite-4.1-8b/tree/1504002f650e656a0a3789d99574df12e3e94ed0",
+        "https://huggingface.co/ibm-granite/granite-4.1-8b/blob/1504002f650e656a0a3789d99574df12e3e94ed0/README.md"
+      ],
+      "source_metadata_sha256": {
+        "config.json": "dea9d856cb57018117fe2fe3366f37cb4aa39424890061db2c0045a6a4efbda0",
+        "tokenizer_config.json": "a5ec5daab12ba090a90f3dd169c8f9c275557013a87b9c1258dc7cb497a35c86",
+        "chat_template.jinja": "fed2756d2d24e127b951dcf139d0b03ab7db8ef23a456128ebc9c2db4901d476"
+      }
+    }
+  ],
+  "common_protocol": {
+    "max_model_len": 16384,
+    "kv_cache_memory_bytes": "32G",
+    "max_num_seqs": 8,
+    "concurrency": 8,
+    "prefix_caching": false,
+    "speculative_decoding": false,
+    "seed": 0,
+    "temperature": 0.0,
+    "answer_cap_tokens": 2048,
+    "native_reasoning_total_cap_tokens": 6144,
+    "native_thinking_budget_requested": null,
+    "gpu_util_max": 0.85,
+    "enforce_eager": true,
+    "safetensors_load_strategy": "eager",
+    "native_thinking_envelope_tokens": 4096,
+    "native_thinking_cap_enforced": false
+  },
+  "fallback_policy": "Fallbacks are diagnostic instructions, not permission to mutate pinned dependencies. Each changed runtime or cache profile must remain separate and explicit."
+}

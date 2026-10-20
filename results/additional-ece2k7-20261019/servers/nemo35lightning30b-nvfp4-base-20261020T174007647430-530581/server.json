@@ -1,0 +1,14 @@
+{
+  "ckpt_key": "nemo35lightning30b-nvfp4-base",
+  "k": 0,
+  "tools": 0,
+  "model_path": "/home/gopal21/.cache/huggingface/hub/models--nvidia--NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4/snapshots/bee7596271d1495f6992ae224aefde4410e816b8",
+  "port": 20933,
+  "base_url": "http://127.0.0.1:20933/v1",
+  "job_id": "933",
+  "node": "c000.rowdy.rcac.purdue.edu",
+  "t_launch": 1792518019.0845203,
+  "t_ready": 1792518338.5476973,
+  "ready": 1,
+  "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/servers/nemo35lightning30b-nvfp4-base-20261020T174007647430-530581"
+}

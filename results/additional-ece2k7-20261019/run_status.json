@@ -1,0 +1,199 @@
+{
+  "status": "running",
+  "complete": false,
+  "checked_utc": "2026-10-20T17:41:18.888187+00:00",
+  "blocker": null,
+  "n_artifacts": 19,
+  "n_downloads_previously_confirmed": 19,
+  "n_benchmarks_started": 3,
+  "n_benchmarks_complete": 0,
+  "gpu_jobs_submitted_by_this_sweep": [
+    "933",
+    "934",
+    "935"
+  ],
+  "dataset_sha256": "4dc95ae12b845aff3f182f82ef1aaab5de44de97763cf6bedd0bd1bbdd5f4898",
+  "questions_per_model": 72,
+  "source_deployment": "all six launch files staged and SHA256 verified remotely on 2026-10-20T17:39UTC",
+  "models": [
+    {
+      "key": "ornith35a3b-nvfp4-base",
+      "repo_id": "ornith-ai/Ornith-1.5-35B-A3B-NVFP4",
+      "revision": "94e431d9cc47fa1986a7a1a4e9a80f7f118b03aa",
+      "mode": "off",
+      "download_last_observed": "complete",
+      "benchmark_status": "starting",
+      "n_questions_measured": 0,
+      "job_id": "934"
+    },
+    {
+      "key": "nemo35lightning30b-nvfp4-base",
+      "repo_id": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4",
+      "revision": "bee7596271d1495f6992ae224aefde4410e816b8",
+      "mode": "off",
+      "download_last_observed": "complete",
+      "benchmark_status": "starting",
+      "n_questions_measured": 0,
+      "job_id": "933"
+    },
+    {
+      "key": "qwen354b-bf16-base",
+      "repo_id": "Qwen/Qwen3.5-4B",
+      "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+      "mode": "off",
+      "download_last_observed": "complete",
+      "benchmark_status": "starting",
+      "n_questions_measured": 0,
+      "job_id": "935"
+    },
+    {
+      "key": "ministral38b-fp8-base",
+      "repo_id": "mistralai/Ministral-3-8B-Instruct-2512",
+      "revision": "5b26027e7b19eeb4b7352e1fed3926375dd2cb4d",
+      "mode": "direct",
+      "download_last_observed": "complete",
+      "benchmark_status": "not_started",
+      "n_questions_measured": 0
+    },
+    {
+      "key": "granite418b-fp8-base",
+      "repo_id": "ibm-granite/granite-4.1-8b-fp8",
+      "revision": "070021b3608433b6107a00733d561c9779b9937e",
+      "mode": "direct",
+      "download_last_observed": "complete",
+      "benchmark_status": "not_started",
+      "n_questions_measured": 0
+    },
+    {
+      "key": "gptoss20b-mxfp4-base",
+      "repo_id": "openai/gpt-oss-20b",
+      "revision": "6cee5e81ee83917806bbde320786a8fb61efebee",
+      "mode": "native-low",
+      "download_last_observed": "complete",
+      "benchmark_status": "not_started",
+      "n_questions_measured": 0
+    },
+    {
+      "key": "ornith15native9b-bf16-base",
+      "repo_id": "ornith-ai/Ornith-1.5-9B",
+      "revision": "489cb97981b8654bcfcf30ce1f94ed1b62e07b53",
+      "mode": "off",
+      "download_last_observed": "complete",
+      "benchmark_status": "not_started",
+      "n_questions_measured": 0
+    },
+    {
+      "key": "gemma4e4b-bf16-base",
+      "repo_id": "google/gemma-4-E4B-it",
+      "revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
+      "mode": "off",
+      "download_last_observed": "complete",
+      "benchmark_status": "not_started",
+      "n_questions_measured": 0
+    },
+    {
+      "key": "gemma4e4b-w4a16-base",
+      "repo_id": "google/gemma-4-E4B-it-qat-w4a16-ct",
+      "revision": "6cd26aaa2357fb2bad8c51699a7558a4d1a965bb",
+      "mode": "off",
+      "download_last_observed": "complete",
+      "benchmark_status": "not_started",
+      "n_questions_measured": 0
+    },
+    {
+      "key": "lfm2524ba2b-bf16-base",
+      "repo_id": "LiquidAI/LFM2.5-24B-A2B",
+      "revision": "1769516ac588c4c558089c94f27d96b0dc67b183",
+      "mode": "native",
+      "download_last_observed": "complete",
+      "benchmark_status": "not_started",
+      "n_questions_measured": 0
+    },
+    {
+      "key": "lfm2524ba2b-fp8-base",
+      "repo_id": "LiquidAI/LFM2.5-24B-A2B-FP8",
+      "revision": "f54bf39547fd5b7955abb9fe8d1b151e31fbbddb",
+      "mode": "native",
+      "download_last_observed": "complete",
+      "benchmark_status": "not_started",
+      "n_questions_measured": 0
+    },
+    {
+      "key": "lfm2526b-bf16-base",
+      "repo_id": "LiquidAI/LFM2.5-2.6B",
+      "revision": "654f9463ce32b05d0429d76fe1f580b27d4c1ac0",
+      "mode": "native",
+      "download_last_observed": "complete",
+      "benchmark_status": "not_started",
+      "n_questions_measured": 0
+    },
+    {
+      "key": "llama3370b-nvfp4-base",
+      "repo_id": "nvidia/Llama-3.3-70B-Instruct-NVFP4",
+      "revision": "f792b707002f2c613e0729c6b37bbcedc4efa94e",
+      "mode": "direct",
+      "download_last_observed": "complete",
+      "benchmark_status": "not_started",
+      "n_questions_measured": 0
+    },
+    {
+      "key": "gptoss120b-mxfp4-base",
+      "repo_id": "openai/gpt-oss-120b",
+      "revision": "b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
+      "mode": "native-low",
+      "download_last_observed": "complete",
+      "benchmark_status": "not_started",
+      "n_questions_measured": 0
+    },
+    {
+      "key": "mistralsmall4119b-nvfp4-base",
+      "repo_id": "mistralai/Mistral-Small-4-119B-2603-NVFP4",
+      "revision": "45331841b631f4e281df8e959ea3cc9beb84298a",
+      "mode": "direct",
+      "download_last_observed": "complete",
+      "benchmark_status": "not_started",
+      "n_questions_measured": 0
+    },
+    {
+      "key": "deepseekr105288b-bf16-base",
+      "repo_id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+      "revision": "6e8885a6ff5c1dc5201574c8fd700323f23c25fa",
+      "mode": "native",
+      "download_last_observed": "complete",
+      "benchmark_status": "not_started",
+      "n_questions_measured": 0
+    },
+    {
+      "key": "phi4reasoning14b-bf16-base",
+      "repo_id": "microsoft/Phi-4-reasoning",
+      "revision": "1de18ec97600877ce63dbf60c73b998da99f0195",
+      "mode": "native",
+      "download_last_observed": "complete",
+      "benchmark_status": "not_started",
+      "n_questions_measured": 0
+    },
+    {
+      "key": "ornith35a3b-fp8-base",
+      "repo_id": "ornith-ai/Ornith-1.5-35B-A3B-FP8",
+      "revision": "b93dbd8128d3d2e6655b8570c992de97fc8ece6e",
+      "mode": "off",
+      "download_last_observed": "complete",
+      "benchmark_status": "not_started",
+      "n_questions_measured": 0
+    },
+    {
+      "key": "granite418b-bf16-base",
+      "repo_id": "ibm-granite/granite-4.1-8b",
+      "revision": "1504002f650e656a0a3789d99574df12e3e94ed0",
+      "mode": "direct",
+      "download_last_observed": "complete",
+      "benchmark_status": "not_started",
+      "n_questions_measured": 0
+    }
+  ],
+  "software_validation": {
+    "result": "passed",
+    "tests_passed": 100,
+    "log": "software_validation.log"
+  }
+}

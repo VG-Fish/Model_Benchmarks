@@ -1,0 +1,142 @@
+{
+ "ckpt_key": "nemo35lightning30b-nvfp4-base",
+ "k": 0,
+ "tools": 0,
+ "model_path": "/home/gopal21/.cache/huggingface/hub/models--nvidia--NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4/snapshots/bee7596271d1495f6992ae224aefde4410e816b8",
+ "port": 20933,
+ "base_url": "http://127.0.0.1:20933/v1",
+ "job_id": "933",
+ "node": "c000.rowdy.rcac.purdue.edu",
+ "t_launch": 1792518019.0845203,
+ "t_ready": 1792518338.5476973,
+ "ready": 1,
+ "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/servers/nemo35lightning30b-nvfp4-base-20261020T174007647430-530581",
+ "startup_s": 319.5,
+ "vllm_log": {
+  "model_loading": {
+   "weights_gib": 17.59,
+   "load_s": 40.175004
+  },
+  "loading_weights": {
+   "s": 32.98
+  },
+  "kv_reserved": {
+   "initial_free_gib": 113.87,
+   "kv_reserved_gib": 32.0
+  },
+  "kv_tokens": {
+   "tokens": 5484544.0
+  },
+  "max_concurrency": {
+   "tokens": 16384.0,
+   "x": 334.75
+  },
+  "init_engine": {
+   "s": 199.43
+  },
+  "log_bytes": 81351
+ },
+ "spec_decode_log": [],
+ "warnings": [
+  "(APIServer pid=530815) WARNING 10-20 13:41:10 [config.py:653] Mamba cache mode is set to 'none' when prefix caching is disabled",
+  "(APIServer pid=530815) WARNING 10-20 13:41:10 [vllm.py:1547] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none",
+  "(APIServer pid=530815) WARNING 10-20 13:41:10 [vllm.py:1570] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.",
+  "(EngineCore pid=531034) WARNING 10-20 13:41:38 [routed_experts.py:1050] Unexpected gate/up projection names: up_proj, . Fused gate/up mapping will be skipped.",
+  "(EngineCore pid=531034) WARNING 10-20 13:41:38 [routed_experts.py:1050] Unexpected gate/up projection names: up_proj, . Fused gate/up mapping will be skipped.",
+  "(EngineCore pid=531034) WARNING 10-20 13:41:38 [routed_experts.py:1050] Unexpected gate/up projection names: up_proj, . Fused gate/up mapping will be skipped.",
+  "(EngineCore pid=531034) WARNING 10-20 13:41:38 [routed_experts.py:1050] Unexpected gate/up projection names: up_proj, . Fused gate/up mapping will be skipped.",
+  "(EngineCore pid=531034) WARNING 10-20 13:41:38 [routed_experts.py:1050] Unexpected gate/up projection names: up_proj, . Fused gate/up mapping will be skipped.",
+  "(EngineCore pid=531034) WARNING 10-20 13:41:38 [routed_experts.py:1050] Unexpected gate/up projection names: up_proj, . Fused gate/up mapping will be skipped.",
+  "(EngineCore pid=531034) WARNING 10-20 13:41:38 [routed_experts.py:1050] Unexpected gate/up projection names: up_proj, . Fused gate/up mapping will be skipped.",
+  "(EngineCore pid=531034) WARNING 10-20 13:41:38 [routed_experts.py:1050] Unexpected gate/up projection names: up_proj, . Fused gate/up mapping will be skipped.",
+  "(EngineCore pid=531034) WARNING 10-20 13:41:38 [routed_experts.py:1050] Unexpected gate/up projection names: up_proj, . Fused gate/up mapping will be skipped.",
+  "(EngineCore pid=531034) WARNING 10-20 13:41:38 [routed_experts.py:1050] Unexpected gate/up projection names: up_proj, . Fused gate/up mapping will be skipped.",
+  "(EngineCore pid=531034) WARNING 10-20 13:41:39 [routed_experts.py:1050] Unexpected gate/up projection names: up_proj, . Fused gate/up mapping will be skipped.",
+  "(EngineCore pid=531034) WARNING 10-20 13:41:39 [routed_experts.py:1050] Unexpected gate/up projection names: up_proj, . Fused gate/up mapping will be skipped.",
+  "(EngineCore pid=531034) WARNING 10-20 13:41:39 [routed_experts.py:1050] Unexpected gate/up projection names: up_proj, . Fused gate/up mapping will be skipped.",
+  "(EngineCore pid=531034) WARNING 10-20 13:41:39 [routed_experts.py:1050] Unexpected gate/up projection names: up_proj, . Fused gate/up mapping will be skipped.",
+  "(EngineCore pid=531034) WARNING 10-20 13:41:39 [routed_experts.py:1050] Unexpected gate/up projection names: up_proj, . Fused gate/up mapping will be skipped.",
+  "(EngineCore pid=531034) WARNING 10-20 13:41:39 [routed_experts.py:1050] Unexpected gate/up projection names: up_proj, . Fused gate/up mapping will be skipped.",
+  "(EngineCore pid=531034) WARNING 10-20 13:41:39 [routed_experts.py:1050] Unexpected gate/up projection names: up_proj, . Fused gate/up mapping will be skipped.",
+  "(EngineCore pid=531034) WARNING 10-20 13:41:39 [routed_experts.py:1050] Unexpected gate/up projection names: up_proj, . Fused gate/up mapping will be skipped.",
+  "(EngineCore pid=531034) WARNING 10-20 13:41:39 [routed_experts.py:1050] Unexpected gate/up projection names: up_proj, . Fused gate/up mapping will be skipped.",
+  "(EngineCore pid=531034) WARNING 10-20 13:41:40 [routed_experts.py:1050] Unexpected gate/up projection names: up_proj, . Fused gate/up mapping will be skipped.",
+  "(EngineCore pid=531034) WARNING 10-20 13:41:40 [routed_experts.py:1050] Unexpected gate/up projection names: up_proj, . Fused gate/up mapping will be skipped.",
+  "(EngineCore pid=531034) WARNING 10-20 13:41:40 [routed_experts.py:1050] Unexpected gate/up projection names: up_proj, . Fused gate/up mapping will be skipped.",
+  "(EngineCore pid=531034) WARNING 10-20 13:41:40 [routed_experts.py:1050] Unexpected gate/up projection names: up_proj, . Fused gate/up mapping will be skipped.",
+  "(EngineCore pid=531034) WARNING 10-20 13:41:40 [routed_experts.py:1050] Unexpected gate/up projection names: up_proj, . Fused gate/up mapping will be skipped.",
+  "(EngineCore pid=531034) WARNING 10-20 13:41:40 [routed_experts.py:1050] Unexpected gate/up projection names: up_proj, . Fused gate/up mapping will be skipped.",
+  "(EngineCore pid=531034) WARNING 10-20 13:41:40 [routed_experts.py:1050] Unexpected gate/up projection names: up_proj, . Fused gate/up mapping will be skipped.",
+  "(EngineCore pid=531034) WARNING 10-20 13:41:40 [routed_experts.py:1050] Unexpected gate/up projection names: up_proj, . Fused gate/up mapping will be skipped."
+ ],
+ "fp4_kernel_lines": [
+  "(EngineCore pid=531034) INFO 10-20 13:41:34 [__init__.py:1136] Using MarlinNvFp4LinearKernel for NVFP4 GEMM",
+  "(APIServer pid=530815) INFO 10-20 13:40:43 [api_utils.py:286] non-default args: {'model_tag': '/home/gopal21/.cache/huggingface/hub/models--nvidia--NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4/snapshots/bee7596271d1495f6992ae224aefde4410e816b8', 'host': '127.0.0.1', 'port': 20933, 'model': '/home/gopal21/.cache/huggingface/hub/models--nvidia--NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4/snapshots/be",
+  "(EngineCore pid=531034) INFO 10-20 13:41:31 [core.py:123] Initializing a V1 LLM engine (v0.30.0) with config: model='/home/gopal21/.cache/huggingface/hub/models--nvidia--NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4/snapshots/bee7596271d1495f6992ae224aefde4410e816b8', speculative_config=None, tokenizer='/home/gopal21/.cache/huggingface/hub/models--nvidia--NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4/",
+  "(EngineCore pid=531034) INFO 10-20 13:41:34 [nvfp4.py:261] Using 'MARLIN' NvFp4 MoE backend out of potential backends: ['FLASHINFER_TRTLLM', 'FLASHINFER_CUTEDSL', 'FLASHINFER_CUTEDSL_BATCHED', 'FLASHINFER_CUTLASS', 'VLLM_CUTLASS', 'MARLIN', 'HUMMING', 'EMULATION'].",
+  "(EngineCore pid=531034) WARNING 10-20 13:42:09 [marlin.py:34] Your GPU does not have native support for FP4 computation but FP4 quantization is being used. Weight-only FP4 compression will be used leveraging the Marlin kernel. This may degrade performance for compute-heavy workloads.",
+  "(EngineCore pid=531034) INFO 10-20 13:42:09 [nvfp4.py:613] Using MoEPrepareAndFinalizeNoDPEPModular"
+ ],
+ "mem": {
+  "n_samples": 403,
+  "interval_s": 1.07,
+  "mem_total_gib": 123.764,
+  "sys_used_idle_gib": 7.638,
+  "sys_used_at_ready_gib": 67.547,
+  "sys_used_peak_startup_gib": 68.744,
+  "sys_used_peak_bench_gib": 67.531,
+  "sys_used_peak_gib": 68.744,
+  "vllm_rss_at_ready_gib": 4.845,
+  "vllm_rss_peak_gib": 6.743,
+  "page_cache_peak_gib": 23.37,
+  "smi_apps_peak_mib": 53707.0,
+  "smi_apps_at_ready_mib": 53685.0,
+  "smi_raw_examples": [
+   "531034, 1556",
+   "531034, 18304",
+   "531034, 19130",
+   "531034, 19142",
+   "531034, 32784"
+  ],
+  "footprint_at_ready_gib": 59.91,
+  "footprint_peak_startup_gib": 61.11,
+  "footprint_peak_bench_gib": 59.89,
+  "footprint_peak_gib": 61.11
+ },
+ "serve_args": [
+  "/home/gopal21/.cache/huggingface/hub/models--nvidia--NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4/snapshots/bee7596271d1495f6992ae224aefde4410e816b8",
+  "--served-model-name",
+  "nemo35lightning30b-nvfp4-base",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "20933",
+  "--max-model-len",
+  "16384",
+  "--language-model-only",
+  "--kv-cache-memory-bytes",
+  "32G",
+  "--gpu-memory-utilization",
+  "0.85",
+  "--safetensors-load-strategy",
+  "eager",
+  "--enforce-eager",
+  "--no-enable-prefix-caching",
+  "--max-num-seqs",
+  "8",
+  "--seed",
+  "0",
+  "--tensor-parallel-size",
+  "1",
+  "--reasoning-parser",
+  "nemotron_v3",
+  "--moe-backend",
+  "marlin",
+  "--mamba-backend",
+  "flashinfer",
+  "--mamba-cache-mode",
+  "align",
+  "--kv-cache-dtype",
+  "fp8"
+ ]
+}

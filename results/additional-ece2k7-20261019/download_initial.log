@@ -1,0 +1,4 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+{"key": "qwen35-4b-bf16", "status": "complete", "selected_bytes": 9342816694}
+{"key": "gptoss20b-mxfp4", "status": "complete", "selected_bytes": 13789244452}
+{"key": "ornith15-9b-bf16", "status": "complete", "selected_bytes": 19329287400}

@@ -1,0 +1,25 @@
+{
+  "key": "gptoss20b-mxfp4-base",
+  "repo_id": "openai/gpt-oss-20b",
+  "revision": "6cee5e81ee83917806bbde320786a8fb61efebee",
+  "complete": true,
+  "status": "complete",
+  "started_utc": "2026-10-20T03:26:35.643232+00:00",
+  "selected_files": {
+    "LICENSE": 11357,
+    "README.md": 7095,
+    "chat_template.jinja": 16738,
+    "config.json": 1806,
+    "generation_config.json": 177,
+    "model-00000-of-00002.safetensors": 4792272488,
+    "model-00001-of-00002.safetensors": 4798702184,
+    "model-00002-of-00002.safetensors": 4170342232,
+    "model.safetensors.index.json": 36355,
+    "special_tokens_map.json": 98,
+    "tokenizer.json": 27868174,
+    "tokenizer_config.json": 4200
+  },
+  "selected_bytes": 13789262904,
+  "snapshot_path": "/home/gopal21/.cache/huggingface/hub/models--openai--gpt-oss-20b/snapshots/6cee5e81ee83917806bbde320786a8fb61efebee",
+  "finished_utc": "2026-10-20T03:26:35.838435+00:00"
+}

@@ -1,0 +1,30 @@
+{
+  "key": "ornith35a3b-nvfp4-base",
+  "repo_id": "ornith-ai/Ornith-1.5-35B-A3B-NVFP4",
+  "revision": "94e431d9cc47fa1986a7a1a4e9a80f7f118b03aa",
+  "complete": true,
+  "status": "complete",
+  "started_utc": "2026-10-20T03:25:12.216426+00:00",
+  "selected_files": {
+    ".quant_summary.txt": 4713767,
+    "README.md": 29864,
+    "chat_template.jinja": 7536,
+    "config.json": 58155,
+    "generation_config.json": 202,
+    "hf_quant_config.json": 42244,
+    "merges.txt": 3353259,
+    "model-00001-of-00003.safetensors": 10005851848,
+    "model-00002-of-00003.safetensors": 10006454416,
+    "model-00003-of-00003.safetensors": 3408113436,
+    "model.safetensors.index.json": 10380665,
+    "preprocessor_config.json": 390,
+    "processor_config.json": 1191,
+    "tokenizer.json": 12807982,
+    "tokenizer_config.json": 16718,
+    "video_preprocessor_config.json": 385,
+    "vocab.json": 6722759
+  },
+  "selected_bytes": 23458554817,
+  "snapshot_path": "/home/gopal21/.cache/huggingface/hub/models--ornith-ai--Ornith-1.5-35B-A3B-NVFP4/snapshots/94e431d9cc47fa1986a7a1a4e9a80f7f118b03aa",
+  "finished_utc": "2026-10-20T03:25:42.335896+00:00"
+}

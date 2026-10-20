@@ -1,0 +1,26 @@
+{
+  "key": "qwen354b-bf16-base",
+  "repo_id": "Qwen/Qwen3.5-4B",
+  "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "complete": true,
+  "status": "complete",
+  "started_utc": "2026-10-20T03:26:35.642925+00:00",
+  "selected_files": {
+    "LICENSE": 11544,
+    "README.md": 77661,
+    "chat_template.jinja": 7756,
+    "config.json": 3161,
+    "merges.txt": 3353259,
+    "model.safetensors-00001-of-00002.safetensors": 5329398688,
+    "model.safetensors-00002-of-00002.safetensors": 3990429408,
+    "model.safetensors.index.json": 76196,
+    "preprocessor_config.json": 390,
+    "tokenizer.json": 12807982,
+    "tokenizer_config.json": 16710,
+    "video_preprocessor_config.json": 385,
+    "vocab.json": 6722759
+  },
+  "selected_bytes": 9342905899,
+  "snapshot_path": "/home/gopal21/.cache/huggingface/hub/models--Qwen--Qwen3.5-4B/snapshots/851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "finished_utc": "2026-10-20T03:26:35.848121+00:00"
+}

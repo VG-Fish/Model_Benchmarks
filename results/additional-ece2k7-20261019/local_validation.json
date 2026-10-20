@@ -1,0 +1,29 @@
+{
+  "n_validated": 2,
+  "runs": [
+    {
+      "key": "nemo35lightning30b-nvfp4-base",
+      "complete": true,
+      "errors": [],
+      "n_records": 72,
+      "quality_errors": 0,
+      "score": 0.9444444444444444,
+      "p90_total_s": 9.04272,
+      "correct": 68,
+      "serving_mem_gib": 59.77,
+      "run_dir": "results/additional-ece2k7-20261019/runs/nemo35lightning30b-nvfp4-base.off.mtp0/eval-20261020T174610629165"
+    },
+    {
+      "key": "qwen354b-bf16-base",
+      "complete": true,
+      "errors": [],
+      "n_records": 72,
+      "quality_errors": 0,
+      "score": 0.9722222222222222,
+      "p90_total_s": 18.30584,
+      "correct": 70,
+      "serving_mem_gib": 48.6,
+      "run_dir": "results/additional-ece2k7-20261019/runs/qwen354b-bf16-base.off.mtp0/eval-20261020T174307376129"
+    }
+  ]
+}

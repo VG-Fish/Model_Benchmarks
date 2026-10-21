@@ -1,0 +1,16 @@
+[
+  {
+    "id": "gb10-experiment-atlas",
+    "title": "GB10 Experiment Atlas",
+    "type": "Model Benchmarks",
+    "publishedAt": "2026-10-21",
+    "updatedAt": "2026-10-21",
+    "status": "Research snapshot",
+    "summary": "Interactive results for stored-model and recommended-model evaluations, training and decode experiments, serving capacity, and three Pareto frontiers on Rowdy’s GB10.",
+    "tags": ["ECE 2k7", "GB10", "LLM evaluation", "Pareto", "serving"],
+    "path": "reports/gb10-experiment-atlas/",
+    "platform": "Rowdy · GB10",
+    "coverage": "37 stored evaluations · 19 additional model screens",
+    "highlights": ["3 Pareto plots", "CSV exports", "72 lab-aligned questions"]
+  }
+]

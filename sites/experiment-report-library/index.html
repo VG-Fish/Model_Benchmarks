@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f2f0e9">
+  <meta name="description" content="A searchable archive of ECE 2k7 and GB10 research reports, sorted by type and date.">
+  <title>Research Reports · ECE 2k7</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="src/report-directory.js" defer></script>
+  <script src="src/app.js" defer></script>
+</head>
+<body>
+  <header class="masthead">
+    <a class="brand" href="#top" aria-label="Research Reports home">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+      <span><b>ECE / 2K7</b><small>RESEARCH REPORTS</small></span>
+    </a>
+    <div class="mast-meta"><span class="live-dot"></span> LAB NOTEBOOK <span class="mast-divider">/</span> REPORT INDEX</div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span></span> A LIVING ARCHIVE</div>
+        <h1>Research,<br><em>made findable.</em></h1>
+        <p>One clear home for experiment reports, benchmark results, and lab notes. Search by topic, narrow by report type, and sort by date or title.</p>
+        <a class="hero-link" href="#reports">Browse the reports <b>↓</b></a>
+      </div>
+      <div class="hero-index" aria-label="Archive summary">
+        <div><span>REPORTS</span><b id="report-total">—</b></div>
+        <div><span>REPORT TYPES</span><b id="type-total">—</b></div>
+        <div><span>LATEST UPDATE</span><b id="latest-update">—</b></div>
+        <p>Each report keeps its own data, methods, and downloads together.</p>
+      </div>
+      <div class="hero-rule"><span>INDEX / 01</span><span>ECE 2K7 · EXPERIMENTS</span></div>
+    </section>
+
+    <section class="archive" id="reports" aria-labelledby="archive-title">
+      <div class="archive-heading">
+        <div><div class="eyebrow dark"><span></span> THE ARCHIVE</div><h2 id="archive-title">Reports & field notes</h2></div>
+        <p id="result-count" aria-live="polite">Loading reports…</p>
+      </div>
+
+      <div class="toolbar">
+        <label class="search-box"><span aria-hidden="true">⌕</span><input id="report-search" type="search" placeholder="Search titles, topics, or tags" aria-label="Search reports"></label>
+        <label class="select-box">TYPE<select id="type-filter" aria-label="Filter reports by type"><option value="all">All types</option></select></label>
+        <label class="select-box">ORDER BY<select id="report-sort" aria-label="Sort reports"><option value="newest">Newest first</option><option value="oldest">Oldest first</option><option value="type">Type A–Z</option><option value="title">Title A–Z</option></select></label>
+      </div>
+
+      <div class="report-list" id="report-list" aria-live="polite"></div>
+      <div class="empty-state" id="empty-state" hidden><b>No matching reports.</b><span>Try a different search or choose another report type.</span></div>
+      <div class="error-state" id="error-state" hidden>Reports could not be loaded. Check the reports.json file and reload the page.</div>
+    </section>
+
+    <section class="how-to" id="adding-reports">
+      <div class="how-index">KEEPING IT CURRENT <span>↗</span></div>
+      <div><h2>Adding a report stays simple.</h2><p>Put the report’s files in its own folder under <code>reports/</code>, then add one entry to <code>reports.json</code> with its title, type, dates, summary, tags, and path. The archive filters and ordering update from that index.</p></div>
+      <a href="README.md">Read the contributor notes <span>↗</span></a>
+    </section>
+  </main>
+
+  <footer><span>ECE / 2K7 · RESEARCH REPORTS</span><span>Measured carefully. Filed clearly.</span></footer>
+</body>
+</html>

@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111b1b">
+  <meta name="description" content="A transparent, interactive record of GB10 model evaluation, serving, MTP, quantization, and QLoRA experiments.">
+  <title>GB10 Experiment Atlas · ECE 2k7</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="shell">
+    <aside class="rail">
+      <a class="brand" href="#top" aria-label="Experiment Atlas home">
+        <span class="brand-mark"><i></i><i></i><i></i><i></i></span>
+        <span><b>ECE / 2K7</b><small>EXPERIMENT ATLAS</small></span>
+      </a>
+      <div class="rail-label">FIELD NOTES <span>2026</span></div>
+      <nav aria-label="Main navigation">
+        <a class="nav-link active" href="#overview"><span>01</span> Overview</a>
+        <a class="nav-link" href="#pareto"><span>02</span> Pareto frontiers</a>
+        <a class="nav-link" href="#stored"><span>03</span> Stored sweep</a>
+        <a class="nav-link" href="#screening"><span>04</span> New models</a>
+        <a class="nav-link" href="#experiments"><span>05</span> Training & decode</a>
+        <a class="nav-link" href="#serving"><span>06</span> Serving lab</a>
+      </nav>
+      <div class="rail-spacer"></div>
+      <div class="rail-note"><span class="live-dot"></span><div><b>ROWDY · GB10</b><small>128 GiB unified memory</small></div></div>
+      <a class="rail-download" href="data/atlas.json" download>Download the full dataset <span>↗</span></a>
+      <div class="rail-foot">PRIVATE RESEARCH DASHBOARD<br>Data snapshot · 21 Oct 2026</div>
+    </aside>
+
+    <main id="top">
+      <header class="topline">
+        <div><span class="crumb">MODEL BENCHMARKS</span><span class="crumb-sep">/</span><span class="crumb current">RESULTS ARCHIVE</span></div>
+        <div class="top-meta"><span class="status-pill"><i></i> LOCAL SNAPSHOT</span><a href="downloads/stored-model-scores.csv" download>Export results <span>↓</span></a></div>
+      </header>
+
+      <section class="hero" id="overview">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <div class="eyebrow"><span class="eyebrow-line"></span> GB10 / ROWDY / ECE 2K7</div>
+            <h1>Every run.<br><em>One honest picture.</em></h1>
+            <p class="hero-sub">A working record of what has actually been measured so far: model quality, response time, serving limits, speculative decoding, quantization, and adapter training.</p>
+            <div class="hero-meta"><span><b>72</b> generated lab-aligned questions</span><span><b>12</b> topic areas</span><span><b id="updated-date">21 Oct 2026</b> data cut</span></div>
+          </div>
+          <div class="hero-stamp" aria-label="benchmark conditions">
+            <div class="stamp-top"><span>BENCHMARK CONDITIONS</span><span class="stamp-signal">●</span></div>
+            <div class="stamp-number">8<span>×</span></div>
+            <div class="stamp-caption">concurrent students<br>in the core evaluation</div>
+            <div class="stamp-rule"></div>
+            <div class="stamp-bottom"><span>PROVISIONAL LATENCY TARGET</span><b>p90 &lt; 30 s</b></div>
+          </div>
+        </div>
+        <div class="hero-ruler"><span>01 — OVERVIEW</span><span>MEASUREMENTS BEFORE CLAIMS</span></div>
+      </section>
+
+      <section class="section intro-section">
+        <div class="section-kicker">AT A GLANCE <span>01 / 06</span></div>
+        <div class="intro-heading"><div><h2>Separate campaigns,<br>different questions.</h2></div><p>The completed stored-model sweep and the later recommended-model screen use related questions but different runtimes and protocols. They are shown side by side for exploration, never merged into one ranked list.</p></div>
+        <div class="metric-grid" id="metric-grid" aria-live="polite"></div>
+        <div class="finding-strip">
+          <div class="finding-index">OBSERVED LEADER <span>STORED SWEEP</span></div>
+          <div class="finding-name"><strong>Qwen3.6 · 35B-A3B · NVFP4</strong><span>thinking off · MTP depth 0</span></div>
+          <div class="finding-score"><b>72 / 72</b><span>final answers correct</span></div>
+          <div class="finding-latency"><b>14.19 <small>s</small></b><span>p90 full answer · 8 students</span></div>
+          <a class="finding-arrow" href="#pareto" aria-label="View Pareto frontiers">↗</a>
+        </div>
+        <div class="scope-note"><span class="scope-icon">i</span><p><strong>Scope check.</strong> The stored-model campaign is complete for the checkpoints on hand. The broader 144-configuration training and push plan is not complete; the latest 19-model screen is single-seed, and its stress/confirmation runs remain open.</p><a href="#experiments">See experiment status ↓</a></div>
+      </section>
+
+      <section class="section pareto-section" id="pareto">
+        <div class="section-kicker">TRADE-OFF MAPS <span>02 / 06</span></div>
+        <div class="section-head"><div><div class="eyebrow light"><span class="eyebrow-line"></span> CORE CHECKPOINTS · MTP 0 QUALIFIED</div><h2>Three ways to define<br>the frontier.</h2></div><p>Each plot uses the 20 measured core points with exact-answer-qualified decoding. The first Pareto layer is ringed. Point hover or focus reveals the full configuration and its measurements.</p></div>
+        <div class="pareto-grid">
+          <article class="plot-card">
+            <div class="plot-head"><div><span class="plot-n">A</span><h3>Speed × accuracy</h3></div><span class="plot-unit">LOWER IS BETTER ←</span></div>
+            <div class="plot-meta"><span>p90 full answer · seconds</span><span>score · 72 questions</span></div>
+            <div class="plot-area" id="plot-latency"></div>
+            <div class="plot-foot"><span class="target-key"></span> Provisional 30 s target <span class="plot-count" id="latency-count"></span></div>
+          </article>
+          <article class="plot-card">
+            <div class="plot-head"><div><span class="plot-n">B</span><h3>Capacity × accuracy</h3></div><span class="plot-unit">HIGHER IS BETTER →</span></div>
+            <div class="plot-meta"><span>max passing students</span><span>score · 72 questions</span></div>
+            <div class="plot-area" id="plot-capacity"></div>
+            <div class="plot-foot"><span class="target-key none"></span> Stress ramp · 30 s p90 boundary <span class="plot-count" id="capacity-count"></span></div>
+          </article>
+          <article class="plot-card">
+            <div class="plot-head"><div><span class="plot-n">C</span><h3>Memory × accuracy</h3></div><span class="plot-unit">LOWER IS BETTER ←</span></div>
+            <div class="plot-meta"><span>measured serving memory · GiB</span><span>score · 72 questions</span></div>
+            <div class="plot-area" id="plot-memory"></div>
+            <div class="plot-foot"><span class="memory-key"></span> Measured GB10 footprint delta <span class="plot-count" id="memory-count"></span></div>
+          </article>
+        </div>
+        <div class="chart-legend" id="chart-legend"></div>
+        <div class="chart-caption"><span>HOW TO READ THIS</span><p>Accuracy uses final-answer rules only. Memory is the measured system-memory delta during serving, not checkpoint size. Capacity is a closed-loop stress result; a saturation stop marks the highest tested passing load, not a prediction of the next failing load. The 30-second limit is a provisional project target.</p></div>
+        <div class="frontier-table-wrap">
+          <div class="table-top"><div><span class="table-label">CORE FRONTIER DATA</span><strong>All 20 eligible points</strong></div><a href="downloads/core-frontier.csv" download>Download CSV ↓</a></div>
+          <div class="table-scroll"><table id="frontier-table"><thead><tr><th>Configuration</th><th>Reasoning</th><th>Correct</th><th>p90 · s</th><th>Max students</th><th>Memory · GiB</th><th>Layers L / C / M</th></tr></thead><tbody></tbody></table></div>
+        </div>
+        <div class="screen-plot-card">
+          <div class="screen-plot-intro"><div><div class="eyebrow light"><span class="eyebrow-line"></span> LATER CAMPAIGN · SCREENING ONLY</div><h3>New candidates, before confirmation.</h3></div><p>These 19 models were run once each. The scatter is descriptive only: protocol differences and missing capacity ramps make it unsuitable as a joined Pareto frontier.</p></div>
+          <div class="screen-plot-row"><div class="screen-scatter" id="screen-scatter"></div><div class="screen-callout"><span>TOP OBSERVED · ONE SEED</span><b>GPT-OSS 20B</b><strong>72 / 72 <i>·</i> 11.07 s</strong><p>52.94 GiB measured memory. Needs a matched confirmation against the Qwen3.6 baseline before claiming a speed advantage.</p><a href="#screening">Open the full screen ↓</a></div></div>
+        </div>
+      </section>
+
+      <section class="section stored-section" id="stored">
+        <div class="section-kicker">STORED CHECKPOINT SWEEP <span>03 / 06</span></div>
+        <div class="section-head compact"><div><div class="eyebrow"><span class="eyebrow-line"></span> COMPLETE · 18–19 OCT 2026</div><h2>37 measured configurations.</h2></div><p>All 19 stored model or adapter variants have a 72-question thinking-off baseline. The five checkpoints available for the core grid have four full reasoning-level evaluations each.</p></div>
+        <div class="stat-banner" id="sweep-validation"></div>
+        <div class="filter-bar">
+          <label class="search-field"><span>⌕</span><input id="stored-search" type="search" placeholder="Find a model or config…" aria-label="Search stored-model results"></label>
+          <label>LEVEL <select id="stored-level"><option value="all">All levels</option><option value="off">Thinking off</option><option value="low">Low</option><option value="medium">Medium</option><option value="high">High</option></select></label>
+          <label>SORT <select id="stored-sort"><option value="score">Best score</option><option value="speed">Fastest p90</option><option value="name">Model name</option></select></label>
+          <span id="stored-count" class="filter-count"></span>
+        </div>
+        <div class="table-scroll result-table-scroll"><table id="stored-table"><thead><tr><th>Model / configuration</th><th>Reasoning</th><th>Correct</th><th>Accuracy</th><th>p90 answer · s</th><th>Request errors</th><th>Runtime</th></tr></thead><tbody></tbody></table></div>
+        <div class="below-table-note"><span>RULES 1.1</span><p>The single Gemma E2B QLoRA row includes one request error and one length-capped answer. It is retained in the record and excluded from performance claims. The answer audit also found tutoring-quality issues that a final-answer score cannot detect.</p><a href="downloads/category-scores.csv" download>Topic-level score file ↓</a></div>
+        <div class="category-card">
+          <div class="category-heading"><div><span class="table-label">TOPIC DETAIL</span><h3>Where did the misses land?</h3></div><label>CONFIGURATION <select id="category-config" aria-label="Choose a configuration for topic scores"></select></label></div>
+          <div class="category-grid" id="category-grid"></div>
+        </div>
+        <div class="confirmation-block">
+          <div class="confirm-title"><div><span class="table-label">MODEL-CARD CONFIRMATION · 3 SEEDS</span><h3>Two frontier picks, re-tested with sampling.</h3></div><span class="confirm-badge">COVERAGE VERIFIED</span></div>
+          <div id="confirmation-cards" class="confirm-cards"></div>
+          <div class="stress-summary" id="supplemental-stress"></div>
+        </div>
+      </section>
+
+      <section class="section screening-section" id="screening">
+        <div class="section-kicker">RECOMMENDED MODEL SCREEN <span>04 / 06</span></div>
+        <div class="section-head compact"><div><div class="eyebrow"><span class="eyebrow-line"></span> 19 SELECTED MODELS · 20–21 OCT</div><h2>A wider field of candidates.</h2></div><p>All 19 selected artifacts completed 72 questions and were freshly regraded. The screen keeps exact checkpoint revisions, runtime profile, and known caveats with every row.</p></div>
+        <div class="screen-callout-wide"><div class="screen-score-big"><b>19</b><span>full selected<br>model runs</span></div><p><strong>GPT-OSS 20B leads this single-seed screen</strong> with 72/72 and 11.07 s p90. It used the pinned runtime. The older Qwen3.6 baseline also scored 72/72 at 14.19 s, but prompt/profile differences mean that observed gap needs matched confirmation.</p><span class="screen-audit">20 FULL RECORDS RE-GRADED · RULES 1.2</span></div>
+        <div class="filter-bar screen-filters">
+          <label class="search-field"><span>⌕</span><input id="screen-search" type="search" placeholder="Search model, family, or note…" aria-label="Search recommended-model screen"></label>
+          <label>RUNTIME <select id="screen-profile"><option value="all">All profiles</option><option value="pinned runtime">Pinned runtime</option><option value="nightly fallback">Nightly fallback</option><option value="card sampling">Card sampling</option></select></label>
+          <label>SORT <select id="screen-sort"><option value="score">Best score</option><option value="speed">Fastest p90</option><option value="memory">Lowest memory</option></select></label>
+          <span id="screen-count" class="filter-count"></span>
+        </div>
+        <div class="table-scroll result-table-scroll"><table id="screen-table"><thead><tr><th>Model artifact / revision</th><th>Profile</th><th>Correct</th><th>Accuracy</th><th>p90 · s</th><th>Memory · GiB</th><th>Cap / errors</th><th>Notes</th></tr></thead><tbody></tbody></table></div>
+        <div class="screen-footnote"><span>PROTOCOL NOTES</span><p>The 72 questions are generated and public-lab-aligned, not official assessments. Two rows use an isolated nightly runtime; Phi-4 uses a card-sampling profile. DeepSeek has five capped answers, Phi-4 has two, and each Liquid model has one. These results are screening evidence, not a matched cross-model leaderboard.</p><a href="downloads/additional-model-screen.csv" download>Download selected-model CSV ↓</a></div>
+        <div class="bolt-note" id="bolt-status"></div>
+      </section>
+
+      <section class="section experiments-section" id="experiments">
+        <div class="section-kicker">ENGINEERING EXPERIMENTS <span>05 / 06</span></div>
+        <div class="section-head compact"><div><div class="eyebrow"><span class="eyebrow-line"></span> TRAINING · SPECULATION · QUANTIZATION</div><h2>What the smaller probes taught us.</h2></div><p>Short pilots answer implementation questions. Their scores should not be read as full benchmark results.</p></div>
+        <div class="experiment-status" id="experiment-status"></div>
+        <div class="experiment-grid">
+          <article class="experiment-card mtp-card">
+            <div class="experiment-card-head"><span class="card-index">A / SPECULATIVE DECODING</span><span class="micro-pill green">GRID VERIFIED</span></div>
+            <h3>MTP passed the integrity gate at depth zero.</h3>
+            <p id="mtp-summary"></p>
+            <div class="mtp-big-numbers" id="mtp-numbers"></div>
+            <div class="probe-row" id="phase0-probes"></div>
+            <div class="mtp-gate-callout" id="mtp-refresh-summary"></div>
+            <div class="experiment-foot">The depth-1 Ornith pilot accepted 83% of proposed draft tokens, yet only 2 of 10 final answers matched the baseline exactly. High token acceptance does not establish answer equivalence.</div>
+          </article>
+          <article class="experiment-card quant-card">
+            <div class="experiment-card-head"><span class="card-index">B / NVFP4 + QAT</span><span class="micro-pill amber">PARTIAL</span></div>
+            <h3>Quantization probes, with the caveat attached.</h3>
+            <p id="quant-summary"></p>
+            <div class="quant-metrics" id="quant-metrics"></div>
+            <div class="integrity-callout" id="qat-warning"></div>
+            <div class="experiment-foot">The NVFP4 run used only 24 prompts and prompt-only calibration. It is a kernel and behavior smoke test, not a production-quality quantization evaluation.</div>
+          </article>
+        </div>
+        <div class="mtp-grid-panel">
+          <div class="workload-heading"><div><span class="table-label">FULL MTP AGREEMENT + CAPACITY GRID</span><h3>All 80 checkpoint / level / depth combinations.</h3></div><a href="downloads/core-frontier.csv" download>Download complete grid ↓</a></div>
+          <p class="mtp-grid-intro">Every row has a 50-question exact comparison and a completed capacity ramp. The strict gate requires 50/50 output matches; the selected depth is shown for each checkpoint and reasoning level.</p>
+          <div class="filter-bar mtp-filters">
+            <label>CHECKPOINT <select id="mtp-model"><option value="all">All checkpoints</option></select></label>
+            <label>DEPTH <select id="mtp-depth"><option value="all">All depths</option><option value="0">MTP 0</option><option value="1">MTP 1</option><option value="2">MTP 2</option><option value="3">MTP 3</option></select></label>
+            <label>REASONING <select id="mtp-level"><option value="all">All levels</option><option value="off">Off</option><option value="low">Low</option><option value="medium">Medium</option><option value="high">High</option></select></label>
+            <span id="mtp-count" class="filter-count"></span>
+          </div>
+          <div class="table-scroll result-table-scroll mtp-grid-table"><table id="mtp-table"><thead><tr><th>Checkpoint / level</th><th>Depth</th><th>Exact match</th><th>MTP agreement p90 · s</th><th>Capacity max</th><th>Ramp ended</th><th>Depth decision</th></tr></thead><tbody></tbody></table></div>
+        </div>
+        <article class="training-card">
+          <div class="training-heading"><div><div class="experiment-card-head"><span class="card-index">C / QLoRA TRAIN · SAVE · RELOAD</span><span class="micro-pill purple">MECHANICS DEMO</span></div><h3>Adapters learned the format. The lab facts were synthetic.</h3><p>Both Gemma adapters trained on 334 synthetic tutor examples for a fictional ECE 20700 RC-filter lab, then reloaded in a separate job. Their held-out test is separate from the ECE 2k7 model eval.</p></div><div class="training-note">REAL COURSE TRAINING DATA<br><b>NOT YET AVAILABLE</b></div></div>
+          <div class="training-table-wrap" id="training-runs"></div>
+          <div class="training-caveat"><span>READ THIS AS A SYSTEM CHECK</span><p>Perfect strict formatting and higher fictional-fact recall show the adapter pipeline worked on this synthetic task. They do not establish real-course helpfulness, factuality, or safe tutoring. The original plan's training gate still requires real separated training data.</p></div>
+          <div class="adapter-serving-heading"><span class="table-label">VLLM SERVING CROSS-CHECKS · 32 HELD-OUT REQUESTS / CAMPAIGN</span><span class="serving-subhead">Same synthetic teaching task; includes base and LoRA-served variants.</span></div>
+          <div class="training-table-wrap" id="adapter-serving-runs"></div>
+          <div class="template-warning" id="adapter-serving-warning"></div>
+        </article>
+      </section>
+
+      <section class="section serving-section" id="serving">
+        <div class="section-kicker">SERVING LAB <span>06 / 06</span></div>
+        <div class="section-head compact"><div><div class="eyebrow"><span class="eyebrow-line"></span> LOADGEN · OCT 2026</div><h2>Memory, startup, and load.</h2></div><p>Eight model profiles across 176 workload cells. This campaign uses fixed-length synthetic requests; it answers a different question from the ECE answer evaluation.</p></div>
+        <div class="serving-summary" id="serving-summary"></div>
+        <div class="model-profile-grid" id="serving-models"></div>
+        <div class="workload-panel">
+          <div class="workload-heading"><div><span class="table-label">WORKLOAD MATRIX</span><h3>Every aggregate cell.</h3></div><a href="downloads/loadgen-workloads.csv" download>Download 176 rows ↓</a></div>
+          <div class="filter-bar workload-filters">
+            <label>MODEL <select id="loadgen-model"></select></label>
+            <label>MODE <select id="loadgen-mode"><option value="all">All modes</option><option value="closed">Closed loop</option><option value="open">Open loop</option><option value="thinking">Thinking</option></select></label>
+            <label>CONTEXT <select id="loadgen-context"><option value="all">All contexts</option><option value="ctx2k">2k</option><option value="ctx4k">4k</option><option value="ctx8k">8k</option></select></label>
+            <span id="loadgen-count" class="filter-count"></span>
+          </div>
+          <div class="table-scroll result-table-scroll"><table id="loadgen-table"><thead><tr><th>Model</th><th>Mode / load</th><th>Context</th><th>n</th><th>p90 answer · s</th><th>TTFT p90 · s</th><th>Aggregate tok/s</th><th>Req/s</th><th>Errors</th></tr></thead><tbody></tbody></table></div>
+        </div>
+        <div class="serving-note"><span>MEASUREMENT BOUNDARY</span><p>The loadgen campaign uses a 128-token answer cap for its headline grid and 2k/4k/8k synthetic contexts. The serving memory numbers are system-used memory above the idle baseline on GB10's shared CPU/GPU pool. Do not compare loadgen latency with the naturally-ending, 72-question ECE benchmark.</p></div>
+      </section>
+
+      <footer class="footer">
+        <div class="footer-mark"><span class="brand-mark"><i></i><i></i><i></i><i></i></span><b>ECE / 2K7</b></div>
+        <p>Experiment archive · Rowdy GB10 · Updated 21 October 2026<br>Evaluation questions are generated, lab-aligned examples. Explanations are not graded.</p>
+        <div class="footer-links"><a href="data/atlas.json" download>JSON</a><a href="downloads/core-frontier.csv" download>Frontiers CSV</a><a href="downloads/stored-model-scores.csv" download>All scores CSV</a></div>
+      </footer>
+    </main>
+  </div>
+  <div class="tooltip" id="chart-tooltip" role="status" aria-live="polite"></div>
+  <script src="app.js" defer></script>
+</body>
+</html>

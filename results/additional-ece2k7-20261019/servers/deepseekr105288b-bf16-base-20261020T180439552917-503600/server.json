@@ -1,0 +1,14 @@
+{
+  "ckpt_key": "deepseekr105288b-bf16-base",
+  "k": 0,
+  "tools": 0,
+  "model_path": "/home/gopal21/.cache/huggingface/hub/models--deepseek-ai--DeepSeek-R1-0528-Qwen3-8B/snapshots/6e8885a6ff5c1dc5201574c8fd700323f23c25fa",
+  "port": 20945,
+  "base_url": "http://127.0.0.1:20945/v1",
+  "job_id": "945",
+  "node": "c002.rowdy.rcac.purdue.edu",
+  "t_launch": 1792519488.1050694,
+  "t_ready": 1792519585.1807013,
+  "ready": 1,
+  "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/servers/deepseekr105288b-bf16-base-20261020T180439552917-503600"
+}

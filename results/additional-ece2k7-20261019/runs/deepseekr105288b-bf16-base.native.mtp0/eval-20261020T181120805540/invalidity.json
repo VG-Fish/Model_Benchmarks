@@ -1,0 +1,5 @@
+{
+  "valid": false,
+  "reason": "Invalid tokenizer interface: Transformers 5.17 loaded legacy LlamaTokenizerFast as LlamaTokenizer and replaced the published ByteLevel BPE encoder/decoder. Prompts and 65 natural final answers are byte-level corrupted; original 3/72 is not a valid model-quality result. Original weights and raw answers are preserved; isolated TokenizersBackend interface verified by CPU token-ID/text/chat-template round trips.",
+  "worker_archive": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/worker_history/deepseekr105288b-bf16-base-job945-tokenization_invalid.json"
+}

@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/usr/lib64/python3.9/runpy.py", line 197, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/usr/lib64/python3.9/runpy.py", line 87, in _run_code
+    exec(code, run_globals)
+  File "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/phi-card-source/sweep/phi_card_profile.py", line 118, in <module>
+    raise SystemExit(main())
+  File "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/phi-card-source/sweep/phi_card_profile.py", line 107, in main
+    require_phi_artifact(artifact)
+  File "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/phi-card-source/sweep/phi_card_profile.py", line 32, in require_phi_artifact
+    raise ValueError("this supplemental profile applies only to the pinned Phi artifact")
+ValueError: this supplemental profile applies only to the pinned Phi artifact

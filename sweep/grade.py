@@ -32,7 +32,7 @@ from pathlib import Path
 
 from sweep.judge import JudgeError, SelfJudgeError, assert_not_under_test
 
-RULES_VERSION = "1.1"
+RULES_VERSION = "1.2"
 RULE_TYPES = ("exact", "numeric", "rubric")
 GRADING_TYPES = RULE_TYPES + ("judge",)
 REPO_ROOT = Path(__file__).resolve().parent.parent
@@ -62,7 +62,8 @@ def normalise(text: str) -> str:
     t = (text or "").translate(_SPACES).replace("\u2126", "Ω")  # ohm sign -> Greek omega
     for pat, rep in _LATEX_RE:
         t = pat.sub(rep, t)
-    t = t.replace("{", "").replace("}", "")
+    # Keep group boundaries: deleting them can join an exponent to a fraction's denominator.
+    t = t.replace("{", " ").replace("}", " ")
     t = re.sub(r"(?<=\d)\s*–\s*(?=\d)", " to ", t)  # en dash between numbers is a range
     t = t.replace("−", "-").replace("–", "-").replace("⁻", "-")
     t = t.replace("Ω", " Ω").replace("kΩ", "k Ω")

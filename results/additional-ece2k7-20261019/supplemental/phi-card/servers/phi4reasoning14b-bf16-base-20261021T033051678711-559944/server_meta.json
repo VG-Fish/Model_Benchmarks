@@ -1,0 +1,107 @@
+{
+ "ckpt_key": "phi4reasoning14b-bf16-base",
+ "k": 0,
+ "tools": 0,
+ "model_path": "/home/gopal21/.cache/huggingface/hub/models--microsoft--Phi-4-reasoning/snapshots/1de18ec97600877ce63dbf60c73b998da99f0195",
+ "port": 20961,
+ "base_url": "http://127.0.0.1:20961/v1",
+ "job_id": "961",
+ "node": "c000.rowdy.rcac.purdue.edu",
+ "t_launch": 1792553461.4345393,
+ "t_ready": 1792553581.1679826,
+ "ready": 1,
+ "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/supplemental/phi-card/servers/phi4reasoning14b-bf16-base-20261021T033051678711-559944",
+ "startup_s": 119.7,
+ "vllm_log": {
+  "model_loading": {
+   "weights_gib": 27.31,
+   "load_s": 47.281642
+  },
+  "loading_weights": {
+   "s": 43.04
+  },
+  "kv_reserved": {
+   "initial_free_gib": 114.12,
+   "kv_reserved_gib": 32.0
+  },
+  "kv_tokens": {
+   "tokens": 167760.0
+  },
+  "max_concurrency": {
+   "tokens": 16384.0,
+   "x": 10.24
+  },
+  "init_engine": {
+   "s": 8.88
+  },
+  "log_bytes": 90819
+ },
+ "spec_decode_log": [],
+ "warnings": [
+  "(APIServer pid=560175) WARNING 10-20 23:31:37 [vllm.py:1547] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none",
+  "(APIServer pid=560175) WARNING 10-20 23:31:37 [vllm.py:1570] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.",
+  "(EngineCore pid=560371) WARNING 10-20 23:32:59 [vllm.py:1547] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none",
+  "(EngineCore pid=560371) WARNING 10-20 23:32:59 [vllm.py:1570] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.",
+  "(APIServer pid=560175) WARNING 10-20 23:33:00 [model.py:1772] Default vLLM sampling parameters have been overridden by the model's `generation_config.json`: `{'temperature': 0.8, 'top_k': 50, 'top_p': 0.95}`. If this is not intended, please relaunch vLLM instance with `--generation-config vllm`.",
+  "(EngineCore pid=560371) WARNING 10-20 23:35:03 [jit_monitor.py:141] Triton kernel JIT compilation during inference: _topk_topp_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.",
+  "(EngineCore pid=560371) WARNING 10-20 23:35:03 [jit_monitor.py:141] Triton kernel JIT compilation during inference: _topp_sb_stats_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.",
+  "(EngineCore pid=560371) WARNING 10-20 23:35:04 [jit_monitor.py:141] Triton kernel JIT compilation during inference: _topp_sb_step_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.",
+  "(EngineCore pid=560371) WARNING 10-20 23:35:06 [jit_monitor.py:141] Triton kernel JIT compilation during inference: _topp_sb_mask_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.",
+  "(EngineCore pid=560371) WARNING 10-20 23:35:06 [jit_monitor.py:141] Triton kernel JIT compilation during inference: _gumbel_sample_kernel. This causes a latency spike; consider extending warmup to cover this shape/config."
+ ],
+ "fp4_kernel_lines": [],
+ "mem": {
+  "n_samples": 2330,
+  "interval_s": 1.07,
+  "mem_total_gib": 123.764,
+  "sys_used_idle_gib": 7.646,
+  "sys_used_at_ready_gib": 72.774,
+  "sys_used_peak_startup_gib": 72.754,
+  "sys_used_peak_bench_gib": 72.859,
+  "sys_used_peak_gib": 72.859,
+  "vllm_rss_at_ready_gib": 3.723,
+  "vllm_rss_peak_gib": 15.01,
+  "page_cache_peak_gib": 30.086,
+  "smi_apps_peak_mib": 61412.0,
+  "smi_apps_at_ready_mib": 61412.0,
+  "smi_raw_examples": [
+   "560371, 1436",
+   "560371, 28296",
+   "560371, 28626",
+   "560371, 61406",
+   "560371, 61412"
+  ],
+  "footprint_at_ready_gib": 65.13,
+  "footprint_peak_startup_gib": 65.11,
+  "footprint_peak_bench_gib": 65.21,
+  "footprint_peak_gib": 65.21
+ },
+ "serve_args": [
+  "/home/gopal21/.cache/huggingface/hub/models--microsoft--Phi-4-reasoning/snapshots/1de18ec97600877ce63dbf60c73b998da99f0195",
+  "--served-model-name",
+  "phi4reasoning14b-bf16-base",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "20961",
+  "--max-model-len",
+  "16384",
+  "--language-model-only",
+  "--kv-cache-memory-bytes",
+  "32G",
+  "--gpu-memory-utilization",
+  "0.85",
+  "--safetensors-load-strategy",
+  "eager",
+  "--enforce-eager",
+  "--no-enable-prefix-caching",
+  "--max-num-seqs",
+  "8",
+  "--seed",
+  "0",
+  "--tensor-parallel-size",
+  "1",
+  "--reasoning-parser",
+  "deepseek_r1"
+ ]
+}

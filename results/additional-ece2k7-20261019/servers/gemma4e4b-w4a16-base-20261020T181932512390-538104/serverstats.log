@@ -1,0 +1,10 @@
+{
+ "ckpt_key": "gemma4e4b-w4a16-base",
+ "k": 0,
+ "ready": 1,
+ "startup_s": 108.2,
+ "weights_gib": 10.06,
+ "kv_tokens": 1227835.0,
+ "footprint_at_ready_gib": 50.67,
+ "fp4_kernel_lines": []
+}

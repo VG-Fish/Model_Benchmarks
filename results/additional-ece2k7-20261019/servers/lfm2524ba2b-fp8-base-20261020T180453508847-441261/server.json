@@ -1,0 +1,14 @@
+{
+  "ckpt_key": "lfm2524ba2b-fp8-base",
+  "k": 0,
+  "tools": 0,
+  "model_path": "/home/gopal21/.cache/huggingface/hub/models--LiquidAI--LFM2.5-24B-A2B-FP8/snapshots/f54bf39547fd5b7955abb9fe8d1b151e31fbbddb",
+  "port": 20946,
+  "base_url": "http://127.0.0.1:20946/v1",
+  "job_id": "946",
+  "node": "c003.rowdy.rcac.purdue.edu",
+  "t_launch": 1792519503.3019128,
+  "t_ready": 1792519746.3358076,
+  "ready": 1,
+  "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/servers/lfm2524ba2b-fp8-base-20261020T180453508847-441261"
+}

@@ -1,6 +1,6 @@
 # Additional models to test on Rowdy
 
-Researched October 19, 2026, Indiana local time, using three parallel research agents and primary publisher cards, files, licenses, and serving documentation. This document recommends experiments; it contains no new model measurements. It was checked against the completed [19-variant inventory](../results/ece2k7-20261018/tested_inventory.json).
+Researched October 19, 2026, Indiana local time, using three parallel research agents and primary publisher cards, files, licenses, and serving documentation. This document records the recommendation research and the completed screening outcome appended below. It was checked against the completed [19-variant inventory](../results/ece2k7-20261018/tested_inventory.json).
 
 **Start with six additions:** native Ornith-1.5-35B-A3B NVFP4, Nemotron 3.5 Lightning NVFP4, Qwen3.5-4B BF16, Ministral 3 8B Instruct FP8, Granite 4.1 8B FP8, and GPT-OSS 20B MXFP4. Add the original Ornith-1.5-9B as a matched control for the Swift derivative. These choices cover efficient challengers, smaller instruction models, and a different reasoning family. The ranking below is our experimental judgment, not a prediction of ECE scores.
 
@@ -76,3 +76,12 @@ The current [reference runner](../sweep/reference_eval.py) requires an explicit 
 Further source detail is in the parallel [compact-model notes](additional_models_compact_2026-10-19.md), [STEM/MoE notes](additional_models_stem_2026-10-19.md), and [larger-model feasibility notes](additional_models_feasibility_2026-10-19.md). Those notes also document rejected or deferred artifacts: too-large DeepSeek/Kimi weights, Kimi Linear BF16 with insufficient headroom at 32 GiB KV, and Moonlight's 8k context limit.
 
 This research leaves the completed sweep and its results unchanged. No weights were downloaded and no new Rowdy jobs were submitted.
+
+
+## Rowdy screening outcome — October 21, 2026
+
+All 19 artifacts selected from the first and second recommendation batches now have one complete 72-question screen. Sixteen ran on the pinned vLLM 0.30.0 profile; Ministral 3 8B and Mistral Small 4 119B needed the isolated vLLM 0.32 nightly; Phi-4 completed only under its separately labeled publisher-card sampling profile. The latter three are supplemental measurements, not matched pinned-profile results. Full per-model metrics, run paths, revisions and caveats are in [`model_comparison.csv`](../results/additional-ece2k7-20261019/model_comparison.csv).
+
+GPT-OSS 20B scored 72/72 at 11.07 s p90 and 52.94 GiB serving memory; Qwen3.5-4B scored 71/72 at 18.31 s and 48.60 GiB; Nemotron 3.5 Lightning scored 70/72 at 9.04 s and 59.77 GiB. All are single-seed screens. The Phi-4 card profile scored 68/72 at 196.58 s p90, with two output-cap failures and invalid TTFA extraction. Rules 1.2 regrading, exact coverage and timing recomputation passed across all 20 full result records, including the preserved failed initial DeepSeek run. See the [campaign report](../results/additional-ece2k7-20261019/README.md) and [Phi parser diagnosis](phi_card_sampling_diagnosis_2026-10-20.md).
+
+The NVIDIA Bolt status remains distinct from this new-model batch: Bolt 74B-A9B 24GB had already been evaluated in four modes, while NVIDIA lists Bolt E4B 4GB for October 23. No new E4B artifact was available at the October 21 check. The 144-configuration core sweep, multi-seed confirmations, MTP/capacity work and training phases remain outside this completed model screen.

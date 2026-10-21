@@ -1,0 +1,106 @@
+{
+ "ckpt_key": "lfm2524ba2b-bf16-base",
+ "k": 0,
+ "tools": 0,
+ "model_path": "/home/gopal21/.cache/huggingface/hub/models--LiquidAI--LFM2.5-24B-A2B/snapshots/1769516ac588c4c558089c94f27d96b0dc67b183",
+ "port": 20950,
+ "base_url": "http://127.0.0.1:20950/v1",
+ "job_id": "950",
+ "node": "c003.rowdy.rcac.purdue.edu",
+ "t_launch": 1792520495.481466,
+ "t_ready": 1792520650.9079924,
+ "ready": 1,
+ "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/servers/lfm2524ba2b-bf16-base-20261020T182125989696-444152",
+ "startup_s": 155.4,
+ "vllm_log": {
+  "model_loading": {
+   "weights_gib": 44.67,
+   "load_s": 67.461788
+  },
+  "loading_weights": {
+   "s": 63.06
+  },
+  "kv_reserved": {
+   "initial_free_gib": 113.78,
+   "kv_reserved_gib": 32.0
+  },
+  "kv_tokens": {
+   "tokens": 1672811.0
+  },
+  "max_concurrency": {
+   "tokens": 16384.0,
+   "x": 102.1
+  },
+  "init_engine": {
+   "s": 20.66
+  },
+  "log_bytes": 62902
+ },
+ "spec_decode_log": [],
+ "warnings": [
+  "(APIServer pid=444377) WARNING 10-20 14:22:17 [vllm.py:1547] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none",
+  "(APIServer pid=444377) WARNING 10-20 14:22:17 [vllm.py:1570] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.",
+  "(EngineCore pid=444550) WARNING 10-20 14:24:08 [vllm.py:1547] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none",
+  "(EngineCore pid=444550) WARNING 10-20 14:24:08 [vllm.py:1570] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.",
+  "(APIServer pid=444377) WARNING 10-20 14:24:10 [model.py:1772] Default vLLM sampling parameters have been overridden by the model's `generation_config.json`: `{'repetition_penalty': 1.05, 'temperature': 0.1, 'top_k': 50}`. If this is not intended, please relaunch vLLM instance with `--generation-config vllm`.",
+  "(EngineCore pid=444550) WARNING 10-20 14:24:14 [jit_monitor.py:141] Triton kernel JIT compilation during inference: _gumbel_sample_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.",
+  "(EngineCore pid=444550) WARNING 10-20 14:24:14 [jit_monitor.py:141] Triton kernel JIT compilation during inference: _causal_conv1d_fwd_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.",
+  "(APIServer pid=444377) WARNING 10-20 14:39:18 [utils.py:652] [shutdown] Process manager: force killing remaining processes count=1",
+  "(APIServer pid=444377) WARNING 10-20 14:39:18 [utils.py:657] [shutdown] Process manager: force killing remaining process EngineCore pid 444550"
+ ],
+ "fp4_kernel_lines": [],
+ "mem": {
+  "n_samples": 1001,
+  "interval_s": 1.06,
+  "mem_total_gib": 123.764,
+  "sys_used_idle_gib": 8.388,
+  "sys_used_at_ready_gib": 92.663,
+  "sys_used_peak_startup_gib": 92.633,
+  "sys_used_peak_bench_gib": 93.392,
+  "sys_used_peak_gib": 93.392,
+  "vllm_rss_at_ready_gib": 7.798,
+  "vllm_rss_peak_gib": 16.653,
+  "page_cache_peak_gib": 47.116,
+  "smi_apps_peak_mib": 79169.0,
+  "smi_apps_at_ready_mib": 79163.0,
+  "smi_raw_examples": [
+   "444550, 10638",
+   "444550, 46256",
+   "444550, 46606",
+   "444550, 79040",
+   "444550, 79162"
+  ],
+  "footprint_at_ready_gib": 84.27,
+  "footprint_peak_startup_gib": 84.24,
+  "footprint_peak_bench_gib": 85.0,
+  "footprint_peak_gib": 85.0
+ },
+ "serve_args": [
+  "/home/gopal21/.cache/huggingface/hub/models--LiquidAI--LFM2.5-24B-A2B/snapshots/1769516ac588c4c558089c94f27d96b0dc67b183",
+  "--served-model-name",
+  "lfm2524ba2b-bf16-base",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "20950",
+  "--max-model-len",
+  "16384",
+  "--language-model-only",
+  "--kv-cache-memory-bytes",
+  "32G",
+  "--gpu-memory-utilization",
+  "0.85",
+  "--safetensors-load-strategy",
+  "eager",
+  "--enforce-eager",
+  "--no-enable-prefix-caching",
+  "--max-num-seqs",
+  "8",
+  "--seed",
+  "0",
+  "--tensor-parallel-size",
+  "1",
+  "--reasoning-parser",
+  "qwen3"
+ ]
+}

@@ -2,7 +2,7 @@
   "lane": "large",
   "models": {
     "gptoss20b-mxfp4-base": {
-      "status": "submitted",
+      "status": "failed",
       "job_name": "ev-add-large-gptoss20b-mxfp4-base",
       "command": [
         "sbatch",
@@ -26,19 +26,123 @@
         "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019"
       ],
       "submitted_epoch": 1792518348.6095347,
-      "job_id": "936"
+      "job_id": "936",
+      "accounting": [
+        "936",
+        "FAILED",
+        "1:0"
+      ],
+      "worker_status": "failed",
+      "error": "smoke validation: [Errno 2] No such file or directory: '/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/runs/gptoss20b-mxfp4-base.native-low.mtp0/smoke-20261020T174923827027/grades.jsonl'",
+      "finished_epoch": 1792518588.9640703
     },
     "gptoss120b-mxfp4-base": {
-      "status": "waiting_download"
+      "status": "failed",
+      "job_name": "ev-add-large-gptoss120b-mxfp4-base",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--time",
+        "02:00:00",
+        "--job-name",
+        "ev-add-large-gptoss120b-mxfp4-base",
+        "--output",
+        "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/slurm/%x-%j.out",
+        "--chdir",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source/sweep/additional.sbatch",
+        "--manifest",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source/sweep/additional_models.json",
+        "--key",
+        "gptoss120b-mxfp4-base",
+        "--checkpoint-root",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/checkpoints",
+        "--results-root",
+        "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019"
+      ],
+      "submitted_epoch": 1792518588.9695652,
+      "job_id": "938",
+      "accounting": [
+        "938",
+        "FAILED",
+        "1:0"
+      ],
+      "worker_status": "failed",
+      "error": "smoke validation: [Errno 2] No such file or directory: '/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/runs/gptoss120b-mxfp4-base.native-low.mtp0/smoke-20261020T175259634161/grades.jsonl'",
+      "finished_epoch": 1792518799.292838
     },
     "llama3370b-nvfp4-base": {
-      "status": "waiting_download"
+      "status": "complete",
+      "job_name": "ev-add-large-llama3370b-nvfp4-base",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--time",
+        "02:00:00",
+        "--job-name",
+        "ev-add-large-llama3370b-nvfp4-base",
+        "--output",
+        "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/slurm/%x-%j.out",
+        "--chdir",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source/sweep/additional.sbatch",
+        "--manifest",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source/sweep/additional_models.json",
+        "--key",
+        "llama3370b-nvfp4-base",
+        "--checkpoint-root",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/checkpoints",
+        "--results-root",
+        "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019"
+      ],
+      "submitted_epoch": 1792518799.2984557,
+      "job_id": "940",
+      "accounting": [
+        "940",
+        "COMPLETED",
+        "0:0"
+      ],
+      "worker_status": "complete",
+      "error": null,
+      "finished_epoch": 1792519430.1945026
     },
     "mistralsmall4119b-nvfp4-base": {
-      "status": "waiting_download"
+      "status": "failed",
+      "job_name": "ev-add-large-mistralsmall4119b-nvfp4-base",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--time",
+        "02:00:00",
+        "--job-name",
+        "ev-add-large-mistralsmall4119b-nvfp4-base",
+        "--output",
+        "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/slurm/%x-%j.out",
+        "--chdir",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source/sweep/additional.sbatch",
+        "--manifest",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source/sweep/additional_models.json",
+        "--key",
+        "mistralsmall4119b-nvfp4-base",
+        "--checkpoint-root",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/checkpoints",
+        "--results-root",
+        "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019"
+      ],
+      "submitted_epoch": 1792519430.2001755,
+      "job_id": "944",
+      "accounting": [
+        "944",
+        "FAILED",
+        "1:0"
+      ],
+      "worker_status": "failed",
+      "error": "server startup failed or timed out; see /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/servers/mistralsmall4119b-nvfp4-base-20261020T180352623032-440689/vllm_server.log",
+      "finished_epoch": 1792519490.2997692
     }
   },
   "created_epoch": 1792518048.121625,
-  "status": "waiting_job",
-  "updated_epoch": 1792518468.7863705
+  "status": "finished",
+  "updated_epoch": 1792519490.3000395
 }

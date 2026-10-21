@@ -1,0 +1,112 @@
+{
+ "ckpt_key": "phi4reasoning14b-bf16-base",
+ "k": 0,
+ "tools": 0,
+ "model_path": "/home/gopal21/.cache/huggingface/hub/models--microsoft--Phi-4-reasoning/snapshots/1de18ec97600877ce63dbf60c73b998da99f0195",
+ "port": 20951,
+ "base_url": "http://127.0.0.1:20951/v1",
+ "job_id": "951",
+ "node": "c000.rowdy.rcac.purdue.edu",
+ "t_launch": 1792521803.827072,
+ "t_ready": 1792521928.6460712,
+ "ready": 1,
+ "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/servers/phi4reasoning14b-bf16-base-20261020T184312669646-540024",
+ "startup_s": 124.8,
+ "vllm_log": {
+  "model_loading": {
+   "weights_gib": 27.31,
+   "load_s": 46.844193
+  },
+  "loading_weights": {
+   "s": 42.74
+  },
+  "kv_reserved": {
+   "initial_free_gib": 114.48,
+   "kv_reserved_gib": 32.0
+  },
+  "kv_tokens": {
+   "tokens": 167760.0
+  },
+  "max_concurrency": {
+   "tokens": 16384.0,
+   "x": 10.24
+  },
+  "init_engine": {
+   "s": 9.02
+  },
+  "log_bytes": 40335
+ },
+ "spec_decode_log": [],
+ "warnings": [
+  "(APIServer pid=540248) WARNING 10-20 14:44:06 [vllm.py:1547] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none",
+  "(APIServer pid=540248) WARNING 10-20 14:44:06 [vllm.py:1570] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.",
+  "(EngineCore pid=540416) WARNING 10-20 14:45:27 [vllm.py:1547] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none",
+  "(EngineCore pid=540416) WARNING 10-20 14:45:27 [vllm.py:1570] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.",
+  "(APIServer pid=540248) WARNING 10-20 14:45:28 [model.py:1772] Default vLLM sampling parameters have been overridden by the model's `generation_config.json`: `{'temperature': 0.8, 'top_k': 50, 'top_p': 0.95}`. If this is not intended, please relaunch vLLM instance with `--generation-config vllm`.",
+  "(APIServer pid=540248) WARNING 10-20 14:59:50 [utils.py:652] [shutdown] Process manager: force killing remaining processes count=1",
+  "(APIServer pid=540248) WARNING 10-20 14:59:50 [utils.py:657] [shutdown] Process manager: force killing remaining process EngineCore pid 540416",
+  "(APIServer pid=540248) ERROR 10-20 14:59:50 [async_llm.py:843] AsyncLLM output_handler failed.",
+  "(APIServer pid=540248) ERROR 10-20 14:59:50 [async_llm.py:843] Traceback (most recent call last):",
+  "(APIServer pid=540248) ERROR 10-20 14:59:50 [async_llm.py:843]   File \"/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/async_llm.py\", line 789, in output_handler",
+  "(APIServer pid=540248) ERROR 10-20 14:59:50 [async_llm.py:843]     outputs = await engine_core.get_output_async()",
+  "(APIServer pid=540248) ERROR 10-20 14:59:50 [async_llm.py:843]               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
+  "(APIServer pid=540248) ERROR 10-20 14:59:50 [async_llm.py:843]   File \"/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/core_client.py\", line 1175, in get_output_async",
+  "(APIServer pid=540248) ERROR 10-20 14:59:50 [async_llm.py:843]     raise self._format_exception(outputs) from None",
+  "(APIServer pid=540248) ERROR 10-20 14:59:50 [async_llm.py:843] vllm.v1.engine.exceptions.EngineDeadError: EngineCore encountered an issue. See stack trace (above) for the root cause."
+ ],
+ "fp4_kernel_lines": [],
+ "mem": {
+  "n_samples": 921,
+  "interval_s": 1.07,
+  "mem_total_gib": 123.764,
+  "sys_used_idle_gib": 7.258,
+  "sys_used_at_ready_gib": 73.943,
+  "sys_used_peak_startup_gib": 74.16,
+  "sys_used_peak_bench_gib": 74.01,
+  "sys_used_peak_gib": 74.16,
+  "vllm_rss_at_ready_gib": 3.716,
+  "vllm_rss_peak_gib": 14.346,
+  "page_cache_peak_gib": 30.0,
+  "smi_apps_peak_mib": 61412.0,
+  "smi_apps_at_ready_mib": 61412.0,
+  "smi_raw_examples": [
+   "540416, 1436",
+   "540416, 28296",
+   "540416, 28626",
+   "540416, 61406",
+   "540416, 61412"
+  ],
+  "footprint_at_ready_gib": 66.69,
+  "footprint_peak_startup_gib": 66.9,
+  "footprint_peak_bench_gib": 66.75,
+  "footprint_peak_gib": 66.9
+ },
+ "serve_args": [
+  "/home/gopal21/.cache/huggingface/hub/models--microsoft--Phi-4-reasoning/snapshots/1de18ec97600877ce63dbf60c73b998da99f0195",
+  "--served-model-name",
+  "phi4reasoning14b-bf16-base",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "20951",
+  "--max-model-len",
+  "16384",
+  "--language-model-only",
+  "--kv-cache-memory-bytes",
+  "32G",
+  "--gpu-memory-utilization",
+  "0.85",
+  "--safetensors-load-strategy",
+  "eager",
+  "--enforce-eager",
+  "--no-enable-prefix-caching",
+  "--max-num-seqs",
+  "8",
+  "--seed",
+  "0",
+  "--tensor-parallel-size",
+  "1",
+  "--reasoning-parser",
+  "deepseek_r1"
+ ]
+}

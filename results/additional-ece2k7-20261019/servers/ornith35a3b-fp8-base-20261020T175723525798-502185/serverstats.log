@@ -1,0 +1,10 @@
+{
+ "ckpt_key": "ornith35a3b-fp8-base",
+ "k": 0,
+ "ready": 1,
+ "startup_s": 182.2,
+ "weights_gib": 34.43,
+ "kv_tokens": 1369357.0,
+ "footprint_at_ready_gib": 78.42,
+ "fp4_kernel_lines": []
+}

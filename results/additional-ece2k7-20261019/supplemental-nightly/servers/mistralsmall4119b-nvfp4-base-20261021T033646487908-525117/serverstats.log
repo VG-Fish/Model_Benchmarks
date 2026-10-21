@@ -1,0 +1,14 @@
+{
+ "ckpt_key": "mistralsmall4119b-nvfp4-base",
+ "k": 0,
+ "ready": 1,
+ "startup_s": 250.5,
+ "weights_gib": 65.39,
+ "kv_tokens": 1491296.0,
+ "footprint_at_ready_gib": 113.72,
+ "fp4_kernel_lines": [
+  "(EngineCore pid=525567) INFO 10-20 23:38:24 [__init__.py:1240] Using FlashInferCutlassNvFp4LinearKernel for NVFP4 GEMM",
+  "(APIServer pid=525353) INFO 10-20 23:37:41 [api_utils.py:357] non-default args: {'model_tag': '/home/gopal21/.cache/huggingface/hub/models--mistralai--Mistral-Small-4-119B-2603-NVFP4/snapshots/45331841b631f4e281df8e959ea3cc9beb84298a', 'host': '127.0.0.1', 'port': 20963, 'model': '/home/gopal21/.cache/huggingface/hub/models--mistralai--Mistral-Small-4-119B-2603-NVFP4/snapshots/45331841b631f4e281df",
+  "(EngineCore pid=525567) INFO 10-20 23:38:22 [core.py:133] Initializing a V1 LLM engine (v0.32.0rc1.dev100+g77154ca61) with config: model='/home/gopal21/.cache/huggingface/hub/models--mistralai--Mistral-Small-4-119B-2603-NVFP4/snapshots/45331841b631f4e281df8e959ea3cc9beb84298a', speculative_config=None, tokenizer='/home/gopal21/.cache/huggingface/hub/models--mistralai--Mistral-Small-4-119B-2603-NVF"
+ ]
+}

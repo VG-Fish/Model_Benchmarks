@@ -1,0 +1,97 @@
+{
+  "key": "ornith35a3b-fp8-base",
+  "repo_id": "ornith-ai/Ornith-1.5-35B-A3B-FP8",
+  "revision": "b93dbd8128d3d2e6655b8570c992de97fc8ece6e",
+  "format": "fp8",
+  "fmt": "fp8",
+  "batch": 2,
+  "allow_patterns": [
+    "README.md",
+    "chat_template.jinja",
+    "config.json",
+    "generation_config.json",
+    "merges.txt",
+    "model-00001-of-00016.safetensors",
+    "model-00002-of-00016.safetensors",
+    "model-00003-of-00016.safetensors",
+    "model-00004-of-00016.safetensors",
+    "model-00005-of-00016.safetensors",
+    "model-00006-of-00016.safetensors",
+    "model-00007-of-00016.safetensors",
+    "model-00008-of-00016.safetensors",
+    "model-00009-of-00016.safetensors",
+    "model-00010-of-00016.safetensors",
+    "model-00011-of-00016.safetensors",
+    "model-00012-of-00016.safetensors",
+    "model-00013-of-00016.safetensors",
+    "model-00014-of-00016.safetensors",
+    "model-00015-of-00016.safetensors",
+    "model-00016-of-00016.safetensors",
+    "model.safetensors.index.json",
+    "preprocessor_config.json",
+    "processor_config.json",
+    "tokenizer.json",
+    "tokenizer_config.json",
+    "video_preprocessor_config.json",
+    "vocab.json"
+  ],
+  "ignore_patterns": [
+    "*/*",
+    "*.gguf",
+    "*.bin",
+    "*.pt",
+    "*.pth",
+    "*.onnx"
+  ],
+  "launch": {
+    "family": "qwen3",
+    "mode": "off",
+    "parser": "qwen3",
+    "flags": [],
+    "env": {},
+    "request_extras": {
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      }
+    },
+    "sampling": "greedy",
+    "runtime": "pinned",
+    "tensor_parallel_size": 1,
+    "verification_status": "source_verified_gpu_initialization_pending"
+  },
+  "fallbacks": [
+    {
+      "id": "startup_memory_check",
+      "trigger": "vLLM free memory less than desired utilization",
+      "action": "drop only clean checkpoint file cache, then retry startup once with gpu utilization lower by 0.04",
+      "preserve_checkpoint": true,
+      "preserve_kv_cache_bytes": true,
+      "modify_dependencies": false
+    },
+    {
+      "id": "existing_isolated_nightly",
+      "trigger": "proven pinned-runtime architecture or kernel incompatibility",
+      "action": "retry the exact same checkpoint only in the pre-existing ctr-nightly environment, recording concrete runtime versions and launch flags in a separate run",
+      "ctr_path": "./ctr-nightly",
+      "preserve_checkpoint": true,
+      "modify_dependencies": false
+    },
+    {
+      "id": "smaller_kv_pool",
+      "trigger": "measured model-loading or KV allocation OOM after page-cache recovery",
+      "action": "evaluate a separately named supplemental profile with 16G KV; do not silently change the 32G comparison",
+      "kv_cache_memory_bytes": "16G",
+      "capacity_comparable_to_32g": false,
+      "modify_dependencies": false
+    }
+  ],
+  "sources": [
+    "https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B-FP8/tree/b93dbd8128d3d2e6655b8570c992de97fc8ece6e",
+    "https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B-FP8/blob/b93dbd8128d3d2e6655b8570c992de97fc8ece6e/README.md"
+  ],
+  "source_metadata_sha256": {
+    "config.json": "ca8e7ecce8e8f949a5a2ec051172be9156c6dd91736cdb03a3d8d651e7990afb",
+    "tokenizer_config.json": "5186f0defcd7f232382c7f0aebcd2252d073bb921ab240e407b7ae8745d2b29b",
+    "chat_template.jinja": "182e77dd83bd8e9ca818b240b82e28f243762cd5dda32e6eef327df7b1cd107e"
+  }
+}

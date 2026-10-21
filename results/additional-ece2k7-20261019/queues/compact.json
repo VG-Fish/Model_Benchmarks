@@ -37,22 +37,182 @@
       "finished_epoch": 1792518357.416617
     },
     "ministral38b-fp8-base": {
-      "status": "waiting_download"
+      "status": "failed",
+      "job_name": "ev-add-compact-ministral38b-fp8-base",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--time",
+        "02:00:00",
+        "--job-name",
+        "ev-add-compact-ministral38b-fp8-base",
+        "--output",
+        "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/slurm/%x-%j.out",
+        "--chdir",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source/sweep/additional.sbatch",
+        "--manifest",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source/sweep/additional_models.json",
+        "--key",
+        "ministral38b-fp8-base",
+        "--checkpoint-root",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/checkpoints",
+        "--results-root",
+        "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019"
+      ],
+      "submitted_epoch": 1792519168.7221506,
+      "job_id": "942",
+      "accounting": [
+        "942",
+        "FAILED",
+        "1:0"
+      ],
+      "worker_status": "failed",
+      "error": "server startup failed or timed out; see /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/servers/ministral38b-fp8-base-20261020T175930469478-533823/vllm_server.log",
+      "finished_epoch": 1792519228.8248286
     },
     "granite418b-fp8-base": {
-      "status": "waiting_download"
+      "status": "complete",
+      "job_name": "ev-add-compact-granite418b-fp8-base",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--time",
+        "02:00:00",
+        "--job-name",
+        "ev-add-compact-granite418b-fp8-base",
+        "--output",
+        "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/slurm/%x-%j.out",
+        "--chdir",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source/sweep/additional.sbatch",
+        "--manifest",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source/sweep/additional_models.json",
+        "--key",
+        "granite418b-fp8-base",
+        "--checkpoint-root",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/checkpoints",
+        "--results-root",
+        "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019"
+      ],
+      "submitted_epoch": 1792519228.8304346,
+      "job_id": "943",
+      "accounting": [
+        "943",
+        "COMPLETED",
+        "0:0"
+      ],
+      "worker_status": "complete",
+      "error": null,
+      "finished_epoch": 1792519679.5112343
     },
     "granite418b-bf16-base": {
-      "status": "waiting_download"
+      "status": "complete",
+      "job_name": "ev-add-compact-granite418b-bf16-base",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--time",
+        "02:00:00",
+        "--job-name",
+        "ev-add-compact-granite418b-bf16-base",
+        "--output",
+        "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/slurm/%x-%j.out",
+        "--chdir",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source/sweep/additional.sbatch",
+        "--manifest",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source/sweep/additional_models.json",
+        "--key",
+        "granite418b-bf16-base",
+        "--checkpoint-root",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/checkpoints",
+        "--results-root",
+        "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019"
+      ],
+      "submitted_epoch": 1792519679.5174022,
+      "job_id": "947",
+      "accounting": [
+        "947",
+        "COMPLETED",
+        "0:0"
+      ],
+      "worker_status": "complete",
+      "error": null,
+      "finished_epoch": 1792520130.174811
     },
     "gemma4e4b-bf16-base": {
-      "status": "waiting_download"
+      "status": "complete",
+      "job_name": "ev-add-compact-gemma4e4b-bf16-base",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--time",
+        "02:00:00",
+        "--job-name",
+        "ev-add-compact-gemma4e4b-bf16-base",
+        "--output",
+        "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/slurm/%x-%j.out",
+        "--chdir",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source/sweep/additional.sbatch",
+        "--manifest",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source/sweep/additional_models.json",
+        "--key",
+        "gemma4e4b-bf16-base",
+        "--checkpoint-root",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/checkpoints",
+        "--results-root",
+        "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019"
+      ],
+      "submitted_epoch": 1792520130.180392,
+      "job_id": "948",
+      "accounting": [
+        "948",
+        "COMPLETED",
+        "0:0"
+      ],
+      "worker_status": "complete",
+      "error": null,
+      "finished_epoch": 1792520370.5369828
     },
     "gemma4e4b-w4a16-base": {
-      "status": "waiting_download"
+      "status": "complete",
+      "job_name": "ev-add-compact-gemma4e4b-w4a16-base",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--time",
+        "02:00:00",
+        "--job-name",
+        "ev-add-compact-gemma4e4b-w4a16-base",
+        "--output",
+        "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/slurm/%x-%j.out",
+        "--chdir",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source/sweep/additional.sbatch",
+        "--manifest",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source/sweep/additional_models.json",
+        "--key",
+        "gemma4e4b-w4a16-base",
+        "--checkpoint-root",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/checkpoints",
+        "--results-root",
+        "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019"
+      ],
+      "submitted_epoch": 1792520370.5429192,
+      "job_id": "949",
+      "accounting": [
+        "949",
+        "COMPLETED",
+        "0:0"
+      ],
+      "worker_status": "complete",
+      "error": null,
+      "finished_epoch": 1792520580.8651333
     }
   },
   "created_epoch": 1792518026.9185185,
-  "status": "waiting_nodes",
-  "updated_epoch": 1792518477.60983
+  "status": "finished",
+  "updated_epoch": 1792520580.8654726
 }

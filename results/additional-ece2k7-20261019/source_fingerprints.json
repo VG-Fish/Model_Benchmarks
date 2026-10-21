@@ -2,7 +2,10 @@
   "sweep/additional.sbatch": "91163a4c7559e53baac474ed0df23117d9e6d82224e6daf10e9b3d273f65ff47",
   "sweep/additional_download.py": "186c17dba6318526574c8f5f2674a9109362f027d5f1cf665828c17e65e80eb2",
   "sweep/additional_eval.py": "a91d9373f7c8e6900fbecfcdc98f2034d4f886a2ba1b4dfd18e60bda004ea4ec",
-  "sweep/additional_models.json": "8fe6a064fc1646c52ee11dca283a85069daa56b87ffc8b26944081f92586964b",
+  "sweep/additional_models.json": "1cd9c6ef6bb086b36cab3f05b3400e8bbab1c11402afc1b34981593fa8397b25",
   "sweep/additional_queue.py": "0ceaacf6d4c1dcbba8f9269b58e11e7128324d5f444696c8b3ecb700c8c5a7a7",
-  "sweep/additional_sweep.py": "5a20063c72e030f9084203dc747511811d24e9ab1523f0b859eaca9dc9e35879"
+  "sweep/additional_sweep.py": "9951fa2f87e2fdeb4e6b03c760be935d727884f132a70f9513c25a3e7f3c8965",
+  "sweep/tokenizer_interface.py": "a37b431782dbb08c616a9844ab99b4f6334fb996aa7b1817693465185ce1bc69",
+  "sweep/grade.py": "0d10616c75b36da39ce55663117f724600b00d35389b059b1de250c7580e88b1",
+  "sweep/summarize_run.py": "162c0ebb19baeb79b5b50817d721420203d463ffd0588cd9b8c214a73db6cf68"
 }

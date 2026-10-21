@@ -1,0 +1,10 @@
+{
+ "ckpt_key": "lfm2526b-bf16-base",
+ "k": 0,
+ "ready": 1,
+ "startup_s": 190.3,
+ "weights_gib": 5.04,
+ "kv_tokens": 2091025.0,
+ "footprint_at_ready_gib": 41.86,
+ "fp4_kernel_lines": []
+}

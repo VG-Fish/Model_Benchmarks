@@ -2,7 +2,7 @@
   "lane": "moe",
   "models": {
     "ornith35a3b-nvfp4-base": {
-      "status": "submitted",
+      "status": "complete",
       "job_name": "ev-add-moe-ornith35a3b-nvfp4-base",
       "command": [
         "sbatch",
@@ -26,22 +26,158 @@
         "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019"
       ],
       "submitted_epoch": 1792518019.8489022,
-      "job_id": "934"
+      "job_id": "934",
+      "accounting": [
+        "934",
+        "COMPLETED",
+        "0:0"
+      ],
+      "worker_status": "complete",
+      "error": null,
+      "finished_epoch": 1792518620.6909475
     },
     "ornith15native9b-bf16-base": {
-      "status": "waiting_download"
+      "status": "complete",
+      "job_name": "ev-add-moe-ornith15native9b-bf16-base",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--time",
+        "02:00:00",
+        "--job-name",
+        "ev-add-moe-ornith15native9b-bf16-base",
+        "--output",
+        "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/slurm/%x-%j.out",
+        "--chdir",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source/sweep/additional.sbatch",
+        "--manifest",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source/sweep/additional_models.json",
+        "--key",
+        "ornith15native9b-bf16-base",
+        "--checkpoint-root",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/checkpoints",
+        "--results-root",
+        "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019"
+      ],
+      "submitted_epoch": 1792518620.6969278,
+      "job_id": "939",
+      "accounting": [
+        "939",
+        "COMPLETED",
+        "0:0"
+      ],
+      "worker_status": "complete",
+      "error": null,
+      "finished_epoch": 1792519041.322883
     },
     "ornith35a3b-fp8-base": {
-      "status": "waiting_download"
+      "status": "complete",
+      "job_name": "ev-add-moe-ornith35a3b-fp8-base",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--time",
+        "02:00:00",
+        "--job-name",
+        "ev-add-moe-ornith35a3b-fp8-base",
+        "--output",
+        "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/slurm/%x-%j.out",
+        "--chdir",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source/sweep/additional.sbatch",
+        "--manifest",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source/sweep/additional_models.json",
+        "--key",
+        "ornith35a3b-fp8-base",
+        "--checkpoint-root",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/checkpoints",
+        "--results-root",
+        "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019"
+      ],
+      "submitted_epoch": 1792519041.328646,
+      "job_id": "941",
+      "accounting": [
+        "941",
+        "COMPLETED",
+        "0:0"
+      ],
+      "worker_status": "complete",
+      "error": null,
+      "finished_epoch": 1792519491.980698
     },
     "lfm2524ba2b-fp8-base": {
-      "status": "waiting_download"
+      "status": "quality_issue",
+      "job_name": "ev-add-moe-lfm2524ba2b-fp8-base",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--time",
+        "02:00:00",
+        "--job-name",
+        "ev-add-moe-lfm2524ba2b-fp8-base",
+        "--output",
+        "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/slurm/%x-%j.out",
+        "--chdir",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source/sweep/additional.sbatch",
+        "--manifest",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source/sweep/additional_models.json",
+        "--key",
+        "lfm2524ba2b-fp8-base",
+        "--checkpoint-root",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/checkpoints",
+        "--results-root",
+        "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019"
+      ],
+      "submitted_epoch": 1792519491.986585,
+      "job_id": "946",
+      "accounting": [
+        "946",
+        "COMPLETED",
+        "0:0"
+      ],
+      "worker_status": "quality_issue",
+      "error": null,
+      "finished_epoch": 1792520483.40284
     },
     "lfm2524ba2b-bf16-base": {
-      "status": "waiting_download"
+      "status": "quality_issue",
+      "job_name": "ev-add-moe-lfm2524ba2b-bf16-base",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--time",
+        "02:00:00",
+        "--job-name",
+        "ev-add-moe-lfm2524ba2b-bf16-base",
+        "--output",
+        "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/slurm/%x-%j.out",
+        "--chdir",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source/sweep/additional.sbatch",
+        "--manifest",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source/sweep/additional_models.json",
+        "--key",
+        "lfm2524ba2b-bf16-base",
+        "--checkpoint-root",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/checkpoints",
+        "--results-root",
+        "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019"
+      ],
+      "submitted_epoch": 1792520483.4082017,
+      "job_id": "950",
+      "accounting": [
+        "950",
+        "COMPLETED",
+        "0:0"
+      ],
+      "worker_status": "quality_issue",
+      "error": null,
+      "finished_epoch": 1792521564.9431987
     }
   },
   "created_epoch": 1792518019.8347125,
-  "status": "waiting_job",
-  "updated_epoch": 1792518470.4726574
+  "status": "finished",
+  "updated_epoch": 1792521564.943534
 }

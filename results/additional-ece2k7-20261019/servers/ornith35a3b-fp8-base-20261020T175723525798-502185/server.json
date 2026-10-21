@@ -1,0 +1,14 @@
+{
+  "ckpt_key": "ornith35a3b-fp8-base",
+  "k": 0,
+  "tools": 0,
+  "model_path": "/home/gopal21/.cache/huggingface/hub/models--ornith-ai--Ornith-1.5-35B-A3B-FP8/snapshots/b93dbd8128d3d2e6655b8570c992de97fc8ece6e",
+  "port": 20941,
+  "base_url": "http://127.0.0.1:20941/v1",
+  "job_id": "941",
+  "node": "c002.rowdy.rcac.purdue.edu",
+  "t_launch": 1792519053.7759738,
+  "t_ready": 1792519235.9540584,
+  "ready": 1,
+  "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/servers/ornith35a3b-fp8-base-20261020T175723525798-502185"
+}

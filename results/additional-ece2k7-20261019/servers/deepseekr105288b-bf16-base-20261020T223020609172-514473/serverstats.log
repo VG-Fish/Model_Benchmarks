@@ -1,0 +1,10 @@
+{
+ "ckpt_key": "deepseekr105288b-bf16-base",
+ "k": 0,
+ "ready": 1,
+ "startup_s": 103.1,
+ "weights_gib": 15.29,
+ "kv_tokens": 233008.0,
+ "footprint_at_ready_gib": 53.72,
+ "fp4_kernel_lines": []
+}

@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "description": "Nineteen additional-model test artifacts; immutable publisher revisions and explicit root serving layouts. Pinned runtime first; failures and any isolated fallback remain visible.",
+  "pinned_runtime": {
+    "vllm": "0.30.0",
+    "transformers": "5.17.0"
+  },
+  "artifacts": [
+    {
+      "key": "ministral38b-fp8-base",
+      "repo_id": "mistralai/Ministral-3-8B-Instruct-2512",
+      "revision": "5b26027e7b19eeb4b7352e1fed3926375dd2cb4d",
+      "format": "fp8",
+      "batch": 1,
+      "allow_patterns": [
+        "README.md",
+        "SYSTEM_PROMPT.txt",
+        "chat_template.jinja",
+        "config.json",
+        "consolidated.safetensors",
+        "generation_config.json",
+        "params.json",
+        "processor_config.json",
+        "tekken.json",
+        "tokenizer.json",
+        "tokenizer_config.json"
+      ],
+      "ignore_patterns": [
+        "*/*",
+        "*.gguf",
+        "*.bin",
+        "*.pt",
+        "*.pth",
+        "*.onnx"
+      ],
+      "launch": {
+        "family": "mistral",
+        "mode": "direct",
+        "parser": "none",
+        "flags": [
+          "--tokenizer-mode",
+          "mistral",
+          "--config-format",
+          "mistral",
+          "--load-format",
+          "mistral"
+        ],
+        "env": {},
+        "request_extras": {},
+        "sampling": "greedy",
+        "runtime": "existing_isolated_nightly",
+        "tensor_parallel_size": 1,
+        "verification_status": "source_verified_gpu_initialization_pending",
+        "profile_notes": "Supplemental retry: pinned vLLM0.30/Transformers5.17 fails PixtralRotaryEmbedding import. Exact same immutable checkpoint,32GiB KV,8students in pre-existing nightly0.32.0rc1.dev100+g77154ca61/Transformers5.19.0. Pinned failure retained separately."
+      },
+      "fallbacks": [
+        {
+          "id": "startup_memory_check",
+          "trigger": "vLLM free memory less than desired utilization",
+          "action": "drop only clean checkpoint file cache, then retry startup once with gpu utilization lower by 0.04",
+          "preserve_checkpoint": true,
+          "preserve_kv_cache_bytes": true,
+          "modify_dependencies": false
+        },
+        {
+          "id": "existing_isolated_nightly",
+          "trigger": "proven pinned-runtime architecture or kernel incompatibility",
+          "action": "retry the exact same checkpoint only in the pre-existing ctr-nightly environment, recording concrete runtime versions and launch flags in a separate run",
+          "ctr_path": "./ctr-nightly",
+          "preserve_checkpoint": true,
+          "modify_dependencies": false
+        }
+      ],
+      "sources": [
+        "https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512/tree/5b26027e7b19eeb4b7352e1fed3926375dd2cb4d",
+        "https://huggingface.co/mistralai/Ministral-3-8B-Instruct-2512/blob/5b26027e7b19eeb4b7352e1fed3926375dd2cb4d/README.md"
+      ],
+      "fmt": "fp8",
+      "source_metadata_sha256": {
+        "config.json": "196c38570bb4bc8168a59cc0189c9a9b9974be8dcca6b46dfc109dbd250c01aa",
+        "params.json": "3d7e9a056d06e624e5b2fa81c74c4c58640cd8449f4f864c5da8133118a0b96d",
+        "tokenizer_config.json": "4a05af595aa11c3436d3b68a616219ae99b303426f708a12b31bc9ce32530728",
+        "chat_template.jinja": "74eeb55fd3341286ec3fd44e902b7120721acc81cd394e96b431f85e93a1ea56"
+      }
+    },
+    {
+      "key": "mistralsmall4119b-nvfp4-base",
+      "repo_id": "mistralai/Mistral-Small-4-119B-2603-NVFP4",
+      "revision": "45331841b631f4e281df8e959ea3cc9beb84298a",
+      "format": "nvfp4",
+      "fmt": "nvfp4",
+      "batch": 2,
+      "allow_patterns": [
+        "README.md",
+        "SYSTEM_PROMPT.txt",
+        "chat_template.jinja",
+        "consolidated-00001-of-00013.safetensors",
+        "consolidated-00002-of-00013.safetensors",
+        "consolidated-00003-of-00013.safetensors",
+        "consolidated-00004-of-00013.safetensors",
+        "consolidated-00005-of-00013.safetensors",
+        "consolidated-00006-of-00013.safetensors",
+        "consolidated-00007-of-00013.safetensors",
+        "consolidated-00008-of-00013.safetensors",
+        "consolidated-00009-of-00013.safetensors",
+        "consolidated-00010-of-00013.safetensors",
+        "consolidated-00011-of-00013.safetensors",
+        "consolidated-00012-of-00013.safetensors",
+        "consolidated-00013-of-00013.safetensors",
+        "consolidated.safetensors.index.json",
+        "params.json",
+        "processor_config.json",
+        "tekken.json",
+        "tokenizer.json",
+        "tokenizer_config.json"
+      ],
+      "ignore_patterns": [
+        "*/*",
+        "*.gguf",
+        "*.bin",
+        "*.pt",
+        "*.pth",
+        "*.onnx"
+      ],
+      "launch": {
+        "family": "mistral",
+        "mode": "direct",
+        "parser": "mistral",
+        "flags": [
+          "--tokenizer-mode",
+          "mistral",
+          "--config-format",
+          "mistral",
+          "--load-format",
+          "mistral",
+          "--attention-backend",
+          "TRITON_MLA"
+        ],
+        "env": {},
+        "request_extras": {
+          "reasoning_effort": "none"
+        },
+        "sampling": "greedy",
+        "runtime": "existing_isolated_nightly",
+        "tensor_parallel_size": 1,
+        "profile_notes": "Supplemental retry: pinned vLLM0.30/Transformers5.17 fails PixtralRotaryEmbedding import. Exact same immutable checkpoint,32GiB KV,8students in pre-existing nightly0.32.0rc1.dev100+g77154ca61/Transformers5.19.0. Pinned failure retained separately. Smoke retry r2: nightly Mistral tokenizer rejects any nonempty chat_template_kwargs; the publisher template defaults reasoning_effort to none. Keep only the supported top-level reasoning_effort field. The previous failed smoke and its HTTP 400 evidence remain preserved.",
+        "verification_status": "source_verified_gpu_loaded_generation_retry_pending"
+      },
+      "fallbacks": [
+        {
+          "id": "startup_memory_check",
+          "trigger": "vLLM free memory less than desired utilization",
+          "action": "drop only clean checkpoint file cache, then retry startup once with gpu utilization lower by 0.04",
+          "preserve_checkpoint": true,
+          "preserve_kv_cache_bytes": true,
+          "modify_dependencies": false
+        },
+        {
+          "id": "existing_isolated_nightly",
+          "trigger": "proven pinned-runtime architecture or kernel incompatibility",
+          "action": "retry the exact same checkpoint only in the pre-existing ctr-nightly environment, recording concrete runtime versions and launch flags in a separate run",
+          "ctr_path": "./ctr-nightly",
+          "preserve_checkpoint": true,
+          "modify_dependencies": false
+        },
+        {
+          "id": "smaller_kv_pool",
+          "trigger": "measured model-loading or KV allocation OOM after page-cache recovery",
+          "action": "evaluate a separately named supplemental profile with 16G KV; do not silently change the 32G comparison",
+          "kv_cache_memory_bytes": "16G",
+          "capacity_comparable_to_32g": false,
+          "modify_dependencies": false
+        }
+      ],
+      "sources": [
+        "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603-NVFP4/tree/45331841b631f4e281df8e959ea3cc9beb84298a",
+        "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603-NVFP4/blob/45331841b631f4e281df8e959ea3cc9beb84298a/README.md"
+      ],
+      "source_metadata_sha256": {
+        "params.json": "45eabcec1cfb3c2dc1e90f93a2395008ec82f7dd458d12b0b8c9e0aadb6c503d",
+        "tokenizer_config.json": "3652d4cf7e8bd9f8d4cd9fd8df4ae7f47647a9846dadc6e45b1c09d8a88fc7ec",
+        "chat_template.jinja": "de56319deee1deb2b88cf576cf20bdc57a8789723f7ff75f9c54acd740d15ecb"
+      }
+    }
+  ],
+  "common_protocol": {
+    "max_model_len": 16384,
+    "kv_cache_memory_bytes": "32G",
+    "max_num_seqs": 8,
+    "concurrency": 8,
+    "prefix_caching": false,
+    "speculative_decoding": false,
+    "seed": 0,
+    "temperature": 0.0,
+    "answer_cap_tokens": 2048,
+    "native_reasoning_total_cap_tokens": 6144,
+    "native_thinking_budget_requested": null,
+    "gpu_util_max": 0.85,
+    "enforce_eager": true,
+    "safetensors_load_strategy": "eager",
+    "native_thinking_envelope_tokens": 4096,
+    "native_thinking_cap_enforced": false
+  },
+  "fallback_policy": "Fallbacks are diagnostic instructions, not permission to mutate pinned dependencies. Each changed runtime or cache profile must remain separate and explicit."
+}

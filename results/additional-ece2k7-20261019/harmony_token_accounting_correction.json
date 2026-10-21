@@ -1,0 +1,33 @@
+{
+  "updated_utc": "2026-10-20T22:34:50.758905+00:00",
+  "cause": "Installed vLLM HarmonyParser inherits default count_reasoning_tokens() returning zero despite emitted analysis text; completion totals and timing remain valid.",
+  "summarizer_sha256": "162c0ebb19baeb79b5b50817d721420203d463ffd0588cd9b8c214a73db6cf68",
+  "runs": [
+    {
+      "run_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/runs/gptoss20b-mxfp4-base.native-low.mtp0/smoke-20261020T222800319689",
+      "raw_records_sha256": "c19a50f32755e33b5c13000206292340df39c988285e37e5f66c3ec699c778f4",
+      "records_unchanged": true,
+      "reasoning_token_counts_unavailable_records": 3,
+      "summary_archive": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/runs/gptoss20b-mxfp4-base.native-low.mtp0/smoke-20261020T222800319689/derived_history/before-harmony-token-accounting/summary.json",
+      "score": 1.0,
+      "p90_total_s": 4.4773,
+      "think_mean": null,
+      "answer_tokens_mean": null,
+      "cap_hit_rate": 0.0,
+      "finish_length_rate": 0.0
+    },
+    {
+      "run_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/runs/gptoss20b-mxfp4-base.native-low.mtp0/eval-20261020T222825726448",
+      "raw_records_sha256": "5fad8321105dbf6467284997b176f94df4efd1b4cd13b63973d1fa46e74d44cb",
+      "records_unchanged": true,
+      "reasoning_token_counts_unavailable_records": 72,
+      "summary_archive": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/runs/gptoss20b-mxfp4-base.native-low.mtp0/eval-20261020T222825726448/derived_history/before-harmony-token-accounting/summary.json",
+      "score": 1.0,
+      "p90_total_s": 11.0668,
+      "think_mean": null,
+      "answer_tokens_mean": null,
+      "cap_hit_rate": 0.0,
+      "finish_length_rate": 0.0
+    }
+  ]
+}

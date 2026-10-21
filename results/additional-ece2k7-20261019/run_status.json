@@ -1,20 +1,13 @@
 {
-  "status": "running",
-  "complete": false,
-  "checked_utc": "2026-10-20T17:41:18.888187+00:00",
-  "blocker": null,
+  "status": "screening_complete_with_profile_exceptions",
+  "complete": true,
+  "checked_utc": "2026-10-21T04:15:14.576595+00:00",
   "n_artifacts": 19,
   "n_downloads_previously_confirmed": 19,
-  "n_benchmarks_started": 3,
-  "n_benchmarks_complete": 0,
-  "gpu_jobs_submitted_by_this_sweep": [
-    "933",
-    "934",
-    "935"
-  ],
+  "n_benchmarks_complete": 19,
   "dataset_sha256": "4dc95ae12b845aff3f182f82ef1aaab5de44de97763cf6bedd0bd1bbdd5f4898",
   "questions_per_model": 72,
-  "source_deployment": "all six launch files staged and SHA256 verified remotely on 2026-10-20T17:39UTC",
+  "grading_rules_version": "1.2",
   "models": [
     {
       "key": "ornith35a3b-nvfp4-base",
@@ -22,9 +15,36 @@
       "revision": "94e431d9cc47fa1986a7a1a4e9a80f7f118b03aa",
       "mode": "off",
       "download_last_observed": "complete",
-      "benchmark_status": "starting",
-      "n_questions_measured": 0,
-      "job_id": "934"
+      "benchmark_status": "complete",
+      "job_id": "934",
+      "n_questions_measured": 72,
+      "correct": 70,
+      "p90_total_s": 27.11465,
+      "quality_errors": 0,
+      "screening_status": "complete",
+      "selected_result": {
+        "profile": "pinned runtime",
+        "run_dir": "runs/ornith35a3b-nvfp4-base.off.mtp0/eval-20261020T174611398500",
+        "job_id": "934",
+        "correct": 70,
+        "n_questions": 72,
+        "quality_errors": 0,
+        "p90_total_s": 27.11465,
+        "serving_memory_gib": 75.76,
+        "sampling": "greedy",
+        "sampling_params": {
+          "temperature": 0.0
+        },
+        "vllm_version": "0.30.0"
+      },
+      "primary_runtime_attempt": {
+        "benchmark_status": "complete",
+        "job_id": "934",
+        "n_questions_measured": 72,
+        "correct": 70,
+        "p90_total_s": 27.11465,
+        "quality_errors": 0
+      }
     },
     {
       "key": "nemo35lightning30b-nvfp4-base",
@@ -32,9 +52,36 @@
       "revision": "bee7596271d1495f6992ae224aefde4410e816b8",
       "mode": "off",
       "download_last_observed": "complete",
-      "benchmark_status": "starting",
-      "n_questions_measured": 0,
-      "job_id": "933"
+      "benchmark_status": "complete",
+      "job_id": "933",
+      "n_questions_measured": 72,
+      "correct": 70,
+      "p90_total_s": 9.04272,
+      "quality_errors": 0,
+      "screening_status": "complete",
+      "selected_result": {
+        "profile": "pinned runtime",
+        "run_dir": "runs/nemo35lightning30b-nvfp4-base.off.mtp0/eval-20261020T174610629165",
+        "job_id": "933",
+        "correct": 70,
+        "n_questions": 72,
+        "quality_errors": 0,
+        "p90_total_s": 9.04272,
+        "serving_memory_gib": 59.77,
+        "sampling": "greedy",
+        "sampling_params": {
+          "temperature": 0.0
+        },
+        "vllm_version": "0.30.0"
+      },
+      "primary_runtime_attempt": {
+        "benchmark_status": "complete",
+        "job_id": "933",
+        "n_questions_measured": 72,
+        "correct": 70,
+        "p90_total_s": 9.04272,
+        "quality_errors": 0
+      }
     },
     {
       "key": "qwen354b-bf16-base",
@@ -42,9 +89,36 @@
       "revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
       "mode": "off",
       "download_last_observed": "complete",
-      "benchmark_status": "starting",
-      "n_questions_measured": 0,
-      "job_id": "935"
+      "benchmark_status": "complete",
+      "job_id": "935",
+      "n_questions_measured": 72,
+      "correct": 71,
+      "p90_total_s": 18.30584,
+      "quality_errors": 0,
+      "screening_status": "complete",
+      "selected_result": {
+        "profile": "pinned runtime",
+        "run_dir": "runs/qwen354b-bf16-base.off.mtp0/eval-20261020T174307376129",
+        "job_id": "935",
+        "correct": 71,
+        "n_questions": 72,
+        "quality_errors": 0,
+        "p90_total_s": 18.30584,
+        "serving_memory_gib": 48.6,
+        "sampling": "greedy",
+        "sampling_params": {
+          "temperature": 0.0
+        },
+        "vllm_version": "0.30.0"
+      },
+      "primary_runtime_attempt": {
+        "benchmark_status": "complete",
+        "job_id": "935",
+        "n_questions_measured": 72,
+        "correct": 71,
+        "p90_total_s": 18.30584,
+        "quality_errors": 0
+      }
     },
     {
       "key": "ministral38b-fp8-base",
@@ -52,8 +126,36 @@
       "revision": "5b26027e7b19eeb4b7352e1fed3926375dd2cb4d",
       "mode": "direct",
       "download_last_observed": "complete",
-      "benchmark_status": "not_started",
-      "n_questions_measured": 0
+      "benchmark_status": "complete_supplemental_profile",
+      "job_id": "957",
+      "n_questions_measured": 72,
+      "screening_status": "complete_supplemental_profile",
+      "selected_result": {
+        "profile": "nightly supplemental",
+        "run_dir": "supplemental-nightly/runs/ministral38b-fp8-base.direct.mtp0/eval-20261020T223048276792",
+        "job_id": "957",
+        "correct": 64,
+        "n_questions": 72,
+        "quality_errors": 0,
+        "p90_total_s": 11.10493,
+        "serving_memory_gib": 47.58,
+        "sampling": "greedy",
+        "sampling_params": {
+          "temperature": 0.0
+        },
+        "vllm_version": "0.32.0rc1.dev100+g77154ca61"
+      },
+      "primary_runtime_attempt": {
+        "benchmark_status": "failed",
+        "job_id": "942",
+        "n_questions_measured": 0,
+        "correct": null,
+        "p90_total_s": null,
+        "quality_errors": null
+      },
+      "correct": 64,
+      "p90_total_s": 11.10493,
+      "quality_errors": 0
     },
     {
       "key": "granite418b-fp8-base",
@@ -61,8 +163,36 @@
       "revision": "070021b3608433b6107a00733d561c9779b9937e",
       "mode": "direct",
       "download_last_observed": "complete",
-      "benchmark_status": "not_started",
-      "n_questions_measured": 0
+      "benchmark_status": "complete",
+      "job_id": "943",
+      "n_questions_measured": 72,
+      "correct": 67,
+      "p90_total_s": 18.18793,
+      "quality_errors": 0,
+      "screening_status": "complete",
+      "selected_result": {
+        "profile": "pinned runtime",
+        "run_dir": "runs/granite418b-fp8-base.direct.mtp0/eval-20261020T180529872755",
+        "job_id": "943",
+        "correct": 67,
+        "n_questions": 72,
+        "quality_errors": 0,
+        "p90_total_s": 18.18793,
+        "serving_memory_gib": 48.39,
+        "sampling": "greedy",
+        "sampling_params": {
+          "temperature": 0.0
+        },
+        "vllm_version": "0.30.0"
+      },
+      "primary_runtime_attempt": {
+        "benchmark_status": "complete",
+        "job_id": "943",
+        "n_questions_measured": 72,
+        "correct": 67,
+        "p90_total_s": 18.18793,
+        "quality_errors": 0
+      }
     },
     {
       "key": "gptoss20b-mxfp4-base",
@@ -70,8 +200,36 @@
       "revision": "6cee5e81ee83917806bbde320786a8fb61efebee",
       "mode": "native-low",
       "download_last_observed": "complete",
-      "benchmark_status": "not_started",
-      "n_questions_measured": 0
+      "benchmark_status": "complete",
+      "job_id": "956",
+      "n_questions_measured": 72,
+      "correct": 72,
+      "p90_total_s": 11.06684,
+      "quality_errors": 0,
+      "screening_status": "complete",
+      "selected_result": {
+        "profile": "pinned runtime",
+        "run_dir": "runs/gptoss20b-mxfp4-base.native-low.mtp0/eval-20261020T222825726448",
+        "job_id": "956",
+        "correct": 72,
+        "n_questions": 72,
+        "quality_errors": 0,
+        "p90_total_s": 11.06684,
+        "serving_memory_gib": 52.94,
+        "sampling": "greedy",
+        "sampling_params": {
+          "temperature": 0.0
+        },
+        "vllm_version": "0.30.0"
+      },
+      "primary_runtime_attempt": {
+        "benchmark_status": "complete",
+        "job_id": "956",
+        "n_questions_measured": 72,
+        "correct": 72,
+        "p90_total_s": 11.06684,
+        "quality_errors": 0
+      }
     },
     {
       "key": "ornith15native9b-bf16-base",
@@ -79,8 +237,36 @@
       "revision": "489cb97981b8654bcfcf30ce1f94ed1b62e07b53",
       "mode": "off",
       "download_last_observed": "complete",
-      "benchmark_status": "not_started",
-      "n_questions_measured": 0
+      "benchmark_status": "complete",
+      "job_id": "939",
+      "n_questions_measured": 72,
+      "correct": 69,
+      "p90_total_s": 22.97359,
+      "quality_errors": 0,
+      "screening_status": "complete",
+      "selected_result": {
+        "profile": "pinned runtime",
+        "run_dir": "runs/ornith15native9b-bf16-base.off.mtp0/eval-20261020T175332643367",
+        "job_id": "939",
+        "correct": 69,
+        "n_questions": 72,
+        "quality_errors": 0,
+        "p90_total_s": 22.97359,
+        "serving_memory_gib": 56.33,
+        "sampling": "greedy",
+        "sampling_params": {
+          "temperature": 0.0
+        },
+        "vllm_version": "0.30.0"
+      },
+      "primary_runtime_attempt": {
+        "benchmark_status": "complete",
+        "job_id": "939",
+        "n_questions_measured": 72,
+        "correct": 69,
+        "p90_total_s": 22.97359,
+        "quality_errors": 0
+      }
     },
     {
       "key": "gemma4e4b-bf16-base",
@@ -88,8 +274,36 @@
       "revision": "ee0ef6023621cff504d758262d4e04895a5af4a2",
       "mode": "off",
       "download_last_observed": "complete",
-      "benchmark_status": "not_started",
-      "n_questions_measured": 0
+      "benchmark_status": "complete",
+      "job_id": "948",
+      "n_questions_measured": 72,
+      "correct": 23,
+      "p90_total_s": 8.83806,
+      "quality_errors": 0,
+      "screening_status": "complete",
+      "selected_result": {
+        "profile": "pinned runtime",
+        "run_dir": "runs/gemma4e4b-bf16-base.off.mtp0/eval-20261020T181806315728",
+        "job_id": "948",
+        "correct": 23,
+        "n_questions": 72,
+        "quality_errors": 0,
+        "p90_total_s": 8.838059999999999,
+        "serving_memory_gib": 53.35,
+        "sampling": "greedy",
+        "sampling_params": {
+          "temperature": 0.0
+        },
+        "vllm_version": "0.30.0"
+      },
+      "primary_runtime_attempt": {
+        "benchmark_status": "complete",
+        "job_id": "948",
+        "n_questions_measured": 72,
+        "correct": 23,
+        "p90_total_s": 8.838059999999999,
+        "quality_errors": 0
+      }
     },
     {
       "key": "gemma4e4b-w4a16-base",
@@ -97,8 +311,36 @@
       "revision": "6cd26aaa2357fb2bad8c51699a7558a4d1a965bb",
       "mode": "off",
       "download_last_observed": "complete",
-      "benchmark_status": "not_started",
-      "n_questions_measured": 0
+      "benchmark_status": "complete",
+      "job_id": "949",
+      "n_questions_measured": 72,
+      "correct": 28,
+      "p90_total_s": 8.57942,
+      "quality_errors": 0,
+      "screening_status": "complete",
+      "selected_result": {
+        "profile": "pinned runtime",
+        "run_dir": "runs/gemma4e4b-w4a16-base.off.mtp0/eval-20261020T182148057336",
+        "job_id": "949",
+        "correct": 28,
+        "n_questions": 72,
+        "quality_errors": 0,
+        "p90_total_s": 8.579419999999999,
+        "serving_memory_gib": 50.8,
+        "sampling": "greedy",
+        "sampling_params": {
+          "temperature": 0.0
+        },
+        "vllm_version": "0.30.0"
+      },
+      "primary_runtime_attempt": {
+        "benchmark_status": "complete",
+        "job_id": "949",
+        "n_questions_measured": 72,
+        "correct": 28,
+        "p90_total_s": 8.579419999999999,
+        "quality_errors": 0
+      }
     },
     {
       "key": "lfm2524ba2b-bf16-base",
@@ -106,8 +348,36 @@
       "revision": "1769516ac588c4c558089c94f27d96b0dc67b183",
       "mode": "native",
       "download_last_observed": "complete",
-      "benchmark_status": "not_started",
-      "n_questions_measured": 0
+      "benchmark_status": "quality_issue",
+      "job_id": "950",
+      "n_questions_measured": 72,
+      "correct": 69,
+      "p90_total_s": 142.3505,
+      "quality_errors": 1,
+      "screening_status": "quality_issue",
+      "selected_result": {
+        "profile": "pinned runtime",
+        "run_dir": "runs/lfm2524ba2b-bf16-base.native.mtp0/eval-20261020T182544932567",
+        "job_id": "950",
+        "correct": 69,
+        "n_questions": 72,
+        "quality_errors": 1,
+        "p90_total_s": 142.3505,
+        "serving_memory_gib": 85.0,
+        "sampling": "greedy",
+        "sampling_params": {
+          "temperature": 0.0
+        },
+        "vllm_version": "0.30.0"
+      },
+      "primary_runtime_attempt": {
+        "benchmark_status": "quality_issue",
+        "job_id": "950",
+        "n_questions_measured": 72,
+        "correct": 69,
+        "p90_total_s": 142.3505,
+        "quality_errors": 1
+      }
     },
     {
       "key": "lfm2524ba2b-fp8-base",
@@ -115,8 +385,36 @@
       "revision": "f54bf39547fd5b7955abb9fe8d1b151e31fbbddb",
       "mode": "native",
       "download_last_observed": "complete",
-      "benchmark_status": "not_started",
-      "n_questions_measured": 0
+      "benchmark_status": "quality_issue",
+      "job_id": "946",
+      "n_questions_measured": 72,
+      "correct": 67,
+      "p90_total_s": 88.2872,
+      "quality_errors": 1,
+      "screening_status": "quality_issue",
+      "selected_result": {
+        "profile": "pinned runtime",
+        "run_dir": "runs/lfm2524ba2b-fp8-base.native.mtp0/eval-20261020T181030831625",
+        "job_id": "946",
+        "correct": 67,
+        "n_questions": 72,
+        "quality_errors": 1,
+        "p90_total_s": 88.2872,
+        "serving_memory_gib": 66.77,
+        "sampling": "greedy",
+        "sampling_params": {
+          "temperature": 0.0
+        },
+        "vllm_version": "0.30.0"
+      },
+      "primary_runtime_attempt": {
+        "benchmark_status": "quality_issue",
+        "job_id": "946",
+        "n_questions_measured": 72,
+        "correct": 67,
+        "p90_total_s": 88.2872,
+        "quality_errors": 1
+      }
     },
     {
       "key": "lfm2526b-bf16-base",
@@ -124,8 +422,36 @@
       "revision": "654f9463ce32b05d0429d76fe1f580b27d4c1ac0",
       "mode": "native",
       "download_last_observed": "complete",
-      "benchmark_status": "not_started",
-      "n_questions_measured": 0
+      "benchmark_status": "quality_issue",
+      "job_id": "937",
+      "n_questions_measured": 72,
+      "correct": 66,
+      "p90_total_s": 37.0656,
+      "quality_errors": 1,
+      "screening_status": "quality_issue",
+      "selected_result": {
+        "profile": "pinned runtime",
+        "run_dir": "runs/lfm2526b-bf16-base.native.mtp0/eval-20261020T175352191467",
+        "job_id": "937",
+        "correct": 66,
+        "n_questions": 72,
+        "quality_errors": 1,
+        "p90_total_s": 37.0656,
+        "serving_memory_gib": 42.89,
+        "sampling": "greedy",
+        "sampling_params": {
+          "temperature": 0.0
+        },
+        "vllm_version": "0.30.0"
+      },
+      "primary_runtime_attempt": {
+        "benchmark_status": "quality_issue",
+        "job_id": "937",
+        "n_questions_measured": 72,
+        "correct": 66,
+        "p90_total_s": 37.0656,
+        "quality_errors": 1
+      }
     },
     {
       "key": "llama3370b-nvfp4-base",
@@ -133,8 +459,36 @@
       "revision": "f792b707002f2c613e0729c6b37bbcedc4efa94e",
       "mode": "direct",
       "download_last_observed": "complete",
-      "benchmark_status": "not_started",
-      "n_questions_measured": 0
+      "benchmark_status": "complete",
+      "job_id": "940",
+      "n_questions_measured": 72,
+      "correct": 70,
+      "p90_total_s": 55.13765,
+      "quality_errors": 0,
+      "screening_status": "complete",
+      "selected_result": {
+        "profile": "pinned runtime",
+        "run_dir": "runs/llama3370b-nvfp4-base.direct.mtp0/eval-20261020T175759174492",
+        "job_id": "940",
+        "correct": 70,
+        "n_questions": 72,
+        "quality_errors": 0,
+        "p90_total_s": 55.13765,
+        "serving_memory_gib": 80.49,
+        "sampling": "greedy",
+        "sampling_params": {
+          "temperature": 0.0
+        },
+        "vllm_version": "0.30.0"
+      },
+      "primary_runtime_attempt": {
+        "benchmark_status": "complete",
+        "job_id": "940",
+        "n_questions_measured": 72,
+        "correct": 70,
+        "p90_total_s": 55.13765,
+        "quality_errors": 0
+      }
     },
     {
       "key": "gptoss120b-mxfp4-base",
@@ -142,8 +496,36 @@
       "revision": "b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
       "mode": "native-low",
       "download_last_observed": "complete",
-      "benchmark_status": "not_started",
-      "n_questions_measured": 0
+      "benchmark_status": "complete",
+      "job_id": "960",
+      "n_questions_measured": 72,
+      "screening_status": "complete",
+      "selected_result": {
+        "profile": "pinned runtime",
+        "run_dir": "runs/gptoss120b-mxfp4-base.native-low.mtp0/eval-20261020T224206013173",
+        "job_id": "960",
+        "correct": 69,
+        "n_questions": 72,
+        "quality_errors": 0,
+        "p90_total_s": 22.43485,
+        "serving_memory_gib": 104.39,
+        "sampling": "greedy",
+        "sampling_params": {
+          "temperature": 0.0
+        },
+        "vllm_version": "0.30.0"
+      },
+      "primary_runtime_attempt": {
+        "benchmark_status": "failed",
+        "job_id": "938",
+        "n_questions_measured": 0,
+        "correct": null,
+        "p90_total_s": null,
+        "quality_errors": null
+      },
+      "correct": 69,
+      "p90_total_s": 22.43485,
+      "quality_errors": 0
     },
     {
       "key": "mistralsmall4119b-nvfp4-base",
@@ -151,8 +533,36 @@
       "revision": "45331841b631f4e281df8e959ea3cc9beb84298a",
       "mode": "direct",
       "download_last_observed": "complete",
-      "benchmark_status": "not_started",
-      "n_questions_measured": 0
+      "benchmark_status": "complete_supplemental_profile",
+      "job_id": "963",
+      "n_questions_measured": 72,
+      "screening_status": "complete_supplemental_profile",
+      "selected_result": {
+        "profile": "nightly supplemental",
+        "run_dir": "supplemental-nightly/runs/mistralsmall4119b-nvfp4-base.direct.mtp0/eval-20261021T034201688572",
+        "job_id": "963",
+        "correct": 69,
+        "n_questions": 72,
+        "quality_errors": 0,
+        "p90_total_s": 15.432739999999999,
+        "serving_memory_gib": 113.95,
+        "sampling": "greedy",
+        "sampling_params": {
+          "temperature": 0.0
+        },
+        "vllm_version": "0.32.0rc1.dev100+g77154ca61"
+      },
+      "primary_runtime_attempt": {
+        "benchmark_status": "failed",
+        "job_id": "944",
+        "n_questions_measured": 0,
+        "correct": null,
+        "p90_total_s": null,
+        "quality_errors": null
+      },
+      "correct": 69,
+      "p90_total_s": 15.43274,
+      "quality_errors": 0
     },
     {
       "key": "deepseekr105288b-bf16-base",
@@ -160,8 +570,36 @@
       "revision": "6e8885a6ff5c1dc5201574c8fd700323f23c25fa",
       "mode": "native",
       "download_last_observed": "complete",
-      "benchmark_status": "not_started",
-      "n_questions_measured": 0
+      "benchmark_status": "quality_issue",
+      "job_id": "958",
+      "n_questions_measured": 72,
+      "screening_status": "quality_issue",
+      "selected_result": {
+        "profile": "pinned runtime",
+        "run_dir": "runs/deepseekr105288b-bf16-base.native.mtp0/eval-20261020T224013470096",
+        "job_id": "958",
+        "correct": 66,
+        "n_questions": 72,
+        "quality_errors": 5,
+        "p90_total_s": 358.96978,
+        "serving_memory_gib": 52.95,
+        "sampling": "greedy",
+        "sampling_params": {
+          "temperature": 0.0
+        },
+        "vllm_version": "0.30.0"
+      },
+      "primary_runtime_attempt": {
+        "benchmark_status": "starting",
+        "job_id": "958",
+        "n_questions_measured": 0,
+        "correct": null,
+        "p90_total_s": null,
+        "quality_errors": null
+      },
+      "correct": 66,
+      "p90_total_s": 358.96978,
+      "quality_errors": 5
     },
     {
       "key": "phi4reasoning14b-bf16-base",
@@ -169,8 +607,38 @@
       "revision": "1de18ec97600877ce63dbf60c73b998da99f0195",
       "mode": "native",
       "download_last_observed": "complete",
-      "benchmark_status": "not_started",
-      "n_questions_measured": 0
+      "benchmark_status": "quality_issue",
+      "job_id": "961",
+      "n_questions_measured": 72,
+      "screening_status": "quality_issue",
+      "selected_result": {
+        "profile": "publisher card sampling",
+        "run_dir": "supplemental/phi-card/runs/phi4reasoning14b-bf16-base.native.mtp0/eval-20261021T034125767099",
+        "job_id": "961",
+        "correct": 68,
+        "n_questions": 72,
+        "quality_errors": 2,
+        "p90_total_s": 196.58299,
+        "serving_memory_gib": 64.63,
+        "sampling": "card",
+        "sampling_params": {
+          "temperature": 0.8,
+          "top_p": 0.95,
+          "top_k": 50
+        },
+        "vllm_version": "0.30.0"
+      },
+      "primary_runtime_attempt": {
+        "benchmark_status": "failed",
+        "job_id": "951",
+        "n_questions_measured": 0,
+        "correct": null,
+        "p90_total_s": null,
+        "quality_errors": null
+      },
+      "correct": 68,
+      "p90_total_s": 196.58299,
+      "quality_errors": 2
     },
     {
       "key": "ornith35a3b-fp8-base",
@@ -178,8 +646,36 @@
       "revision": "b93dbd8128d3d2e6655b8570c992de97fc8ece6e",
       "mode": "off",
       "download_last_observed": "complete",
-      "benchmark_status": "not_started",
-      "n_questions_measured": 0
+      "benchmark_status": "complete",
+      "job_id": "941",
+      "n_questions_measured": 72,
+      "correct": 70,
+      "p90_total_s": 19.79447,
+      "quality_errors": 0,
+      "screening_status": "complete",
+      "selected_result": {
+        "profile": "pinned runtime",
+        "run_dir": "runs/ornith35a3b-fp8-base.off.mtp0/eval-20261020T180127796565",
+        "job_id": "941",
+        "correct": 70,
+        "n_questions": 72,
+        "quality_errors": 0,
+        "p90_total_s": 19.79447,
+        "serving_memory_gib": 77.47,
+        "sampling": "greedy",
+        "sampling_params": {
+          "temperature": 0.0
+        },
+        "vllm_version": "0.30.0"
+      },
+      "primary_runtime_attempt": {
+        "benchmark_status": "complete",
+        "job_id": "941",
+        "n_questions_measured": 72,
+        "correct": 70,
+        "p90_total_s": 19.79447,
+        "quality_errors": 0
+      }
     },
     {
       "key": "granite418b-bf16-base",
@@ -187,13 +683,43 @@
       "revision": "1504002f650e656a0a3789d99574df12e3e94ed0",
       "mode": "direct",
       "download_last_observed": "complete",
-      "benchmark_status": "not_started",
-      "n_questions_measured": 0
+      "benchmark_status": "complete",
+      "job_id": "947",
+      "n_questions_measured": 72,
+      "correct": 67,
+      "p90_total_s": 34.4409,
+      "quality_errors": 0,
+      "screening_status": "complete",
+      "selected_result": {
+        "profile": "pinned runtime",
+        "run_dir": "runs/granite418b-bf16-base.direct.mtp0/eval-20261020T181059630621",
+        "job_id": "947",
+        "correct": 67,
+        "n_questions": 72,
+        "quality_errors": 0,
+        "p90_total_s": 34.44089999999999,
+        "serving_memory_gib": 54.39,
+        "sampling": "greedy",
+        "sampling_params": {
+          "temperature": 0.0
+        },
+        "vllm_version": "0.30.0"
+      },
+      "primary_runtime_attempt": {
+        "benchmark_status": "complete",
+        "job_id": "947",
+        "n_questions_measured": 72,
+        "correct": 67,
+        "p90_total_s": 34.44089999999999,
+        "quality_errors": 0
+      }
     }
   ],
-  "software_validation": {
-    "result": "passed",
-    "tests_passed": 100,
-    "log": "software_validation.log"
-  }
+  "n_full_eval_runs": 20,
+  "n_primary_runtime_full_evaluations": 16,
+  "n_nightly_supplemental_full_evaluations": 2,
+  "n_publisher_card_sampling_full_evaluations": 1,
+  "primary_profile_comparison_complete": false,
+  "all_screening_results_single_seed": true,
+  "scope_note": "This completes one 72-question screen for each of the 19 selected model artifacts. Nightly fallbacks and Phi publisher-card sampling are supplemental profiles, so the set is not a fully matched pinned-runtime comparison. It does not complete the broader 144-configuration GB10 plan."
 }

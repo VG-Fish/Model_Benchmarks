@@ -1,0 +1,116 @@
+{
+ "ckpt_key": "llama3370b-nvfp4-base",
+ "k": 0,
+ "tools": 0,
+ "model_path": "/home/gopal21/.cache/huggingface/hub/models--nvidia--Llama-3.3-70B-Instruct-NVFP4/snapshots/f792b707002f2c613e0729c6b37bbcedc4efa94e",
+ "port": 20940,
+ "base_url": "http://127.0.0.1:20940/v1",
+ "job_id": "940",
+ "node": "c003.rowdy.rcac.purdue.edu",
+ "t_launch": 1792518810.7924547,
+ "t_ready": 1792519024.7563858,
+ "ready": 1,
+ "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/servers/llama3370b-nvfp4-base-20261020T175321532168-439155",
+ "startup_s": 214.0,
+ "vllm_log": {
+  "model_loading": {
+   "weights_gib": 39.81,
+   "load_s": 62.147268
+  },
+  "loading_weights": {
+   "s": 56.91
+  },
+  "kv_reserved": {
+   "initial_free_gib": 114.36,
+   "kv_reserved_gib": 32.0
+  },
+  "kv_tokens": {
+   "tokens": 209712.0
+  },
+  "max_concurrency": {
+   "tokens": 16384.0,
+   "x": 12.8
+  },
+  "init_engine": {
+   "s": 83.87
+  },
+  "log_bytes": 49787
+ },
+ "spec_decode_log": [],
+ "warnings": [
+  "(APIServer pid=439382) WARNING 10-20 13:54:13 [vllm.py:1547] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none",
+  "(APIServer pid=439382) WARNING 10-20 13:54:13 [vllm.py:1570] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.",
+  "(EngineCore pid=439589) WARNING 10-20 13:55:35 [kv_cache.py:147] Checkpoint does not provide a q scaling factor. Setting it to k_scale. This only matters for FP8 Attention backends (flash-attn or flashinfer).",
+  "(EngineCore pid=439589) WARNING 10-20 13:57:02 [vllm.py:1547] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none",
+  "(EngineCore pid=439589) WARNING 10-20 13:57:02 [vllm.py:1570] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.",
+  "(APIServer pid=439382) WARNING 10-20 13:57:04 [model.py:1772] Default vLLM sampling parameters have been overridden by the model's `generation_config.json`: `{'temperature': 0.6, 'top_p': 0.9}`. If this is not intended, please relaunch vLLM instance with `--generation-config vllm`.",
+  "(APIServer pid=439382) WARNING 10-20 14:03:45 [utils.py:652] [shutdown] Process manager: force killing remaining processes count=1",
+  "(APIServer pid=439382) WARNING 10-20 14:03:45 [utils.py:657] [shutdown] Process manager: force killing remaining process EngineCore pid 439589"
+ ],
+ "fp4_kernel_lines": [
+  "(EngineCore pid=439589) INFO 10-20 13:54:34 [__init__.py:1180] Using FlashInferCutlassNvFp4LinearKernel for NVFP4 GEMM",
+  "(EngineCore pid=439589) INFO 10-20 13:54:33 [core.py:123] Initializing a V1 LLM engine (v0.30.0) with config: model='/home/gopal21/.cache/huggingface/hub/models--nvidia--Llama-3.3-70B-Instruct-NVFP4/snapshots/f792b707002f2c613e0729c6b37bbcedc4efa94e', speculative_config=None, tokenizer='/home/gopal21/.cache/huggingface/hub/models--nvidia--Llama-3.3-70B-Instruct-NVFP4/snapshots/f792b707002f2c613e07",
+  "[AutoTuner]: Tuning fp4_gemm:   0%|          | 0/16 [00:00<?, ?profile/s]",
+  "[AutoTuner]: Tuning fp4_gemm:   6%|\u258b         | 1/16 [00:00<00:03,  4.17profile/s]",
+  "[AutoTuner]: Tuning fp4_gemm:  12%|\u2588\u258e        | 2/16 [00:00<00:02,  5.30profile/s]",
+  "[AutoTuner]: Tuning fp4_gemm:  19%|\u2588\u2589        | 3/16 [00:00<00:02,  5.89profile/s]",
+  "[AutoTuner]: Tuning fp4_gemm:  25%|\u2588\u2588\u258c       | 4/16 [00:00<00:01,  6.22profile/s]",
+  "[AutoTuner]: Tuning fp4_gemm:  31%|\u2588\u2588\u2588\u258f      | 5/16 [00:00<00:01,  6.48profile/s]",
+  "[AutoTuner]: Tuning fp4_gemm:  38%|\u2588\u2588\u2588\u258a      | 6/16 [00:00<00:01,  6.70profile/s]",
+  "[AutoTuner]: Tuning fp4_gemm:  44%|\u2588\u2588\u2588\u2588\u258d     | 7/16 [00:01<00:01,  7.00profile/s]",
+  "[AutoTuner]: Tuning fp4_gemm:  50%|\u2588\u2588\u2588\u2588\u2588     | 8/16 [00:01<00:01,  6.87profile/s]",
+  "[AutoTuner]: Tuning fp4_gemm:  56%|\u2588\u2588\u2588\u2588\u2588\u258b    | 9/16 [00:01<00:01,  6.61profile/s]"
+ ],
+ "mem": {
+  "n_samples": 582,
+  "interval_s": 1.06,
+  "mem_total_gib": 123.764,
+  "sys_used_idle_gib": 7.001,
+  "sys_used_at_ready_gib": 87.312,
+  "sys_used_peak_startup_gib": 87.751,
+  "sys_used_peak_bench_gib": 87.489,
+  "sys_used_peak_gib": 87.751,
+  "vllm_rss_at_ready_gib": 4.951,
+  "vllm_rss_peak_gib": 15.778,
+  "page_cache_peak_gib": 42.148,
+  "smi_apps_peak_mib": 75080.0,
+  "smi_apps_at_ready_mib": 74880.0,
+  "smi_raw_examples": [
+   "439589, 41198",
+   "439589, 41580",
+   "439589, 74470",
+   "439589, 74554",
+   "439589, 74574"
+  ],
+  "footprint_at_ready_gib": 80.31,
+  "footprint_peak_startup_gib": 80.75,
+  "footprint_peak_bench_gib": 80.49,
+  "footprint_peak_gib": 80.75
+ },
+ "serve_args": [
+  "/home/gopal21/.cache/huggingface/hub/models--nvidia--Llama-3.3-70B-Instruct-NVFP4/snapshots/f792b707002f2c613e0729c6b37bbcedc4efa94e",
+  "--served-model-name",
+  "llama3370b-nvfp4-base",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "20940",
+  "--max-model-len",
+  "16384",
+  "--language-model-only",
+  "--kv-cache-memory-bytes",
+  "32G",
+  "--gpu-memory-utilization",
+  "0.85",
+  "--safetensors-load-strategy",
+  "eager",
+  "--enforce-eager",
+  "--no-enable-prefix-caching",
+  "--max-num-seqs",
+  "8",
+  "--seed",
+  "0",
+  "--tensor-parallel-size",
+  "1"
+ ]
+}

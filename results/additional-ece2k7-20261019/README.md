@@ -1,49 +1,37 @@
-# Additional ECE 2k7 models — run status
+# Additional ECE 2k7 recommended-model screening
 
-**In progress: all 19 immutable checkpoint downloads are verified; GPU jobs 933–935 have started.**
+All 19 selected artifacts now have a full 72-question evaluation. Sixteen used the pinned vLLM 0.30.0 runtime, two used an isolated vLLM 0.32.0 nightly fallback after pinned-runtime startup failures, and Phi-4 used a separate publisher-card sampling profile after its greedy profile failed the full-budget warmup. These profile differences are recorded below and in [model_comparison.csv](model_comparison.csv); scores are screening results, not a matched leaderboard.
 
-Connectivity to Rowdy recovered on October 20 at 17:38UTC. The tested source/configuration files were staged into the isolated source and their SHA256 fingerprints verified against the local files. The first jobs are Nemotron Lightning, Ornith35B NVFP4 and Qwen3.5-4B. The remaining models use durable per-agent queues with at most four total jobs and one idle GB10 node.
+GPT-OSS 20B led this single-seed screen at 72/72, 11.07 s p90 total latency and 52.94 GiB serving memory. Qwen3.5-4B scored 71/72 at 18.31 s and 48.60 GiB. Nemotron 3.5 Lightning scored 70/72 at 9.04 s and 59.77 GiB. These measurements do not include three-seed confirmation. The prior Qwen3.6-35B reference remains 72/72 at 14.19 s p90; profile, prompt and sampling differences mean the apparent GPT-OSS latency advantage needs a matched confirmation run.
 
-No new full results are available yet. Earlier DNS failures prevented startup but are currently resolved.
+The evaluation has 72 generated, public-lab-aligned ECE 2k7 questions (48 numeric and 24 multiple choice). It is not an official course or lab assessment. The set covers 12 topics; SHA256 is `4dc95ae12b845aff3f182f82ef1aaab5de44de97763cf6bedd0bd1bbdd5f4898`. Each selected result is seed 0 at concurrency 8. p90 total latency uses successful requests; capped or failed answers count as incorrect. Native reasoning has a combined 6144-token output cap; a separate 4096-token thinking cap is not enforced. Direct/off-mode results use a 2048-token output cap.
 
-## Prepared experiment
+| Artifact | Profile | Correct / 72 | p90 total seconds | Serving GiB | Errors |
+|---|---|---:|---:|---:|---:|
+| `ornith35a3b-nvfp4-base` | Pinned | 70/72 | 27.11 | 75.76 | 0 |
+| `nemo35lightning30b-nvfp4-base` | Pinned | 70/72 | 9.04 | 59.77 | 0 |
+| `qwen354b-bf16-base` | Pinned | 71/72 | 18.31 | 48.60 | 0 |
+| `ministral38b-fp8-base` | Nightly fallback | 64/72 | 11.10 | 47.58 | 0 |
+| `granite418b-fp8-base` | Pinned | 67/72 | 18.19 | 48.39 | 0 |
+| `gptoss20b-mxfp4-base` | Pinned | 72/72 | 11.07 | 52.94 | 0 |
+| `ornith15native9b-bf16-base` | Pinned | 69/72 | 22.97 | 56.33 | 0 |
+| `gemma4e4b-bf16-base` | Pinned | 23/72 | 8.84 | 53.35 | 0 |
+| `gemma4e4b-w4a16-base` | Pinned | 28/72 | 8.58 | 50.80 | 0 |
+| `lfm2524ba2b-bf16-base` | Pinned | 69/72 | 142.35 | 85.00 | 1 |
+| `lfm2524ba2b-fp8-base` | Pinned | 67/72 | 88.29 | 66.77 | 1 |
+| `lfm2526b-bf16-base` | Pinned | 66/72 | 37.07 | 42.89 | 1 |
+| `llama3370b-nvfp4-base` | Pinned | 70/72 | 55.14 | 80.49 | 0 |
+| `gptoss120b-mxfp4-base` | Pinned | 69/72 | 22.43 | 104.39 | 0 |
+| `mistralsmall4119b-nvfp4-base` | Nightly fallback | 69/72 | 15.43 | 113.95 | 0 |
+| `deepseekr105288b-bf16-base` | Pinned | 66/72 | 358.97 | 52.95 | 5 |
+| `phi4reasoning14b-bf16-base` | Card sampling | 68/72 | 196.58 | 64.63 | 2 |
+| `ornith35a3b-fp8-base` | Pinned | 70/72 | 19.79 | 77.47 | 0 |
+| `granite418b-bf16-base` | Pinned | 67/72 | 34.44 | 54.39 | 0 |
 
-Same 72 original ECE lab questions, SHA256 `4dc95ae12b845aff3f182f82ef1aaab5de44de97763cf6bedd0bd1bbdd5f4898`, rule grader 1.1, eight students, 16,384 context, 32G KV pool, eager execution/loading, seed 0, temperature 0, prefix/speculation off. Direct/off models allow 2,048 output tokens. Native reasoning models use a hard 6,144-token combined limit, with separate 4,096-token reasoning enforcement unverified and disabled. Lightning uses explicit FP8 KV. Native Phi hardcodes its system prompt; that prompt-fidelity limit is recorded.
+The Phi-4 card-sampling screen scored 68/72. Two 6144-token length caps are counted wrong; 70 responses stopped naturally. The pinned DeepSeek R1 parser places literal `<think>` content into Phi's answer stream because the required publisher prompt already contains a closing thought tag. The rules grader strips closed thought blocks, so its score and total latency are usable; TTFA and answer-versus-reasoning token separation are not. Its run is supplemental and does not replace the failed greedy attempt.
 
-The completed October 18 stored-model run remains unchanged. This batch has no inherited MTP qualification or capacity measurements.
+Ministral 3 8B and Mistral Small 4 119B only completed under the isolated nightly runtime, so do not compare their speed directly with pinned-runtime rows. The latter used 113.95 GiB serving memory. Three Liquid results each have one length-capped request. DeepSeek's corrected tokenizer-interface run has five capped requests. GPT-OSS reasoning-token splits are unavailable. Gemma E4B often withholds requested final values under the common tutor prompt; see the [grading audit](../../research/additional_model_grading_audit_2026-10-20.md).
 
-| Artifact key | Mode | Last observed download | Evaluation |
-| --- | --- | --- | --- |
-| `ornith35a3b-nvfp4-base` | off | complete | starting |
-| `nemo35lightning30b-nvfp4-base` | off | complete | starting |
-| `qwen354b-bf16-base` | off | complete | starting |
-| `ministral38b-fp8-base` | direct | complete | not_started |
-| `granite418b-fp8-base` | direct | complete | not_started |
-| `gptoss20b-mxfp4-base` | native-low | complete | not_started |
-| `ornith15native9b-bf16-base` | off | complete | not_started |
-| `gemma4e4b-bf16-base` | off | complete | not_started |
-| `gemma4e4b-w4a16-base` | off | complete | not_started |
-| `lfm2524ba2b-bf16-base` | native | complete | not_started |
-| `lfm2524ba2b-fp8-base` | native | complete | not_started |
-| `lfm2526b-bf16-base` | native | complete | not_started |
-| `llama3370b-nvfp4-base` | direct | complete | not_started |
-| `gptoss120b-mxfp4-base` | native-low | complete | not_started |
-| `mistralsmall4119b-nvfp4-base` | direct | complete | not_started |
-| `deepseekr105288b-bf16-base` | native | complete | not_started |
-| `phi4reasoning14b-bf16-base` | native | complete | not_started |
-| `ornith35a3b-fp8-base` | off | complete | not_started |
-| `granite418b-bf16-base` | direct | complete | not_started |
+All 20 full evaluation runs, including the preserved initial DeepSeek failure, were independently regraded against the exact 72 question IDs and seed. Saved rules 1.2 pass flags and p90 totals reproduce; selected-result and preserved-run SHA256 fingerprints are included in the validation file. The complete result validation is [local_validation.json](local_validation.json), and machine status is [run_status.json](run_status.json). The focused software suite passed **313 tests** ([validation log](software_validation_2026-10-20.log)).
 
-
-## Resume locations
-
-- Local source/config: [manifest](../../sweep/additional_models.json), [worker](../../sweep/additional_sweep.py), [evaluator](../../sweep/additional_eval.py), [queue controller](../../sweep/additional_queue.py).
-- Remote source: `/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source`.
-- Remote checkpoints/receipts: sibling `checkpoints/` and `checkpoints/downloads/`.
-- Remote results: `/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019`.
-- Stage the six fingerprinted source/config files after reconnecting; they contain no audit bundles or model weights. Recheck immutable download receipts before submission.
-- Run one durable queue per agent, at most four total user jobs, retaining one idle GB10 node. Each queue waits for complete matching downloads and records submission intent before `sbatch`.
-- Preserve failures and run any required runtime/KV fallback as a separately identified supplemental experiment.
-- After jobs finish, run `python3 -m sweep.additional_sweep --manifest sweep/additional_models.json --aggregate --results-root <new-results-root>` from the source snapshot, collect only this new results directory, then repeat independent validation locally.
-
-Software test output is saved in [software_validation.log](software_validation.log). [Source fingerprints](source_fingerprints.json) identify the exact prepared launch files. [Machine-readable status](run_status.json) distinguishes preparation from measured results.
+This completes the selected-model screen, not the broader GB10 Sweep Plan. The 144-configuration grid, MTP agreement/qualification, capacity ramps, three-seed confirmation and QLoRA/push-training work remain outstanding. The available training file is synthetic and unsuitable for the planned training runs. Research also confirms NVIDIA's Bolt 74B-A9B 24GB was already evaluated in four modes; Bolt E4B 4GB is scheduled by NVIDIA for October 23, after this October 21 check. See the [candidate research and Bolt results](../../research/additional_models_2026-10-19.md) and [NVIDIA release announcement](https://blogs.nvidia.com/blog/nemotron-3-5-super-vl/).

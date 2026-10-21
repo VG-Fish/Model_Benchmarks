@@ -1,4 +1,4 @@
-{"question_id": "ece2k7_rl_time_constant", "seed": 0, "record_idx": 0, "category": "rl_transients", "score": 0.0, "method": "numeric", "detail": {"pass": false, "reason": "numeric value outside finite floating-point range"}}
+{"question_id": "ece2k7_rl_time_constant", "seed": 0, "record_idx": 0, "category": "rl_transients", "score": 1.0, "method": "numeric", "detail": {"n_candidates": 3, "from": "final_segment", "value": 9.999999999999999e-05, "unit": "s", "rel_err": 0.0, "pass": true}}
 {"question_id": "ece2k7_equiv_source_deactivation", "seed": 0, "record_idx": 1, "category": "circuit_equivalents", "score": 1.0, "method": "exact", "detail": {"match": "choice", "got": "C", "pass": true}}
 {"question_id": "ece2k7_scope_sine_rms", "seed": 0, "record_idx": 2, "category": "scope_waveforms", "score": 1.0, "method": "numeric", "detail": {"n_candidates": 6, "from": "final_segment", "value": 2.12, "unit": "V", "rel_err": 0.00062, "pass": true}}
 {"question_id": "ece2k7_lc_dc_limits", "seed": 0, "record_idx": 3, "category": "capacitors_inductors", "score": 1.0, "method": "exact", "detail": {"match": "choice", "got": "B", "pass": true}}

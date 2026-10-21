@@ -1,0 +1,126 @@
+{
+ "ckpt_key": "mistralsmall4119b-nvfp4-base",
+ "k": 0,
+ "tools": 0,
+ "model_path": "/home/gopal21/.cache/huggingface/hub/models--mistralai--Mistral-Small-4-119B-2603-NVFP4/snapshots/45331841b631f4e281df8e959ea3cc9beb84298a",
+ "port": 20963,
+ "base_url": "http://127.0.0.1:20963/v1",
+ "job_id": "963",
+ "node": "c002.rowdy.rcac.purdue.edu",
+ "t_launch": 1792553821.337924,
+ "t_ready": 1792554071.851746,
+ "ready": 1,
+ "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/supplemental-nightly/servers/mistralsmall4119b-nvfp4-base-20261021T033646487908-525117",
+ "startup_s": 250.5,
+ "vllm_log": {
+  "model_loading": {
+   "weights_gib": 65.39,
+   "load_s": 114.666216
+  },
+  "loading_weights": {
+   "s": 106.89
+  },
+  "kv_reserved": {
+   "initial_free_gib": 113.75,
+   "kv_reserved_gib": 32.0
+  },
+  "kv_tokens": {
+   "tokens": 1491296.0
+  },
+  "max_concurrency": {
+   "tokens": 16384.0,
+   "x": 91.02
+  },
+  "init_engine": {
+   "s": 48.68
+  },
+  "log_bytes": 46717
+ },
+ "spec_decode_log": [],
+ "warnings": [
+  "(APIServer pid=525353) WARNING 10-20 23:38:05 [vllm.py:1718] Enforce eager set, disabling torch.compile, CUDAGraphs, and JIT kernel warmup. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none and --kernel_config.enable_jit_warmup=False",
+  "(APIServer pid=525353) WARNING 10-20 23:38:05 [vllm.py:1742] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.",
+  "(EngineCore pid=525567) WARNING 10-20 23:38:22 [plugin.py:109] b12x FP6 plugin requires vLLM preparation hooks: set_b12x_preparation_provider, B12xPreparationUnit, b12x_layer, b12x_layer_prefix, register_b12x_layer; FP6 quantization is not registered",
+  "(EngineCore pid=525567) WARNING 10-20 23:40:29 [vllm.py:1718] Enforce eager set, disabling torch.compile, CUDAGraphs, and JIT kernel warmup. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none and --kernel_config.enable_jit_warmup=False",
+  "(EngineCore pid=525567) WARNING 10-20 23:40:29 [vllm.py:1742] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.",
+  "(APIServer pid=525353) WARNING 10-20 23:41:11 [serving.py:262] The chat template requires system-first ordering, so inline system messages in /v1/messages requests (e.g. Claude Code's per-turn reminders) are merged into the leading system prompt. Each new one changes the prompt prefix, so the rest of the conversation misses the prefix cache. Pass a --chat-template that accepts non-leading system messages to avoid this.",
+  "(APIServer pid=525353) WARNING 10-20 23:44:04 [utils.py:648] [shutdown] Process manager: force killing remaining processes count=1",
+  "(APIServer pid=525353) WARNING 10-20 23:44:04 [utils.py:653] [shutdown] Process manager: force killing remaining process EngineCore pid 525567"
+ ],
+ "fp4_kernel_lines": [
+  "(EngineCore pid=525567) INFO 10-20 23:38:24 [__init__.py:1240] Using FlashInferCutlassNvFp4LinearKernel for NVFP4 GEMM",
+  "(APIServer pid=525353) INFO 10-20 23:37:41 [api_utils.py:357] non-default args: {'model_tag': '/home/gopal21/.cache/huggingface/hub/models--mistralai--Mistral-Small-4-119B-2603-NVFP4/snapshots/45331841b631f4e281df8e959ea3cc9beb84298a', 'host': '127.0.0.1', 'port': 20963, 'model': '/home/gopal21/.cache/huggingface/hub/models--mistralai--Mistral-Small-4-119B-2603-NVFP4/snapshots/45331841b631f4e281df",
+  "(EngineCore pid=525567) INFO 10-20 23:38:22 [core.py:133] Initializing a V1 LLM engine (v0.32.0rc1.dev100+g77154ca61) with config: model='/home/gopal21/.cache/huggingface/hub/models--mistralai--Mistral-Small-4-119B-2603-NVFP4/snapshots/45331841b631f4e281df8e959ea3cc9beb84298a', speculative_config=None, tokenizer='/home/gopal21/.cache/huggingface/hub/models--mistralai--Mistral-Small-4-119B-2603-NVF",
+  "(EngineCore pid=525567) INFO 10-20 23:38:26 [nvfp4.py:314] Using 'FLASHINFER_CUTLASS' NvFp4 MoE backend out of potential backends: ['FLASHINFER_TRTLLM', 'FLASHINFER_CUTEDSL', 'FLASHINFER_CUTEDSL_BATCHED', 'FLASHINFER_CUTLASS', 'VLLM_CUTLASS', 'MARLIN', 'HUMMING', 'EMULATION'].",
+  "(EngineCore pid=525567) INFO 10-20 23:40:16 [nvfp4.py:629] Using MoEPrepareAndFinalizeNoDPEPModular",
+  "[AutoTuner]: Tuning fp4_gemm:   0%|          | 0/16 [00:00<?, ?profile/s]",
+  "[AutoTuner]: Tuning fp4_gemm:   6%|\u258b         | 1/16 [00:00<00:04,  3.30profile/s]",
+  "[AutoTuner]: Tuning fp4_gemm:  12%|\u2588\u258e        | 2/16 [00:00<00:02,  4.90profile/s]",
+  "[AutoTuner]: Tuning fp4_gemm:  19%|\u2588\u2589        | 3/16 [00:00<00:02,  5.83profile/s]",
+  "[AutoTuner]: Tuning fp4_gemm:  25%|\u2588\u2588\u258c       | 4/16 [00:00<00:01,  6.44profile/s]",
+  "[AutoTuner]: Tuning fp4_gemm:  31%|\u2588\u2588\u2588\u258f      | 5/16 [00:00<00:01,  6.82profile/s]",
+  "[AutoTuner]: Tuning fp4_gemm:  38%|\u2588\u2588\u2588\u258a      | 6/16 [00:00<00:01,  7.11profile/s]"
+ ],
+ "mem": {
+  "n_samples": 398,
+  "interval_s": 1.07,
+  "mem_total_gib": 123.764,
+  "sys_used_idle_gib": 7.174,
+  "sys_used_at_ready_gib": 120.892,
+  "sys_used_peak_startup_gib": 120.927,
+  "sys_used_peak_bench_gib": 121.287,
+  "sys_used_peak_gib": 121.287,
+  "vllm_rss_at_ready_gib": 15.001,
+  "vllm_rss_peak_gib": 20.93,
+  "page_cache_peak_gib": 35.946,
+  "smi_apps_peak_mib": 101832.0,
+  "smi_apps_at_ready_mib": 101810.0,
+  "smi_raw_examples": [
+   "525567, 101000",
+   "525567, 101232",
+   "525567, 101668",
+   "525567, 101728",
+   "525567, 101788"
+  ],
+  "footprint_at_ready_gib": 113.72,
+  "footprint_peak_startup_gib": 113.75,
+  "footprint_peak_bench_gib": 114.11,
+  "footprint_peak_gib": 114.11
+ },
+ "serve_args": [
+  "/home/gopal21/.cache/huggingface/hub/models--mistralai--Mistral-Small-4-119B-2603-NVFP4/snapshots/45331841b631f4e281df8e959ea3cc9beb84298a",
+  "--served-model-name",
+  "mistralsmall4119b-nvfp4-base",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "20963",
+  "--max-model-len",
+  "16384",
+  "--language-model-only",
+  "--kv-cache-memory-bytes",
+  "32G",
+  "--gpu-memory-utilization",
+  "0.85",
+  "--safetensors-load-strategy",
+  "eager",
+  "--enforce-eager",
+  "--no-enable-prefix-caching",
+  "--max-num-seqs",
+  "8",
+  "--seed",
+  "0",
+  "--tensor-parallel-size",
+  "1",
+  "--reasoning-parser",
+  "mistral",
+  "--tokenizer-mode",
+  "mistral",
+  "--config-format",
+  "mistral",
+  "--load-format",
+  "mistral",
+  "--attention-backend",
+  "TRITON_MLA"
+ ]
+}

@@ -1,0 +1,43 @@
+{
+  "lane": "native-recovery",
+  "models": {
+    "deepseekr105288b-bf16-base": {
+      "status": "quality_issue",
+      "job_name": "ev-add-native-recovery-deepseekr105288b-bf16-base",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--time",
+        "02:00:00",
+        "--job-name",
+        "ev-add-native-recovery-deepseekr105288b-bf16-base",
+        "--output",
+        "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/slurm/%x-%j.out",
+        "--chdir",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source/sweep/additional.sbatch",
+        "--manifest",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source/sweep/additional_models.json",
+        "--key",
+        "deepseekr105288b-bf16-base",
+        "--checkpoint-root",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/checkpoints",
+        "--results-root",
+        "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019"
+      ],
+      "submitted_epoch": 1792535418.98059,
+      "job_id": "958",
+      "accounting": [
+        "958",
+        "COMPLETED",
+        "0:0"
+      ],
+      "worker_status": "quality_issue",
+      "error": null,
+      "finished_epoch": 1792538273.0901072
+    }
+  },
+  "created_epoch": 1792535358.8695111,
+  "status": "finished",
+  "updated_epoch": 1792538273.0902119
+}

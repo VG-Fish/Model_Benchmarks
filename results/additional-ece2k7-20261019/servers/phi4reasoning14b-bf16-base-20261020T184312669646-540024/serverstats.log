@@ -1,0 +1,10 @@
+{
+ "ckpt_key": "phi4reasoning14b-bf16-base",
+ "k": 0,
+ "ready": 1,
+ "startup_s": 124.8,
+ "weights_gib": 27.31,
+ "kv_tokens": 167760.0,
+ "footprint_at_ready_gib": 66.69,
+ "fp4_kernel_lines": []
+}

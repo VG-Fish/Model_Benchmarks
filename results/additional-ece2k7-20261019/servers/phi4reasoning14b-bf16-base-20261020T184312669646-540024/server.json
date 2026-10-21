@@ -1,0 +1,14 @@
+{
+  "ckpt_key": "phi4reasoning14b-bf16-base",
+  "k": 0,
+  "tools": 0,
+  "model_path": "/home/gopal21/.cache/huggingface/hub/models--microsoft--Phi-4-reasoning/snapshots/1de18ec97600877ce63dbf60c73b998da99f0195",
+  "port": 20951,
+  "base_url": "http://127.0.0.1:20951/v1",
+  "job_id": "951",
+  "node": "c000.rowdy.rcac.purdue.edu",
+  "t_launch": 1792521803.827072,
+  "t_ready": 1792521928.6460712,
+  "ready": 1,
+  "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/servers/phi4reasoning14b-bf16-base-20261020T184312669646-540024"
+}

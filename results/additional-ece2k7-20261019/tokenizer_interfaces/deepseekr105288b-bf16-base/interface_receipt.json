@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "source_path": "/home/gopal21/.cache/huggingface/hub/models--deepseek-ai--DeepSeek-R1-0528-Qwen3-8B/snapshots/6e8885a6ff5c1dc5201574c8fd700323f23c25fa",
+  "original_tokenizer_class": "LlamaTokenizerFast",
+  "interface_tokenizer_class": "TokenizersBackend",
+  "original_tokenizer_config_sha256": "78872f2c1f0a5fb79d5872dbacb4c83991ef416315a25f34659e6a7c34108027",
+  "interface_tokenizer_config_sha256": "31e35029fcf95f432be16bdd950acfdc38c055c3da3eaf23750101ce2c8de7c7",
+  "assets_sha256": {
+    "tokenizer.json": "47d3a3ffb1ff38eb6a22f8a2d207306bfa3ea2499ff70df4baeaa559bf7453c7"
+  },
+  "weights_modified": false,
+  "reason": "Preserve the published ByteLevel BPE backend in pinned Transformers 5.17."
+}

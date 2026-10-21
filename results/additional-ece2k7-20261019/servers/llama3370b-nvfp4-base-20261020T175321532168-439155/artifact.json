@@ -1,0 +1,82 @@
+{
+  "key": "llama3370b-nvfp4-base",
+  "repo_id": "nvidia/Llama-3.3-70B-Instruct-NVFP4",
+  "revision": "f792b707002f2c613e0729c6b37bbcedc4efa94e",
+  "format": "nvfp4",
+  "fmt": "nvfp4",
+  "batch": 2,
+  "allow_patterns": [
+    "README.md",
+    "config.json",
+    "generation_config.json",
+    "hf_quant_config.json",
+    "model-00001-of-00009.safetensors",
+    "model-00002-of-00009.safetensors",
+    "model-00003-of-00009.safetensors",
+    "model-00004-of-00009.safetensors",
+    "model-00005-of-00009.safetensors",
+    "model-00006-of-00009.safetensors",
+    "model-00007-of-00009.safetensors",
+    "model-00008-of-00009.safetensors",
+    "model-00009-of-00009.safetensors",
+    "model.safetensors.index.json",
+    "special_tokens_map.json",
+    "tokenizer.json",
+    "tokenizer_config.json"
+  ],
+  "ignore_patterns": [
+    "*/*",
+    "*.gguf",
+    "*.bin",
+    "*.pt",
+    "*.pth",
+    "*.onnx"
+  ],
+  "launch": {
+    "family": "llama",
+    "mode": "direct",
+    "parser": "none",
+    "flags": [],
+    "env": {},
+    "request_extras": {},
+    "sampling": "greedy",
+    "runtime": "pinned",
+    "tensor_parallel_size": 1,
+    "verification_status": "source_verified_gpu_initialization_pending"
+  },
+  "fallbacks": [
+    {
+      "id": "startup_memory_check",
+      "trigger": "vLLM free memory less than desired utilization",
+      "action": "drop only clean checkpoint file cache, then retry startup once with gpu utilization lower by 0.04",
+      "preserve_checkpoint": true,
+      "preserve_kv_cache_bytes": true,
+      "modify_dependencies": false
+    },
+    {
+      "id": "existing_isolated_nightly",
+      "trigger": "proven pinned-runtime architecture or kernel incompatibility",
+      "action": "retry the exact same checkpoint only in the pre-existing ctr-nightly environment, recording concrete runtime versions and launch flags in a separate run",
+      "ctr_path": "./ctr-nightly",
+      "preserve_checkpoint": true,
+      "modify_dependencies": false
+    },
+    {
+      "id": "smaller_kv_pool",
+      "trigger": "measured model-loading or KV allocation OOM after page-cache recovery",
+      "action": "evaluate a separately named supplemental profile with 16G KV; do not silently change the 32G comparison",
+      "kv_cache_memory_bytes": "16G",
+      "capacity_comparable_to_32g": false,
+      "modify_dependencies": false
+    }
+  ],
+  "sources": [
+    "https://huggingface.co/nvidia/Llama-3.3-70B-Instruct-NVFP4/tree/f792b707002f2c613e0729c6b37bbcedc4efa94e",
+    "https://huggingface.co/nvidia/Llama-3.3-70B-Instruct-NVFP4/blob/f792b707002f2c613e0729c6b37bbcedc4efa94e/README.md"
+  ],
+  "source_metadata_sha256": {
+    "config.json": "e7cbee89103cc488ef55c142c2a2a376ea00ce67b49c3ae9282d944107d97c33",
+    "tokenizer_config.json": "5c756ad6048c884974a331963ae3c3e1624b548a11174dadda02a69041c87352",
+    "hf_quant_config.json": "83aec68f59d6d62bf3c43feb439eac248202b017f1aa014450e57af9a55e7282"
+  }
+}

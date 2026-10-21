@@ -1,0 +1,63 @@
+{
+  "complete": true,
+  "checked_utc": "2026-10-21T03:31:02.339620+00:00",
+  "eval_sha256": "4dc95ae12b845aff3f182f82ef1aaab5de44de97763cf6bedd0bd1bbdd5f4898",
+  "rules_version": "1.2",
+  "vllm_version": "0.30.0",
+  "transformers_version": "5.17.0",
+  "models": [
+    {
+      "key": "gptoss20b-mxfp4-base",
+      "job_id": "956",
+      "accounting": "956|COMPLETED|0:0",
+      "run_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/runs/gptoss20b-mxfp4-base.native-low.mtp0/eval-20261020T222825726448",
+      "unique_question_seed_pairs": 72,
+      "n_errors": 0,
+      "naturally_terminated_answers": 72,
+      "correct": 72.0,
+      "score": 1.0,
+      "p90_total_s": 11.0668,
+      "serving_mem_gib": 52.94,
+      "mode": "native-low",
+      "reasoning_counts_unavailable": true,
+      "reasoning_text_present_records": 72,
+      "kernel_lines": [
+        "(EngineCore pid=513351) INFO 10-20 18:27:44 [mxfp4.py:1997] Using MarlinExperts"
+      ],
+      "evidence_sha256": {
+        "records.jsonl": "5fad8321105dbf6467284997b176f94df4efd1b4cd13b63973d1fa46e74d44cb",
+        "run_meta.json": "ca4865b29b87354a9f6a5c2c05cc951a8c8dae959e75e376d131ebc401e6f52a",
+        "grades.jsonl": "514ace763313aef6c00821f551f5da5469c3e7909fc45f80f4577839f4ac772e",
+        "grades_meta.json": "b8964d164411e6a49c1790968c6068820a5aebd8b0b46901cf661e5df075b5be",
+        "summary.json": "92b6e2cc70189b6c0d391135c00d48dd483ff1ae6494e524f52505e8ac541474"
+      }
+    },
+    {
+      "key": "gptoss120b-mxfp4-base",
+      "job_id": "960",
+      "accounting": "960|COMPLETED|0:0",
+      "run_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/runs/gptoss120b-mxfp4-base.native-low.mtp0/eval-20261020T224206013173",
+      "unique_question_seed_pairs": 72,
+      "n_errors": 0,
+      "naturally_terminated_answers": 72,
+      "correct": 69.0,
+      "score": 0.9583,
+      "p90_total_s": 22.4349,
+      "serving_mem_gib": 104.39,
+      "mode": "native-low",
+      "reasoning_counts_unavailable": true,
+      "reasoning_text_present_records": 72,
+      "kernel_lines": [
+        "(EngineCore pid=455476) INFO 10-20 18:40:54 [mxfp4.py:1997] Using MarlinExperts"
+      ],
+      "evidence_sha256": {
+        "records.jsonl": "f30984060461287dd44b93b01df5f506dfc43496615dc2b4b33e715d215a0a56",
+        "run_meta.json": "ccdd2be277286168e0e5717e0bed1bdd54c5776b840a4443cd8f774895de2a26",
+        "grades.jsonl": "4bc31efb3c5e7f6f0c9b570eb54413378f435f83c58ac7417e99a4afd49287c1",
+        "grades_meta.json": "032a5b5eb10438fecd5ca60a2832bb595e56a4c3e94105421512f3fc88b18aa2",
+        "summary.json": "2dac6d034c514436f10675eb8ab6fc6a8c564ed561601d9d34adcb4d28c0b577"
+      }
+    }
+  ],
+  "note": "Original failed Harmony-cache attempts remain preserved; successful reruns retain raw reasoning and final text. Analysis/final token split is unavailable in this pinned Harmony parser, so derived split statistics are null. Full-answer timings and final-answer grades remain valid."
+}

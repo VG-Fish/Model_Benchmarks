@@ -1,0 +1,107 @@
+{
+ "ckpt_key": "lfm2526b-bf16-base",
+ "k": 0,
+ "tools": 0,
+ "model_path": "/home/gopal21/.cache/huggingface/hub/models--LiquidAI--LFM2.5-2.6B/snapshots/654f9463ce32b05d0429d76fe1f580b27d4c1ac0",
+ "port": 20937,
+ "base_url": "http://127.0.0.1:20937/v1",
+ "job_id": "937",
+ "node": "c000.rowdy.rcac.purdue.edu",
+ "t_launch": 1792518467.4210453,
+ "t_ready": 1792518657.7283137,
+ "ready": 1,
+ "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/servers/lfm2526b-bf16-base-20261020T174738567444-532434",
+ "startup_s": 190.3,
+ "vllm_log": {
+  "model_loading": {
+   "weights_gib": 5.04,
+   "load_s": 10.539404
+  },
+  "loading_weights": {
+   "s": 7.9
+  },
+  "kv_reserved": {
+   "initial_free_gib": 113.48,
+   "kv_reserved_gib": 32.0
+  },
+  "kv_tokens": {
+   "tokens": 2091025.0
+  },
+  "max_concurrency": {
+   "tokens": 16384.0,
+   "x": 127.63
+  },
+  "init_engine": {
+   "s": 109.42
+  },
+  "log_bytes": 43982
+ },
+ "spec_decode_log": [],
+ "warnings": [
+  "(APIServer pid=532665) WARNING 10-20 13:48:29 [vllm.py:1547] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none",
+  "(APIServer pid=532665) WARNING 10-20 13:48:29 [vllm.py:1570] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.",
+  "(EngineCore pid=532830) WARNING 10-20 13:49:05 [kv_cache_utils.py:1556] Add 2 padding layers, may waste at most 9.09% KV cache memory",
+  "(EngineCore pid=532830) WARNING 10-20 13:50:55 [vllm.py:1547] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none",
+  "(EngineCore pid=532830) WARNING 10-20 13:50:55 [vllm.py:1570] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.",
+  "(APIServer pid=532665) WARNING 10-20 13:50:57 [model.py:1772] Default vLLM sampling parameters have been overridden by the model's `generation_config.json`: `{'repetition_penalty': 1.1, 'temperature': 0.1, 'top_k': 50}`. If this is not intended, please relaunch vLLM instance with `--generation-config vllm`.",
+  "(EngineCore pid=532830) WARNING 10-20 13:51:00 [jit_monitor.py:141] Triton kernel JIT compilation during inference: _gumbel_sample_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.",
+  "(EngineCore pid=532830) WARNING 10-20 13:51:01 [jit_monitor.py:141] Triton kernel JIT compilation during inference: _causal_conv1d_fwd_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.",
+  "(APIServer pid=532665) WARNING 10-20 13:59:18 [utils.py:652] [shutdown] Process manager: force killing remaining processes count=1",
+  "(APIServer pid=532665) WARNING 10-20 13:59:18 [utils.py:657] [shutdown] Process manager: force killing remaining process EngineCore pid 532830"
+ ],
+ "fp4_kernel_lines": [],
+ "mem": {
+  "n_samples": 646,
+  "interval_s": 1.07,
+  "mem_total_gib": 123.764,
+  "sys_used_idle_gib": 8.604,
+  "sys_used_at_ready_gib": 50.468,
+  "sys_used_peak_startup_gib": 51.921,
+  "sys_used_peak_bench_gib": 51.565,
+  "sys_used_peak_gib": 51.921,
+  "vllm_rss_at_ready_gib": 4.369,
+  "vllm_rss_peak_gib": 7.798,
+  "page_cache_peak_gib": 7.797,
+  "smi_apps_peak_mib": 38478.0,
+  "smi_apps_at_ready_mib": 38472.0,
+  "smi_raw_examples": [
+   "532830, 38326",
+   "532830, 38426",
+   "532830, 38470",
+   "532830, 38472",
+   "532830, 38474"
+  ],
+  "footprint_at_ready_gib": 41.86,
+  "footprint_peak_startup_gib": 43.32,
+  "footprint_peak_bench_gib": 42.96,
+  "footprint_peak_gib": 43.32
+ },
+ "serve_args": [
+  "/home/gopal21/.cache/huggingface/hub/models--LiquidAI--LFM2.5-2.6B/snapshots/654f9463ce32b05d0429d76fe1f580b27d4c1ac0",
+  "--served-model-name",
+  "lfm2526b-bf16-base",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "20937",
+  "--max-model-len",
+  "16384",
+  "--language-model-only",
+  "--kv-cache-memory-bytes",
+  "32G",
+  "--gpu-memory-utilization",
+  "0.85",
+  "--safetensors-load-strategy",
+  "eager",
+  "--enforce-eager",
+  "--no-enable-prefix-caching",
+  "--max-num-seqs",
+  "8",
+  "--seed",
+  "0",
+  "--tensor-parallel-size",
+  "1",
+  "--reasoning-parser",
+  "qwen3"
+ ]
+}

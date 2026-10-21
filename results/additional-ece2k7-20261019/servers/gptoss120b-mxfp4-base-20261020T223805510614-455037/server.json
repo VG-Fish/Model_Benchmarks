@@ -1,0 +1,14 @@
+{
+  "ckpt_key": "gptoss120b-mxfp4-base",
+  "k": 0,
+  "tools": 0,
+  "model_path": "/home/gopal21/.cache/huggingface/hub/models--openai--gpt-oss-120b/snapshots/b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
+  "port": 20960,
+  "base_url": "http://127.0.0.1:20960/v1",
+  "job_id": "960",
+  "node": "c003.rowdy.rcac.purdue.edu",
+  "t_launch": 1792535895.4464352,
+  "t_ready": 1792536073.5461361,
+  "ready": 1,
+  "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/servers/gptoss120b-mxfp4-base-20261020T223805510614-455037"
+}

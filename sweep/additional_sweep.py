@@ -220,7 +220,7 @@ def run_logged(command: list[str], log: Path, env: dict, timeout: float, *, allo
 def evaluator_command(args, artifact: dict, server_dir: Path, kind: str) -> list[str]:
     launch = artifact["launch"]
     checkpoint = (args.checkpoint or args.checkpoint_root / artifact["key"]).resolve()
-    command = [str(args.ctr_path), "python", "-m", "sweep.additional_eval",
+    command = [str(args.ctr_path), "python3", "-m", "sweep.additional_eval",
                "--model", str(checkpoint), "--family", launch["family"],
                "--checkpoint-key", artifact["key"], "--served-name", artifact["key"],
                "--base-url", f"http://127.0.0.1:{args.port}/v1",
@@ -298,7 +298,7 @@ def execute_one(args, artifact: dict, *, healthcheck=server_ready) -> dict:
         try:
             runtime_code = ("import json,importlib.metadata as m;print(json.dumps({"
                             "'vllm_version':m.version('vllm'),'transformers_version':m.version('transformers')}))")
-            text = run_logged([str(args.ctr_path), "python", "-c", runtime_code],
+            text = run_logged([str(args.ctr_path), "python3", "-c", runtime_code],
                               server_dir / "runtime.log", environment, remaining(120))
             runtime = json.loads(text.strip().splitlines()[-1])
             state["runtime"] = runtime
@@ -316,14 +316,14 @@ def execute_one(args, artifact: dict, *, healthcheck=server_ready) -> dict:
             except (OSError, ValueError):
                 pass
             # Drop file-backed pages before every launch; never silently substitute 0.85 on failure.
-            text = run_logged([str(args.ctr_path), "python", "quant_qlora/nvfp4/dropcache.py", str(checkpoint)],
+            text = run_logged([str(args.ctr_path), "python3", "quant_qlora/nvfp4/dropcache.py", str(checkpoint)],
                               server_dir / "dropcache.log", environment, remaining(300))
             gpu_util = min(0.85, float(text.strip().splitlines()[-1]))
             if not math.isfinite(gpu_util) or not 0.1 <= gpu_util <= 0.85:
                 raise ValueError("dropcache returned invalid GPU utilization")
             sampler_log = (server_dir / "sampler.log").open("w")
             handles.append(sampler_log)
-            sampler = subprocess.Popen([str(args.ctr_path), "python", "quant_qlora/quant_compare/mem_sampler.py",
+            sampler = subprocess.Popen([str(args.ctr_path), "python3", "quant_qlora/quant_compare/mem_sampler.py",
                 "--out", str(server_dir / "mem_samples.csv"), "--interval", "1"],
                 cwd=ROOT, env=environment, stdout=sampler_log, stderr=subprocess.STDOUT, start_new_session=True)
             time.sleep(1)
@@ -352,7 +352,7 @@ def execute_one(args, artifact: dict, *, healthcheck=server_ready) -> dict:
                 stop_process(server)
                 server = None
                 if attempt == 0 and "less than desired GPU memory utilization" in log_path.read_text(errors="replace"):
-                    run_logged([str(args.ctr_path), "python", "quant_qlora/nvfp4/dropcache.py", str(checkpoint)],
+                    run_logged([str(args.ctr_path), "python3", "quant_qlora/nvfp4/dropcache.py", str(checkpoint)],
                                server_dir / "dropcache-retry.log", environment, remaining(300))
                     gpu_util = max(0.1, gpu_util - 0.04)
                     continue
@@ -409,7 +409,7 @@ def execute_one(args, artifact: dict, *, healthcheck=server_ready) -> dict:
             for handle in handles:
                 handle.close()
             try:
-                run_logged([str(args.ctr_path), "python", "-m", "sweep.serverstats", str(server_dir)],
+                run_logged([str(args.ctr_path), "python3", "-m", "sweep.serverstats", str(server_dir)],
                            server_dir / "serverstats.log", environment, 60)
             except (OSError, ValueError, subprocess.SubprocessError):
                 pass

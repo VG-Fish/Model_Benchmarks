@@ -1,0 +1,99 @@
+{
+ "ckpt_key": "granite418b-bf16-base",
+ "k": 0,
+ "tools": 0,
+ "model_path": "/home/gopal21/.cache/huggingface/hub/models--ibm-granite--granite-4.1-8b/snapshots/1504002f650e656a0a3789d99574df12e3e94ed0",
+ "port": 20947,
+ "base_url": "http://127.0.0.1:20947/v1",
+ "job_id": "947",
+ "node": "c000.rowdy.rcac.purdue.edu",
+ "t_launch": 1792519690.335468,
+ "t_ready": 1792519792.4985225,
+ "ready": 1,
+ "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/servers/granite418b-bf16-base-20261020T180801433582-535759",
+ "startup_s": 102.2,
+ "vllm_log": {
+  "model_loading": {
+   "weights_gib": 15.64,
+   "load_s": 28.901833
+  },
+  "loading_weights": {
+   "s": 25.51
+  },
+  "kv_reserved": {
+   "initial_free_gib": 114.69,
+   "kv_reserved_gib": 32.0
+  },
+  "kv_tokens": {
+   "tokens": 209712.0
+  },
+  "max_concurrency": {
+   "tokens": 16384.0,
+   "x": 12.8
+  },
+  "init_engine": {
+   "s": 8.04
+  },
+  "log_bytes": 39726
+ },
+ "spec_decode_log": [],
+ "warnings": [
+  "(APIServer pid=535980) WARNING 10-20 14:08:51 [vllm.py:1547] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none",
+  "(APIServer pid=535980) WARNING 10-20 14:08:51 [vllm.py:1570] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.",
+  "(EngineCore pid=536122) WARNING 10-20 14:09:50 [vllm.py:1547] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none",
+  "(EngineCore pid=536122) WARNING 10-20 14:09:50 [vllm.py:1570] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.",
+  "(APIServer pid=535980) WARNING 10-20 14:15:01 [utils.py:652] [shutdown] Process manager: force killing remaining processes count=1",
+  "(APIServer pid=535980) WARNING 10-20 14:15:01 [utils.py:657] [shutdown] Process manager: force killing remaining process EngineCore pid 536122"
+ ],
+ "fp4_kernel_lines": [],
+ "mem": {
+  "n_samples": 391,
+  "interval_s": 1.06,
+  "mem_total_gib": 123.764,
+  "sys_used_idle_gib": 7.602,
+  "sys_used_at_ready_gib": 63.194,
+  "sys_used_peak_startup_gib": 63.194,
+  "sys_used_peak_bench_gib": 63.267,
+  "sys_used_peak_gib": 63.267,
+  "vllm_rss_at_ready_gib": 5.4,
+  "vllm_rss_peak_gib": 14.678,
+  "page_cache_peak_gib": 19.095,
+  "smi_apps_peak_mib": 49372.0,
+  "smi_apps_at_ready_mib": 49372.0,
+  "smi_raw_examples": [
+   "536122, 16606",
+   "536122, 17236",
+   "536122, 49372"
+  ],
+  "footprint_at_ready_gib": 55.59,
+  "footprint_peak_startup_gib": 55.59,
+  "footprint_peak_bench_gib": 55.67,
+  "footprint_peak_gib": 55.67
+ },
+ "serve_args": [
+  "/home/gopal21/.cache/huggingface/hub/models--ibm-granite--granite-4.1-8b/snapshots/1504002f650e656a0a3789d99574df12e3e94ed0",
+  "--served-model-name",
+  "granite418b-bf16-base",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "20947",
+  "--max-model-len",
+  "16384",
+  "--language-model-only",
+  "--kv-cache-memory-bytes",
+  "32G",
+  "--gpu-memory-utilization",
+  "0.85",
+  "--safetensors-load-strategy",
+  "eager",
+  "--enforce-eager",
+  "--no-enable-prefix-caching",
+  "--max-num-seqs",
+  "8",
+  "--seed",
+  "0",
+  "--tensor-parallel-size",
+  "1"
+ ]
+}

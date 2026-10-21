@@ -23,9 +23,10 @@
     "errors": [],
     "n_records": 72,
     "quality_errors": 0,
-    "score": 0.9444444444444444,
+    "score": 0.9722222222222222,
     "p90_total_s": 9.04272
   },
   "finished_utc": "2026-10-20T17:47:29.443182+00:00",
-  "wall_s": 441.787
+  "wall_s": 441.787,
+  "grading_rules_version": "1.2"
 }

@@ -37,7 +37,7 @@
       "finished_epoch": 1792518456.0262966
     },
     "lfm2526b-bf16-base": {
-      "status": "submitted",
+      "status": "quality_issue",
       "job_name": "ev-add-reasoning-lfm2526b-bf16-base",
       "command": [
         "sbatch",
@@ -61,16 +61,88 @@
         "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019"
       ],
       "submitted_epoch": 1792518456.0320578,
-      "job_id": "937"
+      "job_id": "937",
+      "accounting": [
+        "937",
+        "COMPLETED",
+        "0:0"
+      ],
+      "worker_status": "quality_issue",
+      "error": null,
+      "finished_epoch": 1792519177.066077
     },
     "deepseekr105288b-bf16-base": {
-      "status": "waiting_download"
+      "status": "quality_issue",
+      "job_name": "ev-add-reasoning-deepseekr105288b-bf16-base",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--time",
+        "02:00:00",
+        "--job-name",
+        "ev-add-reasoning-deepseekr105288b-bf16-base",
+        "--output",
+        "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/slurm/%x-%j.out",
+        "--chdir",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source/sweep/additional.sbatch",
+        "--manifest",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source/sweep/additional_models.json",
+        "--key",
+        "deepseekr105288b-bf16-base",
+        "--checkpoint-root",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/checkpoints",
+        "--results-root",
+        "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019"
+      ],
+      "submitted_epoch": 1792519477.5684676,
+      "job_id": "945",
+      "accounting": [
+        "945",
+        "COMPLETED",
+        "0:0"
+      ],
+      "worker_status": "quality_issue",
+      "error": null,
+      "finished_epoch": 1792521790.9237213
     },
     "phi4reasoning14b-bf16-base": {
-      "status": "waiting_download"
+      "status": "failed",
+      "job_name": "ev-add-reasoning-phi4reasoning14b-bf16-base",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--time",
+        "02:00:00",
+        "--job-name",
+        "ev-add-reasoning-phi4reasoning14b-bf16-base",
+        "--output",
+        "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/slurm/%x-%j.out",
+        "--chdir",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source/sweep/additional.sbatch",
+        "--manifest",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source/sweep/additional_models.json",
+        "--key",
+        "phi4reasoning14b-bf16-base",
+        "--checkpoint-root",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/checkpoints",
+        "--results-root",
+        "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019"
+      ],
+      "submitted_epoch": 1792521790.9295216,
+      "job_id": "951",
+      "accounting": [
+        "951",
+        "FAILED",
+        "1:0"
+      ],
+      "worker_status": "failed",
+      "error": "smoke validation: [Errno 2] No such file or directory: '/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/runs/phi4reasoning14b-bf16-base.native.mtp0/smoke-20261020T184529914696/grades.jsonl'",
+      "finished_epoch": 1792522812.4348433
     }
   },
   "created_epoch": 1792518005.164602,
-  "status": "waiting_job",
-  "updated_epoch": 1792518456.0412169
+  "status": "finished",
+  "updated_epoch": 1792522812.4351208
 }

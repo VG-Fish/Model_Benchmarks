@@ -1,0 +1,111 @@
+{
+ "ckpt_key": "gptoss120b-mxfp4-base",
+ "k": 0,
+ "tools": 0,
+ "model_path": "/home/gopal21/.cache/huggingface/hub/models--openai--gpt-oss-120b/snapshots/b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
+ "port": 20960,
+ "base_url": "http://127.0.0.1:20960/v1",
+ "job_id": "960",
+ "node": "c003.rowdy.rcac.purdue.edu",
+ "t_launch": 1792535895.4464352,
+ "t_ready": 1792536073.5461361,
+ "ready": 1,
+ "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/servers/gptoss120b-mxfp4-base-20261020T223805510614-455037",
+ "startup_s": 178.1,
+ "vllm_log": {
+  "model_loading": {
+   "weights_gib": 65.93,
+   "load_s": 98.166124
+  },
+  "loading_weights": {
+   "s": 88.04
+  },
+  "kv_reserved": {
+   "initial_free_gib": 114.02,
+   "kv_reserved_gib": 32.0
+  },
+  "kv_tokens": {
+   "tokens": 740444.0
+  },
+  "max_concurrency": {
+   "tokens": 16384.0,
+   "x": 45.19
+  },
+  "init_engine": {
+   "s": 7.64
+  },
+  "log_bytes": 40978
+ },
+ "spec_decode_log": [],
+ "warnings": [
+  "(APIServer pid=455276) WARNING 10-20 18:38:57 [vllm.py:1547] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none",
+  "(APIServer pid=455276) WARNING 10-20 18:38:57 [vllm.py:1570] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.",
+  "(APIServer pid=455276) WARNING 10-20 18:39:00 [vllm.py:1959] Auto-initialization of reasoning token IDs failed. Please check whether your reasoning parser has implemented the `reasoning_start_str` and `reasoning_end_str`.",
+  "(EngineCore pid=455476) WARNING 10-20 18:41:10 [vllm.py:1547] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none",
+  "(EngineCore pid=455476) WARNING 10-20 18:41:10 [vllm.py:1570] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.",
+  "(EngineCore pid=455476) WARNING 10-20 18:41:10 [vllm.py:1959] Auto-initialization of reasoning token IDs failed. Please check whether your reasoning parser has implemented the `reasoning_start_str` and `reasoning_end_str`.",
+  "(APIServer pid=455276) WARNING 10-20 18:41:12 [serving.py:163] For gpt-oss, we ignore --enable-auto-tool-choice and always enable tool use.",
+  "(APIServer pid=455276) WARNING 10-20 18:45:16 [utils.py:652] [shutdown] Process manager: force killing remaining processes count=1",
+  "(APIServer pid=455276) WARNING 10-20 18:45:16 [utils.py:657] [shutdown] Process manager: force killing remaining process EngineCore pid 455476"
+ ],
+ "fp4_kernel_lines": [
+  "(EngineCore pid=455476) INFO 10-20 18:39:20 [core.py:123] Initializing a V1 LLM engine (v0.30.0) with config: model='/home/gopal21/.cache/huggingface/hub/models--openai--gpt-oss-120b/snapshots/b5c939de8f754692c1647ca79fbf85e8c1e70f8a', speculative_config=None, tokenizer='/home/gopal21/.cache/huggingface/hub/models--openai--gpt-oss-120b/snapshots/b5c939de8f754692c1647ca79fbf85e8c1e70f8a', skip_toke",
+  "(EngineCore pid=455476) INFO 10-20 18:39:23 [mxfp4.py:616] Using 'MARLIN' Mxfp4 MoE backend.",
+  "(EngineCore pid=455476) INFO 10-20 18:40:54 [mxfp4.py:1996] Using MoEPrepareAndFinalizeNoDPEPModular",
+  "(EngineCore pid=455476) INFO 10-20 18:40:54 [mxfp4.py:1997] Using MarlinExperts"
+ ],
+ "mem": {
+  "n_samples": 395,
+  "interval_s": 1.07,
+  "mem_total_gib": 123.764,
+  "sys_used_idle_gib": 7.147,
+  "sys_used_at_ready_gib": 111.304,
+  "sys_used_peak_startup_gib": 111.304,
+  "sys_used_peak_bench_gib": 111.576,
+  "sys_used_peak_gib": 111.576,
+  "vllm_rss_at_ready_gib": 4.458,
+  "vllm_rss_peak_gib": 15.122,
+  "page_cache_peak_gib": 39.014,
+  "smi_apps_peak_mib": 101888.0,
+  "smi_apps_at_ready_mib": 101886.0,
+  "smi_raw_examples": [
+   "455476, 101886",
+   "455476, 101888",
+   "455476, 43630",
+   "455476, 67868",
+   "455476, 68322"
+  ],
+  "footprint_at_ready_gib": 104.16,
+  "footprint_peak_startup_gib": 104.16,
+  "footprint_peak_bench_gib": 104.43,
+  "footprint_peak_gib": 104.43
+ },
+ "serve_args": [
+  "/home/gopal21/.cache/huggingface/hub/models--openai--gpt-oss-120b/snapshots/b5c939de8f754692c1647ca79fbf85e8c1e70f8a",
+  "--served-model-name",
+  "gptoss120b-mxfp4-base",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "20960",
+  "--max-model-len",
+  "16384",
+  "--language-model-only",
+  "--kv-cache-memory-bytes",
+  "32G",
+  "--gpu-memory-utilization",
+  "0.85",
+  "--safetensors-load-strategy",
+  "eager",
+  "--enforce-eager",
+  "--no-enable-prefix-caching",
+  "--max-num-seqs",
+  "8",
+  "--seed",
+  "0",
+  "--tensor-parallel-size",
+  "1",
+  "--reasoning-parser",
+  "openai_gptoss"
+ ]
+}

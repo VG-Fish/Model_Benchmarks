@@ -1,0 +1,10 @@
+{
+ "ckpt_key": "lfm2524ba2b-fp8-base",
+ "k": 0,
+ "ready": 1,
+ "startup_s": 243.0,
+ "weights_gib": 23.23,
+ "kv_tokens": 1672811.0,
+ "footprint_at_ready_gib": 66.85,
+ "fp4_kernel_lines": []
+}

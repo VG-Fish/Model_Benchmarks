@@ -1,0 +1,43 @@
+{
+  "lane": "phi-card-r2",
+  "models": {
+    "phi4reasoning14b-bf16-base": {
+      "status": "quality_issue",
+      "job_name": "ev-add-phi-card-r2-phi4reasoning14b-bf16-base",
+      "command": [
+        "sbatch",
+        "--parsable",
+        "--time",
+        "02:00:00",
+        "--job-name",
+        "ev-add-phi-card-r2-phi4reasoning14b-bf16-base",
+        "--output",
+        "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/supplemental/phi-card/slurm/%x-%j.out",
+        "--chdir",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/phi-card-source",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/phi-card-source/sweep/additional.sbatch",
+        "--manifest",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/phi-card-source/sweep/phi_card_profile.json",
+        "--key",
+        "phi4reasoning14b-bf16-base",
+        "--checkpoint-root",
+        "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/checkpoints",
+        "--results-root",
+        "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/supplemental/phi-card"
+      ],
+      "submitted_epoch": 1792553449.8675878,
+      "job_id": "961",
+      "accounting": [
+        "961",
+        "COMPLETED",
+        "0:0"
+      ],
+      "worker_status": "quality_issue",
+      "error": null,
+      "finished_epoch": 1792555973.4587886
+    }
+  },
+  "created_epoch": 1792553449.8525743,
+  "status": "finished",
+  "updated_epoch": 1792555973.4588919
+}

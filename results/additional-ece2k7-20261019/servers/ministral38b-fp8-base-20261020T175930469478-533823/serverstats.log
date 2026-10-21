@@ -1,0 +1,10 @@
+{
+ "ckpt_key": null,
+ "k": null,
+ "ready": null,
+ "startup_s": null,
+ "weights_gib": null,
+ "kv_tokens": null,
+ "footprint_at_ready_gib": null,
+ "fp4_kernel_lines": []
+}

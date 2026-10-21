@@ -1,0 +1,24 @@
+{
+  "key": "ministral38b-fp8-base",
+  "repo_id": "mistralai/Ministral-3-8B-Instruct-2512",
+  "revision": "5b26027e7b19eeb4b7352e1fed3926375dd2cb4d",
+  "complete": true,
+  "status": "complete",
+  "started_utc": "2026-10-20T03:25:42.336430+00:00",
+  "selected_files": {
+    "README.md": 20311,
+    "SYSTEM_PROMPT.txt": 2361,
+    "chat_template.jinja": 11912,
+    "config.json": 1903,
+    "consolidated.safetensors": 10420633176,
+    "generation_config.json": 131,
+    "params.json": 1185,
+    "processor_config.json": 976,
+    "tekken.json": 16753784,
+    "tokenizer.json": 17077420,
+    "tokenizer_config.json": 21177
+  },
+  "selected_bytes": 10454524336,
+  "snapshot_path": "/home/gopal21/.cache/huggingface/hub/models--mistralai--Ministral-3-8B-Instruct-2512/snapshots/5b26027e7b19eeb4b7352e1fed3926375dd2cb4d",
+  "finished_utc": "2026-10-20T03:25:51.285340+00:00"
+}

@@ -1,0 +1,10 @@
+{
+ "ckpt_key": "granite418b-fp8-base",
+ "k": 0,
+ "ready": 1,
+ "startup_s": 174.2,
+ "weights_gib": 8.23,
+ "kv_tokens": 209712.0,
+ "footprint_at_ready_gib": 48.35,
+ "fp4_kernel_lines": []
+}

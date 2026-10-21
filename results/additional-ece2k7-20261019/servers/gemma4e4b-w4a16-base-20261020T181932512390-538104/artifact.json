@@ -1,0 +1,69 @@
+{
+  "key": "gemma4e4b-w4a16-base",
+  "repo_id": "google/gemma-4-E4B-it-qat-w4a16-ct",
+  "revision": "6cd26aaa2357fb2bad8c51699a7558a4d1a965bb",
+  "format": "w4a16",
+  "fmt": "w4a16",
+  "batch": 2,
+  "allow_patterns": [
+    "README.md",
+    "chat_template.jinja",
+    "config.json",
+    "generation_config.json",
+    "model.safetensors",
+    "processor_config.json",
+    "tokenizer.json",
+    "tokenizer_config.json"
+  ],
+  "ignore_patterns": [
+    "*/*",
+    "*.gguf",
+    "*.bin",
+    "*.pt",
+    "*.pth",
+    "*.onnx"
+  ],
+  "launch": {
+    "family": "gemma4",
+    "mode": "off",
+    "parser": "gemma4",
+    "flags": [],
+    "env": {},
+    "request_extras": {
+      "chat_template_kwargs": {
+        "enable_thinking": false
+      }
+    },
+    "sampling": "greedy",
+    "runtime": "pinned",
+    "tensor_parallel_size": 1,
+    "verification_status": "source_verified_gpu_initialization_pending"
+  },
+  "fallbacks": [
+    {
+      "id": "startup_memory_check",
+      "trigger": "vLLM free memory less than desired utilization",
+      "action": "drop only clean checkpoint file cache, then retry startup once with gpu utilization lower by 0.04",
+      "preserve_checkpoint": true,
+      "preserve_kv_cache_bytes": true,
+      "modify_dependencies": false
+    },
+    {
+      "id": "existing_isolated_nightly",
+      "trigger": "proven pinned-runtime architecture or kernel incompatibility",
+      "action": "retry the exact same checkpoint only in the pre-existing ctr-nightly environment, recording concrete runtime versions and launch flags in a separate run",
+      "ctr_path": "./ctr-nightly",
+      "preserve_checkpoint": true,
+      "modify_dependencies": false
+    }
+  ],
+  "sources": [
+    "https://huggingface.co/google/gemma-4-E4B-it-qat-w4a16-ct/tree/6cd26aaa2357fb2bad8c51699a7558a4d1a965bb",
+    "https://huggingface.co/google/gemma-4-E4B-it-qat-w4a16-ct/blob/6cd26aaa2357fb2bad8c51699a7558a4d1a965bb/README.md"
+  ],
+  "source_metadata_sha256": {
+    "config.json": "7f0cd2d17bdb0d5adc6db8e7168bb9a9aa68a6c4ad879d80ecf83e6819c893d3",
+    "tokenizer_config.json": "b8045a4576903e86903291d5cbdd4adfc8859e9ce3c98621bdbd957f73ed394b",
+    "chat_template.jinja": "0a2c8073c878ab1da004bee933a998606537bbb62016310352c7285c3f01c5b5"
+  }
+}

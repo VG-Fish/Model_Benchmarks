@@ -211,6 +211,12 @@ def test_latex_group_boundaries_do_not_join_independent_numeric_tokens(text, val
     assert [quantity.value for quantity in extract_quantities(text)] == pytest.approx(values)
 
 
+def test_transfer_function_fraction_does_not_invent_an_amplifier_gain_of_eleven():
+    # Removing braces once joined the numerator and denominator into a spurious numeric 11.
+    assert not passes(num(11.0, "", tol=0.01, pick="any"),
+                      r"The RC transfer function is $\frac{1}{1 + j\omega RC}$.")
+
+
 def test_numeric_unit_any_and_none():
     assert passes(num(11, ""), "The gain is 1 + 10 = **11**")
     assert passes(num(11, "", pick="any"), "gain 11 V/V")

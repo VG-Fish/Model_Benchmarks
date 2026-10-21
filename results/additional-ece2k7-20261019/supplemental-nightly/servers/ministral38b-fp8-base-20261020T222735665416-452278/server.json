@@ -1,0 +1,14 @@
+{
+  "ckpt_key": "ministral38b-fp8-base",
+  "k": 0,
+  "tools": 0,
+  "model_path": "/home/gopal21/.cache/huggingface/hub/models--mistralai--Ministral-3-8B-Instruct-2512/snapshots/5b26027e7b19eeb4b7352e1fed3926375dd2cb4d",
+  "port": 20957,
+  "base_url": "http://127.0.0.1:20957/v1",
+  "job_id": "957",
+  "node": "c003.rowdy.rcac.purdue.edu",
+  "t_launch": 1792535269.7231143,
+  "t_ready": 1792535395.0300946,
+  "ready": 1,
+  "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/supplemental-nightly/servers/ministral38b-fp8-base-20261020T222735665416-452278"
+}

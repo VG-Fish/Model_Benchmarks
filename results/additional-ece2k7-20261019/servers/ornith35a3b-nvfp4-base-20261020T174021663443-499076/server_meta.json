@@ -1,0 +1,114 @@
+{
+ "ckpt_key": "ornith35a3b-nvfp4-base",
+ "k": 0,
+ "tools": 0,
+ "model_path": "/home/gopal21/.cache/huggingface/hub/models--ornith-ai--Ornith-1.5-35B-A3B-NVFP4/snapshots/94e431d9cc47fa1986a7a1a4e9a80f7f118b03aa",
+ "port": 20934,
+ "base_url": "http://127.0.0.1:20934/v1",
+ "job_id": "934",
+ "node": "c002.rowdy.rcac.purdue.edu",
+ "t_launch": 1792518032.1331615,
+ "t_ready": 1792518303.368324,
+ "ready": 1,
+ "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/servers/ornith35a3b-nvfp4-base-20261020T174021663443-499076",
+ "startup_s": 271.2,
+ "vllm_log": {
+  "model_loading": {
+   "weights_gib": 19.52,
+   "load_s": 103.643618
+  },
+  "loading_weights": {
+   "s": 91.87
+  },
+  "kv_reserved": {
+   "initial_free_gib": 113.78,
+   "kv_reserved_gib": 32.0
+  },
+  "kv_tokens": {
+   "tokens": 2383127.0
+  },
+  "max_concurrency": {
+   "tokens": 16384.0,
+   "x": 145.45
+  },
+  "init_engine": {
+   "s": 100.24
+  },
+  "log_bytes": 46622
+ },
+ "spec_decode_log": [],
+ "warnings": [
+  "(APIServer pid=499297) WARNING 10-20 13:41:14 [vllm.py:1547] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none",
+  "(APIServer pid=499297) WARNING 10-20 13:41:14 [vllm.py:1570] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.",
+  "(EngineCore pid=499572) WARNING 10-20 13:43:13 [marlin.py:34] Your GPU does not have native support for FP4 computation but FP4 quantization is being used. Weight-only FP4 compression will be used leveraging the Marlin kernel. This may degrade performance for compute-heavy workloads.",
+  "(EngineCore pid=499572) WARNING 10-20 13:43:13 [marlin_utils_fp4.py:348] Your GPU does not have native support for FP4 computation but FP4 quantization is being used. Weight-only FP4 compression will be used leveraging the Marlin kernel. This may degrade performance for compute-heavy workloads.",
+  "(EngineCore pid=499572) WARNING 10-20 13:43:14 [kv_cache.py:147] Checkpoint does not provide a q scaling factor. Setting it to k_scale. This only matters for FP8 Attention backends (flash-attn or flashinfer).",
+  "(EngineCore pid=499572) WARNING 10-20 13:43:14 [kv_cache.py:164] Using KV cache scaling factor 1.0 for fp8_e4m3. If this is unintended, verify that k/v_scale scaling factors are properly set in the checkpoint.",
+  "(EngineCore pid=499572) WARNING 10-20 13:45:01 [vllm.py:1547] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none",
+  "(EngineCore pid=499572) WARNING 10-20 13:45:01 [vllm.py:1570] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.",
+  "(APIServer pid=499297) WARNING 10-20 13:45:02 [model.py:1772] Default vLLM sampling parameters have been overridden by the model's `generation_config.json`: `{'temperature': 1.0, 'top_k': 20, 'top_p': 0.95}`. If this is not intended, please relaunch vLLM instance with `--generation-config vllm`.",
+  "(APIServer pid=499297) WARNING 10-20 13:50:07 [utils.py:652] [shutdown] Process manager: force killing remaining processes count=1",
+  "(APIServer pid=499297) WARNING 10-20 13:50:07 [utils.py:657] [shutdown] Process manager: force killing remaining process EngineCore pid 499572"
+ ],
+ "fp4_kernel_lines": [
+  "(EngineCore pid=499572) INFO 10-20 13:41:39 [__init__.py:1136] Using MarlinNvFp4LinearKernel for NVFP4 GEMM",
+  "(EngineCore pid=499572) INFO 10-20 13:41:35 [core.py:123] Initializing a V1 LLM engine (v0.30.0) with config: model='/home/gopal21/.cache/huggingface/hub/models--ornith-ai--Ornith-1.5-35B-A3B-NVFP4/snapshots/94e431d9cc47fa1986a7a1a4e9a80f7f118b03aa', speculative_config=None, tokenizer='/home/gopal21/.cache/huggingface/hub/models--ornith-ai--Ornith-1.5-35B-A3B-NVFP4/snapshots/94e431d9cc47fa1986a7a1",
+  "(EngineCore pid=499572) INFO 10-20 13:41:39 [nvfp4.py:304] Using 'MARLIN' NvFp4 MoE backend out of potential backends: ['FLASHINFER_TRTLLM', 'FLASHINFER_CUTEDSL', 'FLASHINFER_CUTEDSL_BATCHED', 'FLASHINFER_CUTLASS', 'VLLM_CUTLASS', 'MARLIN', 'HUMMING', 'EMULATION'].",
+  "(EngineCore pid=499572) WARNING 10-20 13:43:13 [marlin.py:34] Your GPU does not have native support for FP4 computation but FP4 quantization is being used. Weight-only FP4 compression will be used leveraging the Marlin kernel. This may degrade performance for compute-heavy workloads.",
+  "(EngineCore pid=499572) INFO 10-20 13:43:13 [nvfp4.py:613] Using MoEPrepareAndFinalizeNoDPEPModular"
+ ],
+ "mem": {
+  "n_samples": 545,
+  "interval_s": 1.06,
+  "mem_total_gib": 123.764,
+  "sys_used_idle_gib": 7.218,
+  "sys_used_at_ready_gib": 83.975,
+  "sys_used_peak_startup_gib": 85.14,
+  "sys_used_peak_bench_gib": 84.104,
+  "sys_used_peak_gib": 85.14,
+  "vllm_rss_at_ready_gib": 21.497,
+  "vllm_rss_peak_gib": 28.39,
+  "page_cache_peak_gib": 24.856,
+  "smi_apps_peak_mib": 55023.0,
+  "smi_apps_at_ready_mib": 55017.0,
+  "smi_raw_examples": [
+   "499572, 20912",
+   "499572, 21148",
+   "499572, 32388",
+   "499572, 54448",
+   "499572, 54852"
+  ],
+  "footprint_at_ready_gib": 76.76,
+  "footprint_peak_startup_gib": 77.92,
+  "footprint_peak_bench_gib": 76.89,
+  "footprint_peak_gib": 77.92
+ },
+ "serve_args": [
+  "/home/gopal21/.cache/huggingface/hub/models--ornith-ai--Ornith-1.5-35B-A3B-NVFP4/snapshots/94e431d9cc47fa1986a7a1a4e9a80f7f118b03aa",
+  "--served-model-name",
+  "ornith35a3b-nvfp4-base",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "20934",
+  "--max-model-len",
+  "16384",
+  "--language-model-only",
+  "--kv-cache-memory-bytes",
+  "32G",
+  "--gpu-memory-utilization",
+  "0.85",
+  "--safetensors-load-strategy",
+  "eager",
+  "--enforce-eager",
+  "--no-enable-prefix-caching",
+  "--max-num-seqs",
+  "8",
+  "--seed",
+  "0",
+  "--tensor-parallel-size",
+  "1",
+  "--reasoning-parser",
+  "qwen3"
+ ]
+}

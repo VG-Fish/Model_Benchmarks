@@ -1,0 +1,27 @@
+{
+  "key": "granite418b-bf16-base",
+  "repo_id": "ibm-granite/granite-4.1-8b",
+  "revision": "1504002f650e656a0a3789d99574df12e3e94ed0",
+  "complete": true,
+  "status": "complete",
+  "started_utc": "2026-10-20T03:29:46.367579+00:00",
+  "selected_files": {
+    "README.md": 32332,
+    "chat_template.jinja": 6099,
+    "config.json": 803,
+    "generation_config.json": 147,
+    "merges.txt": 916646,
+    "model-00001-of-00004.safetensors": 4832002744,
+    "model-00002-of-00004.safetensors": 4991431176,
+    "model-00003-of-00004.safetensors": 4970476648,
+    "model-00004-of-00004.safetensors": 2789317584,
+    "model.safetensors.index.json": 29893,
+    "special_tokens_map.json": 579,
+    "tokenizer.json": 7153422,
+    "tokenizer_config.json": 17659,
+    "vocab.json": 1612704
+  },
+  "selected_bytes": 17592998436,
+  "snapshot_path": "/home/gopal21/.cache/huggingface/hub/models--ibm-granite--granite-4.1-8b/snapshots/1504002f650e656a0a3789d99574df12e3e94ed0",
+  "finished_utc": "2026-10-20T03:30:13.863180+00:00"
+}

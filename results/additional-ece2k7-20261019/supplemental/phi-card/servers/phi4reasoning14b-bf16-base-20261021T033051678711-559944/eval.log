@@ -1,0 +1,1 @@
+{"run_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/supplemental/phi-card/runs/phi4reasoning14b-bf16-base.native.mtp0/eval-20261021T034125767099", "complete": true, "n_errors": 2, "score": 0.9444, "p90_total_s": 196.583, "grade_error": null}

@@ -1,0 +1,10 @@
+{"lane": "phi-card", "status": "waiting_nodes", "models": {"phi4reasoning14b-bf16-base": "waiting_download"}}
+{"lane": "phi-card", "status": "waiting_nodes", "models": {"phi4reasoning14b-bf16-base": "waiting_download"}}
+{"lane": "phi-card", "status": "waiting_nodes", "models": {"phi4reasoning14b-bf16-base": "waiting_download"}}
+{"lane": "phi-card", "status": "waiting_nodes", "models": {"phi4reasoning14b-bf16-base": "waiting_download"}}
+{"lane": "phi-card", "status": "waiting_nodes", "models": {"phi4reasoning14b-bf16-base": "waiting_download"}}
+{"lane": "phi-card", "status": "waiting_nodes", "models": {"phi4reasoning14b-bf16-base": "waiting_download"}}
+{"lane": "phi-card", "status": "waiting_nodes", "models": {"phi4reasoning14b-bf16-base": "waiting_download"}}
+{"lane": "phi-card", "status": "waiting_nodes", "models": {"phi4reasoning14b-bf16-base": "waiting_download"}}
+{"lane": "phi-card", "status": "waiting_job", "models": {"phi4reasoning14b-bf16-base": "submitted"}}
+{"lane": "phi-card", "status": "finished", "models": {"phi4reasoning14b-bf16-base": "failed"}}

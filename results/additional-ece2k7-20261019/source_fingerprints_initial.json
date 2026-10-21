@@ -1,0 +1,8 @@
+{
+  "sweep/additional.sbatch": "91163a4c7559e53baac474ed0df23117d9e6d82224e6daf10e9b3d273f65ff47",
+  "sweep/additional_download.py": "186c17dba6318526574c8f5f2674a9109362f027d5f1cf665828c17e65e80eb2",
+  "sweep/additional_eval.py": "a91d9373f7c8e6900fbecfcdc98f2034d4f886a2ba1b4dfd18e60bda004ea4ec",
+  "sweep/additional_models.json": "8fe6a064fc1646c52ee11dca283a85069daa56b87ffc8b26944081f92586964b",
+  "sweep/additional_queue.py": "0ceaacf6d4c1dcbba8f9269b58e11e7128324d5f444696c8b3ecb700c8c5a7a7",
+  "sweep/additional_sweep.py": "5a20063c72e030f9084203dc747511811d24e9ab1523f0b859eaca9dc9e35879"
+}

@@ -1,0 +1,107 @@
+{
+ "ckpt_key": "deepseekr105288b-bf16-base",
+ "k": 0,
+ "tools": 0,
+ "model_path": "/home/gopal21/.cache/huggingface/hub/models--deepseek-ai--DeepSeek-R1-0528-Qwen3-8B/snapshots/6e8885a6ff5c1dc5201574c8fd700323f23c25fa",
+ "port": 20958,
+ "base_url": "http://127.0.0.1:20958/v1",
+ "job_id": "958",
+ "node": "c002.rowdy.rcac.purdue.edu",
+ "t_launch": 1792535430.563449,
+ "t_ready": 1792535533.7092745,
+ "ready": 1,
+ "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/servers/deepseekr105288b-bf16-base-20261020T223020609172-514473",
+ "startup_s": 103.1,
+ "vllm_log": {
+  "model_loading": {
+   "weights_gib": 15.29,
+   "load_s": 26.276852
+  },
+  "loading_weights": {
+   "s": 23.31
+  },
+  "kv_reserved": {
+   "initial_free_gib": 114.42,
+   "kv_reserved_gib": 32.0
+  },
+  "kv_tokens": {
+   "tokens": 233008.0
+  },
+  "max_concurrency": {
+   "tokens": 16384.0,
+   "x": 14.22
+  },
+  "init_engine": {
+   "s": 8.17
+  },
+  "log_bytes": 102005
+ },
+ "spec_decode_log": [],
+ "warnings": [
+  "(APIServer pid=514697) WARNING 10-20 18:31:11 [vllm.py:1547] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none",
+  "(APIServer pid=514697) WARNING 10-20 18:31:11 [vllm.py:1570] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.",
+  "(APIServer pid=514697) ERROR 10-20 18:31:11 [repo_utils.py:119] Error parsing config for /scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/tokenizer-interfaces/deepseekr105288b-bf16-base: Unrecognized model in /scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/tokenizer-interfaces/deepseekr105288b-bf16-base. Should have a `model_type` key in its config.json., retrying 1 of 2",
+  "(APIServer pid=514697) ERROR 10-20 18:31:13 [repo_utils.py:117] Error parsing config for /scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/tokenizer-interfaces/deepseekr105288b-bf16-base: Unrecognized model in /scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/tokenizer-interfaces/deepseekr105288b-bf16-base. Should have a `model_type` key in its config.json.",
+  "(EngineCore pid=514864) ERROR 10-20 18:32:08 [repo_utils.py:119] Error parsing config for /scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/tokenizer-interfaces/deepseekr105288b-bf16-base: Unrecognized model in /scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/tokenizer-interfaces/deepseekr105288b-bf16-base. Should have a `model_type` key in its config.json., retrying 1 of 2",
+  "(EngineCore pid=514864) ERROR 10-20 18:32:10 [repo_utils.py:117] Error parsing config for /scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/tokenizer-interfaces/deepseekr105288b-bf16-base: Unrecognized model in /scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/tokenizer-interfaces/deepseekr105288b-bf16-base. Should have a `model_type` key in its config.json.",
+  "(EngineCore pid=514864) WARNING 10-20 18:32:11 [vllm.py:1547] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none",
+  "(EngineCore pid=514864) WARNING 10-20 18:32:11 [vllm.py:1570] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored."
+ ],
+ "fp4_kernel_lines": [],
+ "mem": {
+  "n_samples": 2652,
+  "interval_s": 1.06,
+  "mem_total_gib": 123.764,
+  "sys_used_idle_gib": 7.318,
+  "sys_used_at_ready_gib": 61.042,
+  "sys_used_peak_startup_gib": 61.503,
+  "sys_used_peak_bench_gib": 61.087,
+  "sys_used_peak_gib": 61.503,
+  "vllm_rss_at_ready_gib": 3.959,
+  "vllm_rss_peak_gib": 18.429,
+  "page_cache_peak_gib": 17.978,
+  "smi_apps_peak_mib": 49034.0,
+  "smi_apps_at_ready_mib": 49032.0,
+  "smi_raw_examples": [
+   "514864, 15936",
+   "514864, 16246",
+   "514864, 1776",
+   "514864, 49032",
+   "514864, 49034"
+  ],
+  "footprint_at_ready_gib": 53.72,
+  "footprint_peak_startup_gib": 54.19,
+  "footprint_peak_bench_gib": 53.77,
+  "footprint_peak_gib": 54.19
+ },
+ "serve_args": [
+  "/home/gopal21/.cache/huggingface/hub/models--deepseek-ai--DeepSeek-R1-0528-Qwen3-8B/snapshots/6e8885a6ff5c1dc5201574c8fd700323f23c25fa",
+  "--served-model-name",
+  "deepseekr105288b-bf16-base",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "20958",
+  "--max-model-len",
+  "16384",
+  "--language-model-only",
+  "--kv-cache-memory-bytes",
+  "32G",
+  "--gpu-memory-utilization",
+  "0.85",
+  "--safetensors-load-strategy",
+  "eager",
+  "--enforce-eager",
+  "--no-enable-prefix-caching",
+  "--max-num-seqs",
+  "8",
+  "--seed",
+  "0",
+  "--tensor-parallel-size",
+  "1",
+  "--reasoning-parser",
+  "deepseek_r1",
+  "--tokenizer",
+  "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/tokenizer-interfaces/deepseekr105288b-bf16-base"
+ ]
+}

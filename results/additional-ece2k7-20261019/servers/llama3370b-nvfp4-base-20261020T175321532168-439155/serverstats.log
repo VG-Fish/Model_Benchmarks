@@ -1,0 +1,14 @@
+{
+ "ckpt_key": "llama3370b-nvfp4-base",
+ "k": 0,
+ "ready": 1,
+ "startup_s": 214.0,
+ "weights_gib": 39.81,
+ "kv_tokens": 209712.0,
+ "footprint_at_ready_gib": 80.31,
+ "fp4_kernel_lines": [
+  "(EngineCore pid=439589) INFO 10-20 13:54:34 [__init__.py:1180] Using FlashInferCutlassNvFp4LinearKernel for NVFP4 GEMM",
+  "(EngineCore pid=439589) INFO 10-20 13:54:33 [core.py:123] Initializing a V1 LLM engine (v0.30.0) with config: model='/home/gopal21/.cache/huggingface/hub/models--nvidia--Llama-3.3-70B-Instruct-NVFP4/snapshots/f792b707002f2c613e0729c6b37bbcedc4efa94e', speculative_config=None, tokenizer='/home/gopal21/.cache/huggingface/hub/models--nvidia--Llama-3.3-70B-Instruct-NVFP4/snapshots/f792b707002f2c613e07",
+  "[AutoTuner]: Tuning fp4_gemm:   0%|          | 0/16 [00:00<?, ?profile/s]"
+ ]
+}

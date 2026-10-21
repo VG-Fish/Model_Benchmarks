@@ -1,0 +1,12 @@
+{
+ "ckpt_key": null,
+ "k": null,
+ "ready": null,
+ "startup_s": null,
+ "weights_gib": null,
+ "kv_tokens": null,
+ "footprint_at_ready_gib": null,
+ "fp4_kernel_lines": [
+  "(APIServer pid=440913) INFO 10-20 14:04:22 [api_utils.py:286] non-default args: {'model_tag': '/home/gopal21/.cache/huggingface/hub/models--mistralai--Mistral-Small-4-119B-2603-NVFP4/snapshots/45331841b631f4e281df8e959ea3cc9beb84298a', 'host': '127.0.0.1', 'port': 20944, 'model': '/home/gopal21/.cache/huggingface/hub/models--mistralai--Mistral-Small-4-119B-2603-NVFP4/snapshots/45331841b631f4e281df"
+ ]
+}

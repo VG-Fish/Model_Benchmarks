@@ -1,0 +1,14 @@
+{
+ "ckpt_key": "gptoss20b-mxfp4-base",
+ "k": 0,
+ "ready": 1,
+ "startup_s": 105.7,
+ "weights_gib": 13.7,
+ "kv_tokens": 1110667.0,
+ "footprint_at_ready_gib": 53.34,
+ "fp4_kernel_lines": [
+  "(EngineCore pid=513351) INFO 10-20 18:27:20 [core.py:123] Initializing a V1 LLM engine (v0.30.0) with config: model='/home/gopal21/.cache/huggingface/hub/models--openai--gpt-oss-20b/snapshots/6cee5e81ee83917806bbde320786a8fb61efebee', speculative_config=None, tokenizer='/home/gopal21/.cache/huggingface/hub/models--openai--gpt-oss-20b/snapshots/6cee5e81ee83917806bbde320786a8fb61efebee', skip_tokeni",
+  "(EngineCore pid=513351) INFO 10-20 18:27:23 [mxfp4.py:616] Using 'MARLIN' Mxfp4 MoE backend.",
+  "(EngineCore pid=513351) INFO 10-20 18:27:44 [mxfp4.py:1996] Using MoEPrepareAndFinalizeNoDPEPModular"
+ ]
+}

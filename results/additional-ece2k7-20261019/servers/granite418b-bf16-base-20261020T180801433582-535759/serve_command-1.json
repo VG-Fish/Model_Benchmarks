@@ -1,0 +1,32 @@
+{
+  "argv": [
+    "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/ctr",
+    "vllm",
+    "serve",
+    "/home/gopal21/.cache/huggingface/hub/models--ibm-granite--granite-4.1-8b/snapshots/1504002f650e656a0a3789d99574df12e3e94ed0",
+    "--served-model-name",
+    "granite418b-bf16-base",
+    "--host",
+    "127.0.0.1",
+    "--port",
+    "20947",
+    "--max-model-len",
+    "16384",
+    "--language-model-only",
+    "--kv-cache-memory-bytes",
+    "32G",
+    "--gpu-memory-utilization",
+    "0.85",
+    "--safetensors-load-strategy",
+    "eager",
+    "--enforce-eager",
+    "--no-enable-prefix-caching",
+    "--max-num-seqs",
+    "8",
+    "--seed",
+    "0",
+    "--tensor-parallel-size",
+    "1"
+  ],
+  "environment": {}
+}

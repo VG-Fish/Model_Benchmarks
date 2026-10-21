@@ -1,0 +1,21 @@
+{
+  "key": "deepseekr105288b-bf16-base",
+  "repo_id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+  "revision": "6e8885a6ff5c1dc5201574c8fd700323f23c25fa",
+  "complete": true,
+  "status": "complete",
+  "started_utc": "2026-10-20T03:29:04.051338+00:00",
+  "selected_files": {
+    "LICENSE": 1084,
+    "README.md": 14898,
+    "config.json": 859,
+    "model-00001-of-000002.safetensors": 8610202930,
+    "model-00002-of-000002.safetensors": 7771313866,
+    "model.safetensors.index.json": 33276,
+    "tokenizer.json": 7032822,
+    "tokenizer_config.json": 3958
+  },
+  "selected_bytes": 16388603693,
+  "snapshot_path": "/home/gopal21/.cache/huggingface/hub/models--deepseek-ai--DeepSeek-R1-0528-Qwen3-8B/snapshots/6e8885a6ff5c1dc5201574c8fd700323f23c25fa",
+  "finished_utc": "2026-10-20T03:29:46.347235+00:00"
+}

@@ -1,0 +1,28 @@
+{
+  "key": "phi4reasoning14b-bf16-base",
+  "repo_id": "microsoft/Phi-4-reasoning",
+  "revision": "1de18ec97600877ce63dbf60c73b998da99f0195",
+  "complete": true,
+  "status": "complete",
+  "started_utc": "2026-10-20T03:29:38.705021+00:00",
+  "selected_files": {
+    "LICENSE": 1105,
+    "README.md": 20286,
+    "config.json": 796,
+    "generation_config.json": 222,
+    "model-00001-of-00006.safetensors": 4933656472,
+    "model-00002-of-00006.safetensors": 4954690712,
+    "model-00003-of-00006.safetensors": 4902241352,
+    "model-00004-of-00006.safetensors": 4771169120,
+    "model-00005-of-00006.safetensors": 4771169120,
+    "model-00006-of-00006.safetensors": 4986116216,
+    "model.safetensors.index.json": 20364,
+    "special_tokens_map.json": 431,
+    "tokenizer.json": 7153070,
+    "tokenizer_config.json": 18985,
+    "vocab.json": 1612628
+  },
+  "selected_bytes": 29327870879,
+  "snapshot_path": "/home/gopal21/.cache/huggingface/hub/models--microsoft--Phi-4-reasoning/snapshots/1de18ec97600877ce63dbf60c73b998da99f0195",
+  "finished_utc": "2026-10-20T03:30:45.642884+00:00"
+}

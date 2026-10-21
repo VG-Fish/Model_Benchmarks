@@ -1,0 +1,21 @@
+{
+  "key": "gemma4e4b-w4a16-base",
+  "repo_id": "google/gemma-4-E4B-it-qat-w4a16-ct",
+  "revision": "6cd26aaa2357fb2bad8c51699a7558a4d1a965bb",
+  "complete": true,
+  "status": "complete",
+  "started_utc": "2026-10-20T03:26:35.848479+00:00",
+  "selected_files": {
+    "README.md": 29372,
+    "chat_template.jinja": 18569,
+    "config.json": 22393,
+    "generation_config.json": 208,
+    "model.safetensors": 11513861828,
+    "processor_config.json": 1689,
+    "tokenizer.json": 32169626,
+    "tokenizer_config.json": 3728
+  },
+  "selected_bytes": 11546107413,
+  "snapshot_path": "/home/gopal21/.cache/huggingface/hub/models--google--gemma-4-E4B-it-qat-w4a16-ct/snapshots/6cd26aaa2357fb2bad8c51699a7558a4d1a965bb",
+  "finished_utc": "2026-10-20T03:27:08.840613+00:00"
+}

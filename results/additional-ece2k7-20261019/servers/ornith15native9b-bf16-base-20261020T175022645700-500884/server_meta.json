@@ -1,0 +1,103 @@
+{
+ "ckpt_key": "ornith15native9b-bf16-base",
+ "k": 0,
+ "tools": 0,
+ "model_path": "/home/gopal21/.cache/huggingface/hub/models--ornith-ai--Ornith-1.5-9B/snapshots/489cb97981b8654bcfcf30ce1f94ed1b62e07b53",
+ "port": 20939,
+ "base_url": "http://127.0.0.1:20939/v1",
+ "job_id": "939",
+ "node": "c002.rowdy.rcac.purdue.edu",
+ "t_launch": 1792518631.2883437,
+ "t_ready": 1792518753.5316641,
+ "ready": 1,
+ "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/servers/ornith15native9b-bf16-base-20261020T175022645700-500884",
+ "startup_s": 122.2,
+ "vllm_log": {
+  "model_loading": {
+   "weights_gib": 16.8,
+   "load_s": 38.83553
+  },
+  "loading_weights": {
+   "s": 35.37
+  },
+  "kv_reserved": {
+   "initial_free_gib": 113.84,
+   "kv_reserved_gib": 32.0
+  },
+  "kv_tokens": {
+   "tokens": 929206.0
+  },
+  "max_concurrency": {
+   "tokens": 16384.0,
+   "x": 56.71
+  },
+  "init_engine": {
+   "s": 16.97
+  },
+  "log_bytes": 40973
+ },
+ "spec_decode_log": [],
+ "warnings": [
+  "(APIServer pid=501106) WARNING 10-20 13:51:12 [vllm.py:1547] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none",
+  "(APIServer pid=501106) WARNING 10-20 13:51:12 [vllm.py:1570] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.",
+  "(EngineCore pid=501381) WARNING 10-20 13:52:31 [vllm.py:1547] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none",
+  "(EngineCore pid=501381) WARNING 10-20 13:52:31 [vllm.py:1570] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.",
+  "(APIServer pid=501106) WARNING 10-20 13:57:05 [utils.py:652] [shutdown] Process manager: force killing remaining processes count=1",
+  "(APIServer pid=501106) WARNING 10-20 13:57:05 [utils.py:657] [shutdown] Process manager: force killing remaining process EngineCore pid 501381"
+ ],
+ "fp4_kernel_lines": [],
+ "mem": {
+  "n_samples": 376,
+  "interval_s": 1.05,
+  "mem_total_gib": 123.764,
+  "sys_used_idle_gib": 6.892,
+  "sys_used_at_ready_gib": 63.462,
+  "sys_used_peak_startup_gib": 63.462,
+  "sys_used_peak_bench_gib": 63.56,
+  "sys_used_peak_gib": 63.56,
+  "vllm_rss_at_ready_gib": 4.529,
+  "vllm_rss_peak_gib": 16.993,
+  "page_cache_peak_gib": 20.758,
+  "smi_apps_peak_mib": 50546.0,
+  "smi_apps_at_ready_mib": 50546.0,
+  "smi_raw_examples": [
+   "501381, 17620",
+   "501381, 17642",
+   "501381, 18130",
+   "501381, 50544",
+   "501381, 50546"
+  ],
+  "footprint_at_ready_gib": 56.57,
+  "footprint_peak_startup_gib": 56.57,
+  "footprint_peak_bench_gib": 56.67,
+  "footprint_peak_gib": 56.67
+ },
+ "serve_args": [
+  "/home/gopal21/.cache/huggingface/hub/models--ornith-ai--Ornith-1.5-9B/snapshots/489cb97981b8654bcfcf30ce1f94ed1b62e07b53",
+  "--served-model-name",
+  "ornith15native9b-bf16-base",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "20939",
+  "--max-model-len",
+  "16384",
+  "--language-model-only",
+  "--kv-cache-memory-bytes",
+  "32G",
+  "--gpu-memory-utilization",
+  "0.85",
+  "--safetensors-load-strategy",
+  "eager",
+  "--enforce-eager",
+  "--no-enable-prefix-caching",
+  "--max-num-seqs",
+  "8",
+  "--seed",
+  "0",
+  "--tensor-parallel-size",
+  "1",
+  "--reasoning-parser",
+  "qwen3"
+ ]
+}

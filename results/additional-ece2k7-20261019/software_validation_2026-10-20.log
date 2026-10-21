@@ -1,0 +1,4 @@
+Combined benchmark, grading, parser, and profile regression suite.
+Command: uv --cache-dir /private/tmp/gb10-uv-cache run --offline --no-project --with pytest --with openai python -m pytest sweep/tests/test_additional_download.py sweep/tests/test_additional_queue.py sweep/tests/test_additional_sweep.py sweep/tests/test_additional_eval.py sweep/tests/test_tokenizer_interface.py sweep/tests/test_phi_card_profile.py sweep/tests/test_token_accounting.py sweep/tests/test_reference_eval.py sweep/tests/test_client.py sweep/tests/test_ece2k7_eval.py sweep/tests/test_grade_rules.py sweep/tests/test_grade_cli.py sweep/tests/test_grade_equiv.py sweep/tests/test_grade_judge.py sweep/tests/test_summarize_judge.py -q
+Result: 313 passed in 40.13s; exit 0 (2026-10-20 local time).
+The suite uses local mock HTTP servers. The sandboxed invocation could not bind loopback sockets; the identical command passed with the required local loopback access.

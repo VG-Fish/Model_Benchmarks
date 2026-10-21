@@ -11,6 +11,8 @@ summary.json keys: config id parts, kind, sampling, n, n_ok, n_errors, eval_scor
 p50_/p90_ of ttft_s, ttfa_s, total_s (successful requests only), think_mean, think_p90,
 answer_tokens_mean, cap_hit_rate, budget_hit_rate, finish_length_rate, mtp_mean_accept_len,
 tool_calls_per_q, tool_time_s_mean, exact_match_vs_mtp0 (from mtp_check.json), serving_mem_gib.
+Split token statistics are unavailable when reasoning text contradicts missing/zero reported
+reasoning counts; raw records, completion-limit observations and timings remain unchanged.
 """
 from __future__ import annotations
 
@@ -138,6 +140,17 @@ def summarize(run_dir: Path | str, do_grade: bool = True, write: bool = True,
         exact_match_vs_mtp0=None,
         serving_mem_gib=meta.get("serving_mem_gib"),
     )
+    unavailable = sum(bool(str(r.get("reasoning_text") or "").strip())
+                      and (r.get("reasoning_tokens") is None or r.get("reasoning_tokens") == 0)
+                      for r in ok)
+    s.update(reasoning_token_counts_unavailable=bool(unavailable),
+             reasoning_token_counts_unavailable_records=unavailable)
+    if unavailable:
+        # Harmony can emit analysis text while an unimplemented server counter reports zero.
+        # Completion totals do not reveal the analysis/final split; do not invent token counts.
+        s.update(think_mean=None, think_p90=None, answer_tokens_mean=None, budget_hit_rate=None,
+                 token_accounting_note="Reasoning text is present but reported reasoning counts "
+                 "are missing or zero; analysis/final token statistics are unavailable.")
     mc = run_dir / "mtp_check.json"
     if mc.exists():
         m = json.loads(mc.read_text())

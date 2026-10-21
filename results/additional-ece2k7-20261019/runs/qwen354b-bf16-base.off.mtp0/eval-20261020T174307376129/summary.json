@@ -18,7 +18,7 @@
  "n": 72,
  "n_ok": 72,
  "n_errors": 0,
- "eval_score": 0.9722,
+ "eval_score": 0.9861,
  "n_graded": 72,
  "grade_error": null,
  "p50_ttft_s": 0.1456,

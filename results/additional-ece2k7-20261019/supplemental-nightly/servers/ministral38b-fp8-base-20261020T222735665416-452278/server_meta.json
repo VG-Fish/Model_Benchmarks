@@ -1,0 +1,109 @@
+{
+ "ckpt_key": "ministral38b-fp8-base",
+ "k": 0,
+ "tools": 0,
+ "model_path": "/home/gopal21/.cache/huggingface/hub/models--mistralai--Ministral-3-8B-Instruct-2512/snapshots/5b26027e7b19eeb4b7352e1fed3926375dd2cb4d",
+ "port": 20957,
+ "base_url": "http://127.0.0.1:20957/v1",
+ "job_id": "957",
+ "node": "c003.rowdy.rcac.purdue.edu",
+ "t_launch": 1792535269.7231143,
+ "t_ready": 1792535395.0300946,
+ "ready": 1,
+ "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/supplemental-nightly/servers/ministral38b-fp8-base-20261020T222735665416-452278",
+ "startup_s": 125.3,
+ "vllm_log": {
+  "model_loading": {
+   "weights_gib": 8.97,
+   "load_s": 18.184607
+  },
+  "loading_weights": {
+   "s": 13.94
+  },
+  "kv_reserved": {
+   "initial_free_gib": 113.82,
+   "kv_reserved_gib": 32.0
+  },
+  "kv_tokens": {
+   "tokens": 246720.0
+  },
+  "max_concurrency": {
+   "tokens": 16384.0,
+   "x": 15.06
+  },
+  "init_engine": {
+   "s": 21.64
+  },
+  "log_bytes": 38789
+ },
+ "spec_decode_log": [],
+ "warnings": [
+  "(APIServer pid=452517) WARNING 10-20 18:28:55 [vllm.py:1718] Enforce eager set, disabling torch.compile, CUDAGraphs, and JIT kernel warmup. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none and --kernel_config.enable_jit_warmup=False",
+  "(APIServer pid=452517) WARNING 10-20 18:28:55 [vllm.py:1742] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.",
+  "(EngineCore pid=452722) WARNING 10-20 18:29:10 [plugin.py:109] b12x FP6 plugin requires vLLM preparation hooks: set_b12x_preparation_provider, B12xPreparationUnit, b12x_layer, b12x_layer_prefix, register_b12x_layer; FP6 quantization is not registered",
+  "(EngineCore pid=452722) WARNING 10-20 18:29:37 [vllm.py:1718] Enforce eager set, disabling torch.compile, CUDAGraphs, and JIT kernel warmup. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none and --kernel_config.enable_jit_warmup=False",
+  "(EngineCore pid=452722) WARNING 10-20 18:29:37 [vllm.py:1742] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.",
+  "(APIServer pid=452517) WARNING 10-20 18:29:54 [serving.py:262] The chat template requires system-first ordering, so inline system messages in /v1/messages requests (e.g. Claude Code's per-turn reminders) are merged into the leading system prompt. Each new one changes the prompt prefix, so the rest of the conversation misses the prefix cache. Pass a --chat-template that accepts non-leading system messages to avoid this.",
+  "(APIServer pid=452517) WARNING 10-20 18:32:43 [utils.py:648] [shutdown] Process manager: force killing remaining processes count=1",
+  "(APIServer pid=452517) WARNING 10-20 18:32:43 [utils.py:653] [shutdown] Process manager: force killing remaining process EngineCore pid 452722"
+ ],
+ "fp4_kernel_lines": [],
+ "mem": {
+  "n_samples": 277,
+  "interval_s": 1.07,
+  "mem_total_gib": 123.764,
+  "sys_used_idle_gib": 6.991,
+  "sys_used_at_ready_gib": 55.06,
+  "sys_used_peak_startup_gib": 55.06,
+  "sys_used_peak_bench_gib": 55.246,
+  "sys_used_peak_gib": 55.246,
+  "vllm_rss_at_ready_gib": 3.6,
+  "vllm_rss_peak_gib": 18.957,
+  "page_cache_peak_gib": 13.909,
+  "smi_apps_peak_mib": 43294.0,
+  "smi_apps_at_ready_mib": 43292.0,
+  "smi_raw_examples": [
+   "452722, 42590",
+   "452722, 42750",
+   "452722, 42912",
+   "452722, 43292",
+   "452722, 43294"
+  ],
+  "footprint_at_ready_gib": 48.07,
+  "footprint_peak_startup_gib": 48.07,
+  "footprint_peak_bench_gib": 48.26,
+  "footprint_peak_gib": 48.26
+ },
+ "serve_args": [
+  "/home/gopal21/.cache/huggingface/hub/models--mistralai--Ministral-3-8B-Instruct-2512/snapshots/5b26027e7b19eeb4b7352e1fed3926375dd2cb4d",
+  "--served-model-name",
+  "ministral38b-fp8-base",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "20957",
+  "--max-model-len",
+  "16384",
+  "--language-model-only",
+  "--kv-cache-memory-bytes",
+  "32G",
+  "--gpu-memory-utilization",
+  "0.85",
+  "--safetensors-load-strategy",
+  "eager",
+  "--enforce-eager",
+  "--no-enable-prefix-caching",
+  "--max-num-seqs",
+  "8",
+  "--seed",
+  "0",
+  "--tensor-parallel-size",
+  "1",
+  "--tokenizer-mode",
+  "mistral",
+  "--config-format",
+  "mistral",
+  "--load-format",
+  "mistral"
+ ]
+}

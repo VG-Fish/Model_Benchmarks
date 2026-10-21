@@ -1,0 +1,10 @@
+{
+ "ckpt_key": "ornith15native9b-bf16-base",
+ "k": 0,
+ "ready": 1,
+ "startup_s": 122.2,
+ "weights_gib": 16.8,
+ "kv_tokens": 929206.0,
+ "footprint_at_ready_gib": 56.57,
+ "fp4_kernel_lines": []
+}

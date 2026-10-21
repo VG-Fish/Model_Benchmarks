@@ -2,13 +2,30 @@
   "key": "gptoss20b-mxfp4-base",
   "repo_id": "openai/gpt-oss-20b",
   "revision": "6cee5e81ee83917806bbde320786a8fb61efebee",
-  "artifact_sha256": "0c7efbec3e32b306b278fd5876a5ed30643c6aa7fe72eb68df849380f44c73a9",
+  "artifact_sha256": "50499cb4d1a45065d5be23f446d14a7e9e2a2b0eb83b619c610c408e23d037b8",
   "eval_sha256": "4dc95ae12b845aff3f182f82ef1aaab5de44de97763cf6bedd0bd1bbdd5f4898",
   "checkpoint_path": "/home/gopal21/.cache/huggingface/hub/models--openai--gpt-oss-20b/snapshots/6cee5e81ee83917806bbde320786a8fb61efebee",
-  "status": "starting",
-  "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/servers/gptoss20b-mxfp4-base-20261020T174550462120-436435",
-  "started_utc": "2026-10-20T17:45:50.463109+00:00",
-  "job_id": "936",
-  "node": "c003.rowdy.rcac.purdue.edu",
-  "runtime_profile": "pinned"
+  "status": "complete",
+  "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/servers/gptoss20b-mxfp4-base-20261020T222603524199-512918",
+  "started_utc": "2026-10-20T22:26:03.526339+00:00",
+  "job_id": "956",
+  "node": "c002.rowdy.rcac.purdue.edu",
+  "runtime_profile": "pinned",
+  "runtime": {
+    "vllm_version": "0.30.0",
+    "transformers_version": "5.17.0"
+  },
+  "smoke_run_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/runs/gptoss20b-mxfp4-base.native-low.mtp0/smoke-20261020T222800319689",
+  "eval_run_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/runs/gptoss20b-mxfp4-base.native-low.mtp0/eval-20261020T222825726448",
+  "run_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/runs/gptoss20b-mxfp4-base.native-low.mtp0/eval-20261020T222825726448",
+  "verification": {
+    "complete": true,
+    "errors": [],
+    "n_records": 72,
+    "quality_errors": 0,
+    "score": 1.0,
+    "p90_total_s": 11.06684
+  },
+  "finished_utc": "2026-10-20T22:30:05.415640+00:00",
+  "wall_s": 241.88
 }

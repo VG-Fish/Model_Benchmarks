@@ -471,7 +471,9 @@
         "mode": "native-low",
         "parser": "openai_gptoss",
         "flags": [],
-        "env": {},
+        "env": {
+          "TIKTOKEN_RS_CACHE_DIR": "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/assets/harmony-v0.0.8"
+        },
         "request_extras": {
           "reasoning_effort": "low",
           "chat_template_kwargs": {
@@ -1081,7 +1083,9 @@
         "mode": "native-low",
         "parser": "openai_gptoss",
         "flags": [],
-        "env": {},
+        "env": {
+          "TIKTOKEN_RS_CACHE_DIR": "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/assets/harmony-v0.0.8"
+        },
         "request_extras": {
           "reasoning_effort": "low",
           "chat_template_kwargs": {
@@ -1261,13 +1265,17 @@
         "family": "deepseek_r1",
         "mode": "native",
         "parser": "deepseek_r1",
-        "flags": [],
+        "flags": [
+          "--tokenizer",
+          "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/tokenizer-interfaces/deepseekr105288b-bf16-base"
+        ],
         "env": {},
         "request_extras": {},
         "sampling": "greedy",
         "runtime": "pinned",
         "tensor_parallel_size": 1,
-        "verification_status": "source_verified_gpu_initialization_pending"
+        "verification_status": "source_verified_gpu_initialization_pending",
+        "profile_notes": "Pinned Transformers5.17 misinterprets the published legacy LlamaTokenizerFast declaration and corrupts ByteLevel prompt encoding and text decoding. Use an isolated tokenizer interface with TokenizersBackend declaration, identical vocabulary/token IDs/special tokens/chat template. Interface hashes and CPU round-trip verification are recorded; original assets/weights unchanged. The initial corrupted run is excluded."
       },
       "fallbacks": [
         {

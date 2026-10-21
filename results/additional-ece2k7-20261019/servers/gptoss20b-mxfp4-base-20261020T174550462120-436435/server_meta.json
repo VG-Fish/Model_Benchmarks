@@ -1,0 +1,127 @@
+{
+ "ckpt_key": "gptoss20b-mxfp4-base",
+ "k": 0,
+ "tools": 0,
+ "model_path": "/home/gopal21/.cache/huggingface/hub/models--openai--gpt-oss-20b/snapshots/6cee5e81ee83917806bbde320786a8fb61efebee",
+ "port": 20936,
+ "base_url": "http://127.0.0.1:20936/v1",
+ "job_id": "936",
+ "node": "c003.rowdy.rcac.purdue.edu",
+ "t_launch": 1792518360.3980055,
+ "t_ready": 1792518562.569942,
+ "ready": 1,
+ "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/servers/gptoss20b-mxfp4-base-20261020T174550462120-436435",
+ "startup_s": 202.2,
+ "vllm_log": {
+  "model_loading": {
+   "weights_gib": 13.7,
+   "load_s": 25.429497
+  },
+  "loading_weights": {
+   "s": 21.37
+  },
+  "kv_reserved": {
+   "initial_free_gib": 113.45,
+   "kv_reserved_gib": 32.0
+  },
+  "kv_tokens": {
+   "tokens": 1110667.0
+  },
+  "max_concurrency": {
+   "tokens": 16384.0,
+   "x": 67.79
+  },
+  "init_engine": {
+   "s": 109.66
+  },
+  "log_bytes": 99651
+ },
+ "spec_decode_log": [],
+ "warnings": [
+  "(APIServer pid=436663) WARNING 10-20 13:46:39 [vllm.py:1547] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none",
+  "(APIServer pid=436663) WARNING 10-20 13:46:39 [vllm.py:1570] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.",
+  "(APIServer pid=436663) WARNING 10-20 13:46:42 [vllm.py:1959] Auto-initialization of reasoning token IDs failed. Please check whether your reasoning parser has implemented the `reasoning_start_str` and `reasoning_end_str`.",
+  "(EngineCore pid=436861) WARNING 10-20 13:49:19 [vllm.py:1547] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none",
+  "(EngineCore pid=436861) WARNING 10-20 13:49:19 [vllm.py:1570] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.",
+  "(EngineCore pid=436861) WARNING 10-20 13:49:19 [vllm.py:1959] Auto-initialization of reasoning token IDs failed. Please check whether your reasoning parser has implemented the `reasoning_start_str` and `reasoning_end_str`.",
+  "(APIServer pid=436663) WARNING 10-20 13:49:22 [serving.py:163] For gpt-oss, we ignore --enable-auto-tool-choice and always enable tool use.",
+  "(APIServer pid=436663) ERROR:    Exception in ASGI application",
+  "(APIServer pid=436663) Traceback (most recent call last):",
+  "(APIServer pid=436663) ERROR:    Exception in ASGI application",
+  "(APIServer pid=436663) Traceback (most recent call last):",
+  "(APIServer pid=436663) ERROR:    Exception in ASGI application",
+  "(APIServer pid=436663) Traceback (most recent call last):",
+  "(APIServer pid=436663) ERROR:    Exception in ASGI application",
+  "(APIServer pid=436663) Traceback (most recent call last):",
+  "(APIServer pid=436663) ERROR:    Exception in ASGI application",
+  "(APIServer pid=436663) Traceback (most recent call last):",
+  "(APIServer pid=436663) ERROR:    Exception in ASGI application",
+  "(APIServer pid=436663) Traceback (most recent call last):",
+  "(APIServer pid=436663) ERROR:    Exception in ASGI application",
+  "(APIServer pid=436663) Traceback (most recent call last):",
+  "(APIServer pid=436663) ERROR:    Exception in ASGI application",
+  "(APIServer pid=436663) Traceback (most recent call last):",
+  "(APIServer pid=436663) WARNING 10-20 13:49:26 [utils.py:652] [shutdown] Process manager: force killing remaining processes count=1",
+  "(APIServer pid=436663) WARNING 10-20 13:49:26 [utils.py:657] [shutdown] Process manager: force killing remaining process EngineCore pid 436861"
+ ],
+ "fp4_kernel_lines": [
+  "(EngineCore pid=436861) INFO 10-20 13:46:59 [core.py:123] Initializing a V1 LLM engine (v0.30.0) with config: model='/home/gopal21/.cache/huggingface/hub/models--openai--gpt-oss-20b/snapshots/6cee5e81ee83917806bbde320786a8fb61efebee', speculative_config=None, tokenizer='/home/gopal21/.cache/huggingface/hub/models--openai--gpt-oss-20b/snapshots/6cee5e81ee83917806bbde320786a8fb61efebee', skip_tokeni",
+  "(EngineCore pid=436861) INFO 10-20 13:47:03 [mxfp4.py:616] Using 'MARLIN' Mxfp4 MoE backend.",
+  "(EngineCore pid=436861) INFO 10-20 13:47:25 [mxfp4.py:1996] Using MoEPrepareAndFinalizeNoDPEPModular",
+  "(EngineCore pid=436861) INFO 10-20 13:47:25 [mxfp4.py:1997] Using MarlinExperts"
+ ],
+ "mem": {
+  "n_samples": 195,
+  "interval_s": 1.07,
+  "mem_total_gib": 123.764,
+  "sys_used_idle_gib": 7.893,
+  "sys_used_at_ready_gib": 62.559,
+  "sys_used_peak_startup_gib": 63.547,
+  "sys_used_peak_bench_gib": 62.562,
+  "sys_used_peak_gib": 63.547,
+  "vllm_rss_at_ready_gib": 4.944,
+  "vllm_rss_peak_gib": 15.322,
+  "page_cache_peak_gib": 15.719,
+  "smi_apps_peak_mib": 48530.0,
+  "smi_apps_at_ready_mib": 48530.0,
+  "smi_raw_examples": [
+   "436861, 14374",
+   "436861, 14634",
+   "436861, 21470",
+   "436861, 48126",
+   "436861, 48528"
+  ],
+  "footprint_at_ready_gib": 54.67,
+  "footprint_peak_startup_gib": 55.65,
+  "footprint_peak_bench_gib": 54.67,
+  "footprint_peak_gib": 55.65
+ },
+ "serve_args": [
+  "/home/gopal21/.cache/huggingface/hub/models--openai--gpt-oss-20b/snapshots/6cee5e81ee83917806bbde320786a8fb61efebee",
+  "--served-model-name",
+  "gptoss20b-mxfp4-base",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "20936",
+  "--max-model-len",
+  "16384",
+  "--language-model-only",
+  "--kv-cache-memory-bytes",
+  "32G",
+  "--gpu-memory-utilization",
+  "0.85",
+  "--safetensors-load-strategy",
+  "eager",
+  "--enforce-eager",
+  "--no-enable-prefix-caching",
+  "--max-num-seqs",
+  "8",
+  "--seed",
+  "0",
+  "--tensor-parallel-size",
+  "1",
+  "--reasoning-parser",
+  "openai_gptoss"
+ ]
+}

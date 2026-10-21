@@ -1,0 +1,28 @@
+{
+  "key": "ornith15native9b-bf16-base",
+  "repo_id": "ornith-ai/Ornith-1.5-9B",
+  "revision": "489cb97981b8654bcfcf30ce1f94ed1b62e07b53",
+  "complete": true,
+  "status": "complete",
+  "started_utc": "2026-10-20T03:26:35.643873+00:00",
+  "selected_files": {
+    "README.md": 26794,
+    "chat_template.jinja": 7593,
+    "config.json": 2910,
+    "merges.txt": 3353259,
+    "model-00001-of-00004.safetensors": 4911674496,
+    "model-00002-of-00004.safetensors": 4954211152,
+    "model-00003-of-00004.safetensors": 4988356912,
+    "model-00004-of-00004.safetensors": 4452061304,
+    "model.safetensors.index.json": 70357,
+    "preprocessor_config.json": 390,
+    "processor_config.json": 1191,
+    "tokenizer.json": 12807982,
+    "tokenizer_config.json": 16710,
+    "video_preprocessor_config.json": 385,
+    "vocab.json": 6722759
+  },
+  "selected_bytes": 19329314194,
+  "snapshot_path": "/home/gopal21/.cache/huggingface/hub/models--ornith-ai--Ornith-1.5-9B/snapshots/489cb97981b8654bcfcf30ce1f94ed1b62e07b53",
+  "finished_utc": "2026-10-20T03:26:35.890983+00:00"
+}

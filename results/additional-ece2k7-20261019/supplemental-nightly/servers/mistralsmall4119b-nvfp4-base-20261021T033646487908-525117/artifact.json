@@ -1,0 +1,99 @@
+{
+  "key": "mistralsmall4119b-nvfp4-base",
+  "repo_id": "mistralai/Mistral-Small-4-119B-2603-NVFP4",
+  "revision": "45331841b631f4e281df8e959ea3cc9beb84298a",
+  "format": "nvfp4",
+  "fmt": "nvfp4",
+  "batch": 2,
+  "allow_patterns": [
+    "README.md",
+    "SYSTEM_PROMPT.txt",
+    "chat_template.jinja",
+    "consolidated-00001-of-00013.safetensors",
+    "consolidated-00002-of-00013.safetensors",
+    "consolidated-00003-of-00013.safetensors",
+    "consolidated-00004-of-00013.safetensors",
+    "consolidated-00005-of-00013.safetensors",
+    "consolidated-00006-of-00013.safetensors",
+    "consolidated-00007-of-00013.safetensors",
+    "consolidated-00008-of-00013.safetensors",
+    "consolidated-00009-of-00013.safetensors",
+    "consolidated-00010-of-00013.safetensors",
+    "consolidated-00011-of-00013.safetensors",
+    "consolidated-00012-of-00013.safetensors",
+    "consolidated-00013-of-00013.safetensors",
+    "consolidated.safetensors.index.json",
+    "params.json",
+    "processor_config.json",
+    "tekken.json",
+    "tokenizer.json",
+    "tokenizer_config.json"
+  ],
+  "ignore_patterns": [
+    "*/*",
+    "*.gguf",
+    "*.bin",
+    "*.pt",
+    "*.pth",
+    "*.onnx"
+  ],
+  "launch": {
+    "family": "mistral",
+    "mode": "direct",
+    "parser": "mistral",
+    "flags": [
+      "--tokenizer-mode",
+      "mistral",
+      "--config-format",
+      "mistral",
+      "--load-format",
+      "mistral",
+      "--attention-backend",
+      "TRITON_MLA"
+    ],
+    "env": {},
+    "request_extras": {
+      "reasoning_effort": "none"
+    },
+    "sampling": "greedy",
+    "runtime": "existing_isolated_nightly",
+    "tensor_parallel_size": 1,
+    "profile_notes": "Supplemental retry: pinned vLLM0.30/Transformers5.17 fails PixtralRotaryEmbedding import. Exact same immutable checkpoint,32GiB KV,8students in pre-existing nightly0.32.0rc1.dev100+g77154ca61/Transformers5.19.0. Pinned failure retained separately. Smoke retry r2: nightly Mistral tokenizer rejects any nonempty chat_template_kwargs; the publisher template defaults reasoning_effort to none. Keep only the supported top-level reasoning_effort field. The previous failed smoke and its HTTP 400 evidence remain preserved.",
+    "verification_status": "source_verified_gpu_loaded_generation_retry_pending"
+  },
+  "fallbacks": [
+    {
+      "id": "startup_memory_check",
+      "trigger": "vLLM free memory less than desired utilization",
+      "action": "drop only clean checkpoint file cache, then retry startup once with gpu utilization lower by 0.04",
+      "preserve_checkpoint": true,
+      "preserve_kv_cache_bytes": true,
+      "modify_dependencies": false
+    },
+    {
+      "id": "existing_isolated_nightly",
+      "trigger": "proven pinned-runtime architecture or kernel incompatibility",
+      "action": "retry the exact same checkpoint only in the pre-existing ctr-nightly environment, recording concrete runtime versions and launch flags in a separate run",
+      "ctr_path": "./ctr-nightly",
+      "preserve_checkpoint": true,
+      "modify_dependencies": false
+    },
+    {
+      "id": "smaller_kv_pool",
+      "trigger": "measured model-loading or KV allocation OOM after page-cache recovery",
+      "action": "evaluate a separately named supplemental profile with 16G KV; do not silently change the 32G comparison",
+      "kv_cache_memory_bytes": "16G",
+      "capacity_comparable_to_32g": false,
+      "modify_dependencies": false
+    }
+  ],
+  "sources": [
+    "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603-NVFP4/tree/45331841b631f4e281df8e959ea3cc9beb84298a",
+    "https://huggingface.co/mistralai/Mistral-Small-4-119B-2603-NVFP4/blob/45331841b631f4e281df8e959ea3cc9beb84298a/README.md"
+  ],
+  "source_metadata_sha256": {
+    "params.json": "45eabcec1cfb3c2dc1e90f93a2395008ec82f7dd458d12b0b8c9e0aadb6c503d",
+    "tokenizer_config.json": "3652d4cf7e8bd9f8d4cd9fd8df4ae7f47647a9846dadc6e45b1c09d8a88fc7ec",
+    "chat_template.jinja": "de56319deee1deb2b88cf576cf20bdc57a8789723f7ff75f9c54acd740d15ecb"
+  }
+}

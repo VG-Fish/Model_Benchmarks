@@ -1,0 +1,68 @@
+{
+  "key": "deepseekr105288b-bf16-base",
+  "repo_id": "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B",
+  "revision": "6e8885a6ff5c1dc5201574c8fd700323f23c25fa",
+  "format": "bf16",
+  "fmt": "bf16",
+  "batch": 2,
+  "allow_patterns": [
+    "LICENSE",
+    "README.md",
+    "config.json",
+    "model-00001-of-000002.safetensors",
+    "model-00002-of-000002.safetensors",
+    "model.safetensors.index.json",
+    "tokenizer.json",
+    "tokenizer_config.json"
+  ],
+  "ignore_patterns": [
+    "*/*",
+    "*.gguf",
+    "*.bin",
+    "*.pt",
+    "*.pth",
+    "*.onnx"
+  ],
+  "launch": {
+    "family": "deepseek_r1",
+    "mode": "native",
+    "parser": "deepseek_r1",
+    "flags": [
+      "--tokenizer",
+      "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/tokenizer-interfaces/deepseekr105288b-bf16-base"
+    ],
+    "env": {},
+    "request_extras": {},
+    "sampling": "greedy",
+    "runtime": "pinned",
+    "tensor_parallel_size": 1,
+    "verification_status": "source_verified_gpu_initialization_pending",
+    "profile_notes": "Pinned Transformers5.17 misinterprets the published legacy LlamaTokenizerFast declaration and corrupts ByteLevel prompt encoding and text decoding. Use an isolated tokenizer interface with TokenizersBackend declaration, identical vocabulary/token IDs/special tokens/chat template. Interface hashes and CPU round-trip verification are recorded; original assets/weights unchanged. The initial corrupted run is excluded."
+  },
+  "fallbacks": [
+    {
+      "id": "startup_memory_check",
+      "trigger": "vLLM free memory less than desired utilization",
+      "action": "drop only clean checkpoint file cache, then retry startup once with gpu utilization lower by 0.04",
+      "preserve_checkpoint": true,
+      "preserve_kv_cache_bytes": true,
+      "modify_dependencies": false
+    },
+    {
+      "id": "existing_isolated_nightly",
+      "trigger": "proven pinned-runtime architecture or kernel incompatibility",
+      "action": "retry the exact same checkpoint only in the pre-existing ctr-nightly environment, recording concrete runtime versions and launch flags in a separate run",
+      "ctr_path": "./ctr-nightly",
+      "preserve_checkpoint": true,
+      "modify_dependencies": false
+    }
+  ],
+  "sources": [
+    "https://huggingface.co/deepseek-ai/DeepSeek-R1-0528-Qwen3-8B/tree/6e8885a6ff5c1dc5201574c8fd700323f23c25fa",
+    "https://huggingface.co/deepseek-ai/DeepSeek-R1-0528-Qwen3-8B/blob/6e8885a6ff5c1dc5201574c8fd700323f23c25fa/README.md"
+  ],
+  "source_metadata_sha256": {
+    "config.json": "1b1cbbba841c180e94192f7a25d2d97e21498fc1a0a0b4785942158af5eee183",
+    "tokenizer_config.json": "78872f2c1f0a5fb79d5872dbacb4c83991ef416315a25f34659e6a7c34108027"
+  }
+}

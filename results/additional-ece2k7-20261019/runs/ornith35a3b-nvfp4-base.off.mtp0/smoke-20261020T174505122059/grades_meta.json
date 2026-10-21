@@ -3,8 +3,8 @@
   "judge_url": null,
   "judge_served_root": null,
   "judge_prompt_version": null,
-  "rules_version": "1.1",
-  "eval_file": "evals/ece2k7.jsonl",
+  "rules_version": "1.2",
+  "eval_file": "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/source/evals/ece2k7.jsonl",
   "eval_sha256": "4dc95ae12b845aff3f182f82ef1aaab5de44de97763cf6bedd0bd1bbdd5f4898",
   "eval_sha256_mismatch": false,
   "n_records": 3,
@@ -94,5 +94,5 @@
   ],
   "unknown_questions": [],
   "forced_mix": false,
-  "graded_at": "20261020T174610"
+  "graded_at": "20261020T222610"
 }

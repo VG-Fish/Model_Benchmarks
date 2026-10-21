@@ -1,0 +1,31 @@
+{
+  "key": "lfm2524ba2b-bf16-base",
+  "repo_id": "LiquidAI/LFM2.5-24B-A2B",
+  "revision": "1769516ac588c4c558089c94f27d96b0dc67b183",
+  "complete": true,
+  "status": "complete",
+  "started_utc": "2026-10-20T03:26:35.891337+00:00",
+  "selected_files": {
+    "LICENSE": 10574,
+    "README.md": 25097,
+    "chat_template.jinja": 5443,
+    "config.json": 1442,
+    "generation_config.json": 329,
+    "model-00001-of-00010.safetensors": 4627289632,
+    "model-00002-of-00010.safetensors": 4954693024,
+    "model-00003-of-00010.safetensors": 4954693624,
+    "model-00004-of-00010.safetensors": 4954693824,
+    "model-00005-of-00010.safetensors": 4954693824,
+    "model-00006-of-00010.safetensors": 4954693824,
+    "model-00007-of-00010.safetensors": 4954693824,
+    "model-00008-of-00010.safetensors": 4954693824,
+    "model-00009-of-00010.safetensors": 4954693824,
+    "model-00010-of-00010.safetensors": 3679304232,
+    "model.safetensors.index.json": 701253,
+    "tokenizer.json": 17905598,
+    "tokenizer_config.json": 363
+  },
+  "selected_bytes": 47962793555,
+  "snapshot_path": "/home/gopal21/.cache/huggingface/hub/models--LiquidAI--LFM2.5-24B-A2B/snapshots/1769516ac588c4c558089c94f27d96b0dc67b183",
+  "finished_utc": "2026-10-20T03:27:24.038806+00:00"
+}

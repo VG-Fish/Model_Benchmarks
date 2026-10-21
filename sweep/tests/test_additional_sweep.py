@@ -137,6 +137,8 @@ def prepared_worker(tmp_path, *, bad_full=False, bad_smoke=False, startup_failur
     script.write_text("#!" + sys.executable + "\n" + r'''
 import hashlib,json,os,pathlib,sys,time
 args=sys.argv[1:]
+if os.environ.get('PYTHON3_ONLY')=='1' and args[0]=='python':
+    print('python: executable file not found',file=sys.stderr);sys.exit(255)
 if args[0]=='vllm':
     if os.environ.get('BAD_STARTUP')=='1':
         print('Unsupported GPU kernel',flush=True);sys.exit(3)
@@ -189,6 +191,16 @@ def test_worker_runs_smoke_full_and_resumes_without_relaunch(tmp_path):
     assert second["status"] == "complete"
     assert second["server_dir"] == first["server_dir"]
     assert len(list((args.results_root / "servers").iterdir())) == 1
+
+
+def test_worker_supports_runtime_with_only_python3(tmp_path):
+    """The existing nightly image has python3 without a python command alias."""
+    from sweep.additional_sweep import execute_one
+    args, artifact = prepared_worker(tmp_path)
+    artifact["launch"]["env"]["PYTHON3_ONLY"] = "1"
+    state = execute_one(args, artifact, healthcheck=lambda url: True)
+    assert state["status"] == "complete", state.get("error")
+    assert state["verification"]["n_records"] == 72
 
 
 def test_worker_rejects_evaluator_success_with_missing_records(tmp_path):

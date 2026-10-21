@@ -1,0 +1,30 @@
+{
+  "key": "llama3370b-nvfp4-base",
+  "repo_id": "nvidia/Llama-3.3-70B-Instruct-NVFP4",
+  "revision": "f792b707002f2c613e0729c6b37bbcedc4efa94e",
+  "complete": true,
+  "status": "complete",
+  "started_utc": "2026-10-20T03:27:24.029507+00:00",
+  "selected_files": {
+    "README.md": 4882,
+    "config.json": 940,
+    "generation_config.json": 184,
+    "hf_quant_config.json": 269,
+    "model-00001-of-00009.safetensors": 4989342736,
+    "model-00002-of-00009.safetensors": 4898263386,
+    "model-00003-of-00009.safetensors": 4945447880,
+    "model-00004-of-00009.safetensors": 4945447872,
+    "model-00005-of-00009.safetensors": 4992668346,
+    "model-00006-of-00009.safetensors": 4983197070,
+    "model-00007-of-00009.safetensors": 4945447872,
+    "model-00008-of-00009.safetensors": 4992668346,
+    "model-00009-of-00009.safetensors": 3016840884,
+    "model.safetensors.index.json": 220264,
+    "special_tokens_map.json": 325,
+    "tokenizer.json": 17209920,
+    "tokenizer_config.json": 55425
+  },
+  "selected_bytes": 42726816601,
+  "snapshot_path": "/home/gopal21/.cache/huggingface/hub/models--nvidia--Llama-3.3-70B-Instruct-NVFP4/snapshots/f792b707002f2c613e0729c6b37bbcedc4efa94e",
+  "finished_utc": "2026-10-20T03:29:04.050907+00:00"
+}

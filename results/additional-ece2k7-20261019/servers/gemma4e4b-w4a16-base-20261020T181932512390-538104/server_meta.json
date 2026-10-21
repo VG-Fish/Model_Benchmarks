@@ -1,0 +1,104 @@
+{
+ "ckpt_key": "gemma4e4b-w4a16-base",
+ "k": 0,
+ "tools": 0,
+ "model_path": "/home/gopal21/.cache/huggingface/hub/models--google--gemma-4-E4B-it-qat-w4a16-ct/snapshots/6cd26aaa2357fb2bad8c51699a7558a4d1a965bb",
+ "port": 20949,
+ "base_url": "http://127.0.0.1:20949/v1",
+ "job_id": "949",
+ "node": "c000.rowdy.rcac.purdue.edu",
+ "t_launch": 1792520381.5968375,
+ "t_ready": 1792520489.8059113,
+ "ready": 1,
+ "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/servers/gemma4e4b-w4a16-base-20261020T181932512390-538104",
+ "startup_s": 108.2,
+ "vllm_log": {
+  "model_loading": {
+   "weights_gib": 10.06,
+   "load_s": 25.481054
+  },
+  "loading_weights": {
+   "s": 21.97
+  },
+  "kv_reserved": {
+   "initial_free_gib": 113.16,
+   "kv_reserved_gib": 32.0
+  },
+  "kv_tokens": {
+   "tokens": 1227835.0
+  },
+  "max_concurrency": {
+   "tokens": 16384.0,
+   "x": 74.94
+  },
+  "init_engine": {
+   "s": 8.33
+  },
+  "log_bytes": 36570
+ },
+ "spec_decode_log": [],
+ "warnings": [
+  "(APIServer pid=538331) WARNING 10-20 14:20:23 [vllm.py:1547] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none",
+  "(APIServer pid=538331) WARNING 10-20 14:20:23 [vllm.py:1570] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.",
+  "(EngineCore pid=538550) WARNING 10-20 14:20:52 [vllm.py:1547] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none",
+  "(EngineCore pid=538550) WARNING 10-20 14:20:52 [vllm.py:1570] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.",
+  "(APIServer pid=538331) WARNING 10-20 14:21:29 [model.py:1772] Default vLLM sampling parameters have been overridden by the model's `generation_config.json`: `{'temperature': 1.0, 'top_k': 64, 'top_p': 0.95}`. If this is not intended, please relaunch vLLM instance with `--generation-config vllm`.",
+  "(EngineCore pid=538550) WARNING 10-20 14:21:32 [jit_monitor.py:141] Triton kernel JIT compilation during inference: kernel_unified_attention. This causes a latency spike; consider extending warmup to cover this shape/config.",
+  "(APIServer pid=538331) WARNING 10-20 14:22:53 [utils.py:652] [shutdown] Process manager: force killing remaining processes count=1",
+  "(APIServer pid=538331) WARNING 10-20 14:22:53 [utils.py:657] [shutdown] Process manager: force killing remaining process EngineCore pid 538550"
+ ],
+ "fp4_kernel_lines": [],
+ "mem": {
+  "n_samples": 182,
+  "interval_s": 1.06,
+  "mem_total_gib": 123.764,
+  "sys_used_idle_gib": 7.83,
+  "sys_used_at_ready_gib": 58.496,
+  "sys_used_peak_startup_gib": 59.184,
+  "sys_used_peak_bench_gib": 58.635,
+  "sys_used_peak_gib": 59.184,
+  "vllm_rss_at_ready_gib": 6.954,
+  "vllm_rss_peak_gib": 18.155,
+  "page_cache_peak_gib": 13.403,
+  "smi_apps_peak_mib": 43884.0,
+  "smi_apps_at_ready_mib": 43882.0,
+  "smi_raw_examples": [
+   "538550, 11542",
+   "538550, 35418",
+   "538550, 43882",
+   "538550, 43884"
+  ],
+  "footprint_at_ready_gib": 50.67,
+  "footprint_peak_startup_gib": 51.35,
+  "footprint_peak_bench_gib": 50.8,
+  "footprint_peak_gib": 51.35
+ },
+ "serve_args": [
+  "/home/gopal21/.cache/huggingface/hub/models--google--gemma-4-E4B-it-qat-w4a16-ct/snapshots/6cd26aaa2357fb2bad8c51699a7558a4d1a965bb",
+  "--served-model-name",
+  "gemma4e4b-w4a16-base",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "20949",
+  "--max-model-len",
+  "16384",
+  "--language-model-only",
+  "--kv-cache-memory-bytes",
+  "32G",
+  "--gpu-memory-utilization",
+  "0.85",
+  "--safetensors-load-strategy",
+  "eager",
+  "--enforce-eager",
+  "--no-enable-prefix-caching",
+  "--max-num-seqs",
+  "8",
+  "--seed",
+  "0",
+  "--tensor-parallel-size",
+  "1",
+  "--reasoning-parser",
+  "gemma4"
+ ]
+}

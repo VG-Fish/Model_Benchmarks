@@ -1,0 +1,14 @@
+{
+ "ckpt_key": "ornith35a3b-nvfp4-base",
+ "k": 0,
+ "ready": 1,
+ "startup_s": 271.2,
+ "weights_gib": 19.52,
+ "kv_tokens": 2383127.0,
+ "footprint_at_ready_gib": 76.76,
+ "fp4_kernel_lines": [
+  "(EngineCore pid=499572) INFO 10-20 13:41:39 [__init__.py:1136] Using MarlinNvFp4LinearKernel for NVFP4 GEMM",
+  "(EngineCore pid=499572) INFO 10-20 13:41:35 [core.py:123] Initializing a V1 LLM engine (v0.30.0) with config: model='/home/gopal21/.cache/huggingface/hub/models--ornith-ai--Ornith-1.5-35B-A3B-NVFP4/snapshots/94e431d9cc47fa1986a7a1a4e9a80f7f118b03aa', speculative_config=None, tokenizer='/home/gopal21/.cache/huggingface/hub/models--ornith-ai--Ornith-1.5-35B-A3B-NVFP4/snapshots/94e431d9cc47fa1986a7a1",
+  "(EngineCore pid=499572) INFO 10-20 13:41:39 [nvfp4.py:304] Using 'MARLIN' NvFp4 MoE backend out of potential backends: ['FLASHINFER_TRTLLM', 'FLASHINFER_CUTEDSL', 'FLASHINFER_CUTEDSL_BATCHED', 'FLASHINFER_CUTLASS', 'VLLM_CUTLASS', 'MARLIN', 'HUMMING', 'EMULATION']."
+ ]
+}

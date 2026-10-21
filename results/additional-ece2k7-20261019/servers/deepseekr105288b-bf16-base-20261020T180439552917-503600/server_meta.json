@@ -1,0 +1,101 @@
+{
+ "ckpt_key": "deepseekr105288b-bf16-base",
+ "k": 0,
+ "tools": 0,
+ "model_path": "/home/gopal21/.cache/huggingface/hub/models--deepseek-ai--DeepSeek-R1-0528-Qwen3-8B/snapshots/6e8885a6ff5c1dc5201574c8fd700323f23c25fa",
+ "port": 20945,
+ "base_url": "http://127.0.0.1:20945/v1",
+ "job_id": "945",
+ "node": "c002.rowdy.rcac.purdue.edu",
+ "t_launch": 1792519488.1050694,
+ "t_ready": 1792519585.1807013,
+ "ready": 1,
+ "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/servers/deepseekr105288b-bf16-base-20261020T180439552917-503600",
+ "startup_s": 97.1,
+ "vllm_log": {
+  "model_loading": {
+   "weights_gib": 15.29,
+   "load_s": 26.743801
+  },
+  "loading_weights": {
+   "s": 23.82
+  },
+  "kv_reserved": {
+   "initial_free_gib": 113.72,
+   "kv_reserved_gib": 32.0
+  },
+  "kv_tokens": {
+   "tokens": 233008.0
+  },
+  "max_concurrency": {
+   "tokens": 16384.0,
+   "x": 14.22
+  },
+  "init_engine": {
+   "s": 8.46
+  },
+  "log_bytes": 88769
+ },
+ "spec_decode_log": [],
+ "warnings": [
+  "(APIServer pid=503827) WARNING 10-20 14:05:25 [vllm.py:1547] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none",
+  "(APIServer pid=503827) WARNING 10-20 14:05:25 [vllm.py:1570] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.",
+  "(EngineCore pid=504009) WARNING 10-20 14:06:23 [vllm.py:1547] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none",
+  "(EngineCore pid=504009) WARNING 10-20 14:06:23 [vllm.py:1570] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.",
+  "(APIServer pid=503827) WARNING 10-20 14:42:51 [utils.py:652] [shutdown] Process manager: force killing remaining processes count=1",
+  "(APIServer pid=503827) WARNING 10-20 14:42:51 [utils.py:657] [shutdown] Process manager: force killing remaining process EngineCore pid 504009"
+ ],
+ "fp4_kernel_lines": [],
+ "mem": {
+  "n_samples": 2132,
+  "interval_s": 1.07,
+  "mem_total_gib": 123.764,
+  "sys_used_idle_gib": 8.883,
+  "sys_used_at_ready_gib": 60.671,
+  "sys_used_peak_startup_gib": 60.641,
+  "sys_used_peak_bench_gib": 60.811,
+  "sys_used_peak_gib": 60.811,
+  "vllm_rss_at_ready_gib": 3.939,
+  "vllm_rss_peak_gib": 18.026,
+  "page_cache_peak_gib": 18.22,
+  "smi_apps_peak_mib": 49032.0,
+  "smi_apps_at_ready_mib": 49032.0,
+  "smi_raw_examples": [
+   "504009, 15936",
+   "504009, 34806",
+   "504009, 49032"
+  ],
+  "footprint_at_ready_gib": 51.79,
+  "footprint_peak_startup_gib": 51.76,
+  "footprint_peak_bench_gib": 51.93,
+  "footprint_peak_gib": 51.93
+ },
+ "serve_args": [
+  "/home/gopal21/.cache/huggingface/hub/models--deepseek-ai--DeepSeek-R1-0528-Qwen3-8B/snapshots/6e8885a6ff5c1dc5201574c8fd700323f23c25fa",
+  "--served-model-name",
+  "deepseekr105288b-bf16-base",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "20945",
+  "--max-model-len",
+  "16384",
+  "--language-model-only",
+  "--kv-cache-memory-bytes",
+  "32G",
+  "--gpu-memory-utilization",
+  "0.85",
+  "--safetensors-load-strategy",
+  "eager",
+  "--enforce-eager",
+  "--no-enable-prefix-caching",
+  "--max-num-seqs",
+  "8",
+  "--seed",
+  "0",
+  "--tensor-parallel-size",
+  "1",
+  "--reasoning-parser",
+  "deepseek_r1"
+ ]
+}

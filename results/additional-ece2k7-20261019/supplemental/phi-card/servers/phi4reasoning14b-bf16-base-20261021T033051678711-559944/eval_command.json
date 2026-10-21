@@ -1,0 +1,11 @@
+{
+  "argv": [
+    "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/ctr",
+    "python3",
+    "-m",
+    "sweep.phi_card_profile",
+    "--client-phase",
+    "--eval-args-json",
+    "[\"--model\", \"/home/gopal21/.cache/huggingface/hub/models--microsoft--Phi-4-reasoning/snapshots/1de18ec97600877ce63dbf60c73b998da99f0195\", \"--family\", \"phi4\", \"--checkpoint-key\", \"phi4reasoning14b-bf16-base\", \"--served-name\", \"phi4reasoning14b-bf16-base\", \"--base-url\", \"http://127.0.0.1:20961/v1\", \"--eval-file\", \"/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/phi-card-source/evals/ece2k7.jsonl\", \"--out-root\", \"/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/supplemental/phi-card\", \"--mode\", \"native\", \"--parser\", \"deepseek_r1\", \"--fmt\", \"bf16\", \"--server-dir\", \"/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/supplemental/phi-card/servers/phi4reasoning14b-bf16-base-20261021T033051678711-559944\", \"--answer-cap\", \"2048\", \"--thinking-cap\", \"4096\", \"--concurrency\", \"8\", \"--seed\", \"0\", \"--sampling\", \"card\", \"--kind\", \"eval\", \"--request-extras\", \"{}\", \"--deadline-epoch\", \"1792560649.0\", \"--sampling-params\", \"{\\\"temperature\\\": 0.8, \\\"top_p\\\": 0.95, \\\"top_k\\\": 50}\"]"
+  ]
+}

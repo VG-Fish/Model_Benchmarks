@@ -1,0 +1,14 @@
+{
+  "ckpt_key": "granite418b-fp8-base",
+  "k": 0,
+  "tools": 0,
+  "model_path": "/home/gopal21/.cache/huggingface/hub/models--ibm-granite--granite-4.1-8b-fp8/snapshots/070021b3608433b6107a00733d561c9779b9937e",
+  "port": 20943,
+  "base_url": "http://127.0.0.1:20943/v1",
+  "job_id": "943",
+  "node": "c000.rowdy.rcac.purdue.edu",
+  "t_launch": 1792519240.386771,
+  "t_ready": 1792519414.5629776,
+  "ready": 1,
+  "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/servers/granite418b-fp8-base-20261020T180030551274-534459"
+}

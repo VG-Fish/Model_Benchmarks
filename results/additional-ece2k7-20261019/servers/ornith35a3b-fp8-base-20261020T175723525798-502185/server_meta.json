@@ -1,0 +1,106 @@
+{
+ "ckpt_key": "ornith35a3b-fp8-base",
+ "k": 0,
+ "tools": 0,
+ "model_path": "/home/gopal21/.cache/huggingface/hub/models--ornith-ai--Ornith-1.5-35B-A3B-FP8/snapshots/b93dbd8128d3d2e6655b8570c992de97fc8ece6e",
+ "port": 20941,
+ "base_url": "http://127.0.0.1:20941/v1",
+ "job_id": "941",
+ "node": "c002.rowdy.rcac.purdue.edu",
+ "t_launch": 1792519053.7759738,
+ "t_ready": 1792519235.9540584,
+ "ready": 1,
+ "server_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/additional-ece2k7-20261019/servers/ornith35a3b-fp8-base-20261020T175723525798-502185",
+ "startup_s": 182.2,
+ "vllm_log": {
+  "model_loading": {
+   "weights_gib": 34.43,
+   "load_s": 90.158654
+  },
+  "loading_weights": {
+   "s": 86.09
+  },
+  "kv_reserved": {
+   "initial_free_gib": 112.84,
+   "kv_reserved_gib": 32.0
+  },
+  "kv_tokens": {
+   "tokens": 1369357.0
+  },
+  "max_concurrency": {
+   "tokens": 16384.0,
+   "x": 83.58
+  },
+  "init_engine": {
+   "s": 20.67
+  },
+  "log_bytes": 43263
+ },
+ "spec_decode_log": [],
+ "warnings": [
+  "(APIServer pid=502410) WARNING 10-20 13:58:16 [vllm.py:1547] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none",
+  "(APIServer pid=502410) WARNING 10-20 13:58:16 [vllm.py:1570] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.",
+  "(EngineCore pid=502686) WARNING 10-20 14:00:23 [fused_moe.py:1167] Using default MoE config. Performance might be sub-optimal! Config file not found at /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/model_executor/layers/fused_moe/configs/E=256,N=512,device_name=NVIDIA_GB10,dtype=fp8_w8a8.json",
+  "(EngineCore pid=502686) WARNING 10-20 14:00:34 [vllm.py:1547] Enforce eager set, disabling torch.compile and CUDAGraphs. This is equivalent to setting -cc.mode=none -cc.cudagraph_mode=none",
+  "(EngineCore pid=502686) WARNING 10-20 14:00:34 [vllm.py:1570] Inductor compilation was disabled by user settings, optimizations settings that are only active during inductor compilation will be ignored.",
+  "(APIServer pid=502410) WARNING 10-20 14:00:35 [model.py:1772] Default vLLM sampling parameters have been overridden by the model's `generation_config.json`: `{'temperature': 1.0, 'top_k': 20, 'top_p': 0.95}`. If this is not intended, please relaunch vLLM instance with `--generation-config vllm`.",
+  "(EngineCore pid=502686) WARNING 10-20 14:00:39 [jit_monitor.py:141] Triton kernel JIT compilation during inference: fused_moe_kernel. This causes a latency spike; consider extending warmup to cover this shape/config.",
+  "(APIServer pid=502410) WARNING 10-20 14:04:28 [utils.py:652] [shutdown] Process manager: force killing remaining processes count=1",
+  "(APIServer pid=502410) WARNING 10-20 14:04:28 [utils.py:657] [shutdown] Process manager: force killing remaining process EngineCore pid 502686"
+ ],
+ "fp4_kernel_lines": [],
+ "mem": {
+  "n_samples": 395,
+  "interval_s": 1.05,
+  "mem_total_gib": 123.764,
+  "sys_used_idle_gib": 8.382,
+  "sys_used_at_ready_gib": 86.799,
+  "sys_used_peak_startup_gib": 86.808,
+  "sys_used_peak_bench_gib": 86.85,
+  "sys_used_peak_gib": 86.85,
+  "vllm_rss_at_ready_gib": 8.122,
+  "vllm_rss_peak_gib": 11.402,
+  "page_cache_peak_gib": 39.17,
+  "smi_apps_peak_mib": 68938.0,
+  "smi_apps_at_ready_mib": 68790.0,
+  "smi_raw_examples": [
+   "502686, 35680",
+   "502686, 35798",
+   "502686, 36186",
+   "502686, 68662",
+   "502686, 68790"
+  ],
+  "footprint_at_ready_gib": 78.42,
+  "footprint_peak_startup_gib": 78.43,
+  "footprint_peak_bench_gib": 78.47,
+  "footprint_peak_gib": 78.47
+ },
+ "serve_args": [
+  "/home/gopal21/.cache/huggingface/hub/models--ornith-ai--Ornith-1.5-35B-A3B-FP8/snapshots/b93dbd8128d3d2e6655b8570c992de97fc8ece6e",
+  "--served-model-name",
+  "ornith35a3b-fp8-base",
+  "--host",
+  "127.0.0.1",
+  "--port",
+  "20941",
+  "--max-model-len",
+  "16384",
+  "--language-model-only",
+  "--kv-cache-memory-bytes",
+  "32G",
+  "--gpu-memory-utilization",
+  "0.85",
+  "--safetensors-load-strategy",
+  "eager",
+  "--enforce-eager",
+  "--no-enable-prefix-caching",
+  "--max-num-seqs",
+  "8",
+  "--seed",
+  "0",
+  "--tensor-parallel-size",
+  "1",
+  "--reasoning-parser",
+  "qwen3"
+ ]
+}

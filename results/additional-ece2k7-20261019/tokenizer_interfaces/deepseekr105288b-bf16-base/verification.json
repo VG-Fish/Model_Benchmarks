@@ -1,0 +1,60 @@
+{
+  "verified": true,
+  "actual_class": "TokenizersBackend",
+  "backend_decoder": "ByteLevel(add_prefix_space=False, trim_offsets=False, use_regex=False)",
+  "checks": [
+    {
+      "text": "Final answer: 100 μs. A 3.3 kΩ resistor.\n",
+      "token_ids": [
+        19357,
+        4226,
+        25,
+        220,
+        16,
+        15,
+        15,
+        32883,
+        82,
+        13,
+        362,
+        220,
+        18,
+        13,
+        18,
+        595,
+        144572,
+        77636,
+        624
+      ],
+      "decoded": "Final answer: 100 μs. A 3.3 kΩ resistor.\n"
+    },
+    {
+      "text": "Final answer: B",
+      "token_ids": [
+        19357,
+        4226,
+        25,
+        425
+      ],
+      "decoded": "Final answer: B"
+    },
+    {
+      "text": "x = 0.0001 s\n",
+      "token_ids": [
+        87,
+        284,
+        220,
+        15,
+        13,
+        15,
+        15,
+        15,
+        16,
+        274,
+        198
+      ],
+      "decoded": "x = 0.0001 s\n"
+    }
+  ],
+  "chat_template_unchanged": true
+}

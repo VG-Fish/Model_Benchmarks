@@ -1,0 +1,9 @@
+{
+  "profile": "phi-publisher-card-sampling",
+  "remote_source_root": "/scratch/rowdy/gopal21/gb10_sweep/evals/additional-ece2k7-20261019/phi-card-source",
+  "files": {
+    "sweep/phi_card_profile.py": "2575ab80e48e4e9d67bf4dd4711dd7a5bd0e8cdc937398c9b69fdd0eb422aba9",
+    "sweep/phi_card_profile.json": "6215ce2a93a5751fe190c95992cb2960d91fb2226530827bfab53133904b15c8",
+    "sweep/phi_card_profile.sbatch": "a40b75fe13c65875ba47339095b84aad36a5bdfe156dc7d0e745a5d7db07afd8"
+  }
+}

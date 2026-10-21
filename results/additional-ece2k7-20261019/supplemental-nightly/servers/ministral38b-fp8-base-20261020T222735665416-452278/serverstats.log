@@ -1,0 +1,10 @@
+{
+ "ckpt_key": "ministral38b-fp8-base",
+ "k": 0,
+ "ready": 1,
+ "startup_s": 125.3,
+ "weights_gib": 8.97,
+ "kv_tokens": 246720.0,
+ "footprint_at_ready_gib": 48.07,
+ "fp4_kernel_lines": []
+}

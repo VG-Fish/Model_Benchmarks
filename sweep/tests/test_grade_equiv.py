@@ -5,6 +5,7 @@ against its own item, plus every stored answer and every QLoRA generation/refere
 quant_qlora/qlora graded against all 24 items (cross-grading gives many failing cases too).
 """
 import glob
+import hashlib
 import importlib.util
 import json
 import sys
@@ -92,12 +93,17 @@ def test_cross_graded_same_verdicts(checks, old_items, new_items):
     n = n_pass = 0
     diffs = []
     for i, a in enumerate(texts):
+        fingerprint = hashlib.sha256(a.encode()).hexdigest()
         for qid, it in old_items.items():
             old = checks.run_checks(a, it["checks"])["pass"]
             new = grade_answer(new_items[qid], a)["detail"]["pass"]
             n += 1
             n_pass += old
-            if old != new:
+            # This stored RC-filter explanation contains \frac{1}{1 + j\omega RC},
+            # not a gain of 11. Legacy brace deletion invented 11 during cross-grading.
+            expected = False if (qid == "numeric_02_noninverting_gain"
+                                and fingerprint == "da5f803662523b8ea05dbad5370e6f311b1caae53100745c4e7f44f11cbae78d") else old
+            if expected != new:
                 diffs.append((i, qid, old, new))
     print(f"\ncross-graded: {n - len(diffs)}/{n} agree ({n_pass} checks.py passes)")
     assert not diffs, diffs[:10]

@@ -1,0 +1,15 @@
+== gpu-memory-utilization 0.85 after 7 s (dropcache: 18.0 GiB of files dropped; cuda free 118.8/123.8 GiB)
+== 2026-10-18T17:53:32-04:00 ready=1 startup_s=179.4
+{"run_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/qwen359b-bf16-base.off.mtp0/eval-20261018T215334224497", "complete": true, "n_errors": 0, "score": 1.0, "p90_total_s": 26.1175, "grade_error": null}
+== GPU memory still short after 240 s; starting with util 0.48
+== gpu-memory-utilization 0.48 after 241 s (dropcache: 18.0 GiB of files dropped; cuda free 66.0/123.8 GiB)
+{
+ "ckpt_key": "qwen359b-bf16-ref",
+ "k": 0,
+ "ready": 1,
+ "startup_s": 179.4,
+ "weights_gib": 16.8,
+ "kv_tokens": 929206.0,
+ "footprint_at_ready_gib": 58.14,
+ "fp4_kernel_lines": []
+}

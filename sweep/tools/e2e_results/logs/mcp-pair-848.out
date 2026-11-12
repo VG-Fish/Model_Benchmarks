@@ -1,0 +1,49 @@
+== gpu-memory-utilization 0.85 after 8 s (dropcache: 18.0 GiB of files dropped; cuda free 118.6/123.8 GiB)
+== 2026-10-15T21:34:00-04:00 job=848 node=c003.rowdy.rcac.purdue.edu key=ornith9b-bf16-base k=0 tools=1 port=20848
+== job end 2026-10-15T22:13:48-04:00
+HF_HUB_OFFLINE=1 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True ./ctr vllm serve ukisai/Swift-1.5-Ornith-9B --served-model-name ornith9b-bf16-base --host 127.0.0.1 --port 20848 --max-model-len 16384 --language-model-only --kv-cache-memory-bytes 32G --safetensors-load-strategy eager --no-enable-prefix-caching --seed 0 --gpu-memory-utilization 0.85 --reasoning-parser qwen3 --enable-auto-tool-choice --tool-call-parser qwen3_coder 
+== 2026-10-15T21:36:47-04:00 ready=1 startup_s=162.152
+== 2026-10-15T21:36:47-04:00 pass tools_off_qwen3_coder
+{"tag": "tools_off_qwen3_coder", "n": 8, "accuracy": 1.0, "tool_calls_per_q": 1.25, "tool_errors": 0, "tool_time_s_mean": 0.009, "tool_rtt_s_mean": 0.007, "tool_share_of_total": 0.0003, "total_s_p50": 27.03, "total_s_max": 40.59, "ttfa_s_p50": 7.65, "rounds_mean": 2.25, "think_mean": 0, "answer_tokens_mean": 371, "errors": 0, "hit_cap": 0, "unparsed_tool_markup": 0, "tools_used": ["calculate"]}
+== GPU memory still short after 240 s; starting with util 0.51
+== gpu-memory-utilization 0.51 after 243 s (dropcache: 18.0 GiB of files dropped; cuda free 66.3/123.8 GiB)
+== MemAvailable 65.4 GiB after 300 s
+== GPU memory still short after 240 s; starting with util 0.51
+== gpu-memory-utilization 0.51 after 241 s (dropcache: 36.0 GiB of files dropped; cuda free 66.3/123.8 GiB)
+== 2026-10-15T21:53:56-04:00 job=848 node=c003.rowdy.rcac.purdue.edu key=ornith9b-bf16-base k=0 tools=1 port=20848
+== job end 2026-10-15T22:13:48-04:00
+HF_HUB_OFFLINE=1 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True ./ctr vllm serve ukisai/Swift-1.5-Ornith-9B --served-model-name ornith9b-bf16-base --host 127.0.0.1 --port 20848 --max-model-len 16384 --language-model-only --kv-cache-memory-bytes 32G --safetensors-load-strategy eager --no-enable-prefix-caching --seed 0 --gpu-memory-utilization 0.51 --reasoning-parser qwen3 --enable-auto-tool-choice --tool-call-parser qwen3_xml 
+== server exited during startup
+== 2026-10-15T21:54:48-04:00 ready=0 startup_s=46.5787
+(APIServer pid=303198)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/entrypoints/launchers/api_server/entry.py", line 94, in build_async_engine_client_from_engine_args
+(APIServer pid=303198)     async_llm = AsyncLLM.from_vllm_config(
+(APIServer pid=303198)                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=303198)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/async_llm.py", line 235, in from_vllm_config
+(APIServer pid=303198)     return cls(
+(APIServer pid=303198)            ^^^^
+(APIServer pid=303198)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/async_llm.py", line 169, in __init__
+(APIServer pid=303198)     self.engine_core = EngineCoreClient.make_async_mp_client(
+(APIServer pid=303198)                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=303198)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(APIServer pid=303198)     return func(*args, **kwargs)
+(APIServer pid=303198)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=303198)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 163, in make_async_mp_client
+(APIServer pid=303198)     return AsyncMPClient(
+(APIServer pid=303198)            ^^^^^^^^^^^^^^
+(APIServer pid=303198)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(APIServer pid=303198)     return func(*args, **kwargs)
+(APIServer pid=303198)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=303198)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 1060, in __init__
+(APIServer pid=303198)     super().__init__(
+(APIServer pid=303198)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 656, in __init__
+(APIServer pid=303198)     with launch_core_engines(
+(APIServer pid=303198)          ^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=303198)   File "/opt/python/cpython-3.12.14-linux-aarch64-gnu/lib/python3.12/contextlib.py", line 144, in __exit__
+(APIServer pid=303198)     next(self.gen)
+(APIServer pid=303198)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/utils.py", line 1240, in launch_core_engines
+(APIServer pid=303198)     wait_for_engine_startup(
+(APIServer pid=303198)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/utils.py", line 1320, in wait_for_engine_startup
+(APIServer pid=303198)     raise RuntimeError(
+(APIServer pid=303198) RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}
+== GPU memory still short after 240 s; starting with util 0.48
+== gpu-memory-utilization 0.48 after 242 s (dropcache: 18.0 GiB of files dropped; cuda free 66.1/123.8 GiB)

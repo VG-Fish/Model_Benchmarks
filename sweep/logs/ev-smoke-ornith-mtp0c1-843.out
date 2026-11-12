@@ -1,0 +1,20 @@
+== 2026-10-15T21:19:27-04:00 job=843 node=c003.rowdy.rcac.purdue.edu key=ornith9b-bf16-base k=0 tools=0 port=20843
+== job end 2026-10-15T21:49:23-04:00
+HF_HUB_OFFLINE=1 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True ./ctr vllm serve ukisai/Swift-1.5-Ornith-9B --served-model-name ornith9b-bf16-base --host 127.0.0.1 --port 20843 --max-model-len 16384 --language-model-only --kv-cache-memory-bytes 32G --gpu-memory-utilization 0.85 --safetensors-load-strategy eager --no-enable-prefix-caching --seed 0 --reasoning-parser qwen3 
+== 2026-10-15T21:22:16-04:00 ready=1 startup_s=164.091
+== ornith9b-bf16-base.low.mtp0 smoke: 12 questions x 1 seed(s), conc 1, greedy, extras {"thinking_token_budget": 380, "chat_template_kwargs": {"enable_thinking": true}} -> results/runs/ornith9b-bf16-base.low.mtp0/smoke-20261016T012218
+   warm-up 1 requests in 30.8 s, 0 errors
+   done 12/12 in 625 s, 0 errors | p90 total 61.3036 s, think mean 355.5, cap hits 0.0, accept len None, mem 58.18 GiB, score 0.9167
+== runs:
+results/runs/ornith9b-bf16-base.low.mtp0/smoke-20261016T012218
+{
+ "ckpt_key": "ornith9b-bf16-base",
+ "k": 0,
+ "ready": 1,
+ "startup_s": 164.1,
+ "weights_gib": 16.8,
+ "kv_tokens": 929206.0,
+ "footprint_at_ready_gib": 59.61,
+ "fp4_kernel_lines": []
+}
+== 2026-10-15T21:33:18-04:00 done rc=0

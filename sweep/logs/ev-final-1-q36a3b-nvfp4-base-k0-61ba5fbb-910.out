@@ -1,0 +1,49 @@
+== gpu-memory-utilization 0.85 after 10 s (dropcache: 21.9 GiB of files dropped; cuda free 118.5/123.8 GiB)
+== 2026-10-19T09:58:43-04:00 job=910 node=c001.rowdy.rcac.purdue.edu key=q36a3b-nvfp4-base k=0 tools=0 port=20910
+== job end 2026-10-19T12:58:30-04:00
+HF_HUB_OFFLINE=1 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True ./ctr vllm serve /scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/q36a3b-nvfp4-base --served-model-name q36a3b-nvfp4-base --host 127.0.0.1 --port 20910 --max-model-len 16384 --language-model-only --kv-cache-memory-bytes 32G --safetensors-load-strategy eager --no-enable-prefix-caching --seed 0 --gpu-memory-utilization 0.85 --reasoning-parser qwen3 
+== FlashInfer MoE kernels ready in 9 s
+== 2026-10-19T10:03:45-04:00 ready=1 startup_s=287.718
+== q36a3b-nvfp4-base.off.mtp0 eval: 72 questions x 3 seed(s), conc 8, card, extras {"chat_template_kwargs": {"enable_thinking": false}} -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.off.mtp0/eval-20261019T140347906988
+   warm-up 8 requests in 36.9 s, 0 errors
+   done 216/216 in 310 s, 0 errors | p90 total 16.4267 s, think mean 0.0, cap hits 0.0, accept len None, mem 79.18 GiB, score 0.9815
+== runs:
+/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/q36a3b-nvfp4-base.off.mtp0/eval-20261019T140347906988
+== q36a3b-nvfp4-base.off.mtp0: stress N=2, 50 questions -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/core/stress_extra/q36a3b-nvfp4-base.off.mtp0/20261019T140939-open-retrieved
+   students=8 passed=True p90=6.87318 tok/s=78.197765229831 preemptions=0 errors=0
+   students=8 passed=True p90=9.73409 tok/s=149.37903397026193 preemptions=0 errors=0
+   students=8 passed=True p90=19.181839999999998 tok/s=283.3282023298103 preemptions=0 errors=0
+   students=8 passed=False p90=37.363229999999994 tok/s=478.2265139430641 preemptions=0 errors=0
+== q36a3b-nvfp4-base.off.mtp0: stress N=2, 50 questions -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/core/stress_extra/q36a3b-nvfp4-base.off.mtp0/20261019T141515-closed-2048
+   students=1 passed=True p90=3.57668 tok/s=71.16619213719154 preemptions=0 errors=0
+   students=2 passed=True p90=6.79384 tok/s=92.27055262988661 preemptions=0 errors=0
+   students=4 passed=True p90=11.21152 tok/s=128.64096721045024 preemptions=0 errors=0
+   students=8 passed=True p90=18.5825 tok/s=202.6693911611897 preemptions=0 errors=0
+   students=16 passed=False p90=30.468439999999998 tok/s=255.19132382591994 preemptions=0 errors=0
+   students=12 passed=True p90=24.57337 tok/s=215.31237102683693 preemptions=0 errors=0
+   students=14 passed=True p90=26.708759999999998 tok/s=251.08401772942398 preemptions=0 errors=0
+   students=15 passed=True p90=26.809750000000005 tok/s=251.44048823088494 preemptions=0 errors=0
+== q36a3b-nvfp4-base.off.mtp0: stress N=2, 50 questions -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/core/stress_extra/q36a3b-nvfp4-base.off.mtp0/20261019T142148-closed-8192
+   students=1 passed=True p90=5.15292 tok/s=57.77729790585456 preemptions=0 errors=0
+   students=2 passed=True p90=9.09277 tok/s=76.19291702361586 preemptions=0 errors=0
+   students=4 passed=True p90=15.500129999999999 tok/s=98.07035789042571 preemptions=0 errors=0
+   students=8 passed=False p90=31.350949999999997 tok/s=124.87481506095071 preemptions=0 errors=0
+   students=6 passed=True p90=24.418670000000002 tok/s=112.81550066339737 preemptions=0 errors=0
+   students=7 passed=True p90=27.553049999999995 tok/s=127.82476153868265 preemptions=0 errors=0
+== GPU memory still short after 240 s; starting with util 0.44
+== gpu-memory-utilization 0.44 after 245 s (dropcache: 21.9 GiB of files dropped; cuda free 61.4/123.8 GiB)
+{
+ "ckpt_key": "q36a3b-nvfp4-base",
+ "k": 0,
+ "ready": 1,
+ "startup_s": 287.7,
+ "weights_gib": 19.52,
+ "kv_tokens": 1369357.0,
+ "footprint_at_ready_gib": 79.17,
+ "fp4_kernel_lines": [
+  "(EngineCore pid=353538) INFO 10-19 10:00:04 [__init__.py:1136] Using MarlinNvFp4LinearKernel for NVFP4 GEMM",
+  "(EngineCore pid=353538) INFO 10-19 10:00:00 [core.py:123] Initializing a V1 LLM engine (v0.30.0) with config: model='/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/q36a3b-nvfp4-base', speculative_config=None, tokenizer='/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/q36a3b-nvfp4-base', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenize",
+  "(EngineCore pid=353538) INFO 10-19 10:00:04 [nvfp4.py:304] Using 'MARLIN' NvFp4 MoE backend out of potential backends: ['FLASHINFER_TRTLLM', 'FLASHINFER_CUTEDSL', 'FLASHINFER_CUTEDSL_BATCHED', 'FLASHINFER_CUTLASS', 'VLLM_CUTLASS', 'MARLIN', 'HUMMING', 'EMULATION']."
+ ]
+}
+== 2026-10-19T10:31:11-04:00 done rc=0

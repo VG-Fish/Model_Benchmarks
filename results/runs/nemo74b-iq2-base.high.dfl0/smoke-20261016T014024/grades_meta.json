@@ -1,0 +1,44 @@
+{
+  "judge": null,
+  "judge_url": null,
+  "judge_served_root": null,
+  "judge_prompt_version": null,
+  "rules_version": "1.0",
+  "eval_file": "evals/placeholder.jsonl",
+  "eval_sha256": "77916bf0ab9a2234c83b0d6d0f74033b09fb172dcd5f7db49c859d87862481db",
+  "eval_sha256_mismatch": false,
+  "n_records": 8,
+  "n_graded": 8,
+  "n_ungraded": 0,
+  "n_pass": 8,
+  "mean_score": 1.0,
+  "by_method": {
+    "rubric": 5,
+    "numeric": 3
+  },
+  "by_category": {
+    "concept": 1.0,
+    "numeric": 1.0
+  },
+  "missing_items": [
+    "code_01_assignment_in_if",
+    "code_02_volatile_isr",
+    "code_03_int_overflow",
+    "code_04_verilog_latch",
+    "code_05_verilog_blocking_shift",
+    "long_01_rc_handout_partC",
+    "long_02_fsm_handout_reset_yellow",
+    "long_03_motor_handout_supply",
+    "numeric_04_rc_cutoff",
+    "numeric_05_led_resistor",
+    "numeric_06_555_astable",
+    "trouble_01_led_polarity",
+    "trouble_02_breadboard_same_row",
+    "trouble_03_opamp_saturated",
+    "trouble_04_serial_garbage",
+    "trouble_05_fgen_double_amplitude"
+  ],
+  "unknown_questions": [],
+  "forced_mix": false,
+  "graded_at": "20261016T014421"
+}

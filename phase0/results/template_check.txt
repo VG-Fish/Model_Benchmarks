@@ -1,0 +1,32 @@
+== swift27b (ukisai/Swift-1.5-Qwen3.8-27b)
+  default         sys="Reasoning effort is set to xhigh. Please think carefully through the task, validate key as" tail="<|im_start|>assistant\n<think>\n"
+  off             sys="You are a lab TA." tail="<|im_start|>assistant\n<think>\n\n</think>\n\n"
+  low             sys="Reasoning effort is set to low. Keep your thinking brief and focused, moving directly to t" tail="<|im_start|>assistant\n<think>\n"
+  medium          sys="You are a lab TA." tail="<|im_start|>assistant\n<think>\n"
+  xhigh           sys="Reasoning effort is set to xhigh. Please think carefully through the task, validate key as" tail="<|im_start|>assistant\n<think>\n"
+  high(invalid?)  ERROR TemplateError: Unexpected reasoning effort high. Supported types are xhigh (default), medium, and low.
+  ids: </think>=248069 <think>=248068 encode('</think>')=[248069]
+== swift27b-nvfp4-ukisai (ukisai/Swift-1.5-Qwen3.8-27b-NVFP4)
+  default         sys="Reasoning effort is set to xhigh. Please think carefully through the task, validate key as" tail="<|im_start|>assistant\n<think>\n"
+  off             sys="You are a lab TA." tail="<|im_start|>assistant\n<think>\n\n</think>\n\n"
+  low             sys="Reasoning effort is set to low. Keep your thinking brief and focused, moving directly to t" tail="<|im_start|>assistant\n<think>\n"
+  medium          sys="You are a lab TA." tail="<|im_start|>assistant\n<think>\n"
+  xhigh           sys="Reasoning effort is set to xhigh. Please think carefully through the task, validate key as" tail="<|im_start|>assistant\n<think>\n"
+  high(invalid?)  ERROR TemplateError: Unexpected reasoning effort high. Supported types are xhigh (default), medium, and low.
+  ids: </think>=248069 <think>=248068 encode('</think>')=[248069]
+== ornith9b (ukisai/Swift-1.5-Ornith-9B)
+  default         sys="You are a lab TA." tail="<|im_start|>assistant\n<think>\n"
+  off             sys="You are a lab TA." tail="<|im_start|>assistant\n<think>\n\n</think>\n\n"
+  low             sys="You are a lab TA." tail="<|im_start|>assistant\n<think>\n"
+  medium          sys="You are a lab TA." tail="<|im_start|>assistant\n<think>\n"
+  xhigh           sys="You are a lab TA." tail="<|im_start|>assistant\n<think>\n"
+  high(invalid?)  sys="You are a lab TA." tail="<|im_start|>assistant\n<think>\n"
+  ids: </think>=248069 <think>=248068 encode('</think>')=[248069]
+== q36a3b (nvidia/Qwen3.6-35B-A3B-NVFP4)
+  default         sys="You are a lab TA." tail="<|im_start|>assistant\n<think>\n"
+  off             sys="You are a lab TA." tail="<|im_start|>assistant\n<think>\n\n</think>\n\n"
+  low             sys="You are a lab TA." tail="<|im_start|>assistant\n<think>\n"
+  medium          sys="You are a lab TA." tail="<|im_start|>assistant\n<think>\n"
+  xhigh           sys="You are a lab TA." tail="<|im_start|>assistant\n<think>\n"
+  high(invalid?)  sys="You are a lab TA." tail="<|im_start|>assistant\n<think>\n"
+  ids: </think>=248069 <think>=248068 encode('</think>')=[248069]

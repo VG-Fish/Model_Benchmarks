@@ -6,3 +6,96 @@ modelopt 0.47.0 transformers 5.14.1 torch 2.13.0+cu130
 [transformers] The fast path is not available because one of the required library is not installed. Falling back to torch implementation. To install follow https://github.com/fla-org/flash-linear-attention#installation and https://github.com/Dao-AILab/causal-conv1d
 Loading weights:   0%|          | 0/760 [00:00<?, ?it/s]Loading weights:   0%|          | 1/760 [00:04<58:06,  4.59s/it]Loading weights:  14%|█▍        | 107/760 [00:04<00:20, 31.36it/s]Loading weights:  19%|█▊        | 141/760 [00:05<00:16, 36.70it/s]Loading weights:  21%|██▏       | 162/760 [00:05<00:15, 38.70it/s]Loading weights:  23%|██▎       | 177/760 [00:06<00:14, 40.34it/s]Loading weights:  25%|██▍       | 189/760 [00:06<00:13, 41.12it/s]Loading weights:  26%|██▋       | 200/760 [00:06<00:13, 42.18it/s]Loading weights:  27%|██▋       | 208/760 [00:06<00:13, 41.63it/s]Loading weights:  29%|██▉       | 221/760 [00:06<00:10, 50.84it/s]Loading weights:  30%|███       | 230/760 [00:07<00:10, 49.08it/s]Loading weights:  31%|███▏      | 239/760 [00:07<00:10, 48.20it/s]Loading weights:  33%|███▎      | 253/760 [00:07<00:09, 51.36it/s]Loading weights:  34%|███▍      | 260/760 [00:07<00:10, 47.10it/s]Loading weights:  36%|███▌      | 274/760 [00:07<00:08, 59.13it/s]Loading weights:  37%|███▋      | 282/760 [00:08<00:09, 52.58it/s]Loading weights:  38%|███▊      | 292/760 [00:08<00:09, 51.22it/s]Loading weights:  40%|████      | 305/760 [00:08<00:07, 64.18it/s]Loading weights:  41%|████      | 313/760 [00:08<00:09, 44.82it/s]Loading weights:  43%|████▎     | 327/760 [00:08<00:07, 56.96it/s]Loading weights:  44%|████▍     | 335/760 [00:09<00:07, 54.95it/s]Loading weights:  45%|████▌     | 344/760 [00:09<00:06, 60.36it/s]Loading weights:  46%|████▋     | 352/760 [00:09<00:06, 61.21it/s]Loading weights:  47%|████▋     | 359/760 [00:09<00:07, 50.33it/s]Loading weights:  48%|████▊     | 365/760 [00:09<00:09, 42.26it/s]Loading weights:  50%|█████     | 380/760 [00:09<00:06, 57.37it/s]Loading weights:  51%|█████     | 387/760 [00:10<00:07, 51.45it/s]Loading weights:  52%|█████▏    | 398/760 [00:10<00:07, 49.71it/s]Loading weights:  54%|█████▍    | 412/760 [00:10<00:06, 54.04it/s]Loading weights:  55%|█████▌    | 418/760 [00:10<00:07, 45.94it/s]Loading weights:  65%|██████▍   | 491/760 [00:10<00:01, 163.39it/s]Loading weights:  73%|███████▎  | 553/760 [00:10<00:00, 253.10it/s]Loading weights:  81%|████████  | 615/760 [00:11<00:00, 328.86it/s]Loading weights:  90%|████████▉ | 683/760 [00:11<00:00, 411.25it/s]Loading weights:  98%|█████████▊| 745/760 [00:11<00:00, 461.96it/s]Loading weights: 100%|██████████| 760/760 [00:11<00:00, 67.45it/s] 
 [   32.6s] loaded Qwen3_5ForConditionalGeneration in 13.5 s; mem {'node_used_gib': 28.87, 'node_used_peak_gib': 32.7, 'node_used_at_start_gib': 8.78, 'rss_peak_gib': 18.97, 'cuda_alloc_peak_gib': 17.53}
+Registered <class 'transformers.models.qwen3_5.modeling_qwen3_5.Qwen3_5VisionAttention'> to _QuantAttention for KV Cache quantization
+Registered <class 'transformers.models.qwen3_5.modeling_qwen3_5.Qwen3_5Attention'> to _QuantAttention for KV Cache quantization
+Inserted 1408 quantizers
+[  154.3s] calib 64/512 samples, 198143 tokens, 1644 tok/s
+[  271.0s] calib 128/512 samples, 395720 tokens, 1668 tok/s
+[  387.2s] calib 192/512 samples, 592322 tokens, 1676 tok/s
+[  501.1s] calib 256/512 samples, 784703 tokens, 1679 tok/s
+[  596.1s] calib 320/512 samples, 940203 tokens, 1672 tok/s
+[  695.1s] calib 384/512 samples, 1103750 tokens, 1669 tok/s
+[  789.4s] calib 448/512 samples, 1257590 tokens, 1664 tok/s
+[  885.7s] calib 512/512 samples, 1415160 tokens, 1661 tok/s
+[  885.9s] quantized in 853.2 s; mem {'node_used_gib': 29.03, 'node_used_peak_gib': 32.7, 'node_used_at_start_gib': 8.78, 'rss_peak_gib': 18.97, 'cuda_alloc_peak_gib': 18.41}
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv-modelopt/lib/python3.12/site-packages/modelopt/torch/export/unified_export_hf.py:642: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  weight_scaling_factor = torch.tensor(weight_quantizer.amax / weight_quantizer.maxbound)
+Adding MTP layer to quantization_config ignore: mtp*
+Writing model shards:   0%|          | 0/3 [00:00<?, ?it/s]Writing model shards:  33%|███▎      | 1/3 [00:03<00:07,  3.51s/it]Writing model shards:  67%|██████▋   | 2/3 [00:07<00:03,  3.65s/it]Writing model shards: 100%|██████████| 3/3 [00:09<00:00,  2.97s/it]Writing model shards: 100%|██████████| 3/3 [00:09<00:00,  3.14s/it]
+[  898.8s] exported in 12.6 s; mem {'node_used_gib': 34.22, 'node_used_peak_gib': 36.66, 'node_used_at_start_gib': 8.78, 'rss_peak_gib': 18.97, 'cuda_alloc_peak_gib': 18.41}
+[  898.9s] verify: {
+ "mtp_tensors": 15,
+ "mtp_bit_exact": true,
+ "mtp_written_separately": false,
+ "missing_source_tensors": [],
+ "n_missing_source_tensors": 0,
+ "new_tensor_kinds": [
+  "input_scale",
+  "weight_scale",
+  "weight_scale_2"
+ ],
+ "config_restored": [],
+ "quant_algo": "MIXED_PRECISION",
+ "exclude_modules": [
+  "mtp*"
+ ],
+ "layer_formats": {
+  "model.language_model.layers.N.linear_attn.in_proj_qkv FP8": 24,
+  "model.language_model.layers.N.linear_attn.in_proj_z FP8": 24,
+  "model.language_model.layers.N.linear_attn.out_proj FP8": 24,
+  "model.language_model.layers.N.mlp.down_proj NVFP4": 32,
+  "model.language_model.layers.N.mlp.gate_proj NVFP4": 32,
+  "model.language_model.layers.N.mlp.up_proj NVFP4": 32,
+  "model.language_model.layers.N.self_attn.k_proj FP8": 8,
+  "model.language_model.layers.N.self_attn.o_proj FP8": 8,
+  "model.language_model.layers.N.self_attn.q_proj FP8": 8,
+  "model.language_model.layers.N.self_attn.v_proj FP8": 8
+ }
+}
+[  899.0s] done: /scratch/rowdy/gopal21/gb10_sweep/ckpts/ornith9b-nvfp4-base (9.6 GiB), peak node mem 36.7 GiB
+== quant stage 902s, peak node mem 36.7 GiB (sampler, whole node)
+== 2026-10-15T21:42:16-04:00 check ornith9b-nvfp4-base ckpt=/scratch/rowdy/gopal21/gb10_sweep/ckpts/ornith9b-nvfp4-base ref=/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/quant_qlora/nvfp4/results/ref/ornith9b-bf16-base.json (src ukisai/Swift-1.5-Ornith-9B) job=846 node=c002.rowdy.rcac.purdue.edu mtp_k=1
+== gpu-memory-utilization 0.77 (dropcache: 9.6 GiB of files dropped; cuda free 98.5/123.8 GiB)
+== server exited during startup
+(APIServer pid=292538)                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=292538)   File "/opt/python/cpython-3.12.14-linux-aarch64-gnu/lib/python3.12/contextlib.py", line 210, in __aenter__
+(APIServer pid=292538)     return await anext(self.gen)
+(APIServer pid=292538)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=292538)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/entrypoints/launchers/api_server/entry.py", line 58, in build_async_engine_client
+(APIServer pid=292538)     async with build_async_engine_client_from_engine_args(
+(APIServer pid=292538)                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=292538)   File "/opt/python/cpython-3.12.14-linux-aarch64-gnu/lib/python3.12/contextlib.py", line 210, in __aenter__
+(APIServer pid=292538)     return await anext(self.gen)
+(APIServer pid=292538)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=292538)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/entrypoints/launchers/api_server/entry.py", line 94, in build_async_engine_client_from_engine_args
+(APIServer pid=292538)     async_llm = AsyncLLM.from_vllm_config(
+(APIServer pid=292538)                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=292538)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/async_llm.py", line 235, in from_vllm_config
+(APIServer pid=292538)     return cls(
+(APIServer pid=292538)            ^^^^
+(APIServer pid=292538)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/async_llm.py", line 169, in __init__
+(APIServer pid=292538)     self.engine_core = EngineCoreClient.make_async_mp_client(
+(APIServer pid=292538)                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=292538)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(APIServer pid=292538)     return func(*args, **kwargs)
+(APIServer pid=292538)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=292538)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 163, in make_async_mp_client
+(APIServer pid=292538)     return AsyncMPClient(
+(APIServer pid=292538)            ^^^^^^^^^^^^^^
+(APIServer pid=292538)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(APIServer pid=292538)     return func(*args, **kwargs)
+(APIServer pid=292538)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=292538)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 1060, in __init__
+(APIServer pid=292538)     super().__init__(
+(APIServer pid=292538)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 656, in __init__
+(APIServer pid=292538)     with launch_core_engines(
+(APIServer pid=292538)          ^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=292538)   File "/opt/python/cpython-3.12.14-linux-aarch64-gnu/lib/python3.12/contextlib.py", line 144, in __exit__
+(APIServer pid=292538)     next(self.gen)
+(APIServer pid=292538)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/utils.py", line 1240, in launch_core_engines
+(APIServer pid=292538)     wait_for_engine_startup(
+(APIServer pid=292538)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/utils.py", line 1320, in wait_for_engine_startup
+(APIServer pid=292538)     raise RuntimeError(
+(APIServer pid=292538) RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}
+== 2026-10-15T21:45:56-04:00 pipeline done

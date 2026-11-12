@@ -1,0 +1,155 @@
+{
+ "producer": {
+  "name": "modelopt",
+  "version": "0.44.0"
+ },
+ "quant_algo": "MIXED_PRECISION",
+ "kv_cache_quant_algo": "FP8",
+ "group_size": null,
+ "exclude_modules": [
+  "mtp.layers.0*",
+  "mtp*"
+ ],
+ "config_quantization_config": {
+  "config_groups": {
+   "group_0": {
+    "input_activations": {
+     "dynamic": false,
+     "num_bits": 8,
+     "type": "float"
+    },
+    "weights": {
+     "dynamic": false,
+     "num_bits": 8,
+     "type": "float"
+    },
+    "targets": {
+     "model.language_model.layers.N.linear_attn.in_proj_qkv": 30,
+     "model.language_model.layers.N.linear_attn.in_proj_z": 30,
+     "model.language_model.layers.N.linear_attn.out_proj": 30,
+     "model.language_model.layers.N.self_attn.k_proj": 10,
+     "model.language_model.layers.N.self_attn.o_proj": 10,
+     "model.language_model.layers.N.self_attn.q_proj": 10,
+     "model.language_model.layers.N.self_attn.v_proj": 10
+    }
+   },
+   "group_1": {
+    "input_activations": {
+     "dynamic": false,
+     "num_bits": 4,
+     "type": "float",
+     "group_size": 16
+    },
+    "weights": {
+     "dynamic": false,
+     "num_bits": 4,
+     "type": "float",
+     "group_size": 16
+    },
+    "targets": {
+     "lm_head": 1,
+     "model.language_model.layers.N.mlp.experts": 40,
+     "model.language_model.layers.N.mlp.shared_expert.down_proj": 40,
+     "model.language_model.layers.N.mlp.shared_expert.gate_proj": 40,
+     "model.language_model.layers.N.mlp.shared_expert.up_proj": 40
+    }
+   }
+  },
+  "quant_algo": "MIXED_PRECISION",
+  "producer": {
+   "name": "modelopt",
+   "version": "0.37.0"
+  },
+  "quant_method": "modelopt"
+ },
+ "config_ignore": [
+  "mtp.layers.0*",
+  "mtp*"
+ ],
+ "quantized_layers_by_pattern": {
+  "lm_head": {
+   "W4A16_NVFP4/g16": 1
+  },
+  "model.language_model.layers.N.linear_attn.in_proj_qkv": {
+   "FP8": 30
+  },
+  "model.language_model.layers.N.linear_attn.in_proj_z": {
+   "FP8": 30
+  },
+  "model.language_model.layers.N.linear_attn.out_proj": {
+   "FP8": 30
+  },
+  "model.language_model.layers.N.mlp.experts": {
+   "W4A16_NVFP4/g16": 40
+  },
+  "model.language_model.layers.N.mlp.shared_expert.down_proj": {
+   "W4A16_NVFP4/g16": 40
+  },
+  "model.language_model.layers.N.mlp.shared_expert.gate_proj": {
+   "W4A16_NVFP4/g16": 40
+  },
+  "model.language_model.layers.N.mlp.shared_expert.up_proj": {
+   "W4A16_NVFP4/g16": 40
+  },
+  "model.language_model.layers.N.self_attn.k_proj": {
+   "FP8": 10
+  },
+  "model.language_model.layers.N.self_attn.o_proj": {
+   "FP8": 10
+  },
+  "model.language_model.layers.N.self_attn.q_proj": {
+   "FP8": 10
+  },
+  "model.language_model.layers.N.self_attn.v_proj": {
+   "FP8": 10
+  }
+ },
+ "unquantized_weights_by_pattern": {
+  "model.language_model.embed_tokens.weight": 1,
+  "model.language_model.layers.N.input_layernorm.weight": 40,
+  "model.language_model.layers.N.linear_attn.conv1d.weight": 30,
+  "model.language_model.layers.N.linear_attn.in_proj_a.weight": 30,
+  "model.language_model.layers.N.linear_attn.in_proj_b.weight": 30,
+  "model.language_model.layers.N.linear_attn.norm.weight": 30,
+  "model.language_model.layers.N.mlp.gate.weight": 40,
+  "model.language_model.layers.N.mlp.shared_expert_gate.weight": 40,
+  "model.language_model.layers.N.post_attention_layernorm.weight": 40,
+  "model.language_model.layers.N.self_attn.k_norm.weight": 10,
+  "model.language_model.layers.N.self_attn.q_norm.weight": 10,
+  "model.language_model.norm.weight": 1,
+  "model.visual.blocks.N.attn.proj.weight": 27,
+  "model.visual.blocks.N.attn.qkv.weight": 27,
+  "model.visual.blocks.N.mlp.linear_fc1.weight": 27,
+  "model.visual.blocks.N.mlp.linear_fc2.weight": 27,
+  "model.visual.blocks.N.norm1.weight": 27,
+  "model.visual.blocks.N.norm2.weight": 27,
+  "model.visual.merger.linear_fc1.weight": 1,
+  "model.visual.merger.linear_fc2.weight": 1,
+  "model.visual.merger.norm.weight": 1,
+  "model.visual.patch_embed.proj.weight": 1,
+  "model.visual.pos_embed.weight": 1,
+  "mtp.fc.weight": 1,
+  "mtp.layers.N.input_layernorm.weight": 1,
+  "mtp.layers.N.mlp.gate.weight": 1,
+  "mtp.layers.N.mlp.shared_expert.down_proj.weight": 1,
+  "mtp.layers.N.mlp.shared_expert.gate_proj.weight": 1,
+  "mtp.layers.N.mlp.shared_expert.up_proj.weight": 1,
+  "mtp.layers.N.mlp.shared_expert_gate.weight": 1,
+  "mtp.layers.N.post_attention_layernorm.weight": 1,
+  "mtp.layers.N.self_attn.k_norm.weight": 1,
+  "mtp.layers.N.self_attn.k_proj.weight": 1,
+  "mtp.layers.N.self_attn.o_proj.weight": 1,
+  "mtp.layers.N.self_attn.q_norm.weight": 1,
+  "mtp.layers.N.self_attn.q_proj.weight": 1,
+  "mtp.layers.N.self_attn.v_proj.weight": 1,
+  "mtp.norm.weight": 1,
+  "mtp.pre_fc_norm_embedding.weight": 1,
+  "mtp.pre_fc_norm_hidden.weight": 1
+ },
+ "mtp_tensors": 19,
+ "mtp_quantized": [],
+ "mtp_num_hidden_layers": 1,
+ "architectures": [
+  "Qwen3_5MoeForConditionalGeneration"
+ ]
+}

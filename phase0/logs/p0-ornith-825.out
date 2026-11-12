@@ -1,0 +1,100 @@
+== 2026-10-15T01:10:44-04:00 job=825 node=c000.rowdy.rcac.purdue.edu suite=ornith end=2026-10-15T02:25:42-04:00
+== 2026-10-15T01:10:44-04:00 launch k0: HF_HUB_OFFLINE=1 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True ./ctr vllm serve ukisai/Swift-1.5-Ornith-9B --served-model-name ornith9b --host 127.0.0.1 --port 20825 --max-model-len 12288 --language-model-only --kv-cache-memory-bytes 16G --gpu-memory-utilization 0.85 --safetensors-load-strategy eager --no-enable-prefix-caching --reasoning-parser qwen3 --seed 0 
+== 2026-10-15T01:13:45-04:00 k0 ready after 181 s
+  concept_01_floating_input                711 tok  51.9s stop 
+  concept_02_decoupling_cap                1190 tok  87.1s stop 
+  numeric_01_rc_time_constant              509 tok  37.3s stop 
+  numeric_02_noninverting_gain             479 tok  35.1s stop 
+  trouble_01_led_polarity                  1132 tok  82.9s stop 
+  trouble_02_breadboard_same_row           2245 tok  164.6s stop 
+  code_01_assignment_in_if                 3072 tok  225.4s length 
+  code_02_volatile_isr                     3072 tok  225.3s length 
+  long_01_rc_handout_partC                 1792 tok  132.2s stop 
+  long_02_fsm_handout_reset_yellow         414 tok  30.8s stop 
+{"mean_accept_len": null, "draft_accept_rate": null, "per_pos_accept_rate": {}, "drafts": 0}
+  concept_02_decoupling_cap          budget=   32 think_tok=31 usage_rt=31 ans_chars=2137 stop raw_end=True 
+  concept_02_decoupling_cap          budget=  256 think_tok=255 usage_rt=255 ans_chars=1829 stop raw_end=True 
+  numeric_01_rc_time_constant        budget=   32 think_tok=31 usage_rt=31 ans_chars=388 stop raw_end=True 
+  numeric_01_rc_time_constant        budget=  256 think_tok=255 usage_rt=244 ans_chars=320 stop raw_end=True 
+== 2026-10-15T01:36:27-04:00 launch k1: HF_HUB_OFFLINE=1 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True ./ctr vllm serve ukisai/Swift-1.5-Ornith-9B --served-model-name ornith9b --host 127.0.0.1 --port 20825 --max-model-len 12288 --language-model-only --kv-cache-memory-bytes 16G --gpu-memory-utilization 0.85 --safetensors-load-strategy eager --no-enable-prefix-caching --reasoning-parser qwen3 --seed 0 --speculative-config=\{\"method\":\"mtp\"\,\"num_speculative_tokens\":1\} 
+== k1: server exited during startup
+(APIServer pid=275483)            ^^^^
+(APIServer pid=275483)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/async_llm.py", line 169, in __init__
+(APIServer pid=275483)     self.engine_core = EngineCoreClient.make_async_mp_client(
+(APIServer pid=275483)                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=275483)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(APIServer pid=275483)     return func(*args, **kwargs)
+(APIServer pid=275483)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=275483)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 163, in make_async_mp_client
+(APIServer pid=275483)     return AsyncMPClient(
+(APIServer pid=275483)            ^^^^^^^^^^^^^^
+(APIServer pid=275483)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(APIServer pid=275483)     return func(*args, **kwargs)
+(APIServer pid=275483)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=275483)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 1060, in __init__
+(APIServer pid=275483)     super().__init__(
+(APIServer pid=275483)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 656, in __init__
+(APIServer pid=275483)     with launch_core_engines(
+(APIServer pid=275483)          ^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=275483)   File "/opt/python/cpython-3.12.14-linux-aarch64-gnu/lib/python3.12/contextlib.py", line 144, in __exit__
+(APIServer pid=275483)     next(self.gen)
+(APIServer pid=275483)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/utils.py", line 1240, in launch_core_engines
+(APIServer pid=275483)     wait_for_engine_startup(
+(APIServer pid=275483)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/utils.py", line 1320, in wait_for_engine_startup
+(APIServer pid=275483)     raise RuntimeError(
+(APIServer pid=275483) RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}
+== 2026-10-15T01:37:31-04:00 launch k2: HF_HUB_OFFLINE=1 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True ./ctr vllm serve ukisai/Swift-1.5-Ornith-9B --served-model-name ornith9b --host 127.0.0.1 --port 20825 --max-model-len 12288 --language-model-only --kv-cache-memory-bytes 16G --gpu-memory-utilization 0.85 --safetensors-load-strategy eager --no-enable-prefix-caching --reasoning-parser qwen3 --seed 0 --speculative-config=\{\"method\":\"mtp\"\,\"num_speculative_tokens\":2\} 
+== k2: server exited during startup
+(APIServer pid=276050)            ^^^^
+(APIServer pid=276050)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/async_llm.py", line 169, in __init__
+(APIServer pid=276050)     self.engine_core = EngineCoreClient.make_async_mp_client(
+(APIServer pid=276050)                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=276050)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(APIServer pid=276050)     return func(*args, **kwargs)
+(APIServer pid=276050)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=276050)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 163, in make_async_mp_client
+(APIServer pid=276050)     return AsyncMPClient(
+(APIServer pid=276050)            ^^^^^^^^^^^^^^
+(APIServer pid=276050)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(APIServer pid=276050)     return func(*args, **kwargs)
+(APIServer pid=276050)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=276050)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 1060, in __init__
+(APIServer pid=276050)     super().__init__(
+(APIServer pid=276050)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 656, in __init__
+(APIServer pid=276050)     with launch_core_engines(
+(APIServer pid=276050)          ^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=276050)   File "/opt/python/cpython-3.12.14-linux-aarch64-gnu/lib/python3.12/contextlib.py", line 144, in __exit__
+(APIServer pid=276050)     next(self.gen)
+(APIServer pid=276050)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/utils.py", line 1240, in launch_core_engines
+(APIServer pid=276050)     wait_for_engine_startup(
+(APIServer pid=276050)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/utils.py", line 1320, in wait_for_engine_startup
+(APIServer pid=276050)     raise RuntimeError(
+(APIServer pid=276050) RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}
+== 2026-10-15T01:38:16-04:00 launch k3: HF_HUB_OFFLINE=1 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True ./ctr vllm serve ukisai/Swift-1.5-Ornith-9B --served-model-name ornith9b --host 127.0.0.1 --port 20825 --max-model-len 12288 --language-model-only --kv-cache-memory-bytes 16G --gpu-memory-utilization 0.85 --safetensors-load-strategy eager --no-enable-prefix-caching --reasoning-parser qwen3 --seed 0 --speculative-config=\{\"method\":\"mtp\"\,\"num_speculative_tokens\":3\} 
+== k3: server exited during startup
+(APIServer pid=276463)            ^^^^
+(APIServer pid=276463)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/async_llm.py", line 169, in __init__
+(APIServer pid=276463)     self.engine_core = EngineCoreClient.make_async_mp_client(
+(APIServer pid=276463)                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=276463)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(APIServer pid=276463)     return func(*args, **kwargs)
+(APIServer pid=276463)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=276463)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 163, in make_async_mp_client
+(APIServer pid=276463)     return AsyncMPClient(
+(APIServer pid=276463)            ^^^^^^^^^^^^^^
+(APIServer pid=276463)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/tracing/otel.py", line 178, in sync_wrapper
+(APIServer pid=276463)     return func(*args, **kwargs)
+(APIServer pid=276463)            ^^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=276463)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 1060, in __init__
+(APIServer pid=276463)     super().__init__(
+(APIServer pid=276463)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 656, in __init__
+(APIServer pid=276463)     with launch_core_engines(
+(APIServer pid=276463)          ^^^^^^^^^^^^^^^^^^^^
+(APIServer pid=276463)   File "/opt/python/cpython-3.12.14-linux-aarch64-gnu/lib/python3.12/contextlib.py", line 144, in __exit__
+(APIServer pid=276463)     next(self.gen)
+(APIServer pid=276463)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/utils.py", line 1240, in launch_core_engines
+(APIServer pid=276463)     wait_for_engine_startup(
+(APIServer pid=276463)   File "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/.venv/lib/python3.12/site-packages/vllm/v1/engine/utils.py", line 1320, in wait_for_engine_startup
+(APIServer pid=276463)     raise RuntimeError(
+(APIServer pid=276463) RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}
+== 2026-10-15T01:39:04-04:00 done

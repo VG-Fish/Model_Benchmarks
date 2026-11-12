@@ -1,0 +1,9 @@
+== 2026-10-15T01:03:31-04:00 start ukisai/Swift-1.5-Qwen3.8-27b-NVFP4
+Fetching 23 files:   0%|          | 0/23 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 23 files:  22%|██▏       | 5/23 [00:00<00:00, 49.17it/s]Fetching 23 files:  43%|████▎     | 10/23 [00:00<00:00, 29.88it/s]Fetching 23 files:  65%|██████▌   | 15/23 [00:00<00:00, 30.59it/s]Fetching 23 files:  83%|████████▎ | 19/23 [00:08<00:02,  1.38it/s]Fetching 23 files:  96%|█████████▌| 22/23 [00:16<00:01,  1.19s/it]Fetching 23 files: 100%|██████████| 23/23 [00:16<00:00,  1.43it/s]
+== 2026-10-15T01:03:49-04:00 ok ukisai/Swift-1.5-Qwen3.8-27b-NVFP4
+== 2026-10-15T01:03:49-04:00 start nvidia/Qwen3.6-35B-A3B-NVFP4
+Fetching 17 files:   0%|          | 0/17 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 17 files:  18%|█▊        | 3/17 [00:00<00:00, 29.82it/s]Fetching 17 files:  59%|█████▉    | 10/17 [00:00<00:00, 31.86it/s]Fetching 17 files:  82%|████████▏ | 14/17 [00:01<00:00,  9.22it/s]Fetching 17 files:  94%|█████████▍| 16/17 [00:19<00:02,  2.04s/it]Fetching 17 files: 100%|██████████| 17/17 [00:19<00:00,  1.78s/it]Fetching 17 files: 100%|██████████| 17/17 [00:19<00:00,  1.15s/it]
+== 2026-10-15T01:04:10-04:00 ok nvidia/Qwen3.6-35B-A3B-NVFP4
+== 2026-10-15T01:04:10-04:00 all done

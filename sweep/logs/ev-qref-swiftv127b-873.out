@@ -1,0 +1,15 @@
+== gpu-memory-utilization 0.85 after 7 s (dropcache: 51.8 GiB of files dropped; cuda free 118.5/123.8 GiB)
+== 2026-10-18T18:39:42-04:00 ready=1 startup_s=307.285
+{"run_dir": "/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swiftv127b-bf16-base.off.mtp0/eval-20261018T223944026329", "complete": true, "n_errors": 0, "score": 1.0, "p90_total_s": 115.2136, "grade_error": null}
+== GPU memory still short after 240 s; starting with util 0.30
+== gpu-memory-utilization 0.30 after 244 s (dropcache: 51.8 GiB of files dropped; cuda free 32.6/123.8 GiB)
+{
+ "ckpt_key": "swiftv127b-bf16-ref",
+ "k": 0,
+ "ready": 1,
+ "startup_s": 307.3,
+ "weights_gib": 50.22,
+ "kv_tokens": 456021.0,
+ "footprint_at_ready_gib": 90.12,
+ "fp4_kernel_lines": []
+}

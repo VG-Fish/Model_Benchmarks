@@ -1,0 +1,57 @@
+== gpu-memory-utilization 0.85 after 8 s (dropcache: 18.0 GiB of files dropped; cuda free 118.5/123.8 GiB)
+== 2026-10-18T18:36:21-04:00 job=874 node=c000.rowdy.rcac.purdue.edu key=ornith9b-bf16-base k=0 tools=0 port=20874
+== job end 2026-10-18T21:36:09-04:00
+HF_HUB_OFFLINE=1 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True ./ctr vllm serve /scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/ornith9b-bf16-base --served-model-name ornith9b-bf16-base --host 127.0.0.1 --port 20874 --max-model-len 16384 --language-model-only --kv-cache-memory-bytes 32G --safetensors-load-strategy eager --no-enable-prefix-caching --seed 0 --gpu-memory-utilization 0.85 --reasoning-parser qwen3 
+== 2026-10-18T18:39:25-04:00 ready=1 startup_s=179.385
+== ornith9b-bf16-base.off.mtp0 smoke: 1 questions x 1 seed(s), conc 8, greedy, extras {"chat_template_kwargs": {"enable_thinking": false}} -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.off.mtp0/smoke-20261018T223928607498
+   warm-up 8 requests in 37.6 s, 0 errors
+   done 1/1 in 15 s, 0 errors | p90 total 14.9485 s, think mean 0.0, cap hits 0.0, accept len None, mem 59.72 GiB, score 1.0
+== ornith9b-bf16-base.low.mtp0 smoke: 1 questions x 1 seed(s), conc 8, greedy, extras {"thinking_token_budget": 248, "chat_template_kwargs": {"enable_thinking": true}} -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.low.mtp0/smoke-20261018T224021788701
+   warm-up 8 requests in 52.8 s, 0 errors
+   done 1/1 in 22 s, 0 errors | p90 total 21.6328 s, think mean 169.0, cap hits 0.0, accept len None, mem 59.65 GiB, score 1.0
+== ornith9b-bf16-base.medium.mtp0 smoke: 1 questions x 1 seed(s), conc 8, greedy, extras {"thinking_token_budget": 320, "chat_template_kwargs": {"enable_thinking": true}} -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.medium.mtp0/smoke-20261018T224136876121
+   warm-up 8 requests in 60.1 s, 0 errors
+   done 1/1 in 22 s, 0 errors | p90 total 21.6439 s, think mean 169.0, cap hits 0.0, accept len None, mem 59.61 GiB, score 1.0
+== ornith9b-bf16-base.high.mtp0 smoke: 1 questions x 1 seed(s), conc 8, greedy, extras {"thinking_token_budget": 4096, "chat_template_kwargs": {"enable_thinking": true}} -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.high.mtp0/smoke-20261018T224259535118
+   warm-up 8 requests in 68.0 s, 0 errors
+   done 1/1 in 22 s, 0 errors | p90 total 21.6463 s, think mean 169.0, cap hits 0.0, accept len None, mem 58.03 GiB, score 1.0
+== runs:
+/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.off.mtp0/smoke-20261018T223928607498
+/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.low.mtp0/smoke-20261018T224021788701
+/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.medium.mtp0/smoke-20261018T224136876121
+/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/ornith9b-bf16-base.high.mtp0/smoke-20261018T224259535118
+== ornith9b-bf16-base.off.mtp0: stress N=2, 50 questions -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/stress/ornith9b-bf16-base.off.mtp0/20261018T224433
+   students=1 passed=True p90=14.88639 tok/s=13.628688286574123 preemptions=0 errors=0
+   students=2 passed=True p90=19.676720000000003 tok/s=23.9643451929707 preemptions=0 errors=0
+   students=4 passed=True p90=21.28595 tok/s=45.61023178160376 preemptions=0 errors=0
+   students=8 passed=True p90=21.3034 tok/s=77.84331833563364 preemptions=0 errors=0
+   students=16 passed=True p90=21.36938 tok/s=152.8328978826203 preemptions=0 errors=0
+   students=32 passed=True p90=28.43599 tok/s=264.83421348243377 preemptions=0 errors=0
+   students=64 passed=False p90=35.90728 tok/s=450.5517249033815 preemptions=0 errors=0
+   students=48 passed=False p90=32.701 tok/s=348.0696487018374 preemptions=0 errors=0
+   students=40 passed=False p90=30.306369999999994 tok/s=328.16962995421744 preemptions=0 errors=0
+   students=36 passed=True p90=28.81241 tok/s=289.0544410553455 preemptions=0 errors=0
+   students=38 passed=True p90=29.89975 tok/s=137.66898354831673 preemptions=0 errors=0
+   students=39 passed=False p90=30.29096 tok/s=180.57487459730768 preemptions=0 errors=0
+== ornith9b-bf16-base.low.mtp0: stress N=2, 50 questions -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/stress/ornith9b-bf16-base.low.mtp0/20261018T230632
+   students=1 passed=True p90=21.63923 tok/s=13.653653446658577 preemptions=0 errors=0
+   students=2 passed=False p90=31.141000000000002 tok/s=26.4546289305292 preemptions=0 errors=0
+== ornith9b-bf16-base.medium.mtp0: stress N=2, 50 questions -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/stress/ornith9b-bf16-base.medium.mtp0/20261018T230918
+   students=1 passed=True p90=21.61162 tok/s=13.66440996153882 preemptions=0 errors=0
+   students=2 passed=False p90=36.09695 tok/s=28.843277503965776 preemptions=0 errors=0
+== ornith9b-bf16-base.high.mtp0: stress N=2, 50 questions -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/stress/ornith9b-bf16-base.high.mtp0/20261018T231208
+   students=1 passed=True p90=21.627760000000002 tok/s=13.658119969289523 preemptions=0 errors=0
+   students=2 passed=False p90=36.09128 tok/s=28.84247297675717 preemptions=0 errors=0
+== GPU memory still short after 240 s; starting with util 0.48
+== gpu-memory-utilization 0.48 after 243 s (dropcache: 18.0 GiB of files dropped; cuda free 65.6/123.8 GiB)
+{
+ "ckpt_key": "ornith9b-bf16-base",
+ "k": 0,
+ "ready": 1,
+ "startup_s": 179.4,
+ "weights_gib": 16.8,
+ "kv_tokens": 929206.0,
+ "footprint_at_ready_gib": 61.18,
+ "fp4_kernel_lines": []
+}
+== 2026-10-18T19:19:07-04:00 done rc=0

@@ -1,0 +1,20 @@
+== 2026-10-15T21:25:59-04:00 job=845 node=c000.rowdy.rcac.purdue.edu suite=swift27b end=2026-10-15T22:55:57-04:00
+== 2026-10-15T21:25:59-04:00 launch marlin_k0: HF_HUB_OFFLINE=1 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True ./ctr vllm serve ukisai/Swift-1.5-Qwen3.8-27b-NVFP4 --served-model-name swift27b-nvfp4-ukisai --host 127.0.0.1 --port 20845 --max-model-len 12288 --language-model-only --kv-cache-memory-bytes 16G --gpu-memory-utilization 0.75 --safetensors-load-strategy eager --no-enable-prefix-caching --reasoning-parser qwen3 --seed 0 --kernel-config \{\"linear_backend_per_quant\":\{\"nvfp4_w4a4\":\"marlin\"\}\} 
+== 2026-10-15T21:30:01-04:00 marlin_k0 ready after 242 s
+[calibrate] ctx2k: 3.97 chars/token -> 2085 prompt tokens (mean of 3)
+[swift27b-nvfp4-ukisai-marlin] warmup x2
+[swift27b-nvfp4-ukisai-marlin] closed ctx2k conc=1 n=6
+    -> 0.046 req/s
+run f82218ea complete, ~6 queries -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/phase0/runs/swift27b-845/marlin_k0/perf_marlin.csv
+[calibrate] ctx2k: 3.97 chars/token -> 2085 prompt tokens (mean of 3)
+[swift27b-nvfp4-ukisai-marlin] closed ctx2k conc=8 n=16
+    -> 0.219 req/s
+run 4578663c complete, ~16 queries -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/phase0/runs/swift27b-845/marlin_k0/perf_marlin.csv
+== 2026-10-15T21:37:58-04:00 server stopped; MemAvailable 75 GiB
+== after pkill -9 vllm: MemAvailable 75 GiB
+== k1: skipped, memory not released by the previous launch
+== k2: skipped, memory not released by the previous launch
+== k3: skipped, memory not released by the previous launch
+== 2026-10-15T21:38:28-04:00 done
+== 2026-10-15T21:42:32-04:00 server stopped; MemAvailable 75 GiB
+== after pkill -9 vllm: MemAvailable 75 GiB

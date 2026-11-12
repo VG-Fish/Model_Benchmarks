@@ -1,0 +1,59 @@
+== gpu-memory-utilization 0.85 after 8 s (dropcache: 51.8 GiB of files dropped; cuda free 118.6/123.8 GiB)
+== 2026-10-18T19:10:56-04:00 job=879 node=c002.rowdy.rcac.purdue.edu key=swift27b-bf16-base k=0 tools=0 port=20879
+== job end 2026-10-18T22:10:44-04:00
+HF_HUB_OFFLINE=1 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True ./ctr vllm serve /scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/swift27b-bf16-base --served-model-name swift27b-bf16-base --host 127.0.0.1 --port 20879 --max-model-len 16384 --language-model-only --kv-cache-memory-bytes 32G --safetensors-load-strategy eager --no-enable-prefix-caching --seed 0 --gpu-memory-utilization 0.85 --reasoning-parser qwen3 
+== 2026-10-18T19:16:07-04:00 ready=1 startup_s=306.213
+== swift27b-bf16-base.off.mtp0 mtpcheck: 50 questions x 1 seed(s), conc 8, greedy, extras {"chat_template_kwargs": {"enable_thinking": false}} -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.off.mtp0/mtpcheck-20261018T231609984164
+   warm-up 8 requests in 169.9 s, 0 errors
+   done 50/50 in 537 s, 0 errors | p90 total 112.3102 s, think mean 0.0, cap hits 0.0, accept len None, mem 90.12 GiB, score 0.96
+== swift27b-bf16-base.low.mtp0 mtpcheck: 50 questions x 1 seed(s), conc 8, greedy, extras {"thinking_token_budget": 4096, "chat_template_kwargs": {"enable_thinking": true, "reasoning_effort": "low"}} -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.low.mtp0/mtpcheck-20261018T232758023608
+   warm-up 8 requests in 135.3 s, 0 errors
+   done 50/50 in 755 s, 0 errors | p90 total 147.9969 s, think mean 266.6, cap hits 0.0, accept len None, mem 90.54 GiB, score 0.98
+== swift27b-bf16-base.medium.mtp0 mtpcheck: 50 questions x 1 seed(s), conc 8, greedy, extras {"thinking_token_budget": 4096, "chat_template_kwargs": {"enable_thinking": true, "reasoning_effort": "medium"}} -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.medium.mtp0/mtpcheck-20261018T234249237360
+   warm-up 8 requests in 191.3 s, 0 errors
+   done 50/50 in 1035 s, 0 errors | p90 total 190.5951 s, think mean 355.4, cap hits 0.0, accept len None, mem 90.12 GiB, score 1.0
+== swift27b-bf16-base.high.mtp0 mtpcheck: 50 questions x 1 seed(s), conc 8, greedy, extras {"thinking_token_budget": 4096, "chat_template_kwargs": {"enable_thinking": true, "reasoning_effort": "xhigh"}} -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.high.mtp0/mtpcheck-20261019T000316806530
+   warm-up 8 requests in 125.1 s, 0 errors
+   done 50/50 in 529 s, 0 errors | p90 total 101.7028 s, think mean 217.4, cap hits 0.0, accept len None, mem 90.15 GiB, score 0.96
+== swift27b-bf16-base.off.mtp0 eval: 72 questions x 1 seed(s), conc 8, greedy, extras {"chat_template_kwargs": {"enable_thinking": false}} -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.off.mtp0/eval-20261019T001412504434
+   warm-up 8 requests in 175.8 s, 0 errors
+   done 72/72 in 793 s, 0 errors | p90 total 112.8273 s, think mean 0.0, cap hits 0.0, accept len None, mem 90.52 GiB, score 0.9722
+== swift27b-bf16-base.low.mtp0 eval: 72 questions x 1 seed(s), conc 8, greedy, extras {"thinking_token_budget": 4096, "chat_template_kwargs": {"enable_thinking": true, "reasoning_effort": "low"}} -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.low.mtp0/eval-20261019T003023029566
+   warm-up 8 requests in 146.7 s, 0 errors
+   done 72/72 in 1054 s, 0 errors | p90 total 153.154 s, think mean 278.5, cap hits 0.0, accept len None, mem 90.61 GiB, score 0.9861
+== swift27b-bf16-base.medium.mtp0 eval: 72 questions x 1 seed(s), conc 8, greedy, extras {"thinking_token_budget": 4096, "chat_template_kwargs": {"enable_thinking": true, "reasoning_effort": "medium"}} -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.medium.mtp0/eval-20261019T005024659702
+   warm-up 8 requests in 191.3 s, 0 errors
+   done 72/72 in 1352 s, 0 errors | p90 total 190.5809 s, think mean 366.7, cap hits 0.0, accept len None, mem 90.84 GiB, score 1.0
+== swift27b-bf16-base.high.mtp0 eval: 72 questions x 1 seed(s), conc 8, greedy, extras {"thinking_token_budget": 4096, "chat_template_kwargs": {"enable_thinking": true, "reasoning_effort": "xhigh"}} -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.high.mtp0/eval-20261019T011609317891
+   warm-up 8 requests in 124.8 s, 0 errors
+   done 72/72 in 785 s, 0 errors | p90 total 107.1286 s, think mean 223.8, cap hits 0.0, accept len None, mem 91.08 GiB, score 0.9722
+== runs:
+/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.off.mtp0/mtpcheck-20261018T231609984164
+/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.low.mtp0/mtpcheck-20261018T232758023608
+/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.medium.mtp0/mtpcheck-20261018T234249237360
+/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.high.mtp0/mtpcheck-20261019T000316806530
+/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.off.mtp0/eval-20261019T001412504434
+/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.low.mtp0/eval-20261019T003023029566
+/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.medium.mtp0/eval-20261019T005024659702
+/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-bf16-base.high.mtp0/eval-20261019T011609317891
+== swift27b-bf16-base.off.mtp0: stress N=2, 50 questions -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/stress/swift27b-bf16-base.off.mtp0/20261019T013123
+   students=1 passed=False p90=63.31513 tok/s=4.790673197737396 preemptions=0 errors=0
+== swift27b-bf16-base.low.mtp0: stress N=2, 50 questions -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/stress/swift27b-bf16-base.low.mtp0/20261019T013357
+   students=1 passed=False p90=73.07586 tok/s=4.792697310864737 preemptions=0 errors=0
+== swift27b-bf16-base.medium.mtp0: stress N=2, 50 questions -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/stress/swift27b-bf16-base.medium.mtp0/20261019T013702
+   students=1 passed=False p90=86.57269 tok/s=4.798853239609407 preemptions=0 errors=0
+== swift27b-bf16-base.high.mtp0: stress N=2, 50 questions -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/stress/swift27b-bf16-base.high.mtp0/20261019T014053
+   students=1 passed=False p90=44.6275 tok/s=4.774963654115539 preemptions=0 errors=0
+== GPU memory still short after 240 s; starting with util 0.30
+== gpu-memory-utilization 0.30 after 245 s (dropcache: 51.8 GiB of files dropped; cuda free 32.1/123.8 GiB)
+{
+ "ckpt_key": "swift27b-bf16-base",
+ "k": 0,
+ "ready": 1,
+ "startup_s": 306.2,
+ "weights_gib": 50.22,
+ "kv_tokens": 456021.0,
+ "footprint_at_ready_gib": 89.82,
+ "fp4_kernel_lines": []
+}
+== 2026-10-18T21:46:55-04:00 done rc=0

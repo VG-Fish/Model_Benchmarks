@@ -1,0 +1,3 @@
+/dev/fd/63: line 1: syntax error near unexpected token `('
+/dev/fd/63: line 1: `[registry] skipping /scratch/rowdy/gopal21/gb10_sweep/ckpts/ornith9b-nvfp4-smoke: bad checkpoint key 'ornith9b-nvfp4-smoke': train 'smoke' not in ('base', 'qlora', 'distil', 'lora64', 'pref', 'qad', 'max')'
+== cannot resolve ornith9b-bf16-base

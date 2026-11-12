@@ -1,0 +1,31 @@
+== gpu-memory-utilization 0.85 after 7 s (dropcache: 22.5 GiB of files dropped; cuda free 118.5/123.8 GiB)
+== nemo74b-iq2-base.off.dfl0 eval: 72 q, conc 8, greedy, extras {"chat_template_kwargs": {"enable_thinking": false}} -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/nemo74b-iq2-base.off.dfl0/eval-20261018T214846366267
+   warm-up 8 in 38.5 s, 0 errors
+   done 72/72 in 69 s, 0 err | p50/p90 total 7.1283/11.1749 s, think mean 0.0 p90 0.0, cap hits 0.0, accept None, gen 119.53 tok/s, mem 63.71 GiB, score 0.9861
+== runs:
+/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/nemo74b-iq2-base.off.dfl0/eval-20261018T214846366267
+== nemo74b-iq2-base.high.dfl0 pilot: 30 q, conc 8, greedy, extras {"chat_template_kwargs": {"enable_thinking": true}, "thinking_token_budget": 4096} -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/nemo74b-iq2-base.high.dfl0/pilot-20261018T215037298285
+   warm-up 8 in 47.3 s, 0 errors
+   done 30/30 in 174 s, 0 err | p50/p90 total 34.0961/61.5596 s, think mean 611.8 p90 1001.6, cap hits 0.0, accept None, gen 128.29 tok/s, mem 63.35 GiB, score 1.0
+== runs:
+/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/nemo74b-iq2-base.high.dfl0/pilot-20261018T215037298285
+== nemo74b-iq2-base.low.dfl0 eval: 72 q, conc 8, greedy, extras {"chat_template_kwargs": {"enable_thinking": true}, "thinking_token_budget": 303} -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/nemo74b-iq2-base.low.dfl0/eval-20261018T215424560444
+   warm-up 8 in 32.6 s, 0 errors
+   done 72/72 in 215 s, 0 err | p50/p90 total 23.5304/26.1311 s, think mean 291.7 p90 302.0, cap hits 0.0, accept None, gen 141.95 tok/s, mem 62.77 GiB, score 0.9861
+== runs:
+/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/nemo74b-iq2-base.low.dfl0/eval-20261018T215424560444
+== nemo74b-iq2-base.medium.dfl0 eval: 72 q, conc 8, greedy, extras {"chat_template_kwargs": {"enable_thinking": true, "medium_effort": true}, "thinking_token_budget": 4096} -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/nemo74b-iq2-base.medium.dfl0/eval-20261018T215836568337
+   warm-up 8 in 28.5 s, 0 errors
+   done 72/72 in 210 s, 0 err | p50/p90 total 16.1787/32.3812 s, think mean 248.5 p90 407.2, cap hits 0.0, accept None, gen 124.55 tok/s, mem 62.52 GiB, score 0.9861
+== nemo74b-iq2-base.high.dfl0 eval: 72 q, conc 8, greedy, extras {"chat_template_kwargs": {"enable_thinking": true}, "thinking_token_budget": 4096} -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/nemo74b-iq2-base.high.dfl0/eval-20261018T220235640659
+   warm-up 8 in 47.3 s, 0 errors
+   done 72/72 in 422 s, 0 err | p50/p90 total 31.7449/72.8808 s, think mean 669.4 p90 1238.6, cap hits 0.0139, accept None, gen 136.86 tok/s, mem 62.35 GiB, score 1.0
+== runs:
+/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/nemo74b-iq2-base.medium.dfl0/eval-20261018T215836568337
+/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/nemo74b-iq2-base.high.dfl0/eval-20261018T220235640659
+nemo74b-iq2-base.off.dfl0 71 /72 /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/nemo74b-iq2-base.off.dfl0/eval-20261018T214846366267
+nemo74b-iq2-base.low.dfl0 71 /72 /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/nemo74b-iq2-base.low.dfl0/eval-20261018T215424560444
+nemo74b-iq2-base.high.dfl0 72 /72 /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/nemo74b-iq2-base.high.dfl0/eval-20261018T220235640659
+nemo74b-iq2-base.medium.dfl0 71 /72 /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/nemo74b-iq2-base.medium.dfl0/eval-20261018T215836568337
+== Nemotron ECE2k7 complete job=865
+/var/spool/slurm/job00865/slurm_script: line 46: 266241 Bus error               (core dumped) ./ctr-nightly vllm serve "${ARGS[@]}" < /dev/null > "$D/vllm_server.log" 2>&1

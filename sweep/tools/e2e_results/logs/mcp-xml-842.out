@@ -1,0 +1,24 @@
+[registry] skipping /scratch/rowdy/gopal21/gb10_sweep/ckpts/ornith9b-nvfp4-smoke: bad checkpoint key 'ornith9b-nvfp4-smoke': train 'smoke' not in ('base', 'qlora', 'distil', 'lora64', 'pref', 'qad', 'max')
+[registry] skipping /scratch/rowdy/gopal21/gb10_sweep/ckpts/ornith9b-nvfp4-smoke: bad checkpoint key 'ornith9b-nvfp4-smoke': train 'smoke' not in ('base', 'qlora', 'distil', 'lora64', 'pref', 'qad', 'max')
+== 2026-10-15T21:19:19-04:00 job=842 node=c002.rowdy.rcac.purdue.edu key=ornith9b-bf16-base k=0 tools=1 port=20842
+== job end 2026-10-15T21:49:16-04:00
+HF_HUB_OFFLINE=1 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True ./ctr vllm serve ukisai/Swift-1.5-Ornith-9B --served-model-name ornith9b-bf16-base --host 127.0.0.1 --port 20842 --max-model-len 16384 --language-model-only --kv-cache-memory-bytes 32G --gpu-memory-utilization 0.85 --safetensors-load-strategy eager --no-enable-prefix-caching --seed 0 --reasoning-parser qwen3 --enable-auto-tool-choice --tool-call-parser qwen3_xml 
+== 2026-10-15T21:22:13-04:00 ready=1 startup_s=169.215
+== 2026-10-15T21:22:13-04:00 pass tools_off_qwen3_xml
+{"tag": "tools_off_qwen3_xml", "n": 8, "accuracy": 1.0, "tool_calls_per_q": 1.25, "tool_errors": 0, "tool_time_s_mean": 0.009, "tool_rtt_s_mean": 0.0073, "tool_share_of_total": 0.0003, "total_s_p50": 27.43, "total_s_max": 36.83, "ttfa_s_p50": 6.89, "rounds_mean": 2.25, "think_mean": 0, "answer_tokens_mean": 363, "errors": 0, "hit_cap": 0, "unparsed_tool_markup": 0, "tools_used": ["calculate"]}
+{
+ "a": "sweep/tools/e2e_results/837/tools_off_r1.jsonl",
+ "b": "sweep/tools/e2e_results/842/tools_off_qwen3_xml.jsonl",
+ "n": 8,
+ "identical_answers": 4,
+ "identical_tool_logs": 5,
+ "diffs": [
+  "e2e-bridge: answer_same=False tool_log_same=False",
+  "e2e-cap-energy: answer_same=False tool_log_same=False",
+  "e2e-opamp-db: answer_same=False tool_log_same=False",
+  "e2e-rc-charge: answer_same=False tool_log_same=True"
+ ]
+}
+(APIServer pid=287964) INFO 10-15 21:19:46 [api_utils.py:286] non-default args: {'model_tag': 'ukisai/Swift-1.5-Ornith-9B', 'enable_auto_tool_choice': True, 'tool_call_parser': 'qwen3_xml', 'host': '127.0.0.1', 'port': 20842, 'model': 'ukisai/Swift-1
+(APIServer pid=287964) INFO 10-15 21:22:12 [parser_manager.py:36] "auto" tool choice has been enabled.
+== 2026-10-15T21:26:17-04:00 done

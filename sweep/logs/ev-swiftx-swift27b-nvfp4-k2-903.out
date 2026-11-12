@@ -1,0 +1,73 @@
+== gpu-memory-utilization 0.85 after 7 s (dropcache: 20.4 GiB of files dropped; cuda free 118.4/123.8 GiB)
+== 2026-10-19T02:23:25-04:00 job=903 node=c004.rowdy.rcac.purdue.edu key=swift27b-nvfp4-base-ukisai k=2 tools=0 port=20903
+== job end 2026-10-19T05:23:14-04:00
+HF_HUB_OFFLINE=1 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True ./ctr vllm serve /scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/swift27b-nvfp4-base-ukisai --served-model-name swift27b-nvfp4-base-ukisai --host 127.0.0.1 --port 20903 --max-model-len 16384 --language-model-only --kv-cache-memory-bytes 32G --safetensors-load-strategy eager --no-enable-prefix-caching --seed 0 --gpu-memory-utilization 0.85 --reasoning-parser qwen3 --speculative-config \{\"method\":\"mtp\"\,\"num_speculative_tokens\":2\} 
+== 2026-10-19T02:30:18-04:00 ready=1 startup_s=407.742
+== swift27b-nvfp4-base-ukisai.off.mtp2 mtpcheck: 50 questions x 1 seed(s), conc 8, greedy, extras {"chat_template_kwargs": {"enable_thinking": false}} -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.off.mtp2/mtpcheck-20261019T063021237177
+   warm-up 8 requests in 33.5 s, 0 errors
+   done 50/50 in 101 s, 0 errors | p90 total 20.6658 s, think mean 0.0, cap hits 0.0, accept len 2.7166, mem 66.87 GiB, score 0.98
+== swift27b-nvfp4-base-ukisai.low.mtp2 mtpcheck: 50 questions x 1 seed(s), conc 8, greedy, extras {"thinking_token_budget": 4096, "chat_template_kwargs": {"enable_thinking": true, "reasoning_effort": "low"}} -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.low.mtp2/mtpcheck-20261019T063236984740
+   warm-up 8 requests in 29.0 s, 0 errors
+   done 50/50 in 151 s, 0 errors | p90 total 31.8879 s, think mean 281.1, cap hits 0.0, accept len 2.6605, mem 66.8 GiB, score 0.98
+== swift27b-nvfp4-base-ukisai.medium.mtp2 mtpcheck: 50 questions x 1 seed(s), conc 8, greedy, extras {"thinking_token_budget": 4096, "chat_template_kwargs": {"enable_thinking": true, "reasoning_effort": "medium"}} -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.medium.mtp2/mtpcheck-20261019T063537925686
+   warm-up 8 requests in 42.8 s, 0 errors
+   done 50/50 in 290 s, 0 errors | p90 total 39.0073 s, think mean 398.6, cap hits 0.0, accept len 2.6224, mem 66.26 GiB, score 1.0
+== swift27b-nvfp4-base-ukisai.high.mtp2 mtpcheck: 50 questions x 1 seed(s), conc 8, greedy, extras {"thinking_token_budget": 4096, "chat_template_kwargs": {"enable_thinking": true, "reasoning_effort": "xhigh"}} -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.high.mtp2/mtpcheck-20261019T064111254413
+   warm-up 8 requests in 29.7 s, 0 errors
+   done 50/50 in 114 s, 0 errors | p90 total 22.3146 s, think mean 218.9, cap hits 0.0, accept len 2.5596, mem 65.22 GiB, score 0.96
+== runs:
+/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.off.mtp2/mtpcheck-20261019T063021237177
+/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.low.mtp2/mtpcheck-20261019T063236984740
+/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.medium.mtp2/mtpcheck-20261019T063537925686
+/home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/runs/swift27b-nvfp4-base-ukisai.high.mtp2/mtpcheck-20261019T064111254413
+== swift27b-nvfp4-base-ukisai.off.mtp2: stress N=2, 50 questions -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/stress/swift27b-nvfp4-base-ukisai.off.mtp2/20261019T064338
+   students=1 passed=True p90=8.430299999999999 tok/s=26.97038751850219 preemptions=0 errors=0
+   students=2 passed=True p90=9.328280000000001 tok/s=50.50354333171024 preemptions=0 errors=0
+   students=4 passed=True p90=18.78312 tok/s=87.94615929403331 preemptions=0 errors=0
+   students=8 passed=True p90=19.79085 tok/s=130.474311851172 preemptions=0 errors=0
+   students=16 passed=True p90=29.041289999999996 tok/s=194.7707078529788 preemptions=0 errors=0
+   students=32 passed=False p90=36.71701000000001 tok/s=306.58846122321347 preemptions=0 errors=0
+   students=24 passed=False p90=30.780139999999996 tok/s=215.56148507003155 preemptions=0 errors=0
+   students=20 passed=True p90=28.145670000000003 tok/s=259.24887557735207 preemptions=0 errors=0
+   students=22 passed=True p90=29.821180000000002 tok/s=211.8888317574023 preemptions=0 errors=0
+   students=23 passed=True p90=29.6557 tok/s=272.0165752441068 preemptions=0 errors=0
+== swift27b-nvfp4-base-ukisai.low.mtp2: stress N=2, 50 questions -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/stress/swift27b-nvfp4-base-ukisai.low.mtp2/20261019T065720
+   students=1 passed=True p90=11.142710000000001 tok/s=26.483749379501365 preemptions=0 errors=0
+   students=2 passed=True p90=15.36181 tok/s=50.65933712588142 preemptions=0 errors=0
+   students=4 passed=True p90=22.91486 tok/s=77.28990278250738 preemptions=0 errors=0
+   students=8 passed=True p90=28.6687 tok/s=144.3136458013563 preemptions=0 errors=0
+   students=16 passed=False p90=43.67089999999999 tok/s=100.37651221436539 preemptions=0 errors=0
+   students=12 passed=False p90=35.58369 tok/s=164.68129900619851 preemptions=0 errors=0
+   students=10 passed=False p90=33.24622 tok/s=126.40823062666641 preemptions=0 errors=0
+   students=9 passed=False p90=37.344 tok/s=140.23387760639926 preemptions=0 errors=0
+== swift27b-nvfp4-base-ukisai.medium.mtp2: stress N=2, 50 questions -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/stress/swift27b-nvfp4-base-ukisai.medium.mtp2/20261019T070951
+   students=1 passed=True p90=18.153640000000003 tok/s=26.478860804843762 preemptions=0 errors=0
+   students=2 passed=True p90=23.134650000000004 tok/s=44.245819986832586 preemptions=0 errors=0
+   students=4 passed=False p90=31.08683 tok/s=78.46276275223957 preemptions=0 errors=0
+   students=3 passed=False p90=34.1718 tok/s=57.97986863312945 preemptions=0 errors=0
+== swift27b-nvfp4-base-ukisai.high.mtp2: stress N=2, 50 questions -> /home/gopal21/AI_ECE_Tutor/Model_Benchmarks/results/ece2k7-20261018/stress/swift27b-nvfp4-base-ukisai.high.mtp2/20261019T071435
+   students=1 passed=True p90=8.0845 tok/s=26.14985211029719 preemptions=0 errors=0
+   students=2 passed=True p90=11.042530000000001 tok/s=46.79011945514645 preemptions=0 errors=0
+   students=4 passed=True p90=26.26398 tok/s=75.83851719017703 preemptions=0 errors=0
+   students=8 passed=True p90=19.739449999999998 tok/s=123.66825567736757 preemptions=0 errors=0
+   students=16 passed=False p90=34.01284999999999 tok/s=184.87278286033973 preemptions=0 errors=0
+   students=12 passed=True p90=24.995569999999997 tok/s=160.71996956067093 preemptions=0 errors=0
+   students=14 passed=False p90=31.38232 tok/s=163.14599816576876 preemptions=0 errors=0
+   students=13 passed=True p90=25.1577 tok/s=148.9807741146203 preemptions=0 errors=0
+== GPU memory still short after 240 s; starting with util 0.42
+== gpu-memory-utilization 0.42 after 241 s (dropcache: 20.4 GiB of files dropped; cuda free 58.7/123.8 GiB)
+{
+ "ckpt_key": "swift27b-nvfp4-base-ukisai",
+ "k": 2,
+ "ready": 1,
+ "startup_s": 407.7,
+ "weights_gib": 19.68,
+ "kv_tokens": 336418.0,
+ "footprint_at_ready_gib": 66.86,
+ "fp4_kernel_lines": [
+  "(EngineCore pid=290625) INFO 10-19 02:24:54 [__init__.py:1180] Using FlashInferCutlassNvFp4LinearKernel for NVFP4 GEMM",
+  "(EngineCore pid=290625) INFO 10-19 02:24:52 [core.py:123] Initializing a V1 LLM engine (v0.30.0) with config: model='/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/swift27b-nvfp4-base-ukisai', speculative_config=SpeculativeConfig(method='mtp', model='/scratch/rowdy/gopal21/gb10_sweep/evals/ece2k7-20261018/checkpoints/swift27b-nvfp4-base-ukisai', num_spec_tokens=2), tokenizer='",
+  "[AutoTuner]: Tuning fp4_gemm:   0%|          | 0/16 [00:00<?, ?profile/s]"
+ ]
+}
+== 2026-10-19T03:27:41-04:00 done rc=0

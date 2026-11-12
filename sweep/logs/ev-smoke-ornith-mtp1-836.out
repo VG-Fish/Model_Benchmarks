@@ -1,0 +1,46 @@
+[registry] skipping /scratch/rowdy/gopal21/gb10_sweep/ckpts/ornith9b-nvfp4-smoke: bad checkpoint key 'ornith9b-nvfp4-smoke': train 'smoke' not in ('base', 'qlora', 'distil', 'lora64', 'pref', 'qad', 'max')
+[registry] skipping /scratch/rowdy/gopal21/gb10_sweep/ckpts/ornith9b-nvfp4-smoke: bad checkpoint key 'ornith9b-nvfp4-smoke': train 'smoke' not in ('base', 'qlora', 'distil', 'lora64', 'pref', 'qad', 'max')
+== 2026-10-15T15:54:16-04:00 job=836 node=c003.rowdy.rcac.purdue.edu key=ornith9b-bf16-base k=1 tools=0 port=20836
+== job end 2026-10-15T16:54:11-04:00
+HF_HUB_OFFLINE=1 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True ./ctr vllm serve ukisai/Swift-1.5-Ornith-9B --served-model-name ornith9b-bf16-base --host 127.0.0.1 --port 20836 --max-model-len 16384 --language-model-only --kv-cache-memory-bytes 32G --gpu-memory-utilization 0.85 --safetensors-load-strategy eager --no-enable-prefix-caching --seed 0 --reasoning-parser qwen3 --speculative-config \{\"method\":\"mtp\"\,\"num_speculative_tokens\":1\} 
+== 2026-10-15T15:57:54-04:00 ready=1 startup_s=212.784
+[registry] skipping /scratch/rowdy/gopal21/gb10_sweep/ckpts/ornith9b-nvfp4-smoke: bad checkpoint key 'ornith9b-nvfp4-smoke': train 'smoke' not in ('base', 'qlora', 'distil', 'lora64', 'pref', 'qad', 'max')
+== ornith9b-bf16-base.off.mtp1 mtpcheck: 24 questions x 1 seed(s), conc 8, greedy, extras {"chat_template_kwargs": {"enable_thinking": false}} -> results/runs/ornith9b-bf16-base.off.mtp1/mtpcheck-20261015T195756
+   warm-up 8 requests in 25.9 s, 0 errors
+   done 24/24 in 62 s, 0 errors | p90 total 24.1077 s, think mean 0.0, cap hits 0.0, accept len 1.7682, mem 59.56 GiB, score 0.875
+== ornith9b-bf16-base.low.mtp1 mtpcheck: 24 questions x 1 seed(s), conc 8, greedy, extras {"thinking_token_budget": 380, "chat_template_kwargs": {"enable_thinking": true}} -> results/runs/ornith9b-bf16-base.low.mtp1/mtpcheck-20261015T195925
+   warm-up 8 requests in 37.0 s, 0 errors
+   done 24/24 in 108 s, 0 errors | p90 total 37.2859 s, think mean 354.9, cap hits 0.0, accept len 1.8137, mem 58.59 GiB, score 0.8333
+== ornith9b-bf16-base.medium.mtp1 mtpcheck: 24 questions x 1 seed(s), conc 8, greedy, extras {"thinking_token_budget": 735, "chat_template_kwargs": {"enable_thinking": true}} -> results/runs/ornith9b-bf16-base.medium.mtp1/mtpcheck-20261015T200151
+   warm-up 8 requests in 36.5 s, 0 errors
+   done 24/24 in 149 s, 0 errors | p90 total 55.9794 s, think mean 553.7, cap hits 0.0, accept len 1.8114, mem 58.55 GiB, score 0.875
+== ornith9b-bf16-base.high.mtp1 mtpcheck: 24 questions x 1 seed(s), conc 8, greedy, extras {"thinking_token_budget": 4096, "chat_template_kwargs": {"enable_thinking": true}} -> results/runs/ornith9b-bf16-base.high.mtp1/mtpcheck-20261015T200458
+   warm-up 8 requests in 36.9 s, 0 errors
+   done 24/24 in 274 s, 0 errors | p90 total 138.9785 s, think mean 1173.7, cap hits 0.0833, accept len 1.8323, mem 57.86 GiB, score 0.875
+== runs:
+results/runs/ornith9b-bf16-base.off.mtp1/mtpcheck-20261015T195756
+results/runs/ornith9b-bf16-base.low.mtp1/mtpcheck-20261015T195925
+results/runs/ornith9b-bf16-base.medium.mtp1/mtpcheck-20261015T200151
+results/runs/ornith9b-bf16-base.high.mtp1/mtpcheck-20261015T200458
+== extra pass: --kinds smoke,smoke --levels low --limit 12 --concurrency 1
+[registry] skipping /scratch/rowdy/gopal21/gb10_sweep/ckpts/ornith9b-nvfp4-smoke: bad checkpoint key 'ornith9b-nvfp4-smoke': train 'smoke' not in ('base', 'qlora', 'distil', 'lora64', 'pref', 'qad', 'max')
+== ornith9b-bf16-base.low.mtp1 smoke: 12 questions x 1 seed(s), conc 1, greedy, extras {"thinking_token_budget": 380, "chat_template_kwargs": {"enable_thinking": true}} -> results/runs/ornith9b-bf16-base.low.mtp1/smoke-20261015T201012
+   warm-up 1 requests in 18.6 s, 0 errors
+   done 12/12 in 374 s, 0 errors | p90 total 38.9168 s, think mean 360.6, cap hits 0.0, accept len 1.8185, mem 57.25 GiB, score 0.8333
+== ornith9b-bf16-base.low.mtp1 smoke: 12 questions x 1 seed(s), conc 1, greedy, extras {"thinking_token_budget": 380, "chat_template_kwargs": {"enable_thinking": true}} -> results/runs/ornith9b-bf16-base.low.mtp1/smoke-20261015T201645
+   warm-up 1 requests in 18.5 s, 0 errors
+   done 12/12 in 374 s, 0 errors | p90 total 38.9134 s, think mean 360.6, cap hits 0.0, accept len 1.8185, mem 57.18 GiB, score 0.8333
+== runs:
+results/runs/ornith9b-bf16-base.low.mtp1/smoke-20261015T201012
+results/runs/ornith9b-bf16-base.low.mtp1/smoke-20261015T201645
+{
+ "ckpt_key": "ornith9b-bf16-base",
+ "k": 1,
+ "ready": 1,
+ "startup_s": 212.8,
+ "weights_gib": 17.26,
+ "kv_tokens": 760993.0,
+ "footprint_at_ready_gib": 59.52,
+ "fp4_kernel_lines": []
+}
+== 2026-10-15T16:23:22-04:00 done rc=0

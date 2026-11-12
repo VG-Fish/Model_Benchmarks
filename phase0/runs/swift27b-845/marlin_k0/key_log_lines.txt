@@ -1,0 +1,12 @@
+(APIServer pid=332782) INFO 10-15 21:26:19 [api_utils.py:286] non-default args: {'model_tag': 'ukisai/Swift-1.5-Qwen3.8-27b-NVFP4', 'host': '127.0.0.1', 'port': 20845, 'model': 'ukisai/Swift-1.5-Qwen3.8-27b-NVFP4', 'max_model_len': 12288, 'served_model_name': ['swift27b-nvfp4-ukisai'], 'safetensors_load_strategy': 'eager', 'reasoning_parser': 'qwen3', 'gpu_memory_utilization': 0.75, 'kv_cache_memo
+(EngineCore pid=333096) INFO 10-15 21:27:05 [core.py:123] Initializing a V1 LLM engine (v0.30.0) with config: model='/home/gopal21/.cache/huggingface/hub/models--ukisai--Swift-1.5-Qwen3.8-27b-NVFP4/snapshots/25482027debd5485e8108897ba9fed8d3ba16595', speculative_config=None, tokenizer='/home/gopal21/.cache/huggingface/hub/models--ukisai--Swift-1.5-Qwen3.8-27b-NVFP4/snapshots/25482027debd5485e81088
+(EngineCore pid=333096) INFO 10-15 21:27:07 [__init__.py:1180] Using MarlinNvFp4LinearKernel for NVFP4 GEMM
+(EngineCore pid=333096) INFO 10-15 21:27:07 [__init__.py:246] Applied linear backend override for 'nvfp4_w4a4': 'marlin'
+(EngineCore pid=333096) INFO 10-15 21:27:07 [__init__.py:758] Selected FlashInferFP8ScaledMMLinearKernel for MergedColumnParallelLinear
+(EngineCore pid=333096) INFO 10-15 21:27:07 [__init__.py:758] Selected FlashInferFP8ScaledMMLinearKernel for QKVParallelLinear
+(EngineCore pid=333096) INFO 10-15 21:27:07 [__init__.py:758] Selected FlashInferFP8ScaledMMLinearKernel for RowParallelLinear
+(EngineCore pid=333096) INFO 10-15 21:27:45 [model_runner.py:428] Model loading took 18.89 GiB memory and 38.275191 seconds
+(EngineCore pid=333096) INFO 10-15 21:27:45 [utils.py:320] Using LBNHC KV cache layout.
+(EngineCore pid=333096) INFO 10-15 21:28:46 [gpu_worker.py:559] Initial free memory 113.96 GiB, reserved 16.0 GiB memory for KV Cache as specified by kv_cache_memory_bytes config and skipped memory profiling. This does not respect the gpu_memory_utilization config. Only use kv_cache_memory_bytes config when you want manual control of KV cache memory size. If OOM'ed, check the difference of initial
+(EngineCore pid=333096) INFO 10-15 21:28:46 [kv_cache_utils.py:2395] GPU KV cache size: 216,010 tokens, Maximum concurrency for 12,288 tokens per request: 17.58x
+(EngineCore pid=333096) WARNING 10-15 21:27:42 [marlin.py:34] Your GPU does not have native support for FP4 computation but FP4 quantization is being used. Weight-only FP4 compression will be used leveraging the Marlin kernel. This may degrade performance for compute-heavy workloads.

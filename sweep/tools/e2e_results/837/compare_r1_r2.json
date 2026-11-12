@@ -1,0 +1,8 @@
+{
+ "a": "sweep/tools/e2e_results/837/tools_off_r1.jsonl",
+ "b": "sweep/tools/e2e_results/837/tools_off_r2.jsonl",
+ "n": 8,
+ "identical_answers": 8,
+ "identical_tool_logs": 8,
+ "diffs": []
+}

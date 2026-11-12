@@ -1,0 +1,30 @@
+{
+  "judge": null,
+  "judge_url": null,
+  "judge_served_root": null,
+  "judge_prompt_version": null,
+  "rules_version": "1.0",
+  "eval_file": "evals/placeholder.jsonl",
+  "eval_sha256": "77916bf0ab9a2234c83b0d6d0f74033b09fb172dcd5f7db49c859d87862481db",
+  "eval_sha256_mismatch": false,
+  "n_records": 24,
+  "n_graded": 24,
+  "n_ungraded": 0,
+  "n_pass": 21,
+  "mean_score": 0.875,
+  "by_method": {
+    "rubric": 18,
+    "numeric": 6
+  },
+  "by_category": {
+    "code": 1.0,
+    "concept": 1.0,
+    "long_context": 0.6667,
+    "numeric": 0.8333,
+    "troubleshooting": 0.8
+  },
+  "missing_items": [],
+  "unknown_questions": [],
+  "forced_mix": false,
+  "graded_at": "20261016T014021"
+}

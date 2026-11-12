@@ -4,6 +4,7 @@ import csv
 from datetime import datetime, timezone
 import hashlib
 import json
+import os
 from pathlib import Path
 
 CORE_KEYS = {'ornith9b-bf16-base', 'ornith9b-nvfp4-base', 'swift27b-bf16-base',
@@ -85,10 +86,11 @@ def main():
             if not source.is_dir() or source.name.split('.')[0] not in CORE_KEYS:
                 continue
             link = out/source.name
-            if link.is_symlink() and link.resolve() != source.resolve():
+            target = os.path.relpath(source, out)
+            if link.is_symlink() and os.readlink(link) != target:
                 link.unlink()
             if not link.exists():
-                link.symlink_to(source, target_is_directory=True)
+                link.symlink_to(target, target_is_directory=True)
     final = read(root/'finalization.json')
     status = final.get('status', 'running')
     now = datetime.now(timezone.utc).isoformat(timespec='seconds')

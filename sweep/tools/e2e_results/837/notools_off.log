@@ -1,0 +1,1 @@
+{"tag": "notools_off", "n": 8, "accuracy": 1.0, "tool_calls_per_q": 0.0, "tool_errors": 0, "tool_time_s_mean": 0.0, "tool_rtt_s_mean": 0, "tool_share_of_total": 0.0, "total_s_p50": 26.03, "total_s_max": 41.39, "ttfa_s_p50": 0.17, "rounds_mean": 1, "think_mean": 0, "answer_tokens_mean": 354, "errors": 0, "hit_cap": 0, "unparsed_tool_markup": 0, "tools_used": []}

@@ -1,0 +1,53 @@
+== 2026-10-15T10:57:20-04:00 job=828 node=c000.rowdy.rcac.purdue.edu key=ornith9b-bf16-base k=0 tools=0 port=20828
+== job end 2026-10-15T12:12:16-04:00
+HF_HUB_OFFLINE=1 PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True ./ctr vllm serve ukisai/Swift-1.5-Ornith-9B --served-model-name ornith9b-bf16-base --host 127.0.0.1 --port 20828 --max-model-len 16384 --language-model-only --kv-cache-memory-bytes 32G --gpu-memory-utilization 0.85 --safetensors-load-strategy eager --no-enable-prefix-caching --seed 0 --reasoning-parser qwen3 
+== 2026-10-15T11:00:12-04:00 ready=1 startup_s=167.16
+== ornith9b-bf16-base.high.mtp0 pilot: 24 questions x 1 seed(s), conc 8, greedy, extras {"thinking_token_budget": 4096, "chat_template_kwargs": {"enable_thinking": true}} -> results/runs/ornith9b-bf16-base.high.mtp0/pilot-20261015T150014
+   warm-up 8 requests in 63.2 s, 0 errors
+   done 24/24 in 422 s, 0 errors | p90 total 312.399 s, think mean 1336.3, cap hits 0.0417, accept len None, mem 58.12 GiB, score None
+   pilot: budgets[ornith9b] = p25 380, median 735
+== ornith9b-bf16-base.off.mtp0 mtpcheck: 24 questions x 1 seed(s), conc 8, greedy, extras {"chat_template_kwargs": {"enable_thinking": false}} -> results/runs/ornith9b-bf16-base.off.mtp0/mtpcheck-20261015T150820
+   warm-up 8 requests in 43.8 s, 0 errors
+   done 24/24 in 84 s, 0 errors | p90 total 35.5828 s, think mean 0.0, cap hits 0.0, accept len None, mem 57.91 GiB, score None
+== ornith9b-bf16-base.low.mtp0 mtpcheck: 24 questions x 1 seed(s), conc 8, greedy, extras {"thinking_token_budget": 380, "chat_template_kwargs": {"enable_thinking": true}} -> results/runs/ornith9b-bf16-base.low.mtp0/mtpcheck-20261015T151028
+   warm-up 8 requests in 62.3 s, 0 errors
+   done 24/24 in 177 s, 0 errors | p90 total 59.8758 s, think mean 356.2, cap hits 0.0, accept len None, mem 57.87 GiB, score None
+== ornith9b-bf16-base.medium.mtp0 mtpcheck: 24 questions x 1 seed(s), conc 8, greedy, extras {"thinking_token_budget": 735, "chat_template_kwargs": {"enable_thinking": true}} -> results/runs/ornith9b-bf16-base.medium.mtp0/mtpcheck-20261015T151428
+   warm-up 8 requests in 62.9 s, 0 errors
+   done 24/24 in 232 s, 0 errors | p90 total 88.343 s, think mean 569.4, cap hits 0.0, accept len None, mem 57.49 GiB, score None
+== ornith9b-bf16-base.high.mtp0 mtpcheck: 24 questions x 1 seed(s), conc 8, greedy, extras {"thinking_token_budget": 4096, "chat_template_kwargs": {"enable_thinking": true}} -> results/runs/ornith9b-bf16-base.high.mtp0/mtpcheck-20261015T151924
+   warm-up 8 requests in 62.6 s, 0 errors
+   done 24/24 in 422 s, 0 errors | p90 total 312.4616 s, think mean 1336.3, cap hits 0.0417, accept len None, mem 57.48 GiB, score None
+== ornith9b-bf16-base.off.mtp0 mtpcheck: 24 questions x 1 seed(s), conc 8, greedy, extras {"chat_template_kwargs": {"enable_thinking": false}} -> results/runs/ornith9b-bf16-base.off.mtp0/mtpcheck-20261015T152729
+   warm-up 8 requests in 39.6 s, 0 errors
+   done 24/24 in 84 s, 0 errors | p90 total 35.586 s, think mean 0.0, cap hits 0.0, accept len None, mem 57.47 GiB, score None
+== ornith9b-bf16-base.low.mtp0 mtpcheck: 24 questions x 1 seed(s), conc 8, greedy, extras {"thinking_token_budget": 380, "chat_template_kwargs": {"enable_thinking": true}} -> results/runs/ornith9b-bf16-base.low.mtp0/mtpcheck-20261015T152933
+   warm-up 8 requests in 64.0 s, 0 errors
+   done 24/24 in 179 s, 0 errors | p90 total 60.348 s, think mean 358.9, cap hits 0.0, accept len None, mem 57.82 GiB, score None
+== ornith9b-bf16-base.medium.mtp0 mtpcheck: 24 questions x 1 seed(s), conc 8, greedy, extras {"thinking_token_budget": 735, "chat_template_kwargs": {"enable_thinking": true}} -> results/runs/ornith9b-bf16-base.medium.mtp0/mtpcheck-20261015T153337
+   warm-up 8 requests in 62.6 s, 0 errors
+   done 24/24 in 233 s, 0 errors | p90 total 83.5166 s, think mean 557.9, cap hits 0.0, accept len None, mem 57.65 GiB, score None
+== ornith9b-bf16-base.high.mtp0 mtpcheck: 24 questions x 1 seed(s), conc 8, greedy, extras {"thinking_token_budget": 4096, "chat_template_kwargs": {"enable_thinking": true}} -> results/runs/ornith9b-bf16-base.high.mtp0/mtpcheck-20261015T153833
+   warm-up 8 requests in 62.9 s, 0 errors
+   done 24/24 in 423 s, 0 errors | p90 total 281.9716 s, think mean 1192.8, cap hits 0.125, accept len None, mem 57.56 GiB, score None
+== runs:
+results/runs/ornith9b-bf16-base.high.mtp0/pilot-20261015T150014
+results/runs/ornith9b-bf16-base.off.mtp0/mtpcheck-20261015T150820
+results/runs/ornith9b-bf16-base.low.mtp0/mtpcheck-20261015T151028
+results/runs/ornith9b-bf16-base.medium.mtp0/mtpcheck-20261015T151428
+results/runs/ornith9b-bf16-base.high.mtp0/mtpcheck-20261015T151924
+results/runs/ornith9b-bf16-base.off.mtp0/mtpcheck-20261015T152729
+results/runs/ornith9b-bf16-base.low.mtp0/mtpcheck-20261015T152933
+results/runs/ornith9b-bf16-base.medium.mtp0/mtpcheck-20261015T153337
+results/runs/ornith9b-bf16-base.high.mtp0/mtpcheck-20261015T153833
+{
+ "ckpt_key": "ornith9b-bf16-base",
+ "k": 0,
+ "ready": 1,
+ "startup_s": 167.2,
+ "weights_gib": 16.8,
+ "kv_tokens": 929206.0,
+ "footprint_at_ready_gib": 59.42,
+ "fp4_kernel_lines": []
+}
+== 2026-10-15T11:46:43-04:00 done rc=0
